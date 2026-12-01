@@ -2,446 +2,200 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17152b">
-<meta name="description" content="MINERVA B. ESCORZA · UNIVERSO CREATIVO. Academia digital de creatividad, arte, tecnología e inteligencia artificial.">
+<meta name="description" content="MINERVA B. ESCORZA · UNIVERSO CREATIVO. Academia digital bilingüe de tecnología, creatividad y oportunidades profesionales.">
 <title>MINERVA B. ESCORZA · UNIVERSO CREATIVO</title>
 <style>
-:root{
- --night:#17152b;--plum:#29223e;--cream:#fffaf2;--gold:#d9bd83;
- --rose:#e9a9bd;--lav:#b9a9dc;--sage:#a9c6b3;--muted:#c9c2d2;
- --line:rgba(255,255,255,.13);--card:rgba(255,255,255,.065);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
-button,a,select,textarea{font:inherit}
-a{color:var(--gold)}
-button{cursor:pointer}
-header{position:sticky;top:0;z-index:20;background:rgba(23,21,43,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{max-width:1200px;margin:auto;padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-size:14px;letter-spacing:2px;color:var(--gold);font-weight:bold}
-.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px}
-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;color:var(--cream);font:12px Arial,sans-serif}
-nav a:hover{color:var(--rose)}
-.lang{background:var(--plum);color:white;border:1px solid var(--gold);padding:8px;border-radius:20px;font:12px Arial}
-.hero{min-height:590px;padding:95px 7%;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 20%,#514064 0,transparent 42%),radial-gradient(ellipse at 85% 75%,#49334c 0,transparent 35%),linear-gradient(135deg,#17152b,#30233e)}
-.hero:before,.hero:after{content:"✧";position:absolute;color:var(--gold);font-size:90px;opacity:.25}
-.hero:before{top:35px;left:8%}.hero:after{bottom:30px;right:9%}
-.hero-inner{max-width:850px}
-.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif}
-h1{font-size:clamp(36px,6vw,70px);font-weight:normal;line-height:1.08;margin:20px 0}
-.hero p{font-size:19px;color:#e4dce8;max-width:680px;margin:20px auto 30px}
-.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#211a2d;text-decoration:none;padding:12px 22px;border-radius:3px;font: bold 12px Arial,sans-serif;letter-spacing:1px;transition:.25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #0005}
-.btn.outline{background:transparent;color:var(--cream)}
-section{padding:75px 6%;scroll-margin-top:75px}
-.section-inner{max-width:1160px;margin:auto}
-.section-head{text-align:center;max-width:760px;margin:0 auto 42px}
-.section-head h2{font-size:clamp(29px,4vw,43px);font-weight:normal;margin:8px 0;color:var(--cream)}
-.section-head p{color:var(--muted)}
-.kicker{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
-.intro{background:#211d34}
-.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
-.intro-panel{border:1px solid var(--gold);padding:30px;background:linear-gradient(140deg,#352943,#211d34)}
-.intro-panel .symbol{font-size:55px;color:var(--rose)}
-.intro-panel h3{font-size:24px;font-weight:normal;color:var(--gold)}
-.intro p{color:#ded7e3}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:24px}
-.value{padding:17px;background:var(--card);border:1px solid var(--line);text-align:center}
-.value b{display:block;color:var(--rose);font-size:19px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
-.card{background:var(--card);border:1px solid var(--line);padding:24px;transition:.25s;position:relative}
-.card:hover{transform:translateY(-5px);border-color:var(--gold);background:#ffffff10}
-.card .icon{font-size:34px}
-.card h3{font-size:22px;font-weight:normal;margin:9px 0;color:var(--gold)}
-.card p{font-size:14px;color:var(--muted)}
-.card .tag{font:10px Arial,sans-serif;letter-spacing:1px;color:var(--rose);text-transform:uppercase}
-.teacher-card{min-height:270px}
-.teacher-card .teacher-mark{width:62px;height:62px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px;margin-bottom:15px;background:#ffffff09}
-.teacher-card button{margin-top:12px}
-.alt{background:#211d34}
-.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.level{padding:25px;border-top:2px solid var(--rose);background:var(--card)}
-.level:nth-child(2){border-color:var(--gold)}.level:nth-child(3){border-color:var(--sage)}
-.level h3{font-weight:normal;color:var(--gold)}
-.level p{color:var(--muted);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.step{padding:22px 15px;text-align:center;background:var(--card);border:1px solid var(--line)}
-.step strong{display:block;color:var(--rose);font-size:25px}
-.safe{background:linear-gradient(135deg,#263b39,#211d34)}
-.safe h2{color:#c4dfc9}
-.safe-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.safe-item{background:#ffffff0d;border:1px solid #ffffff20;padding:17px}
-.safe-item b{color:#d4e7d5}
-.platforms{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
-.platforms a{display:inline-block;padding:9px 13px;background:#ffffff0b;border:1px solid var(--line);text-decoration:none;border-radius:3px;font:12px Arial,sans-serif}
-.platforms a:hover{border-color:var(--gold);color:var(--rose)}
-.note{font-size:12px;color:var(--muted)}
-footer{padding:45px 6%;background:#100f20;text-align:center;border-top:1px solid var(--gold)}
-footer p{color:var(--muted);font-size:13px}
-.modal{display:none;position:fixed;inset:0;z-index:50;background:#090812eF;overflow:auto;padding:25px}
-.modal.show{display:block}
-.modal-box{max-width:850px;margin:35px auto;background:#211d34;border:1px solid var(--gold);padding:clamp(20px,5vw,42px);position:relative}
-.close{position:absolute;right:16px;top:10px;background:none;border:0;color:var(--cream);font-size:30px}
-.modal-box h2{font-size:32px;font-weight:normal;color:var(--gold);margin:5px 35px 12px 0}
-.modal-box h3{color:var(--rose);font-weight:normal}
-.modal-box p,.modal-box li{color:#ded7e3}
-.modal-box select,.modal-box textarea{width:100%;padding:12px;background:#17152b;color:white;border:1px solid #78698c;margin:8px 0 15px}
-.modal-box textarea{min-height:100px;resize:vertical}
-.lesson{border:1px solid var(--line);padding:18px;margin:12px 0;background:#ffffff08}
-.lesson h3{margin-top:0}
-.status{color:var(--sage);font-size:13px}
-.smallprint{font:11px Arial,sans-serif;color:var(--muted)}
-@media(max-width:800px){
- .nav{align-items:flex-start;flex-direction:column}
- nav{gap:12px}
- .intro-grid{grid-template-columns:1fr}
- .grid{grid-template-columns:repeat(2,1fr)}
- .steps{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:540px){
- section{padding:55px 5%}
- .grid,.levels,.values,.safe-list{grid-template-columns:1fr}
- .hero{min-height:510px;padding:75px 6%}
- .hero p{font-size:16px}
- .nav{padding:12px 5%}
- nav a{font-size:11px}
-}
+:root{--night:#121326;--plum:#211d38;--panel:#29243f;--cream:#fffaf2;--gold:#e2c78d;--rose:#e9a9bd;--lav:#c3b3e8;--sage:#b5d1c0;--muted:#d0cadb;--line:#ffffff24;--cyan:#9bd9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--night);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:var(--gold)}button,select,textarea{font:inherit}button,a,select{touch-action:manipulation}
+a:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:#121326f2;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1220px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Georgia,serif;color:var(--gold);font-size:15px;letter-spacing:2px;font-weight:bold;white-space:nowrap}
+.brand small{display:block;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:3px;margin-top:3px}
+nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;color:var(--cream);font-size:12px}nav a:hover{color:var(--rose)}
+.lang{background:var(--plum);color:white;border:1px solid var(--gold);padding:9px 12px;border-radius:20px;font-size:12px}
+.hero{min-height:570px;display:grid;place-items:center;text-align:center;padding:80px 6%;background:radial-gradient(ellipse at 15% 20%,#554269 0,transparent 42%),radial-gradient(ellipse at 85% 75%,#44344f 0,transparent 38%),linear-gradient(135deg,#15152b,#30243f);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✧";position:absolute;color:var(--gold);font-size:100px;opacity:.3}.hero:before{top:25px;left:8%}.hero:after{right:9%;bottom:20px}
+.hero-inner{max-width:900px;position:relative}.eyebrow,.kicker{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h1{font:normal clamp(38px,6vw,72px)/1.1 Georgia,serif;margin:20px 0}
+.hero p{max-width:720px;margin:20px auto 30px;color:#e8e0ed;font-size:18px}
+.btn{display:inline-block;padding:12px 20px;background:var(--gold);color:#211a2d;border:1px solid var(--gold);border-radius:3px;text-decoration:none;font-weight:bold;font-size:12px;letter-spacing:.8px;margin:5px;cursor:pointer}
+.btn.outline{background:transparent;color:var(--cream)}.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+section{padding:72px 6%}.section-inner{max-width:1160px;margin:auto}.section-head{text-align:center;max-width:780px;margin:0 auto 38px}
+.section-head h2,.intro h2{font:normal clamp(29px,4vw,44px)/1.2 Georgia,serif;margin:9px 0;color:var(--cream)}
+.section-head p,.muted{color:var(--muted)}
+.intro,.alt{background:#211d34}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.intro-panel{padding:30px;border:1px solid var(--gold);background:linear-gradient(140deg,#382c48,#211d34)}
+.intro-panel .symbol{font-size:48px;color:var(--rose)}.intro-panel h3{font:normal 25px Georgia,serif;color:var(--gold)}
+.values,.grid,.levels,.steps,.safety-grid{display:grid;gap:16px}.values{grid-template-columns:repeat(3,1fr);margin-top:24px}
+.value{text-align:center;padding:16px;background:#ffffff0b;border:1px solid var(--line)}.value b{display:block;color:var(--rose);font-size:22px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:#ffffff0b;border:1px solid var(--line);padding:23px;transition:.2s}.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.card h3{font:normal 22px Georgia,serif;color:var(--gold);margin:8px 0}.card p{color:var(--muted);font-size:14px}
+.card .icon{font-size:30px}.teacher-card{min-height:260px}.teacher-mark{width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:24px Georgia,serif}
+.tag{font-size:10px;letter-spacing:2px;color:var(--rose);margin-top:12px}
+.levels{grid-template-columns:repeat(3,1fr)}.level{padding:23px;background:#ffffff0b;border-top:2px solid var(--rose)}.level:nth-child(2){border-color:var(--gold)}.level:nth-child(3){border-color:var(--sage)}.level h3{font:normal 22px Georgia,serif;color:var(--gold)}
+.steps{grid-template-columns:repeat(4,1fr)}.step{padding:20px 14px;text-align:center;background:#ffffff0b;border:1px solid var(--line)}.step strong{display:block;color:var(--rose);font-size:25px}
+.safe{background:linear-gradient(135deg,#263b39,#211d34)}.safe h2{color:#d4e7d5}.safety-grid{grid-template-columns:repeat(2,1fr)}
+.safe-item{padding:17px;background:#ffffff0d;border:1px solid #ffffff20}.safe-item b{color:#d4e7d5}
+.platforms{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}.platforms a{padding:8px 12px;background:#ffffff0b;border:1px solid var(--line);border-radius:3px;text-decoration:none;font-size:12px}.platforms a:hover{border-color:var(--gold)}
+.note,.smallprint{font-size:12px;color:var(--muted)}footer{padding:42px 6%;text-align:center;background:#0d0e1c;border-top:1px solid var(--gold)}footer p{color:var(--muted);font-size:13px}
+.modal{display:none;position:fixed;inset:0;z-index:50;background:#080812ed;overflow:auto;padding:20px}.modal.show{display:block}
+.modal-box{max-width:900px;margin:25px auto;padding:clamp(20px,4vw,40px);background:#211d34;border:1px solid var(--gold);position:relative}
+.close{position:absolute;right:14px;top:8px;background:none;border:0;color:white;font-size:32px;cursor:pointer}
+.modal-box h2{font:normal 30px Georgia,serif;color:var(--gold);margin-right:35px}.modal-box h3{font:normal 21px Georgia,serif;color:var(--rose)}
+.modal-box p,.modal-box li{color:#e1dbe8}.modal-box select,.modal-box textarea{width:100%;padding:12px;background:#17152b;color:white;border:1px solid #8b7b9d;margin:8px 0 15px}
+.modal-box textarea{min-height:130px;resize:vertical}.lesson{border:1px solid var(--line);padding:18px;margin:13px 0;background:#ffffff08}
+.status{color:var(--sage);font-size:13px}.warning{padding:14px;border-left:3px solid var(--gold);background:#ffffff0b;color:var(--muted);font-size:13px}
+@media(max-width:850px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.intro-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){section{padding:54px 5%}.grid,.levels,.values,.safety-grid{grid-template-columns:1fr}.hero{min-height:500px}.hero p{font-size:16px}.nav{padding:12px 5%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<header>
- <div class="nav">
-  <div class="brand">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></div>
-  <nav>
-   <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
-   <a href="#mision" data-es="Nuestra misión" data-en="Our mission">Nuestra misión</a>
-   <a href="#academia" data-es="Academia" data-en="Academy">Academia</a>
-   <a href="#profesores" data-es="Aulas" data-en="Classrooms">Aulas</a>
-   <a href="#oportunidades" data-es="Oportunidades" data-en="Opportunities">Oportunidades</a>
-  </nav>
-  <select class="lang" id="language" aria-label="Español / Spanish — Inglés / English">
-   <option value="es">Español / Spanish</option>
-   <option value="en">Inglés / English</option>
-  </select>
- </div>
-</header>
-
+<header><div class="nav">
+<div class="brand">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></div>
+<nav aria-label="Navegación principal">
+<a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a><a href="#mision" data-es="Nuestra misión" data-en="Our mission">Nuestra misión</a><a href="#academia" data-es="Academia" data-en="Academy">Academia</a><a href="#profesores" data-es="Aulas" data-en="Classrooms">Aulas</a><a href="#oportunidades" data-es="Oportunidades" data-en="Opportunities">Oportunidades</a>
+</nav>
+<label class="smallprint" for="language" data-es="Idioma / Language" data-en="Language / Idioma">Idioma / Language</label>
+<select class="lang" id="language" aria-label="Español / Spanish — Inglés / English"><option value="es">Español / Spanish</option><option value="en">Inglés / English</option></select>
+</div></header>
 <main>
-<section class="hero" id="inicio">
- <div class="hero-inner">
-  <div class="eyebrow" data-es="Academia · Arte · Tecnología · Creatividad" data-en="Academy · Art · Technology · Creativity">Academia · Arte · Tecnología · Creatividad</div>
-  <h1 data-es="Imagina sin límites.<br>Aprende con propósito." data-en="Imagine without limits.<br>Learn with purpose.">Imagina sin límites.<br>Aprende con propósito.</h1>
-  <p data-es="Un universo para descubrir habilidades, desarrollar ideas y convertir la creatividad en nuevas posibilidades." data-en="A universe to discover skills, develop ideas and turn creativity into new possibilities.">Un universo para descubrir habilidades, desarrollar ideas y convertir la creatividad en nuevas posibilidades.</p>
-  <a class="btn" href="#academia" data-es="DESCUBRE LA ACADEMIA" data-en="EXPLORE THE ACADEMY">DESCUBRE LA ACADEMIA</a>
-  <a class="btn outline" href="#profesores" data-es="CONOCE LAS AULAS" data-en="EXPLORE CLASSROOMS">CONOCE LAS AULAS</a>
- </div>
-</section>
-
-<section class="intro" id="mision">
- <div class="section-inner intro-grid">
-  <div>
-   <div class="kicker" data-es="Un espacio para crecer" data-en="A place to grow">Un espacio para crecer</div>
-   <h2 data-es="El conocimiento abre caminos." data-en="Knowledge opens paths.">El conocimiento abre caminos.</h2>
-   <p data-es="MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital concebida para acercar el arte, la creatividad, la tecnología y las herramientas de inteligencia artificial a personas que desean aprender y construir nuevas oportunidades." data-en="MINERVA B. ESCORZA · UNIVERSO CREATIVO is a digital academy designed to bring art, creativity, technology and artificial intelligence tools closer to people who want to learn and build new opportunities.">MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital concebida para acercar el arte, la creatividad, la tecnología y las herramientas de inteligencia artificial a personas que desean aprender y construir nuevas oportunidades.</p>
-   <p data-es="Aprenderemos paso a paso, con prácticas, proyectos y actividades que permitan llevar cada idea a la acción. No importa si estás comenzando: aquí cada avance cuenta." data-en="We learn step by step, with practice, projects and activities that turn ideas into action. It does not matter if you are just starting: every step forward counts.">Aprenderemos paso a paso, con prácticas, proyectos y actividades que permitan llevar cada idea a la acción. No importa si estás comenzando: aquí cada avance cuenta.</p>
-   <div class="values">
-    <div class="value"><b>01</b><span data-es="Aprender" data-en="Learn">Aprender</span></div>
-    <div class="value"><b>02</b><span data-es="Crear" data-en="Create">Crear</span></div>
-    <div class="value"><b>03</b><span data-es="Compartir" data-en="Share">Compartir</span></div>
-   </div>
-  </div>
-  <div class="intro-panel">
-   <div class="symbol">花 ✧</div>
-   <h3 data-es="Nuestra filosofía" data-en="Our philosophy">Nuestra filosofía</h3>
-   <p data-es="La creatividad no tiene una sola edad, una sola forma ni un único camino. Queremos que cada estudiante encuentre su voz, aprenda nuevas herramientas y desarrolle proyectos con confianza." data-en="Creativity has no single age, form or path. We want every student to find their voice, learn new tools and develop projects with confidence.">La creatividad no tiene una sola edad, una sola forma ni un único camino. Queremos que cada estudiante encuentre su voz, aprenda nuevas herramientas y desarrolle proyectos con confianza.</p>
-   <p class="smallprint">MINERVA BECERRIL ESCORZA<br><span data-es="Fundadora y Directora General" data-en="Founder and Executive Director">Fundadora y Directora General</span></p>
-  </div>
- </div>
-</section>
-
-<section id="academia">
- <div class="section-inner">
-  <div class="section-head">
-   <div class="kicker" data-es="Aprendizaje práctico" data-en="Hands-on learning">Aprendizaje práctico</div>
-   <h2 data-es="Una academia, muchas posibilidades" data-en="One academy, many possibilities">Una academia, muchas posibilidades</h2>
-   <p data-es="Cada área combina conocimiento, ejercicios y proyectos para construir habilidades que puedas aplicar." data-en="Each area combines knowledge, exercises and projects to build skills you can apply.">Cada área combina conocimiento, ejercicios y proyectos para construir habilidades que puedas aplicar.</p>
-  </div>
-  <div class="grid">
-   <article class="card"><div class="icon">✦</div><h3 data-es="Arte y creatividad" data-en="Art and creativity">Arte y creatividad</h3><p data-es="Explora ideas, desarrolla tu lenguaje visual y crea proyectos originales." data-en="Explore ideas, develop your visual language and create original projects.">Explora ideas, desarrolla tu lenguaje visual y crea proyectos originales.</p></article>
-   <article class="card"><div class="icon">✿</div><h3 data-es="Inteligencia artificial" data-en="Artificial intelligence">Inteligencia artificial</h3><p data-es="Conoce herramientas de IA y aprende a utilizarlas con criterio y creatividad." data-en="Discover AI tools and learn to use them thoughtfully and creatively.">Conoce herramientas de IA y aprende a utilizarlas con criterio y creatividad.</p></article>
-   <article class="card"><div class="icon">◎</div><h3 data-es="Marketing y redes" data-en="Marketing and social media">Marketing y redes</h3><p data-es="Comunica tus proyectos, crea contenido y desarrolla una presencia digital." data-en="Communicate your projects, create content and build a digital presence.">Comunica tus proyectos, crea contenido y desarrolla una presencia digital.</p></article>
-   <article class="card"><div class="icon">▤</div><h3 data-es="Ebooks y productos digitales" data-en="Ebooks and digital products">Ebooks y productos digitales</h3><p data-es="Organiza tus ideas en guías, publicaciones y recursos digitales." data-en="Turn your ideas into guides, publications and digital resources.">Organiza tus ideas en guías, publicaciones y recursos digitales.</p></article>
-   <article class="card"><div class="icon">◇</div><h3 data-es="Emprendimiento" data-en="Entrepreneurship">Emprendimiento</h3><p data-es="Investiga oportunidades, valida ideas y construye un proyecto sostenible." data-en="Research opportunities, validate ideas and build a sustainable project.">Investiga oportunidades, valida ideas y construye un proyecto sostenible.</p></article>
-   <article class="card"><div class="icon">🎮</div><h3 data-es="Videojuegos y experiencias" data-en="Games and experiences">Videojuegos y experiencias</h3><p data-es="Descubre cómo diseñar, prototipar y compartir experiencias interactivas." data-en="Discover how to design, prototype and share interactive experiences.">Descubre cómo diseñar, prototipar y compartir experiencias interactivas.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="alt">
- <div class="section-inner">
-  <div class="section-head">
-   <div class="kicker" data-es="Tu camino de aprendizaje" data-en="Your learning journey">Tu camino de aprendizaje</div>
-   <h2 data-es="Tres niveles para avanzar a tu ritmo" data-en="Three levels to progress at your own pace">Tres niveles para avanzar a tu ritmo</h2>
-   <p data-es="Los cursos se organizan en tres etapas. Cada una incluye explicación, práctica, tarea y evaluación." data-en="Courses are organized into three stages. Each includes instruction, practice, an assignment and an assessment.">Los cursos se organizan en tres etapas. Cada una incluye explicación, práctica, tarea y evaluación.</p>
-  </div>
-  <div class="levels">
-   <div class="level"><div class="kicker">01</div><h3 data-es="Principiante" data-en="Beginner">Principiante</h3><p data-es="Conoce los fundamentos, familiarízate con las herramientas y realiza tus primeros ejercicios." data-en="Learn the fundamentals, get familiar with the tools and complete your first exercises.">Conoce los fundamentos, familiarízate con las herramientas y realiza tus primeros ejercicios.</p></div>
-   <div class="level"><div class="kicker">02</div><h3 data-es="Intermedio" data-en="Intermediate">Intermedio</h3><p data-es="Combina técnicas, resuelve retos y desarrolla proyectos con mayor autonomía." data-en="Combine techniques, solve challenges and develop projects more independently.">Combina técnicas, resuelve retos y desarrolla proyectos con mayor autonomía.</p></div>
-   <div class="level"><div class="kicker">03</div><h3 data-es="Avanzado" data-en="Advanced">Avanzado</h3><p data-es="Integra tus conocimientos en un proyecto final y prepara una presentación profesional." data-en="Bring your knowledge together in a final project and prepare a professional presentation.">Integra tus conocimientos en un proyecto final y prepara una presentación profesional.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="profesores">
- <div class="section-inner">
-  <div class="section-head">
-   <div class="kicker" data-es="Aulas independientes" data-en="Independent classrooms">Aulas independientes</div>
-   <h2 data-es="Conoce a tus profesores" data-en="Meet your teachers">Conoce a tus profesores</h2>
-   <p data-es="Cada aula tiene una especialidad, actividades y proyectos propios. Selecciona un profesor para entrar a su espacio de aprendizaje." data-en="Each classroom has its own specialty, activities and projects. Select a teacher to enter their learning space.">Cada aula tiene una especialidad, actividades y proyectos propios. Selecciona un profesor para entrar a su espacio de aprendizaje.</p>
-  </div>
-  <div class="grid" id="teacherGrid">
-   <article class="card teacher-card"><div class="teacher-mark">S</div><div class="tag">AULA 01</div><h3>SARA</h3><p data-es="Empleabilidad, currículum, portafolio y desarrollo profesional." data-en="Employability, resumes, portfolios and professional development.">Empleabilidad, currículum, portafolio y desarrollo profesional.</p><button class="btn outline" onclick="openClass('sara')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
-   <article class="card teacher-card"><div class="teacher-mark">G</div><div class="tag">AULA 02</div><h3>GENOVEVA</h3><p data-es="Inteligencia artificial, herramientas creativas y diseño de prompts." data-en="Artificial intelligence, creative tools and prompt design.">Inteligencia artificial, herramientas creativas y diseño de prompts.</p><button class="btn outline" onclick="openClass('genoveva')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
-   <article class="card teacher-card"><div class="teacher-mark">I</div><div class="tag">AULA 03</div><h3>IVONNE</h3><p data-es="Marketing digital, redes sociales, contenido y comunicación." data-en="Digital marketing, social media, content and communication.">Marketing digital, redes sociales, contenido y comunicación.</p><button class="btn outline" onclick="openClass('ivonne')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
-   <article class="card teacher-card"><div class="teacher-mark">A</div><div class="tag">AULA 04</div><h3>AIME</h3><p data-es="Ebooks, publicaciones, recursos y productos digitales." data-en="Ebooks, publishing, resources and digital products.">Ebooks, publicaciones, recursos y productos digitales.</p><button class="btn outline" onclick="openClass('aime')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
-   <article class="card teacher-card"><div class="teacher-mark">A</div><div class="tag">AULA 05</div><h3>ALEJANDRO</h3><p data-es="Ideas de negocio, investigación de mercado y emprendimiento." data-en="Business ideas, market research and entrepreneurship.">Ideas de negocio, investigación de mercado y emprendimiento.</p><button class="btn outline" onclick="openClass('alejandro')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
-   <article class="card teacher-card"><div class="teacher-mark">✧</div><div class="tag">LABORATORIO 06</div><h3>ESTRELLITA</h3><p data-es="Laboratorio creativo de videojuegos: diseño, prototipos y publicación." data-en="Creative game lab: design, prototypes and publishing.">Laboratorio creativo de videojuegos: diseño, prototipos y publicación.</p><button class="btn outline" onclick="openClass('estre')" data-es="ENTRAR AL LABORATORIO" data-en="ENTER THE LAB">ENTRAR AL LABORATORIO</button></article>
-  </div>
-  <p class="note" data-es="Los espacios de evaluación y gestión académica son internos y no forman parte del directorio público de profesores." data-en="Assessment and academic management spaces are internal and are not part of the public teacher directory.">Los espacios de evaluación y gestión académica son internos y no forman parte del directorio público de profesores.</p>
- </div>
-</section>
-
-<section class="alt">
- <div class="section-inner">
-  <div class="section-head"><div class="kicker" data-es="De la idea a la acción" data-en="From idea to action">De la idea a la acción</div><h2 data-es="Aprende haciendo" data-en="Learn by doing">Aprende haciendo</h2><p data-es="La práctica convierte la información en habilidades. En cada aula encontrarás una ruta para avanzar." data-en="Practice turns information into skills. Each classroom provides a path to move forward.">La práctica convierte la información en habilidades. En cada aula encontrarás una ruta para avanzar.</p></div>
-  <div class="steps">
-   <div class="step"><strong>✧ 01</strong><b data-es="Imagina" data-en="Imagine">Imagina</b><p class="note" data-es="Define tu idea y tu objetivo." data-en="Define your idea and goal.">Define tu idea y tu objetivo.</p></div>
-   <div class="step"><strong>✎ 02</strong><b data-es="Investiga" data-en="Research">Investiga</b><p class="note" data-es="Aprende y encuentra recursos." data-en="Learn and find resources.">Aprende y encuentra recursos.</p></div>
-   <div class="step"><strong>◇ 03</strong><b data-es="Construye" data-en="Build">Construye</b><p class="note" data-es="Practica y desarrolla tu proyecto." data-en="Practice and develop your project.">Practica y desarrolla tu proyecto.</p></div>
-   <div class="step"><strong>☆ 04</strong><b data-es="Comparte" data-en="Share">Comparte</b><p class="note" data-es="Presenta tu trabajo y sigue creciendo." data-en="Present your work and keep growing.">Presenta tu trabajo y sigue creciendo.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="safe" id="oportunidades">
- <div class="section-inner">
-  <div class="section-head">
-   <div class="kicker" data-es="Preparación para el mundo real" data-en="Preparing for the real world">Preparación para el mundo real</div>
-   <h2 data-es="Empleo seguro y oportunidades reales" data-en="Safe employment and real opportunities">Empleo seguro y oportunidades reales</h2>
-   <p data-es="Aprende a buscar oportunidades, preparar tu perfil profesional y reconocer ofertas fraudulentas." data-en="Learn how to find opportunities, prepare your professional profile and recognize fraudulent offers.">Aprende a buscar oportunidades, preparar tu perfil profesional y reconocer ofertas fraudulentas.</p>
-  </div>
-  <div class="safe-list">
-   <div class="safe-item"><b>✓ <span data-es="Investiga la empresa" data-en="Research the company">Investiga la empresa</span></b><p class="note" data-es="Comprueba su sitio oficial, datos de contacto y vacante en fuentes verificables." data-en="Check its official website, contact details and vacancy through verifiable sources.">Comprueba su sitio oficial, datos de contacto y vacante en fuentes verificables.</p></div>
-   <div class="safe-item"><b>✓ <span data-es="Prepara tu perfil" data-en="Prepare your profile">Prepara tu perfil</span></b><p class="note" data-es="Crea un currículum claro, portafolio y muestras de trabajo." data-en="Create a clear resume, portfolio and work samples.">Crea un currículum claro, portafolio y muestras de trabajo.</p></div>
-   <div class="safe-item"><b>! <span data-es="Nunca pagues por conseguir empleo" data-en="Never pay to get a job">Nunca pagues por conseguir empleo</span></b><p class="note" data-es="Desconfía de cobros por entrevistas, contratación, capacitación obligatoria o supuestos trámites." data-en="Be wary of fees for interviews, hiring, mandatory training or supposed processing.">Desconfía de cobros por entrevistas, contratación, capacitación obligatoria o supuestos trámites.</p></div>
-   <div class="safe-item"><b>! <span data-es="Protege tus datos" data-en="Protect your data">Protege tus datos</span></b><p class="note" data-es="No compartas contraseñas, códigos bancarios ni información sensible innecesaria. Evita enlaces y aplicaciones sospechosas." data-en="Do not share passwords, banking codes or unnecessary sensitive information. Avoid suspicious links and apps.">No compartas contraseñas, códigos bancarios ni información sensible innecesaria. Evita enlaces y aplicaciones sospechosas.</p></div>
-  </div>
-  <h3 data-es="Fuentes y plataformas para comenzar" data-en="Sources and platforms to get started">Fuentes y plataformas para comenzar</h3>
-  <div class="platforms">
-   <a href="https://www.empleo.gob.mx/" target="_blank" rel="noopener">Portal del Empleo · México</a>
-   <a href="https://www.usa.gov/job-search" target="_blank" rel="noopener">USA.gov · Job Search</a>
-   <a href="https://europa.eu/europass/en" target="_blank" rel="noopener">Europass · Europa</a>
-   <a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener">LinkedIn Jobs</a>
-   <a href="https://www.indeed.com/" target="_blank" rel="noopener">Indeed</a>
-  </div>
-  <p class="note" data-es="Las vacantes, requisitos, comisiones y condiciones cambian. Verifica siempre la información directamente en el sitio oficial antes de registrarte o postularte." data-en="Vacancies, requirements, fees and conditions change. Always verify information directly on the official website before registering or applying.">Las vacantes, requisitos, comisiones y condiciones cambian. Verifica siempre la información directamente en el sitio oficial antes de registrarte o postularte.</p>
- </div>
-</section>
-
-<section>
- <div class="section-inner">
-  <div class="section-head"><div class="kicker" data-es="Recursos para crear" data-en="Resources for creators">Recursos para crear</div><h2 data-es="Herramientas y espacios para mostrar tu trabajo" data-en="Tools and places to showcase your work">Herramientas y espacios para mostrar tu trabajo</h2><p data-es="Consulta siempre los precios, condiciones y licencias vigentes en cada plataforma." data-en="Always check current prices, terms and licenses on each platform.">Consulta siempre los precios, condiciones y licencias vigentes en cada plataforma.</p></div>
-  <div class="grid">
-   <article class="card"><h3 data-es="Portafolios y exhibición" data-en="Portfolios and showcases">Portafolios y exhibición</h3><p><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a> · <a href="https://www.artstation.com/" target="_blank" rel="noopener">ArtStation</a> · <a href="https://www.adobe.com/express/" target="_blank" rel="noopener">Adobe Express</a></p><p class="note" data-es="Opciones con funciones gratuitas y planes o servicios de pago." data-en="Options with free features and paid plans or services.">Opciones con funciones gratuitas y planes o servicios de pago.</p></article>
-   <article class="card"><h3 data-es="Productos y publicaciones" data-en="Products and publishing">Productos y publicaciones</h3><p><a href="https://www.etsy.com/" target="_blank" rel="noopener">Etsy</a> · <a href="https://www.redbubble.com/" target="_blank" rel="noopener">Redbubble</a> · <a href="https://www.zazzle.com/" target="_blank" rel="noopener">Zazzle</a> · <a href="https://itch.io/" target="_blank" rel="noopener">itch.io</a></p><p class="note" data-es="Pueden aplicar comisiones, tarifas de publicación o condiciones comerciales." data-en="Commissions, listing fees or commercial terms may apply.">Pueden aplicar comisiones, tarifas de publicación o condiciones comerciales.</p></article>
-   <article class="card"><h3 data-es="Servicios y oportunidades" data-en="Services and opportunities">Servicios y oportunidades</h3><p><a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a> · <a href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr</a> · <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p><p class="note" data-es="Revisa comisiones, requisitos de cuenta y reglas de cada plataforma." data-en="Review fees, account requirements and each platform's rules.">Revisa comisiones, requisitos de cuenta y reglas de cada plataforma.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="alt">
- <div class="section-inner">
-  <div class="section-head"><div class="kicker" data-es="Crear con responsabilidad" data-en="Create responsibly">Crear con responsabilidad</div><h2 data-es="Derechos de autor y uso de recursos" data-en="Copyright and responsible use of resources">Derechos de autor y uso de recursos</h2></div>
-  <div class="grid">
-   <article class="card"><h3 data-es="Conserva tus pruebas" data-en="Keep your records">Conserva tus pruebas</h3><p data-es="Guarda bocetos, borradores, archivos editables, fechas y acuerdos relacionados con tus proyectos." data-en="Keep sketches, drafts, editable files, dates and agreements related to your projects.">Guarda bocetos, borradores, archivos editables, fechas y acuerdos relacionados con tus proyectos.</p></article>
-   <article class="card"><h3 data-es="Respeta las licencias" data-en="Respect licenses">Respeta las licencias</h3><p data-es="Revisa los permisos de imágenes, tipografías, música, plantillas, código y recursos de terceros." data-en="Check permissions for images, fonts, music, templates, code and third-party assets.">Revisa los permisos de imágenes, tipografías, música, plantillas, código y recursos de terceros.</p></article>
-   <article class="card"><h3 data-es="Consulta fuentes oficiales" data-en="Consult official sources">Consulta fuentes oficiales</h3><p><a href="https://www.indautor.gob.mx/" target="_blank" rel="noopener">INDAUTOR · México</a> · <a href="https://creativecommons.org/" target="_blank" rel="noopener">Creative Commons</a></p><p class="note" data-es="Subir una obra a una plataforma o colocar una marca de agua no equivale por sí solo a registrarla legalmente." data-en="Uploading a work to a platform or adding a watermark does not, by itself, legally register it.">Subir una obra a una plataforma o colocar una marca de agua no equivale por sí solo a registrarla legalmente.</p></article>
-  </div>
- </div>
-</section>
-</main>
-
-<footer>
- <div class="brand">MINERVA B. ESCORZA · UNIVERSO CREATIVO</div>
- <p data-es="Una academia para imaginar, aprender, crear y compartir." data-en="An academy to imagine, learn, create and share.">Una academia para imaginar, aprender, crear y compartir.</p>
- <p>© 2026 Minerva Becerril Escorza. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
- <p class="smallprint" data-es="Proyecto educativo digital. Los enlaces externos conducen a sitios de terceros con sus propias condiciones." data-en="Digital educational project. External links lead to third-party websites with their own terms.">Proyecto educativo digital. Los enlaces externos conducen a sitios de terceros con sus propias condiciones.</p>
-</footer>
-
-<div class="modal" id="classModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
- <div class="modal-box">
-  <button class="close" onclick="closeClass()" aria-label="Cerrar">×</button>
-  <div class="kicker" id="modalKicker">AULA</div>
-  <h2 id="modalTitle"></h2>
-  <p id="modalIntro"></p>
-  <label for="levelSelect" data-es="Selecciona tu nivel" data-en="Choose your level">Selecciona tu nivel</label>
-  <select id="levelSelect" onchange="renderLevel()">
-   <option value="beginner">Principiante / Beginner</option>
-   <option value="intermediate">Intermedio / Intermediate</option>
-   <option value="advanced">Avanzado / Advanced</option>
-  </select>
-  <div id="classContent"></div>
-  <p class="smallprint" data-es="Este espacio permite guardar un borrador en este navegador. No envía tareas a un profesor ni crea una cuenta de estudiante." data-en="This space can save a draft in this browser. It does not submit assignments to a teacher or create a student account.">Este espacio permite guardar un borrador en este navegador. No envía tareas a un profesor ni crea una cuenta de estudiante.</p>
- </div>
+<section class="hero" id="inicio"><div class="hero-inner">
+<div class="eyebrow" data-es="Academia · Tecnología · Creatividad · Futuro" data-en="Academy · Technology · Creativity · Future">Academia · Tecnología · Creatividad · Futuro</div>
+<h1 data-es="Imagina sin límites.<br>Aprende con propósito." data-en="Imagine without limits.<br>Learn with purpose.">Imagina sin límites.<br>Aprende con propósito.</h1>
+<p data-es="Un universo para descubrir habilidades, desarrollar proyectos y convertir el aprendizaje en nuevas posibilidades profesionales." data-en="A universe to discover skills, build projects and turn learning into new professional possibilities.">Un universo para descubrir habilidades, desarrollar proyectos y convertir el aprendizaje en nuevas posibilidades profesionales.</p>
+<a class="btn" href="#academia" data-es="DESCUBRE LA ACADEMIA" data-en="EXPLORE THE ACADEMY">DESCUBRE LA ACADEMIA</a><a class="btn outline" href="#profesores" data-es="CONOCE LAS AULAS" data-en="EXPLORE CLASSROOMS">CONOCE LAS AULAS</a>
+</div></section>
+<section class="intro" id="mision"><div class="section-inner intro-grid"><div>
+<div class="kicker" data-es="Un espacio para crecer" data-en="A place to grow">Un espacio para crecer</div>
+<h2 data-es="El conocimiento abre caminos." data-en="Knowledge opens paths.">El conocimiento abre caminos.</h2>
+<p data-es="MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital concebida para acercar la tecnología, la ingeniería, la creatividad y las herramientas digitales a personas que desean aprender y construir nuevas oportunidades." data-en="MINERVA B. ESCORZA · UNIVERSO CREATIVO is a digital academy designed to bring technology, engineering, creativity and digital tools closer to people who want to learn and build new opportunities.">MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital concebida para acercar la tecnología, la ingeniería, la creatividad y las herramientas digitales a personas que desean aprender y construir nuevas oportunidades.</p>
+<p data-es="Aprendemos paso a paso mediante explicaciones, ejercicios, tareas y proyectos para portafolio. Cada avance cuenta, desde el primer concepto hasta un proyecto avanzado." data-en="We learn step by step through explanations, exercises, assignments and portfolio projects. Every step counts, from the first concept to an advanced project.">Aprendemos paso a paso mediante explicaciones, ejercicios, tareas y proyectos para portafolio. Cada avance cuenta, desde el primer concepto hasta un proyecto avanzado.</p>
+<div class="values"><div class="value"><b>01</b><span data-es="Aprender" data-en="Learn">Aprender</span></div><div class="value"><b>02</b><span data-es="Construir" data-en="Build">Construir</span></div><div class="value"><b>03</b><span data-es="Compartir" data-en="Share">Compartir</span></div></div>
+</div><aside class="intro-panel"><div class="symbol">花 ✧</div><h3 data-es="Nuestra filosofía" data-en="Our philosophy">Nuestra filosofía</h3><p data-es="La creatividad y el conocimiento no tienen una sola edad ni un único camino. Queremos que cada estudiante encuentre su voz, desarrolle habilidades y construya proyectos con confianza, curiosidad y responsabilidad." data-en="Creativity and knowledge have no single age or path. We want every student to find their voice, develop skills and build projects with confidence, curiosity and responsibility.">La creatividad y el conocimiento no tienen una sola edad ni un único camino. Queremos que cada estudiante encuentre su voz, desarrolle habilidades y construya proyectos con confianza, curiosidad y responsabilidad.</p><p class="smallprint">MINERVA B. ESCORZA<br><span data-es="Fundadora y Directora General" data-en="Founder and Executive Director">Fundadora y Directora General</span></p></aside>
+</div></section>
+<section id="academia"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Aprendizaje práctico" data-en="Hands-on learning">Aprendizaje práctico</div><h2 data-es="Seis aulas especializadas" data-en="Six specialized classrooms">Seis aulas especializadas</h2><p data-es="Cada profesor dirige un área independiente con tres niveles, ejercicios, tareas y un proyecto para portafolio." data-en="Each teacher leads an independent subject area with three levels, exercises, assignments and a portfolio project.">Cada profesor dirige un área independiente con tres niveles, ejercicios, tareas y un proyecto para portafolio.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">⌘</div><h3 data-es="Ingeniería de software" data-en="Software engineering">Ingeniería de software</h3><p data-es="Programación, desarrollo web, bases de datos, APIs, pruebas y publicación de aplicaciones." data-en="Programming, web development, databases, APIs, testing and application deployment.">Programación, desarrollo web, bases de datos, APIs, pruebas y publicación de aplicaciones.</p></article>
+<article class="card"><div class="icon">✧</div><h3 data-es="Ingeniería de inteligencia artificial" data-en="AI engineering">Ingeniería de inteligencia artificial</h3><p data-es="Modelos de lenguaje, APIs, agentes, RAG, evaluación, seguridad y despliegue responsable." data-en="Language models, APIs, agents, RAG, evaluation, security and responsible deployment.">Modelos de lenguaje, APIs, agentes, RAG, evaluación, seguridad y despliegue responsable.</p></article>
+<article class="card"><div class="icon">⌑</div><h3 data-es="Ciberseguridad" data-en="Cybersecurity">Ciberseguridad</h3><p data-es="Redes, sistemas, autenticación, seguridad web, análisis de riesgos y respuesta a incidentes." data-en="Networks, systems, authentication, web security, risk analysis and incident response.">Redes, sistemas, autenticación, seguridad web, análisis de riesgos y respuesta a incidentes.</p></article>
+<article class="card"><div class="icon">▤</div><h3 data-es="Ingeniería de datos" data-en="Data engineering">Ingeniería de datos</h3><p data-es="SQL, limpieza, calidad de datos, ETL/ELT, bases de datos y canalizaciones de información." data-en="SQL, cleaning, data quality, ETL/ELT, databases and data pipelines.">SQL, limpieza, calidad de datos, ETL/ELT, bases de datos y canalizaciones de información.</p></article>
+<article class="card"><div class="icon">☁</div><h3 data-es="Cloud y DevOps" data-en="Cloud and DevOps">Cloud y DevOps</h3><p data-es="Linux, contenedores, integración continua, despliegue, observabilidad y servicios en la nube." data-en="Linux, containers, continuous integration, deployment, observability and cloud services.">Linux, contenedores, integración continua, despliegue, observabilidad y servicios en la nube.</p></article>
+<article class="card"><div class="icon">🎮</div><h3 data-es="ESTRELLITA · Ingeniería de videojuegos" data-en="ESTRELLITA · Game engineering">ESTRELLITA · Ingeniería de videojuegos</h3><p data-es="Diseño de juegos, programación, físicas, inteligencia de personajes, pruebas y publicación." data-en="Game design, programming, physics, character AI, testing and publishing.">Diseño de juegos, programación, físicas, inteligencia de personajes, pruebas y publicación.</p></article>
+</div></div></section>
+<section class="alt"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Tu camino de aprendizaje" data-en="Your learning journey">Tu camino de aprendizaje</div><h2 data-es="Tres niveles para avanzar a tu ritmo" data-en="Three levels to progress at your own pace">Tres niveles para avanzar a tu ritmo</h2><p data-es="Cada nivel integra fundamentos, práctica, tarea, autoevaluación y una entrega para tu portafolio." data-en="Each level includes fundamentals, practice, an assignment, self-assessment and a portfolio deliverable.">Cada nivel integra fundamentos, práctica, tarea, autoevaluación y una entrega para tu portafolio.</p></div>
+<div class="levels"><div class="level"><div class="kicker">01</div><h3 data-es="Principiante" data-en="Beginner">Principiante</h3><p data-es="Comprende conceptos esenciales, prepara tu entorno y completa ejercicios guiados." data-en="Understand core concepts, set up your environment and complete guided exercises.">Comprende conceptos esenciales, prepara tu entorno y completa ejercicios guiados.</p></div><div class="level"><div class="kicker">02</div><h3 data-es="Intermedio" data-en="Intermediate">Intermedio</h3><p data-es="Integra herramientas, resuelve problemas y desarrolla proyectos funcionales." data-en="Combine tools, solve problems and develop functional projects.">Integra herramientas, resuelve problemas y desarrolla proyectos funcionales.</p></div><div class="level"><div class="kicker">03</div><h3 data-es="Avanzado" data-en="Advanced">Avanzado</h3><p data-es="Construye un proyecto completo, documenta decisiones y prepara una presentación profesional." data-en="Build a complete project, document decisions and prepare a professional presentation.">Construye un proyecto completo, documenta decisiones y prepara una presentación profesional.</p></div></div>
+</div></section>
+<section id="profesores"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Aulas independientes" data-en="Independent classrooms">Aulas independientes</div><h2 data-es="Conoce a tus profesores" data-en="Meet your teachers">Conoce a tus profesores</h2><p data-es="Entra al aula de cada especialidad. Los contenidos son formativos y se amplían con práctica y proyectos." data-en="Enter each subject classroom. Lessons are educational and expand through practice and projects.">Entra al aula de cada especialidad. Los contenidos son formativos y se amplían con práctica y proyectos.</p></div>
+<div class="grid" id="teacherGrid">
+<article class="card teacher-card"><div class="teacher-mark">S</div><div class="tag">AULA 01</div><h3>SARA</h3><p data-es="Ingeniería de software · programación y desarrollo de aplicaciones." data-en="Software engineering · programming and application development.">Ingeniería de software · programación y desarrollo de aplicaciones.</p><button class="btn outline" onclick="openClass('sara')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
+<article class="card teacher-card"><div class="teacher-mark">G</div><div class="tag">AULA 02</div><h3>GENOVEVA</h3><p data-es="Ingeniería de inteligencia artificial · modelos, agentes y aplicaciones." data-en="AI engineering · models, agents and applications.">Ingeniería de inteligencia artificial · modelos, agentes y aplicaciones.</p><button class="btn outline" onclick="openClass('genoveva')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
+<article class="card teacher-card"><div class="teacher-mark">I</div><div class="tag">AULA 03</div><h3>IVONNE</h3><p data-es="Ciberseguridad · protección de sistemas y prácticas defensivas." data-en="Cybersecurity · system protection and defensive practices.">Ciberseguridad · protección de sistemas y prácticas defensivas.</p><button class="btn outline" onclick="openClass('ivonne')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
+<article class="card teacher-card"><div class="teacher-mark">A</div><div class="tag">AULA 04</div><h3>AIME</h3><p data-es="Ingeniería de datos · bases de datos y canalizaciones." data-en="Data engineering · databases and pipelines.">Ingeniería de datos · bases de datos y canalizaciones.</p><button class="btn outline" onclick="openClass('aime')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
+<article class="card teacher-card"><div class="teacher-mark">A</div><div class="tag">AULA 05</div><h3>ALEJANDRO</h3><p data-es="Cloud y DevOps · infraestructura, automatización y despliegue." data-en="Cloud and DevOps · infrastructure, automation and deployment.">Cloud y DevOps · infraestructura, automatización y despliegue.</p><button class="btn outline" onclick="openClass('alejandro')" data-es="ENTRAR AL AULA" data-en="ENTER CLASSROOM">ENTRAR AL AULA</button></article>
+<article class="card teacher-card"><div class="teacher-mark">✦</div><div class="tag">LABORATORIO 06</div><h3>ESTRELLITA</h3><p data-es="Laboratorio independiente de ingeniería y desarrollo de videojuegos." data-en="Independent game engineering and development lab.">Laboratorio independiente de ingeniería y desarrollo de videojuegos.</p><button class="btn outline" onclick="openClass('estre')" data-es="ENTRAR AL LABORATORIO" data-en="ENTER LAB">ENTRAR AL LABORATORIO</button></article>
+</div></div></section>
+<section class="alt"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Método de trabajo" data-en="How we work">Método de trabajo</div><h2 data-es="Aprender haciendo" data-en="Learn by doing">Aprender haciendo</h2></div><div class="steps"><div class="step"><strong>01</strong><b data-es="Comprende" data-en="Understand">Comprende</b><p class="note" data-es="Estudia la lección y los ejemplos." data-en="Study the lesson and examples.">Estudia la lección y los ejemplos.</p></div><div class="step"><strong>02</strong><b data-es="Practica" data-en="Practice">Practica</b><p class="note" data-es="Resuelve ejercicios guiados." data-en="Complete guided exercises.">Resuelve ejercicios guiados.</p></div><div class="step"><strong>03</strong><b data-es="Construye" data-en="Build">Construye</b><p class="note" data-es="Desarrolla una tarea o proyecto." data-en="Develop an assignment or project.">Desarrolla una tarea o proyecto.</p></div><div class="step"><strong>04</strong><b data-es="Presenta" data-en="Present">Presenta</b><p class="note" data-es="Documenta y muestra tu trabajo." data-en="Document and showcase your work.">Documenta y muestra tu trabajo.</p></div></div></div></section>
+<section class="safe" id="oportunidades"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Empleo seguro y oportunidades reales" data-en="Safe work and real opportunities">Empleo seguro y oportunidades reales</div><h2 data-es="Prepara tu trabajo para el mundo profesional" data-en="Prepare your work for the professional world">Prepara tu trabajo para el mundo profesional</h2><p data-es="Aprende a buscar oportunidades privadas y freelance, verificar vacantes y proteger tus proyectos y pagos." data-en="Learn to find private-sector and freelance opportunities, verify vacancies and protect your projects and payments.">Aprende a buscar oportunidades privadas y freelance, verificar vacantes y proteger tus proyectos y pagos.</p></div>
+<div class="safety-grid">
+<div class="safe-item"><b data-es="Verifica antes de postularte" data-en="Verify before applying">Verifica antes de postularte</b><p data-es="Comprueba la empresa, su sitio oficial, el dominio del correo, la descripción del puesto y la identidad del reclutador. Desconfía de ofertas sin entrevista o con presión para actuar de inmediato." data-en="Check the company, its official website, email domain, job description and recruiter identity. Be cautious of offers without interviews or pressure to act immediately.">Comprueba la empresa, su sitio oficial, el dominio del correo, la descripción del puesto y la identidad del reclutador. Desconfía de ofertas sin entrevista o con presión para actuar de inmediato.</p></div>
+<div class="safe-item"><b data-es="Nunca pagues por conseguir empleo" data-en="Never pay to get a job">Nunca pagues por conseguir empleo</b><p data-es="No compartas contraseñas, códigos bancarios ni documentos sensibles innecesarios. Evita enlaces, aplicaciones o archivos sospechosos y reporta anuncios fraudulentos." data-en="Do not share passwords, banking codes or unnecessary sensitive documents. Avoid suspicious links, apps or files and report fraudulent listings.">No compartas contraseñas, códigos bancarios ni documentos sensibles innecesarios. Evita enlaces, aplicaciones o archivos sospechosos y reporta anuncios fraudulentos.</p></div>
+<div class="safe-item"><b data-es="Protege tus entregables" data-en="Protect your deliverables">Protege tus entregables</b><p data-es="Acuerda por escrito alcance, revisiones, fechas, entregables y precio. Solicita anticipo o utiliza hitos financiados/escrow cuando la plataforma lo ofrezca." data-en="Agree in writing on scope, revisions, dates, deliverables and price. Request an advance or use funded milestones/escrow when the platform offers it.">Acuerda por escrito alcance, revisiones, fechas, entregables y precio. Solicita anticipo o utiliza hitos financiados/escrow cuando la plataforma lo ofrezca.</p></div>
+<div class="safe-item"><b data-es="Entrega final después del pago" data-en="Deliver final files after payment">Entrega final después del pago</b><p data-es="Comparte avances o demostraciones protegidas cuando corresponda. No entregues archivos fuente, proyectos editables ni materiales finales hasta confirmar que el pago se haya liquidado. Revisa las reglas de cada plataforma." data-en="Share protected previews or demos where appropriate. Do not hand over source files, editable projects or final materials until payment has cleared. Check each platform's rules.">Comparte avances o demostraciones protegidas cuando corresponda. No entregues archivos fuente, proyectos editables ni materiales finales hasta confirmar que el pago se haya liquidado. Revisa las reglas de cada plataforma.</p></div>
 </div>
+<h3 style="font:normal 23px Georgia,serif;color:var(--gold);margin-top:32px" data-es="Bolsas de trabajo y oportunidades privadas" data-en="Private-sector job boards and opportunities">Bolsas de trabajo y oportunidades privadas</h3>
+<div class="platforms"><a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">LinkedIn Jobs</a><a href="https://www.getonbrd.com/" target="_blank" rel="noopener noreferrer">Get on Board</a><a href="https://wellfound.com/jobs" target="_blank" rel="noopener noreferrer">Wellfound</a><a href="https://www.indeed.com/" target="_blank" rel="noopener noreferrer">Indeed</a><a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork</a><a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">Fiverr</a><a href="https://contra.com/" target="_blank" rel="noopener noreferrer">Contra</a></div>
+<p class="note" data-es="Las plataformas pueden ofrecer funciones gratuitas y planes de pago, y algunas cobran comisiones. Las vacantes, tarifas y condiciones cambian: verifica los términos vigentes en cada sitio. No se garantizan empleos ni ingresos." data-en="Platforms may offer free features and paid plans, and some charge fees. Jobs, rates and terms change: verify current terms on each site. Employment or income is not guaranteed.">Las plataformas pueden ofrecer funciones gratuitas y planes de pago, y algunas cobran comisiones. Las vacantes, tarifas y condiciones cambian: verifica los términos vigentes en cada sitio. No se garantizan empleos ni ingresos.</p>
+</div></section>
+<section><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Construye tu presencia profesional" data-en="Build your professional presence">Construye tu presencia profesional</div><h2 data-es="Plataformas para mostrar y publicar proyectos" data-en="Platforms to showcase and publish projects">Plataformas para mostrar y publicar proyectos</h2><p data-es="Distingue entre portafolios, repositorios, marketplaces y espacios de publicación. Comprueba siempre los precios y condiciones actuales." data-en="Distinguish portfolios, repositories, marketplaces and publishing platforms. Always check current prices and terms.">Distingue entre portafolios, repositorios, marketplaces y espacios de publicación. Comprueba siempre los precios y condiciones actuales.</p></div>
+<div class="grid">
+<article class="card"><h3 data-es="Código y portafolio técnico" data-en="Code and technical portfolio">Código y portafolio técnico</h3><p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://gitlab.com/" target="_blank" rel="noopener noreferrer">GitLab</a> · <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance</a></p><p class="note" data-es="GitHub y GitLab ofrecen opciones gratuitas y planes de pago. Publica solo código que tengas derecho a compartir y elimina secretos y claves." data-en="GitHub and GitLab offer free options and paid plans. Publish only code you have the right to share and remove secrets and keys.">GitHub y GitLab ofrecen opciones gratuitas y planes de pago. Publica solo código que tengas derecho a compartir y elimina secretos y claves.</p></article>
+<article class="card"><h3 data-es="Aprendizaje y documentación" data-en="Learning and documentation">Aprendizaje y documentación</h3><p><a href="https://learn.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Learn</a> · <a href="https://skillbuilder.aws/" target="_blank" rel="noopener noreferrer">AWS Skill Builder</a> · <a href="https://cloud.google.com/learn" target="_blank" rel="noopener noreferrer">Google Cloud Learn</a></p><p class="note" data-es="Recursos gratuitos y opciones de formación o certificación de pago, según el proveedor." data-en="Free resources and paid training or certification options, depending on the provider.">Recursos gratuitos y opciones de formación o certificación de pago, según el proveedor.</p></article>
+<article class="card"><h3 data-es="Videojuegos y publicación" data-en="Games and publishing">Videojuegos y publicación</h3><p><a href="https://itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a> · <a href="https://partner.steamgames.com/" target="_blank" rel="noopener noreferrer">Steamworks</a> · <a href="https://godotengine.org/" target="_blank" rel="noopener noreferrer">Godot</a></p><p class="note" data-es="Godot es un motor gratuito y de código abierto. Las tiendas y plataformas de publicación pueden aplicar tarifas o comisiones." data-en="Godot is a free, open-source engine. Stores and publishing platforms may charge fees or commissions.">Godot es un motor gratuito y de código abierto. Las tiendas y plataformas de publicación pueden aplicar tarifas o comisiones.</p></article>
+</div></div></section>
+<section class="alt"><div class="section-inner"><div class="section-head"><div class="kicker" data-es="Crear con responsabilidad" data-en="Create responsibly">Crear con responsabilidad</div><h2 data-es="Derechos, licencias y accesibilidad" data-en="Rights, licenses and accessibility">Derechos, licencias y accesibilidad</h2></div>
+<div class="grid">
+<article class="card"><h3 data-es="Conserva pruebas de autoría" data-en="Keep authorship records">Conserva pruebas de autoría</h3><p data-es="Guarda bocetos, borradores, archivos, fechas, versiones y acuerdos relacionados con tus proyectos." data-en="Keep sketches, drafts, files, dates, versions and agreements related to your projects.">Guarda bocetos, borradores, archivos, fechas, versiones y acuerdos relacionados con tus proyectos.</p></article>
+<article class="card"><h3 data-es="Respeta las licencias" data-en="Respect licenses">Respeta las licencias</h3><p data-es="Comprueba permisos de imágenes, tipografías, música, código, modelos y recursos de terceros antes de usarlos o comercializarlos." data-en="Check permissions for images, fonts, music, code, models and third-party resources before using or selling them.">Comprueba permisos de imágenes, tipografías, música, código, modelos y recursos de terceros antes de usarlos o comercializarlos.</p></article>
+<article class="card"><h3 data-es="Fuentes y accesibilidad" data-en="Resources and accessibility">Fuentes y accesibilidad</h3><p><a href="https://www.indautor.gob.mx/" target="_blank" rel="noopener noreferrer">INDAUTOR · México</a> · <a href="https://creativecommons.org/" target="_blank" rel="noopener noreferrer">Creative Commons</a></p><p class="note" data-es="La web incorpora estructura semántica, navegación por teclado y controles etiquetados. Los cursos deben añadir subtítulos, transcripciones y alternativas accesibles; la accesibilidad debe probarse con usuarios y tecnologías de asistencia." data-en="The site includes semantic structure, keyboard navigation and labelled controls. Courses should add captions, transcripts and accessible alternatives; accessibility must be tested with users and assistive technologies.">La web incorpora estructura semántica, navegación por teclado y controles etiquetados. Los cursos deben añadir subtítulos, transcripciones y alternativas accesibles; la accesibilidad debe probarse con usuarios y tecnologías de asistencia.</p></article>
+</div></div></section>
+</main>
+<footer><div class="brand">MINERVA B. ESCORZA · UNIVERSO CREATIVO</div><p data-es="Una academia para imaginar, aprender, construir y compartir." data-en="An academy to imagine, learn, build and share.">Una academia para imaginar, aprender, construir y compartir.</p><p>© 2026 MINERVA B. ESCORZA. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p><p class="smallprint" data-es="Proyecto educativo digital. Los enlaces externos conducen a sitios de terceros con sus propias condiciones." data-en="Digital educational project. External links lead to third-party websites with their own terms.">Proyecto educativo digital. Los enlaces externos conducen a sitios de terceros con sus propias condiciones.</p></footer>
 
+<div class="modal" id="classModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+<div class="modal-box"><button class="close" type="button" onclick="closeClass()" aria-label="Cerrar / Close">×</button><div class="kicker" id="modalKicker">AULA</div><h2 id="modalTitle"></h2><p id="modalIntro"></p>
+<label for="levelSelect" data-es="Selecciona tu nivel" data-en="Choose your level">Selecciona tu nivel</label>
+<select id="levelSelect"><option value="beginner">Principiante / Beginner</option><option value="intermediate">Intermedio / Intermediate</option><option value="advanced">Avanzado / Advanced</option></select>
+<div id="classContent"></div>
+<p class="warning" data-es="Importante: esta versión es una demostración estática. El borrador se guarda únicamente en este navegador; todavía no hay cuentas, envío real de tareas, revisión docente ni calificaciones en servidor. POLO no aparece públicamente y no está conectado como evaluador hasta desarrollar el sistema privado y seguro." data-en="Important: this is a static demonstration. Drafts are saved only in this browser; student accounts, real assignment submission, teacher review and server-side grades are not yet available. POLO is not publicly displayed and is not connected as an evaluator until the private, secure system is developed.">Importante: esta versión es una demostración estática. El borrador se guarda únicamente en este navegador; todavía no hay cuentas, envío real de tareas, revisión docente ni calificaciones en servidor. POLO no aparece públicamente y no está conectado como evaluador hasta desarrollar el sistema privado y seguro.</p>
+</div></div>
 <script>
 const courses={
- sara:{
- name:"SARA",
- es:"Empleabilidad y desarrollo profesional",
- en:"Employability and professional development",
- introEs:"Aprende a presentar tus habilidades, preparar tu currículum y buscar oportunidades de forma segura.",
- introEn:"Learn to present your skills, prepare your resume and search for opportunities safely.",
- topics:{
- beginner:["Identifica tus habilidades y objetivos profesionales.","Crea un currículum sencillo y claro.","Investiga una vacante y verifica la empresa."],
- intermediate:["Prepara un portafolio con tres muestras de trabajo.","Adapta tu currículum a una vacante real.","Practica una entrevista y redacta una presentación profesional."],
- advanced:["Diseña una estrategia de búsqueda de empleo.","Prepara un portafolio profesional y una carta de presentación.","Evalúa una oferta y documenta cómo verificaste su legitimidad."]
- },taskEs:"Entrega un currículum actualizado y una ficha de análisis de una vacante real. Oculta tus datos personales antes de compartir tu ejercicio.",
- taskEn:"Submit an updated resume and an analysis sheet for a real vacancy. Hide personal information before sharing your exercise.",
- links:[["Portal del Empleo","https://www.empleo.gob.mx/"],["LinkedIn Jobs","https://www.linkedin.com/jobs/"],["Europass","https://europa.eu/europass/en"]]
- },
- genoveva:{
- name:"GENOVEVA",es:"Inteligencia artificial y herramientas creativas",en:"Artificial intelligence and creative tools",
- introEs:"Explora la IA generativa, aprende a redactar instrucciones y evalúa los resultados con pensamiento crítico.",
- introEn:"Explore generative AI, learn to write prompts and evaluate results critically.",
- topics:{
- beginner:["Qué es la inteligencia artificial y qué puede hacer.","Distingue una instrucción clara de una instrucción ambigua.","Compara resultados y detecta errores."],
- intermediate:["Construye prompts con objetivo, contexto, estilo y restricciones.","Crea una secuencia de trabajo con varias herramientas.","Verifica datos y revisa derechos de uso."],
- advanced:["Diseña un flujo creativo documentado.","Evalúa consistencia, sesgos y calidad de resultados.","Presenta un proyecto original explicando tu proceso."]
- },taskEs:"Entrega tres prompts diferentes, sus resultados y una breve reflexión sobre qué mejoraste y qué verificaste.",
- taskEn:"Submit three different prompts, their results and a short reflection on what you improved and verified.",
- links:[["OpenAI","https://openai.com/"],["Adobe Firefly","https://firefly.adobe.com/"],["Canva","https://www.canva.com/"]]
- },
- ivonne:{
- name:"IVONNE",es:"Marketing digital y redes sociales",en:"Digital marketing and social media",
- introEs:"Aprende a comunicar una idea, planear contenido y construir una presencia digital responsable.",
- introEn:"Learn to communicate an idea, plan content and build a responsible digital presence.",
- topics:{
- beginner:["Define a quién quieres comunicarte y por qué.","Identifica formatos de contenido y plataformas.","Redacta una publicación clara y respetuosa."],
- intermediate:["Crea un calendario de publicaciones de una semana.","Diseña una identidad visual coherente.","Analiza métricas básicas sin confundir alcance con resultados."],
- advanced:["Desarrolla una campaña con objetivos medibles.","Prepara una estrategia de contenido multiplataforma.","Presenta un informe de resultados y próximos pasos."]
- },taskEs:"Entrega un calendario de siete días con tres publicaciones de muestra y el objetivo de cada una.",
- taskEn:"Submit a seven-day calendar with three sample posts and the goal of each.",
- links:[["Meta for Business","https://www.facebook.com/business/"],["Canva","https://www.canva.com/"],["YouTube Creators","https://www.youtube.com/creators/"]]
- },
- aime:{
- name:"AIME",es:"Ebooks y productos digitales",en:"Ebooks and digital products",
- introEs:"Transforma conocimientos e ideas en publicaciones, guías y recursos digitales bien organizados.",
- introEn:"Turn knowledge and ideas into well-organized publications, guides and digital resources.",
- topics:{
- beginner:["Elige un tema y define a quién ayudará tu publicación.","Organiza un índice sencillo.","Aprende principios básicos de legibilidad y composición."],
- intermediate:["Escribe y diseña una guía breve.","Prepara portada, páginas interiores y revisión.","Exporta y comprueba tu archivo final."],
- advanced:["Desarrolla un producto digital completo.","Prepara descripción, presentación y estrategia de distribución.","Revisa licencias, derechos y requisitos de publicación."]
- },taskEs:"Entrega el índice, una portada original y dos páginas de muestra de tu ebook o guía.",
- taskEn:"Submit the outline, an original cover and two sample pages of your ebook or guide.",
- links:[["Lulu","https://www.lulu.com/"],["Amazon KDP","https://kdp.amazon.com/"],["Etsy","https://www.etsy.com/"]]
- },
- alejandro:{
- name:"ALEJANDRO",es:"Emprendimiento e investigación de mercado",en:"Entrepreneurship and market research",
- introEs:"Investiga necesidades, compara alternativas y convierte una idea en una propuesta de valor.",
- introEn:"Research needs, compare alternatives and turn an idea into a value proposition.",
- topics:{
- beginner:["Identifica un problema cotidiano que quieras resolver.","Describe a quién afecta y qué necesita.","Investiga tres alternativas existentes."],
- intermediate:["Define tu propuesta de valor.","Realiza entrevistas o preguntas de investigación sin recopilar datos sensibles.","Calcula costos básicos y define un precio de prueba."],
- advanced:["Construye un modelo de negocio inicial.","Analiza riesgos, competencia y canales de venta.","Presenta un plan de validación con indicadores."]
- },taskEs:"Entrega una ficha de idea de negocio, perfil de cliente, tres competidores y una propuesta de valor.",
- taskEn:"Submit a business idea sheet, customer profile, three competitors and a value proposition.",
- links:[["SBA Learning","https://www.sba.gov/learning-platform"],["Google Trends","https://trends.google.com/"],["Canva","https://www.canva.com/"]]
- },
- estre:{
- name:"ESTRELLITA",es:"Laboratorio creativo de videojuegos",en:"Creative video game lab",
- introEs:"Un laboratorio para imaginar personajes, diseñar mecánicas, crear prototipos y aprender a publicar videojuegos.",
- introEn:"A lab to imagine characters, design mechanics, create prototypes and learn how to publish games.",
- topics:{
- beginner:["Diseña la idea, el personaje y el objetivo del juego.","Dibuja un mapa o nivel en papel.","Explora una herramienta sencilla de creación."],
- intermediate:["Construye un prototipo jugable.","Añade reglas, obstáculos y retroalimentación.","Prueba el juego y registra mejoras."],
- advanced:["Desarrolla una experiencia completa y documentada.","Prueba accesibilidad, rendimiento y controles.","Prepara una página de presentación y revisa licencias."]
- },taskEs:"Entrega una ficha de videojuego, un boceto de nivel y un prototipo o demostración de tu mecánica principal.",
- taskEn:"Submit a game design sheet, a level sketch and a prototype or demonstration of your main mechanic.",
- links:[["Godot","https://godotengine.org/"],["GDevelop","https://gdevelop.io/"],["Roblox Studio","https://create.roblox.com/"],["itch.io","https://itch.io/"],["Steamworks","https://partner.steamgames.com/"]]
- }
+sara:{name:"SARA",es:"Ingeniería de software",en:"Software engineering",introEs:"Aprende a diseñar, programar, probar y publicar aplicaciones web con buenas prácticas de desarrollo.",introEn:"Learn to design, code, test and deploy web applications using sound development practices.",topics:{
+beginner:["Fundamentos de algoritmos: variables, tipos, condiciones, ciclos y funciones.","HTML semántico, CSS adaptable y JavaScript básico.","Git y GitHub: repositorios, commits, ramas y README."],
+intermediate:["JavaScript moderno, TypeScript y consumo de APIs REST.","Diseño de bases de datos relacionales y consultas SQL.","Pruebas unitarias, depuración y organización modular del código."],
+advanced:["Arquitectura de aplicaciones, autenticación y autorización seguras.","Integración continua, pruebas automatizadas y despliegue.","Proyecto final: aplicación funcional documentada, probada y publicada."]
+},taskEs:"Crea una pequeña aplicación web responsive. Entrega el enlace al repositorio, README, capturas, instrucciones de instalación y una lista de pruebas realizadas.",taskEn:"Build a small responsive web application. Submit the repository link, README, screenshots, setup instructions and a list of tests performed.",links:[["MDN Web Docs","https://developer.mozilla.org/"],["GitHub Skills","https://skills.github.com/"],["The Odin Project","https://www.theodinproject.com/"],["Get on Board","https://www.getonbrd.com/"],["LinkedIn Jobs","https://www.linkedin.com/jobs/"]]},
+genoveva:{name:"GENOVEVA",es:"Ingeniería de inteligencia artificial",en:"AI engineering",introEs:"Construye aplicaciones con modelos de lenguaje, recuperación de información y agentes, con evaluación y controles de seguridad.",introEn:"Build applications with language models, retrieval and agents, with evaluation and safety controls.",topics:{
+beginner:["Conceptos de IA, aprendizaje automático, modelos de lenguaje, tokens y límites.","Uso responsable de APIs: claves, variables de entorno y costos.","Diseño de instrucciones, formatos estructurados y verificación de respuestas."],
+intermediate:["Embeddings, búsqueda semántica y generación aumentada por recuperación (RAG).","Herramientas y llamadas a funciones; flujos de agentes con permisos limitados.","Evaluación de calidad, alucinaciones, sesgos y protección de datos."],
+advanced:["Arquitectura de aplicaciones de IA: recuperación, memoria y orquestación.","Pruebas de robustez, inyección de instrucciones y controles de acceso.","Proyecto final: asistente RAG evaluado, documentado y desplegado de forma segura."]
+},taskEs:"Construye un prototipo que consulte una colección pequeña de documentos. Documenta fuentes, evaluación de respuestas, límites, costos aproximados y medidas contra instrucciones maliciosas.",taskEn:"Build a prototype that searches a small document collection. Document sources, response evaluation, limitations, estimated costs and defenses against malicious instructions.",links:[["OpenAI Platform Docs","https://platform.openai.com/docs/"],["Hugging Face Learn","https://huggingface.co/learn"],["Google AI for Developers","https://ai.google.dev/"],["Wellfound Jobs","https://wellfound.com/jobs"],["LinkedIn Jobs","https://www.linkedin.com/jobs/"]]},
+ivonne:{name:"IVONNE",es:"Ciberseguridad",en:"Cybersecurity",introEs:"Aprende a proteger sistemas y aplicaciones mediante prácticas defensivas, análisis de riesgos y laboratorios autorizados.",introEn:"Learn to protect systems and applications through defensive practices, risk analysis and authorized labs.",topics:{
+beginner:["Fundamentos de redes, TCP/IP, DNS, HTTP y sistemas operativos.","Contraseñas, gestores, MFA, permisos y principios de mínimo privilegio.","Amenazas comunes, phishing, copias de seguridad y actualización segura."],
+intermediate:["OWASP Top 10 y revisión de seguridad de aplicaciones propias o laboratorios autorizados.","Análisis de registros, vulnerabilidades y configuración segura.","Modelado de amenazas y gestión responsable de hallazgos."],
+advanced:["Seguridad en CI/CD, dependencias, secretos y contenedores.","Plan de respuesta a incidentes, contención y recuperación.","Proyecto final: auditoría defensiva de un laboratorio propio con informe y plan de mitigación."]
+},taskEs:"Realiza una evaluación defensiva únicamente sobre un laboratorio propio o un entorno con autorización explícita. Entrega alcance, metodología, hallazgos no sensibles y mitigaciones.",taskEn:"Perform a defensive assessment only on your own lab or an explicitly authorized environment. Submit scope, methodology, non-sensitive findings and mitigations.",links:[["OWASP","https://owasp.org/"],["PortSwigger Web Security Academy","https://portswigger.net/web-security"],["TryHackMe","https://tryhackme.com/"],["Get on Board","https://www.getonbrd.com/"],["LinkedIn Jobs","https://www.linkedin.com/jobs/"]]},
+aime:{name:"AIME",es:"Ingeniería de datos",en:"Data engineering",introEs:"Aprende a recopilar, limpiar, organizar y transformar datos para crear sistemas de información confiables.",introEn:"Learn to collect, clean, organize and transform data to build reliable information systems.",topics:{
+beginner:["Fundamentos de datos estructurados, CSV, JSON y hojas de cálculo.","SQL básico: SELECT, filtros, JOIN, agrupaciones y ordenamiento.","Limpieza inicial, tipos de datos y detección de valores faltantes."],
+intermediate:["Modelado relacional, PostgreSQL, índices y consultas eficientes.","Procesos ETL/ELT y automatización de transformaciones.","Calidad, validación, documentación y trazabilidad de datos."],
+advanced:["Diseño de pipelines, cargas incrementales y orquestación.","Almacenamiento analítico, monitoreo y recuperación ante fallos.","Proyecto final: pipeline reproducible con pruebas de calidad y documentación."]
+},taskEs:"Diseña un pipeline pequeño con datos públicos o sintéticos. Entrega esquema, consultas SQL, transformaciones, pruebas de calidad y documentación de ejecución.",taskEn:"Design a small pipeline using public or synthetic data. Submit the schema, SQL queries, transformations, data-quality tests and run documentation.",links:[["PostgreSQL Tutorial","https://www.postgresql.org/docs/current/tutorial.html"],["Kaggle Learn","https://www.kaggle.com/learn"],["dbt Learn","https://learn.getdbt.com/"],["Indeed","https://www.indeed.com/"],["LinkedIn Jobs","https://www.linkedin.com/jobs/"]]},
+alejandro:{name:"ALEJANDRO",es:"Cloud y DevOps",en:"Cloud and DevOps",introEs:"Domina fundamentos de infraestructura, automatización, contenedores, despliegue y observabilidad.",introEn:"Master infrastructure fundamentals, automation, containers, deployment and observability.",topics:{
+beginner:["Linux, terminal, archivos, procesos, permisos y redes básicas.","Git, GitHub y fundamentos de automatización con scripts.","Conceptos cloud: cómputo, almacenamiento, redes, regiones e identidad."],
+intermediate:["Docker, imágenes, contenedores, volúmenes y redes.","Pipelines CI/CD, pruebas y gestión segura de secretos.","Despliegue de una aplicación y configuración de monitoreo básico."],
+advanced:["Infraestructura como código, escalabilidad y alta disponibilidad.","Observabilidad: métricas, registros, trazas y alertas.","Proyecto final: aplicación contenerizada con pipeline, despliegue y guía de recuperación."]
+},taskEs:"Despliega una aplicación de demostración con contenedor y pipeline automatizado. Entrega diagrama, archivos de configuración sin secretos, registro de pruebas y guía de operación.",taskEn:"Deploy a demo application using a container and automated pipeline. Submit a diagram, configuration files without secrets, test record and operations guide.",links:[["Docker Get Started","https://docs.docker.com/get-started/"],["AWS Skill Builder","https://skillbuilder.aws/"],["Microsoft Learn","https://learn.microsoft.com/"],["Google Cloud Learn","https://cloud.google.com/learn"],["Wellfound Jobs","https://wellfound.com/jobs"]]},
+estre:{name:"ESTRELLITA",es:"Ingeniería de videojuegos",en:"Game engineering",introEs:"Laboratorio independiente para diseñar, programar, probar y publicar videojuegos 2D y 3D.",introEn:"An independent lab to design, code, test and publish 2D and 3D games.",topics:{
+beginner:["Diseño de juego: objetivo, reglas, ciclo principal, niveles y documento de concepto.","Fundamentos de Godot y GDScript o Unity y C#; escenas, nodos y objetos.","Movimiento, entradas, colisiones, cámaras y retroalimentación al jugador."],
+intermediate:["Sistemas de juego, interfaces, inventario, guardado y gestión de escenas.","NPC: máquinas de estados, navegación, percepción y árboles de comportamiento básicos.","Pruebas de jugabilidad, accesibilidad, rendimiento y depuración."],
+advanced:["Arquitectura de juego, optimización, herramientas y sistemas 2D/3D.","Multijugador: conceptos de sincronización, latencia y autoridad del servidor.","Proyecto final: juego vertical slice con documentación, pruebas y plan de publicación."]
+},taskEs:"Entrega un prototipo jugable con objetivo claro, controles, una mecánica principal, menú básico y breve documento de pruebas. Indica motor, recursos y licencias utilizados.",taskEn:"Submit a playable prototype with a clear goal, controls, one core mechanic, a basic menu and a short test document. State the engine, assets and licenses used.",links:[["Godot Docs","https://docs.godotengine.org/"],["Unity Learn","https://learn.unity.com/"],["Unreal Engine Learning","https://dev.epicgames.com/community/learning"],["itch.io","https://itch.io/"],["Steamworks","https://partner.steamgames.com/"]]}
 };
-let currentCourse="sara";
-let currentLang="es";
-function openClass(id){
- currentCourse=id;
- document.getElementById("classModal").classList.add("show");
- document.body.style.overflow="hidden";
- document.getElementById("levelSelect").value="beginner";
- renderLevel();
-}
-function closeClass(){
- document.getElementById("classModal").classList.remove("show");
- document.body.style.overflow="";
-}
-document.getElementById("classModal").addEventListener("click",e=>{if(e.target.id==="classModal")closeClass()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeClass()});
+let currentCourse="sara",currentLang="es",lastFocus=null;
+function openClass(id){if(!courses[id])return;currentCourse=id;lastFocus=document.activeElement;const modal=document.getElementById("classModal");modal.classList.add("show");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";document.getElementById("levelSelect").value="beginner";renderLevel();document.querySelector(".close").focus();}
+function closeClass(){const modal=document.getElementById("classModal");modal.classList.remove("show");modal.setAttribute("aria-hidden","true");document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
+document.getElementById("classModal").addEventListener("click",e=>{if(e.target.id==="classModal")closeClass();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("classModal").classList.contains("show"))closeClass();});
+document.getElementById("levelSelect").addEventListener("change",renderLevel);
+function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function renderLevel(){
- const c=courses[currentCourse],level=document.getElementById("levelSelect").value;
- const en=currentLang==="en";
- document.getElementById("modalKicker").textContent=(currentCourse==="estre"?"LABORATORIO · ":"AULA · ")+c.name;
- document.getElementById("modalTitle").textContent=c.name+" — "+(en?c.en:c.es);
- document.getElementById("modalIntro").textContent=en?c.introEn:c.introEs;
- const labels={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};
- const topics=c.topics[level];
- const links=c.links.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join("");
- const saved=localStorage.getItem("uc_"+currentCourse+"_"+level)||"";
- const task=en?c.taskEn:c.taskEs;
- document.getElementById("classContent").innerHTML=`
- <div class="lesson"><div class="kicker">${labels[level]}</div>
- <h3>${en?"Learning path":"Ruta de aprendizaje"}</h3>
- <ol>${topics.map(t=>`<li>${t}</li>`).join("")}</ol></div>
- <div class="lesson"><h3>${en?"Practice":"Práctica"}</h3>
- <p>${en?"Create a one-page exercise related to the first topic. Write what you learned, what you tried and what you would improve.":"Realiza un ejercicio de una página relacionado con el primer tema. Escribe qué aprendiste, qué intentaste y qué mejorarías."}</p></div>
- <div class="lesson"><h3>${en?"Assignment to submit":"Tarea para presentar"}</h3><p>${task}</p>
- <label for="studentWork">${en?"Your work / draft":"Tu trabajo / borrador"}</label>
- <textarea id="studentWork" placeholder="${en?"Write your work here...":"Escribe aquí tu trabajo..."}">${saved.replace(/</g,"&lt;")}</textarea>
- <button class="btn" onclick="saveWork()" type="button">${en?"SAVE DRAFT":"GUARDAR BORRADOR"}</button>
- <p class="status" id="saveStatus" aria-live="polite"></p></div>
- <div class="lesson"><h3>${en?"Useful platforms":"Plataformas útiles"}</h3><div class="platforms">${links}</div>
- <p class="note">${en?"Check each platform's official terms, costs and licensing before using it.":"Consulta las condiciones, costos y licencias oficiales de cada plataforma antes de utilizarla."}</p></div>
- <div class="lesson"><h3>${en?"Self-assessment":"Autoevaluación"}</h3>
- <p>${en?"Can you explain what you learned? Did you complete the exercise? What would you improve next?":"¿Puedes explicar lo que aprendiste? ¿Completaste el ejercicio? ¿Qué mejorarías después?"}</p>
- <label><input type="checkbox"> ${en?"I reviewed my work":"Revisé mi trabajo"}</label><br>
- <label><input type="checkbox"> ${en?"I checked the sources and permissions":"Revisé las fuentes y permisos"}</label></div>`;
+const c=courses[currentCourse],level=document.getElementById("levelSelect").value,en=currentLang==="en",labels={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};
+document.getElementById("modalKicker").textContent=(currentCourse==="estre"?"LABORATORY · ":"CLASSROOM · ")+c.name;
+document.getElementById("modalTitle").textContent=c.name+" — "+(en?c.en:c.es);document.getElementById("modalIntro").textContent=en?c.introEn:c.introEs;
+const storageKey="uc_"+currentCourse+"_"+level;let saved="";try{saved=localStorage.getItem(storageKey)||"";}catch(err){}
+const topics=c.topics[level].map(t=>"<li>"+escapeHTML(t)+"</li>").join("");
+const links=c.links.map(x=>'<a href="'+escapeHTML(x[1])+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(x[0])+"</a>").join("");
+const task=en?c.taskEn:c.taskEs;
+document.getElementById("classContent").innerHTML=
+'<div class="lesson"><div class="kicker">'+labels[level]+'</div><h3>'+(en?"Learning path":"Ruta de aprendizaje")+'</h3><ol>'+topics+'</ol></div>'+
+'<div class="lesson"><h3>'+(en?"Practice exercise":"Ejercicio práctico")+'</h3><p>'+(en?"Create a small exercise based on one of the topics above. Record the steps you followed, the result and one improvement you would make.":"Realiza un ejercicio pequeño basado en uno de los temas anteriores. Registra los pasos, el resultado y una mejora que harías.")+'</p></div>'+
+'<div class="lesson"><h3>'+(en?"Assignment / portfolio deliverable":"Tarea / entrega para portafolio")+'</h3><p>'+escapeHTML(task)+'</p><label for="studentWork">'+(en?"Your work / draft":"Tu trabajo / borrador")+'</label><textarea id="studentWork" placeholder="'+(en?"Write your work here...":"Escribe aquí tu trabajo...")+'">'+escapeHTML(saved)+'</textarea><button class="btn" type="button" onclick="saveWork()">'+(en?"SAVE DRAFT":"GUARDAR BORRADOR")+'</button><p class="status" id="saveStatus" aria-live="polite"></p></div>'+
+'<div class="lesson"><h3>'+(en?"Useful platforms and resources":"Plataformas y recursos útiles")+'</h3><div class="platforms">'+links+'</div><p class="note">'+(en?"Some services have paid plans, fees or eligibility requirements. Check their current official terms.":"Algunos servicios tienen planes de pago, comisiones o requisitos. Consulta sus condiciones oficiales vigentes.")+'</p></div>'+
+'<div class="lesson"><h3>'+(en?"Self-assessment":"Autoevaluación")+'</h3><label><input type="checkbox"> '+(en?"I can explain the concepts I used.":"Puedo explicar los conceptos que utilicé.")+'</label><br><label><input type="checkbox"> '+(en?"I tested my work and checked sources and licenses.":"Probé mi trabajo y revisé fuentes y licencias.")+'</label><br><label><input type="checkbox"> '+(en?"I documented what I would improve next.":"Documenté qué mejoraría después.")+'</label></div>';
 }
-function saveWork(){
- const text=document.getElementById("studentWork").value;
- localStorage.setItem("uc_"+currentCourse+"_"+document.getElementById("levelSelect").value,text);
- document.getElementById("saveStatus").textContent=currentLang==="en"?"Draft saved in this browser.":"Borrador guardado en este navegador.";
-}
-function setLanguage(lang){
- currentLang=lang;
- document.documentElement.lang=lang;
- document.querySelectorAll("[data-es]").forEach(el=>{
-  const value=el.getAttribute("data-"+lang);VAhora, chiquitina, haz solamente esto:
-1. Pega el código completo en el rectángulo blanco.
-2. No pulses todavía Commit changes.
-3. Dime: «YA LO PEGUÉ».
-Después te acompaño para guardar el archivo sin equivocarnos. 💗
-
-  if(value!==null)el.innerHTML=value;
- });
- if(document.getElementById("classModal").classList.contains("show"))renderLevel();
-}
+function saveWork(){const area=document.getElementById("studentWork");if(!area)return;const key="uc_"+currentCourse+"_"+document.getElementById("levelSelect").value;try{localStorage.setItem(key,area.value);document.getElementById("saveStatus").textContent=currentLang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador.";}catch(err){document.getElementById("saveStatus").textContent=currentLang==="en"?"This browser could not save the draft.":"Este navegador no pudo guardar el borrador.";}}
+function setLanguage(lang){if(lang!=="es"&&lang!=="en")return;currentLang=lang;document.documentElement.lang=lang;document.querySelectorAll("[data-es]").forEach(el=>{const value=el.getAttribute("data-"+lang);if(value!==null)el.innerHTML=value;});if(document.getElementById("classModal").classList.contains("show"))renderLevel();}
 document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
 </script>
 </body>
-</html>
+</html>'''
 
 
 
