@@ -261,6 +261,116 @@ section{position:relative;isolation:isolate}
 @media(max-width:620px){.hero{min-height:680px}.hero h1{letter-spacing:-1.4px}.hero:before{width:300px;height:300px;right:-130px;top:19%}.hero:after{right:8%;top:35%;font-size:85px}.teacher img{height:250px}.deep-lesson{padding:17px}}
 @media(prefers-reduced-motion:reduce){.teacher img,.path-card,.level,.tool-card,.op-card{transition:none}}
 </style>
+<style id="premium-redesign">
+:root{--night:#101b1a;--deep:#17302c;--green:#1d5145;--paper:#f7f4ed;--white:#fffefa;--gold:#d6b36f;--coral:#e58c73;--mint:#b6d3c2;--muted:#c2cec6;--line:#ffffff25}
+html{scroll-padding-top:100px}
+body{background:#f7f4ed;color:#192b27;font-family:'DM Sans',sans-serif}
+header{background:rgba(15,29,27,.94);border-bottom:1px solid #d6b36f55;box-shadow:0 10px 35px #07130f22}
+.nav{max-width:1440px;padding:17px 5%;gap:26px}
+.brand{font-size:16px;letter-spacing:2.5px;color:#e3c487}
+.brand small{font-size:9px;letter-spacing:4.5px;color:#f8f4e9}
+nav{gap:clamp(10px,1.8vw,25px)}
+nav a{font-size:12px;letter-spacing:.4px;color:#f7f4ed}
+.lang{border-radius:3px;background:#213d36;color:#fff;border:1px solid #d6b36f;padding:10px 13px}
+.hero{min-height:740px;padding:95px 6%;background:radial-gradient(ellipse at 80% 15%,#a9b99c 0,transparent 23%),linear-gradient(115deg,#10221f 0%,#173a32 55%,#31584a 100%);isolation:isolate}
+.hero:before{width:580px;height:580px;right:2%;top:9%;border:1px solid #e5c98777;box-shadow:0 0 0 24px #e5c9870b,0 0 0 65px #e5c98708;z-index:-1}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10221f 0%,#10221fdd 40%,#10221f22 100%);opacity:1;z-index:-1}
+.hero-inner{max-width:1350px;min-height:535px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hero-inner>*:not(.hero-visual){max-width:57%;position:relative;z-index:2}
+.eyebrow{color:#e7c987;font-size:11px;letter-spacing:3.2px}
+h1{font-size:clamp(54px,7.2vw,98px);letter-spacing:-2.5px;line-height:.99;max-width:760px;margin:25px 0 22px}
+h1 em{color:#e8c98c}
+.hero p{font-size:17px;line-height:1.85;color:#f0f0e8;max-width:600px}
+.actions{gap:14px;margin-top:32px}
+.btn{border-radius:2px;padding:16px 24px;background:#e0bd79;border-color:#e0bd79;color:#182720;letter-spacing:1.1px;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 25px #050d0b44}
+.btn.ghost{background:transparent;color:#fff9ec;border-color:#d9c18d}
+.hero-note{font-size:10px;letter-spacing:2px;color:#d6e0d6;margin-top:45px}
+.hero-visual{position:absolute;right:1%;top:50%;transform:translateY(-50%);width:43%;height:min(510px,72%);border:1px solid #e1c27e;padding:10px;background:#e1c27e22;box-shadow:0 28px 80px #07140f66;z-index:1}
+.hero-visual:before{content:"";position:absolute;inset:20px -17px -17px 20px;border:1px solid #e4c78388;z-index:-1}
+.hero-visual img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) contrast(1.04)}
+.visual-caption{position:absolute;left:28px;right:28px;bottom:27px;padding:17px 19px;background:#10221fe8;border-left:3px solid #e3c17c;color:#fff}
+.visual-caption span{display:block;font-size:9px;letter-spacing:2px;color:#e4c17b}
+.visual-caption strong{display:block;margin-top:5px;font:20px 'Playfair Display',serif;letter-spacing:1px}
+.value-ribbon{display:flex;justify-content:center;align-items:center;gap:clamp(12px,3vw,42px);flex-wrap:wrap;padding:19px 5%;background:#e3c17d;color:#1b3029;font-size:10px;letter-spacing:1.7px;font-weight:800}
+.value-ribbon i{font-style:normal;font-size:17px;color:#9a644c}
+section{padding:100px 6%}
+.wrap{max-width:1320px}
+.section-top{margin-bottom:44px;align-items:end}
+.kicker{font-size:10px;letter-spacing:2.8px;color:#9b7841}
+.section-top h2{font-size:clamp(38px,4.7vw,64px);letter-spacing:-.8px;color:#1c302a}
+.section-top p{font-size:14px;line-height:1.8;color:#66736a}
+.mission{background:#f7f4ed;position:relative}
+.mission-grid{grid-template-columns:1.1fr .9fr;gap:8%;padding:12px 0}
+.mission h2{font-size:clamp(42px,5vw,68px);letter-spacing:-1.3px;color:#1b342c}
+.mission p{font-size:14px;line-height:1.9;color:#58685f}
+.manifesto{position:relative;padding:46px;background:linear-gradient(145deg,#214d40,#102822);border:0;box-shadow:18px 18px 0 #dfc48e}
+.manifesto:before{content:"";position:absolute;inset:12px;border:1px solid #d9bd7e66;pointer-events:none}
+.manifesto .mark{font-size:78px;color:#e7c985}
+.manifesto h3{font-size:31px;line-height:1.15}
+.stats{gap:20px}
+.stat{border-top:2px solid #c9a96e;padding-top:15px}
+.stat strong{font-size:35px;color:#b86f59}
+.stat span{font-size:11px;letter-spacing:.4px;color:#69766d}
+.teachers{background:#112723;position:relative;overflow:hidden}
+.teachers:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #d9bd7e2c;border-radius:50%;right:-170px;top:100px;box-shadow:0 0 0 40px #d9bd7e08,0 0 0 90px #d9bd7e06}
+.teachers .section-top h2{color:#f6f0e3}
+.teachers .section-top p{color:#c1cec4}
+.teacher-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.teacher{background:#203b34;border:1px solid #ffffff22;border-radius:4px;box-shadow:0 15px 30px #07140f33;transition:transform .3s,border-color .3s,box-shadow .3s}
+.teacher:hover{transform:translateY(-8px);border-color:#d6b36f;box-shadow:0 25px 45px #07140f66}
+.teacher img{height:245px;filter:saturate(.9);transition:transform .6s}
+.teacher:hover img{transform:scale(1.035)}
+.teacher-body{padding:22px}
+.teacher .order{color:#dfc17e;font-size:10px;letter-spacing:2px}
+.teacher h3{font-size:26px;color:#fff8e9;letter-spacing:.5px}
+.teacher p{font-size:12px;line-height:1.8;color:#d0dbd1;min-height:66px}
+.teacher button{padding:10px 0;border-bottom:1px solid #d5b36d;color:#e8ca8c;letter-spacing:1.2px}
+.ivonne-course-callout,.sara-course-callout{border:1px solid #d6b36f;background:linear-gradient(105deg,#244a3e,#18332d);border-radius:3px;padding:25px 28px;margin-bottom:16px;box-shadow:0 14px 28px #06140e33}
+.ivonne-course-callout h3,.sara-course-callout h3{color:#f5e9cd;font-size:26px}
+.ivonne-course-callout p,.sara-course-callout p{color:#d2ded4;font-size:13px}
+.academy{background:#f1ece1}
+.academy .section-top h2{color:#1c302a}
+.academy .section-top p{color:#657168}
+.path-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+.path-card{padding:28px;background:#fffdf8;border:1px solid #e2d9c8;border-top:4px solid #b89559;box-shadow:0 12px 28px #20382b0b;transition:transform .25s,box-shadow .25s}
+.path-card:hover{transform:translateY(-5px);box-shadow:0 20px 38px #20382b17}
+.path-card h3{font-size:25px;line-height:1.2;color:#203b32}
+.path-card p{font-size:13px;line-height:1.8;color:#68756b}
+.path-card button{padding:9px 0;border-bottom:1px solid #b89559;color:#755c32}
+.levels{gap:18px}
+.level{padding:26px;background:#fffdf8;border:1px solid #ddd4c3;border-radius:3px}
+.level h3{color:#244b3e}
+.tools{background:#1b4237}
+.tools .section-top h2,.tools .section-top p{color:#f7f2e8}
+.tool-grid{gap:20px}
+.tool-card{background:#14352d;border:1px solid #d8bd7b66;padding:32px}
+.tool-card h3{font-size:28px}
+.tool-card p{line-height:1.85}
+.opportunities{background:#112723}
+.opportunities .section-top h2{color:#f8f2e6}
+.opportunities .section-top p{color:#c4d0c6}
+.op-grid{gap:19px}
+.op-card{background:#203c35;border:1px solid #ffffff20;padding:28px;transition:transform .25s,border-color .25s}
+.op-card:hover{transform:translateY(-5px);border-color:#d6b36f}
+.op-card h3{font-size:25px}
+.access{background:#f2ede3}
+.access .section-top h2{color:#1c302a}
+.access-card{background:#fffdf8;border:1px solid #e2dacb;padding:29px}
+.access-card h3{font-size:25px;color:#35624c}
+.pricing{background:linear-gradient(125deg,#10241f,#214b3d)}
+.pricing .section-top h2{color:#fff6e5}
+.pricing .section-top p{color:#c7d4ca}
+.price-grid{gap:20px}
+.price{background:#1b3c32;border:1px solid #ffffff30;padding:32px}
+.price.featured{background:#2a5544;border:1px solid #e2c17c;box-shadow:0 18px 45px #08150f55;transform:translateY(-8px)}
+.price .amount{font-size:48px;color:#f0d397}
+footer{background:#0b1916;border-top:1px solid #d6b36f66}
+.modal-box{border-radius:4px;box-shadow:0 25px 80px #0009}
+@media(max-width:1050px){.hero-inner>*:not(.hero-visual){max-width:62%}.hero-visual{width:40%;right:0}.teacher-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.nav{gap:12px}.nav nav{order:3;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;width:100%;padding:4px 0 8px}.nav nav a{white-space:nowrap}.hero{min-height:820px;padding:65px 6% 35px;align-items:flex-start}.hero-inner{min-height:0;justify-content:flex-start}.hero-inner>*:not(.hero-visual){max-width:100%}.hero h1{font-size:clamp(48px,13vw,70px);letter-spacing:-1.7px}.hero p{font-size:15px}.hero-visual{position:relative;top:auto;right:auto;transform:none;width:100%;height:280px;margin:35px 0 0}.hero-note{margin-top:30px}.value-ribbon{gap:10px 16px;font-size:9px}.mission-grid{grid-template-columns:1fr;gap:35px}.manifesto{padding:35px}.teacher-grid,.path-grid,.tool-grid,.op-grid,.access-grid,.price-grid{grid-template-columns:1fr}.teacher img{height:270px}.price.featured{transform:none}.section-top h2{font-size:42px}section{padding:72px 5%}}
+@media(prefers-reduced-motion:reduce){.teacher:hover,.path-card:hover,.op-card:hover,.btn:hover{transform:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
@@ -271,7 +381,7 @@ section{position:relative;isolation:isolate}
 <section class="hero" id="inicio"><div class="hero-inner"><div class="eyebrow" data-es="Academia · Ingeniería · Creatividad · Futuro" data-en="Academy · Engineering · Creativity · Future">Academia · Ingeniería · Creatividad · Futuro</div>
 <h1 data-es="El futuro se aprende.<br><em>El talento se construye.</em>" data-en="The future is learned.<br><em>Talent is built.</em>">El futuro se aprende.<br><em>El talento se construye.</em></h1>
 <p data-es="Un universo para aprender tecnología con práctica real, desarrollar habilidades profesionales y convertir ideas en proyectos. Aquí el talento necesita oportunidades." data-en="A universe to learn technology through real practice, develop professional skills and turn ideas into projects. Talent needs opportunities.">Un universo para aprender tecnología con práctica real, desarrollar habilidades profesionales y convertir ideas en proyectos. Aquí el talento necesita oportunidades.</p>
-<div class="actions"><a class="btn" href="#academia" data-es="Explorar las aulas" data-en="Explore classrooms">Explorar las aulas</a><a class="btn ghost" href="#profesores" data-es="Conocer al equipo" data-en="Meet the team">Conocer al equipo</a></div><div class="hero-note">APRENDE <span>✧</span> PRACTICA <span>✧</span> CONSTRUYE TU FUTURO</div></div></section>
+<div class="actions"><a class="btn" href="#academia" data-es="Explorar las aulas" data-en="Explore classrooms">Explorar las aulas</a><a class="btn ghost" href="#profesores" data-es="Conocer al equipo" data-en="Meet the team">Conocer al equipo</a></div><div class="hero-note" data-es="APRENDE  ✧  PRACTICA  ✧  CONSTRUYE TU FUTURO" data-en="LEARN  ✧  PRACTICE  ✧  BUILD YOUR FUTURE">APRENDE <span>✧</span> PRACTICA <span>✧</span> CONSTRUYE TU FUTURO</div><div class="hero-visual" aria-label="Comunidad creativa aprendiendo y colaborando"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=90" alt="Equipo creativo colaborando en un proyecto"><div class="visual-caption"><span data-es="IDEAS QUE SE CONVIERTEN EN PROYECTOS" data-en="IDEAS THAT BECOME PROJECTS">IDEAS QUE SE CONVIERTEN EN PROYECTOS</span><strong>CREATE · LEARN · GROW</strong></div></div></div></section><div class="value-ribbon" aria-label="Nuestra forma de aprender"><span data-es="APRENDIZAJE REAL" data-en="REAL LEARNING">APRENDIZAJE REAL</span><i>✳</i><span data-es="PRÁCTICA GUIADA" data-en="GUIDED PRACTICE">PRÁCTICA GUIADA</span><i>✳</i><span data-es="PROYECTOS PROPIOS" data-en="YOUR OWN PROJECTS">PROYECTOS PROPIOS</span><i>✳</i><span data-es="OPORTUNIDADES" data-en="OPPORTUNITIES">OPORTUNIDADES</span></div>
 <section class="mission" id="filosofia"><div class="wrap mission-grid"><div><div class="kicker" data-es="Nuestra filosofía" data-en="Our philosophy">Nuestra filosofía</div><h2 data-es="El conocimiento abre puertas. La práctica crea posibilidades." data-en="Knowledge opens doors. Practice creates possibilities.">El conocimiento abre puertas. La práctica crea posibilidades.</h2><p data-es="MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital bilingüe que acerca la ingeniería, la programación, la inteligencia artificial y la creación de videojuegos a personas que desean aprender y construir proyectos propios." data-en="MINERVA B. ESCORZA · UNIVERSO CREATIVO is a bilingual digital academy bringing engineering, programming, artificial intelligence and game creation closer to people who want to learn and build their own projects.">MINERVA B. ESCORZA · UNIVERSO CREATIVO es una academia digital bilingüe que acerca la ingeniería, la programación, la inteligencia artificial y la creación de videojuegos a personas que desean aprender y construir proyectos propios.</p><p data-es="Avanzamos paso a paso: fundamentos, ejercicios, retos y proyectos que pueden convertirse en un portafolio. Queremos abrir oportunidades también para quienes estudian sin presupuesto o con recursos limitados." data-en="We move step by step: foundations, exercises, challenges and projects that can become a portfolio. We want to open opportunities for people learning with little or no budget.">Avanzamos paso a paso: fundamentos, ejercicios, retos y proyectos que pueden convertirse en un portafolio. Queremos abrir oportunidades también para quienes estudian sin presupuesto o con recursos limitados.</p><div class="stats"><div class="stat"><strong>07</strong><span data-es="Profesores virtuales" data-en="Virtual teachers">Profesores virtuales</span></div><div class="stat"><strong>03</strong><span data-es="Niveles por aula" data-en="Levels per classroom">Niveles por aula</span></div><div class="stat"><strong>ES / EN</strong><span data-es="Dos idiomas" data-en="Two languages">Dos idiomas</span></div></div></div><aside class="manifesto"><div class="mark">✳</div><h3 data-es="El talento necesita oportunidades." data-en="Talent needs opportunities.">El talento necesita oportunidades.</h3><p data-es="Una enseñanza clara, humana y progresiva. No prometemos empleos ni resultados mágicos: ofrecemos rutas de aprendizaje, práctica y herramientas para que cada persona construya su camino." data-en="Clear, human and progressive learning. We do not promise jobs or magical results: we offer learning paths, practice and tools so each person can build their own way.">Una enseñanza clara, humana y progresiva. No prometemos empleos ni resultados mágicos: ofrecemos rutas de aprendizaje, práctica y herramientas para que cada persona construya su camino.</p><div class="kicker" data-es="Fundadora" data-en="Founder">Fundadora</div><strong>MINERVA B. ESCORZA</strong></aside></div></section>
 <section class="teachers" id="profesores"><div class="wrap"><div class="ivonne-course-callout"><div><span class="kicker" data-es="AULA COMPLETA DISPONIBLE" data-en="FULL CLASSROOM AVAILABLE">AULA COMPLETA DISPONIBLE</span><h3 data-es="IVONNE · UX/UI: de principiante a avanzado" data-en="IVONNE · UX/UI: beginner to advanced">IVONNE · UX/UI: de principiante a avanzado</h3><p data-es="Ya puedes entrar a sus nueve lecciones desarrolladas, con ejemplos, ejercicios, proyecto y recursos en video." data-en="Explore nine developed lessons, with examples, exercises, a project and video resources.">Ya puedes entrar a sus nueve lecciones desarrolladas, con ejemplos, ejercicios, proyecto y recursos en video.</p></div><button type="button" class="btn" onclick="openClass('ivonne')" data-es="ABRIR LAS CLASES DE IVONNE ↗" data-en="OPEN IVONNE'S CLASSES ↗">ABRIR LAS CLASES DE IVONNE ↗</button></div><div class="sara-course-callout"><div><span class="kicker" data-es="SEGUNDA AULA COMPLETA" data-en="SECOND COMPLETE CLASSROOM">SEGUNDA AULA COMPLETA</span><h3 data-es="SARA · Escritura profesional: de principiante a avanzado" data-en="SARA · Professional writing: beginner to advanced">SARA · Escritura profesional: de principiante a avanzado</h3><p data-es="Nueve lecciones, ejemplos explicados, prácticas, tres proyectos y recursos formativos." data-en="Nine lessons, worked examples, practice tasks, three projects and learning resources.">Nueve lecciones, ejemplos explicados, prácticas, tres proyectos y recursos formativos.</p></div><button type="button" class="btn" onclick="openClass(&quot;sara&quot;)" data-es="ABRIR LAS CLASES DE SARA ↗" data-en="OPEN SARA&#39;S CLASSES ↗">ABRIR LAS CLASES DE SARA ↗</button></div><div class="section-top"><div><div class="kicker" data-es="Nuestro equipo docente" data-en="Our teaching team">Nuestro equipo docente</div><h2 data-es="Siete guías. Siete especialidades." data-en="Seven guides. Seven specialties.">Siete guías. Siete especialidades.</h2><p data-es="Conoce a los profesores virtuales de Universo Creativo. Las fotografías son imágenes ilustrativas de referencia, no retratos de personas reales del equipo." data-en="Meet the virtual teachers of Universo Creativo. The photographs are illustrative reference images, not portraits of real team members.">Conoce a los profesores virtuales de Universo Creativo. Las fotografías son imágenes ilustrativas de referencia, no retratos de personas reales del equipo.</p></div><div class="section-index">01 / EQUIPO</div></div>
 <div class="teacher-grid">
