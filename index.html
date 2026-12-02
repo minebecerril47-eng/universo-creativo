@@ -1265,8 +1265,8 @@ genoveva:{name:"GENOVEVA",es:"Investigación, organización y gestión del conoc
 estre:{name:"ESTRELLITA",es:"Laboratorio de videojuegos",en:"Video game lab",introEs:"Diseña, programa y prueba videojuegos. Ruta de doce semanas desde la idea hasta un prototipo jugable.",introEn:"Design, code and test video games. A twelve-week path from idea to playable prototype.",topics:{beginner:["Semanas 1–4: concepto, reglas, objetivos, personajes y niveles.","Scratch o GDevelop: eventos, movimiento, colisiones y puntuación.","Godot: escenas, nodos, señales e interfaz."],intermediate:["Semanas 5–8: mecánicas, animación, audio y niveles.","Programación de estados, enemigos y comportamiento básico.","Pruebas de juego, accesibilidad y ajustes."],advanced:["Semanas 9–12: pulido, rendimiento y guardado.","Exportación, página de presentación y prueba con usuarios.","Proyecto: prototipo jugable, documentación y licencias de recursos."]},task:"Crea un videojuego pequeño con objetivo, controles, mecánica principal, menú y pruebas. Indica qué recursos usaste y sus licencias.",links:[["Scratch","https://scratch.mit.edu/"],["GDevelop","https://gdevelop.io/"],["Godot","https://godotengine.org/"],["Kenney Assets","https://kenney.nl/assets"],["itch.io","https://itch.io/"],["Game Jolt Creators","https://ssr.gamejolt.net/creators"],["Reddit Devvit — Quickstart","https://developers.reddit.com/docs/quickstart"],["r/devvit","https://www.reddit.com/r/devvit/"],["Construct 3","https://www.construct.net/en"],["Reddit Devvit — Launch guide","https://developers.reddit.com/docs/guides/launch/launch-guide"]]}
 };
 let active="sara",lang="es",focusBefore=null,lastLevel="beginner";
-function openClass(id){if(!courseData[id])return;const selectedLanguage=document.getElementById("language")?.value;if(selectedLanguage==="es"||selectedLanguage==="en"){lang=selectedLanguage;document.documentElement.lang=lang;document.documentElement.setAttribute("xml:lang",lang)}active=id;focusBefore=document.activeElement;const m=document.getElementById("classModal");m.classList.add("show");m.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome"),modalBox=m.querySelector(".modal-box"),modalKicker=document.getElementById("modalKicker");if(voicePanel&&modalBox&&modalKicker){voicePanel.classList.add("classroom-voice-panel");modalBox.insertBefore(voicePanel,modalKicker)}document.getElementById("levelSelect").value="beginner";lastLevel="beginner";renderClass();document.querySelector(".close").focus()}
-function closeClass(){const m=document.getElementById("classModal");m.classList.remove("show");m.setAttribute("aria-hidden","true");document.body.style.overflow="";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome");if(voicePanel&&voiceHome){voicePanel.classList.remove("classroom-voice-panel");voiceHome.parentNode.insertBefore(voicePanel,voiceHome.nextSibling)}if(focusBefore)focusBefore.focus()}
+function openClass(id){window.ucStopReading?.();if(!courseData[id])return;const selectedLanguage=document.getElementById("language")?.value;if(selectedLanguage==="es"||selectedLanguage==="en"){lang=selectedLanguage;document.documentElement.lang=lang;document.documentElement.setAttribute("xml:lang",lang)}active=id;focusBefore=document.activeElement;const m=document.getElementById("classModal");m.classList.add("show");m.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome"),modalBox=m.querySelector(".modal-box"),modalKicker=document.getElementById("modalKicker");if(voicePanel&&modalBox&&modalKicker){voicePanel.classList.add("classroom-voice-panel");modalBox.insertBefore(voicePanel,modalKicker)}document.getElementById("levelSelect").value="beginner";lastLevel="beginner";renderClass();document.querySelector(".close").focus()}
+function closeClass(){window.ucStopReading?.();const m=document.getElementById("classModal");m.classList.remove("show");m.setAttribute("aria-hidden","true");document.body.style.overflow="";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome");if(voicePanel&&voiceHome){voicePanel.classList.remove("classroom-voice-panel");voiceHome.parentNode.insertBefore(voicePanel,voiceHome.nextSibling)}if(focusBefore)focusBefore.focus()}
 document.getElementById("classModal").addEventListener("click",e=>{if(e.target.id==="classModal")closeClass()});
 document.addEventListener("keydown",e=>{
  const modal=document.getElementById("classModal");
@@ -1280,6 +1280,7 @@ document.addEventListener("keydown",e=>{
  else if(!e.shiftKey&&(document.activeElement===last||!modal.contains(document.activeElement))){e.preventDefault();first.focus();}
 });
 document.getElementById("levelSelect").addEventListener("change",e=>{
+ window.ucStopReading?.();
  const box=document.getElementById("studentWork");
  if(box){try{localStorage.setItem("uc_"+active+"_"+lastLevel,box.value)}catch(err){}}
  const nextLevel=e.target.value;
@@ -1647,6 +1648,8 @@ function autoSaveDraft(){const box=document.getElementById("studentWork"),level=
 function announceDraftSaved(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus");if(!box||!status)return;try{const key="uc_"+active+"_"+document.getElementById("levelSelect").value;if(localStorage.getItem(key)===box.value){status.textContent=lang==="en"?"Draft saved automatically in this browser only.":"Borrador guardado automáticamente únicamente en este navegador."}else{status.textContent=lang==="en"?"The draft could not be confirmed as saved. Copy your work somewhere safe.":"No se pudo confirmar el guardado del borrador. Copia tu trabajo en un lugar seguro."}}catch(e){status.textContent=lang==="en"?"Browser storage is unavailable. Copy your work somewhere safe.":"El almacenamiento del navegador no está disponible. Copia tu trabajo en un lugar seguro."}}function saveDraft(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus"),level=document.getElementById("levelSelect")?.value;if(!box||!status||!courseData[active]||!["beginner","intermediate","advanced"].includes(level))return;try{localStorage.setItem("uc_"+active+"_"+level,box.value);status.textContent=lang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador."}catch(e){status.textContent=lang==="en"?"This browser could not save the draft. Copy your work somewhere safe.":"Este navegador no pudo guardar el borrador. Copia tu trabajo en un lugar seguro."}}
 function setLanguage(value){
  if(value!=="es"&&value!=="en")return;
+ /* Stop the previous language queue before translating any visible content. */
+ if(value!==(document.documentElement.lang||"es"))window.ucStopReading?.();
  const selector=document.getElementById("language");
  if(selector)selector.value=value;
  try{localStorage.setItem("uc_language",value)}catch(e){}
@@ -1852,6 +1855,15 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  function stopReading(){
   runId++;if(supported)synth.cancel();queue=[];position=0;active=false;paused=false;sync();message("Lectura detenida.","Reading stopped.");
  }
+ /* Shared stop hook: page, classroom, level and language changes must never
+    leave an old queue speaking over the newly displayed content. */
+ window.ucStopReading=stopReading;
+ document.addEventListener("click",event=>{
+  const link=event.target.closest?.("nav a[href^=\"#\"]");
+  if(link)stopReading();
+ },true);
+ window.addEventListener("hashchange",stopReading);
+ window.addEventListener("popstate",stopReading);
  play.addEventListener("click",start);pause.addEventListener("click",togglePause);stop.addEventListener("click",stopReading);
  qPlay?.addEventListener("click",start);qPause?.addEventListener("click",togglePause);qStop?.addEventListener("click",stopReading);
  function refreshVoices(){
