@@ -1276,7 +1276,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   queue=makeQueue(raw);
   if(!queue.length){message("No hay texto disponible para leer.","There is no text available to read.");sync();return}
   active=true;sync();
-  message("Lectura en español. Puedes pausar, continuar o detener.","Reading in English. You can pause, resume or stop.");
+  message(document.documentElement.lang==="en"?"Reading in English. You can pause, resume or stop.":"Lectura en español. Puedes pausar, continuar o detener.","Reading in English. You can pause, resume or stop.");
   speakNext(runId);
  }
  function togglePause(){
@@ -1294,7 +1294,13 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   const old=voiceSelect.value,all=synth.getVoices();
   voiceSelect.innerHTML="";
   const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
-  all.filter(v=>/^(es|en)(-|$)/i.test(v.lang)).sort((a,b)=>a.lang.localeCompare(b.lang)||a.name.localeCompare(b.name)).forEach(v=>{
+  const wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
+  all.filter(v=>v.lang.toLowerCase().startsWith(wantedPrefix+"-")||v.lang.toLowerCase()===wantedPrefix).sort((a,b)=>{
+   const preferred=(wantedPrefix==="es"?"es-MX":"en-US");
+   const ap=a.lang.toLowerCase()===preferred.toLowerCase()?0:1;
+   const bp=b.lang.toLowerCase()===preferred.toLowerCase()?0:1;
+   return ap-bp||a.name.localeCompare(b.name);
+  }).forEach(v=>{
    const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(option);
   });
   if([...voiceSelect.options].some(o=>o.value===old))voiceSelect.value=old;
