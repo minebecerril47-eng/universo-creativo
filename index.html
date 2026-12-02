@@ -496,12 +496,20 @@ section:not(.hero):not(.project-library){scroll-margin-top:100px}
 @media(max-width:900px){.header-audio-panel{order:4;width:100%;justify-content:flex-start}.nav{gap:8px}}
 @media(max-width:560px){.header-audio-panel{padding:6px;gap:6px}.header-audio-panel .quick-audio .quick-audio-main{min-width:0;min-height:34px;font-size:11px;padding:6px 8px}.header-audio-panel #a11yVoiceSelect{max-width:115px}}
 </style>
+
+<style id="header-accessibility-chips">
+.header-access-chip{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 11px;border:1px solid #d8b978;border-radius:8px;background:#173b34;color:#fff8e9;text-decoration:none;font-size:11px;font-weight:800;line-height:1.25;white-space:normal;text-align:center;max-width:190px}
+.header-access-chip:hover,.header-access-chip:focus-visible{background:#e4c783;color:#142923;outline:2px solid #fff;outline-offset:2px}
+.header-audio-panel .quick-audio span{max-width:130px;text-align:center}
+@media(max-width:900px){.nav{align-items:center}.header-audio-panel{order:4;width:auto;flex-wrap:wrap}.header-access-chip{order:5;max-width:100%}}
+@media(max-width:560px){.header-audio-panel{width:100%;justify-content:flex-start}.header-audio-panel .quick-audio span{display:inline-flex!important}.header-access-chip{width:100%;max-width:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <header><div class="nav"><a class="brand" href="#inicio">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></a>
 <nav aria-label="Navegación principal"><a href="#filosofia" data-es="Filosofía" data-en="Philosophy">Filosofía</a><a href="#profesores" data-es="Profesores" data-en="Teachers">Profesores</a><a href="#academia" data-es="Academia" data-en="Academy">Academia</a><a href="#galeria-proyectos" data-es="Galería" data-en="Gallery">Galería</a><a href="#herramientas" data-es="Herramientas" data-en="Tools">Herramientas</a><a href="#oportunidades" data-es="Oportunidades" data-en="Opportunities">Oportunidades</a><a href="#accesibilidad" data-es="Accesibilidad" data-en="Accessibility">Accesibilidad</a></nav>
-<select id="language" class="lang" aria-label="Idioma"><option value="es">Español / Spanish</option><option value="en">Inglés / English</option></select><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" disabled>■</button><span data-es="Lectura en voz alta" data-en="Read aloud">Lectura en voz alta</span></div>
+<select id="language" class="lang" aria-label="Idioma"><option value="es">Español / Spanish</option><option value="en">Inglés / English</option></select><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" disabled>■</button><span data-es="🔊 VOZ · LECTURA" data-en="🔊 VOICE · READ ALOUD">🔊 VOZ · LECTURA</span></div>
 <div class="a11y-voice" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;padding-top:14px;border-top:1px solid #c9bda8">
 <strong data-es="Escucha el contenido de la academia:" data-en="Listen to the academy content:" style="color:#24352e">Escucha el contenido de la academia:</strong>
 <button type="button" class="a11y-button" id="a11ySpeak" data-es="▶ Escuchar en español" data-en="▶ Listen in English">▶ Escuchar en español</button>
@@ -516,7 +524,9 @@ section:not(.hero):not(.project-library){scroll-margin-top:100px}
 <button type="button" class="a11y-button" id="a11yPause" disabled data-es="Pausar" data-en="Pause">Pausar</button>
 <button type="button" class="a11y-button" id="a11yStop" disabled data-es="Detener voz" data-en="Stop voice">Detener voz</button>
 <span id="a11yVoiceStatus" class="a11y-status" role="status" aria-live="polite" data-es="La voz usa el idioma seleccionado en la página y las voces disponibles en tu dispositivo." data-en="Speech follows the page language and voices available on your device.">La voz usa el idioma seleccionado en la página y las voces disponibles en tu dispositivo.</span>
-</div></div></div></div></header>
+</div></div></div>
+<a class="header-access-chip" href="#accesibilidad" data-es="CC · Subtítulos y transcripciones" data-en="CC · Captions & transcripts" aria-label="Subtítulos y transcripciones / Captions and transcripts">CC · Subtítulos y transcripciones</a>
+</div></header>
 <main id="contenido">
 <section class="hero" id="inicio"><div class="hero-inner"><div class="eyebrow" data-es="Academia · Ingeniería · Creatividad · Futuro" data-en="Academy · Engineering · Creativity · Future">Academia · Ingeniería · Creatividad · Futuro</div>
 <h1 data-es="El futuro se aprende.<br><em>El talento se construye.</em>" data-en="The future is learned.<br><em>Talent is built.</em>">El futuro se aprende.<br><em>El talento se construye.</em></h1>
