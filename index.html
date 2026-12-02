@@ -985,7 +985,8 @@ function ivonneDeepClassMarkup(level,en){
 }
 function saveSelfCheck(index,checked){
  const level=document.getElementById("levelSelect").value,key="uc_check_"+active+"_"+level;
- let checks=[];try{checks=JSON.parse(localStorage.getItem(key)||"[false,false,false]")}catch(e){checks=[false,false,false]}
+ let checks=[false,false,false];try{const stored=JSON.parse(localStorage.getItem(key)||"null");if(Array.isArray(stored))checks=[0,1,2].map(i=>stored[i]===true)}catch(e){checks=[false,false,false]}
+ if(index<0||index>2)return;
  checks[index]=!!checked;
  try{localStorage.setItem(key,JSON.stringify(checks));const status=document.getElementById("saveStatus");if(status)status.textContent=lang==="en"?"Checklist saved in this browser.":"Lista guardada en este navegador."}
  catch(e){const status=document.getElementById("saveStatus");if(status)status.textContent=lang==="en"?"This browser could not save the checklist.":"Este navegador no pudo guardar la lista."}
