@@ -660,6 +660,61 @@ img{border-radius:inherit}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 
+
+<!-- HOMEPAGE DARK PANELS AND PHOTO PRESERVATION -->
+<style id="homepage-dark-panels-photo-preserved">
+/* La portada conserva intactas las fotografías; solo cambia su marco y entorno */
+.hero{background:radial-gradient(ellipse at 78% 18%,rgba(23,105,255,.26),transparent 32%),linear-gradient(112deg,#05070c 0%,#071326 62%,#0a1c37 100%)!important}
+.hero:before{border-color:rgba(65,139,255,.36)!important;box-shadow:0 0 0 28px rgba(23,105,255,.06),0 0 0 70px rgba(23,105,255,.035)!important}
+.hero:after{color:#4c8fff!important;opacity:.13!important}
+.hero-art{background:linear-gradient(145deg,#071326,#0b1c36)!important}
+.hero-art-frame{background:#05070c!important;border:1px solid #3984ff!important;box-shadow:18px 18px 0 #145bff!important}
+.hero-art-main{filter:saturate(1.02) contrast(1.04)!important}
+.hero-art-tag{background:#1769ff!important;color:#fff!important}
+.hero-art-note{color:#dce9ff!important}
+.hero-orbit{background:#0d1422!important;color:#fff!important;border:1px solid #3984ff!important}
+.hero-bottomline{background:#030509!important;color:#dce9ff!important;border-top:1px solid var(--line)!important}
+/* Ningún panel de contenido debe quedar blanco o crema */
+.mission,.academy,.access,.project-library,.tools,.teachers,.opportunities,.pricing{background:#070b12!important;color:#f7faff!important}
+.mission p,.academy .section-top p,.access p,.access li,.project-library p{color:#b8c7db!important}
+.mission h2,.academy h2,.access h2,.project-library h2{color:#fff!important}
+.path-card,.level,.access-card,.access-note,.demo-doc,.pv-screen,.application-template,
+.portfolio-guide,.portfolio-template,.portfolio-profile,.portfolio-step,
+.specialty-card,.discovery-card,.lesson,.lesson-content,.course-panel,.class-panel{
+ background:linear-gradient(145deg,#111b2b,#0a111d)!important;
+ color:#f7faff!important;border:1px solid rgba(103,159,255,.25)!important;
+ box-shadow:0 16px 42px rgba(0,0,0,.28)!important
+}
+.path-card h3,.level h3,.access-card h3,.demo-doc h4,.demo-doc h5,
+.application-template h3,.portfolio-guide h3,.portfolio-template h3,
+.portfolio-profile h3,.portfolio-step h3,.specialty-card h3,.discovery-card h3,
+.discovery-card strong{color:#fff!important}
+.path-card p,.level p,.access-card p,.access-card li,.demo-doc p,.demo-doc li,
+.application-template p,.portfolio-guide p,.portfolio-template p,
+.portfolio-profile p,.portfolio-step p,.specialty-card p,.specialty-card li,
+.discovery-card p{color:#b8c7db!important}
+.path-card .num,.demo-doc h5{color:#72aaff!important}
+.path-card button,.access-card a,.demo-doc a{color:#82b5ff!important}
+.access-note{border-left:4px solid #1769ff!important;background:#101d32!important;color:#dce9ff!important}
+.demo-doc .doc-note{background:#101d32!important;color:#dce9ff!important;border-left-color:#3984ff!important}
+.pv-screen{background:#0d1727!important;color:#f5faff!important}
+.pv-screen .pv-line{background:#304766!important}
+.pv-screen .pv-nav{background:#1769ff!important}
+.pv-pill{background:#203b60!important}
+.teacher,.tool-card,.op-card,.demo-card,.price,.manifesto,.modal-box,
+.interview-lab,.application-kit,.career-head,.deep-project,.deep-videos{
+ background:linear-gradient(145deg,#111b2b,#080e18)!important;color:#f7faff!important
+}
+.price.featured{background:linear-gradient(145deg,#123b80,#0b1b36)!important;color:#fff!important;border:1px solid #3984ff!important;transform:none!important;box-shadow:0 16px 42px rgba(0,0,0,.3)!important}
+.price.featured h3,.price.featured p,.price.featured li,.price.featured .amount{color:#fff!important}
+.stat span{color:#b8c7db!important}
+.stat strong{color:#75aaff!important}
+.stats .stat{border-top-color:#3984ff!important}
+footer{background:#030509!important;color:#fff!important}
+.skip:focus{background:#1769ff!important;color:#fff!important}
+@media(max-width:760px){.hero-art{background:#071326!important}.hero-art-frame{box-shadow:12px 12px 0 #145bff!important}}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
