@@ -847,6 +847,38 @@ button:not(.ghost),.btn:not(.ghost),.actions a:not(.ghost){background:linear-gra
 }
 </style>
 
+
+<!-- GALLERY BACKGROUND MATCHES SITE DEEP NAVY -->
+<style id="gallery-background-match-deep-navy">
+/* Igualar el fondo de la galería al resto del universo: negro y azul noche, sin bloque azul chillón */
+.project-showcase{
+ background:linear-gradient(145deg,#05070c 0%,#0a1020 58%,#0d1422 100%)!important;
+ color:#fff!important;
+}
+.project-showcase:before{
+ background:radial-gradient(ellipse at 82% 12%,rgba(23,105,255,.12),transparent 36%),
+            linear-gradient(120deg,transparent 0 62%,rgba(255,255,255,.018) 62% 62.2%,transparent 62.2%)!important;
+}
+.project-showcase .showcase-art,
+.project-showcase .showcase-card:nth-child(n) .showcase-art{
+ background:linear-gradient(135deg,#0b1d3a 0%,#103b78 58%,#0757c9 100%)!important;
+ color:#fff!important;
+}
+.project-showcase .showcase-card{
+ background:linear-gradient(155deg,#101827,#070b14)!important;
+ border-color:rgba(47,119,230,.48)!important;
+}
+.project-showcase .showcase-body button{
+ background:#0757c9!important;border-color:#267cff!important;
+}
+.project-showcase .showcase-note{
+ background:#080e1b!important;border-color:#1d5fc4!important;border-left-color:#1769ff!important;
+}
+@media(max-width:600px){
+ .project-showcase{background:linear-gradient(155deg,#05070c,#0d1422 88%)!important}
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
