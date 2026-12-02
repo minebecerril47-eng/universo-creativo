@@ -1240,7 +1240,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   runId++;synth.cancel();active=false;paused=false;position=0;
   const copy=main.cloneNode(true);
   copy.querySelectorAll("button,input,select,textarea,script,style,.access-tools,.quick-audio,.a11y-voice,.modal,[aria-hidden='true']").forEach(el=>el.remove());
-  const raw=(copy.innerText||copy.textContent||"").replace(/\\s+/g," ").trim();
+  const raw=(copy.innerText||copy.textContent||"").replace(/\s+/g," ").trim();
   queue=makeQueue(raw);
   if(!queue.length){message("No hay texto disponible para leer.","There is no text available to read.");sync();return}
   active=true;sync();
