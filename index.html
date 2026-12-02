@@ -1322,7 +1322,7 @@ renderInterviewQuestion();
  if(!selector)return;
  function applyLanguage(value){
   if(value!=="es"&&value!=="en")return;
-  window.lang=value;
+  lang=value;
   document.documentElement.lang=value;
   try{localStorage.setItem("uc_language",value)}catch(error){}
   /* Traducir primero los contenedores superiores para evitar que un padre
