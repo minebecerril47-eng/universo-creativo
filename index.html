@@ -762,6 +762,79 @@ footer{background:#0b1c19}
  *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
+
+<style id="universo-signature-pass-2026">
+/* Segunda pasada: identidad de academia editorial, no plantilla genérica */
+:root{--sig-ink:#102421;--sig-paper:#f7f4eb;--sig-lime:#d9f36a;--sig-coral:#ff765e;--sig-blue:#a9d9e4}
+::selection{background:var(--sig-lime);color:var(--sig-ink)}
+section{position:relative;isolation:isolate}
+section:not(.hero):not(.pricing)::before{
+ content:"";position:absolute;z-index:-1;left:0;top:0;width:100%;height:1px;
+ background:linear-gradient(90deg,transparent 5%,#10242122 18%,#10242122 82%,transparent 95%)
+}
+.section-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:30px;margin-bottom:62px}
+.section-top>div:first-child{max-width:940px}
+.section-top h2{max-width:900px;text-wrap:balance}
+.section-top p{max-width:650px;font-size:16px;line-height:1.8}
+.section-index{align-self:end;white-space:nowrap;padding:10px 0;border-top:2px solid currentColor;font-size:10px;font-weight:900;letter-spacing:2px}
+.mission{overflow:hidden}
+.mission:after{content:"01";position:absolute;right:2%;top:2%;font:900 clamp(180px,28vw,390px)/.8 'DM Sans',sans-serif;letter-spacing:-.12em;color:#10242108;z-index:-1}
+.mission-grid{position:relative}
+.mission-grid>div:first-child{max-width:740px}
+.mission-grid>div:first-child p{max-width:610px;font-size:17px;line-height:1.9}
+.manifesto{position:relative;transform:rotate(1.2deg);transition:transform .35s}
+.manifesto:hover{transform:rotate(0) translateY(-5px)}
+.teachers{overflow:hidden}
+.teachers .section-top h2{color:#f7f4eb}
+.teachers .section-top p{color:#cbd8cf}
+.teacher-grid{align-items:stretch}
+.teacher{position:relative;transition:transform .35s,box-shadow .35s}
+.teacher:before{content:"";position:absolute;inset:12px 12px auto auto;width:34px;height:34px;border-top:1px solid #10242155;border-right:1px solid #10242155;z-index:2;pointer-events:none}
+.teacher img{object-fit:cover;object-position:center 30%}
+.teacher-body{display:flex;flex-direction:column;align-items:flex-start;min-height:220px}
+.teacher-body p{flex:1;line-height:1.7}
+.teacher-body button{margin-top:22px}
+.academy{overflow:hidden}
+.path-grid{align-items:stretch}
+.path-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:330px}
+.path-card .num{font-size:10px;letter-spacing:2px;font-weight:900}
+.path-card h3{max-width:390px;margin-top:34px}
+.path-card p{flex:1;line-height:1.8}
+.path-card button{margin-top:28px}
+.path-card:nth-child(2){outline:1px solid #102421}
+.path-card:nth-child(2):after{content:"BUILD";position:absolute;right:20px;top:18px;font-size:9px;font-weight:900;letter-spacing:2px}
+.tools{position:relative;overflow:hidden}
+.tools:after{content:"TOOLS / LAB";position:absolute;right:-18px;top:30px;font:900 clamp(45px,9vw,130px)/1 'DM Sans',sans-serif;letter-spacing:-.08em;color:#ffffff08;pointer-events:none}
+.tool-grid{align-items:stretch}
+.tool-card{position:relative;padding:clamp(26px,4vw,48px)}
+.tool-card h3{font-size:clamp(26px,3vw,38px);letter-spacing:-1px}
+.tool-card .links a,.op-card .links a{display:inline-flex;align-items:center;min-height:42px;padding:9px 13px;border:1px solid currentColor;border-radius:0;text-decoration:none;font-size:12px;font-weight:700;transition:background .2s,color .2s,transform .2s}
+.tool-card .links a:hover,.op-card .links a:hover{background:var(--sig-lime);color:var(--sig-ink);transform:translateY(-2px)}
+.opportunities{overflow:hidden}
+.op-grid{align-items:stretch}
+.op-card{padding:32px;display:flex;flex-direction:column}
+.op-card h3{font-size:clamp(23px,2.5vw,32px);letter-spacing:-.8px}
+.op-card p{flex:1;line-height:1.8}
+.access{overflow:hidden}
+.access-card{padding:30px}
+.pricing{position:relative;overflow:hidden}
+.pricing:before{content:"ACCESS FOR ALL";position:absolute;left:-15px;top:15px;font:900 clamp(54px,11vw,150px)/1 'DM Sans',sans-serif;letter-spacing:-.09em;color:#ffffff08;pointer-events:none}
+.price-grid{align-items:stretch}
+.price{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(26px,3vw,42px)}
+.price ul{margin-top:auto}
+.price.featured{transform:translateY(-12px);outline:2px solid var(--sig-lime);box-shadow:12px 12px 0 var(--sig-coral)}
+.price.featured:hover{transform:translateY(-18px)}
+footer{position:relative}
+@media(max-width:760px){
+ .section-top{grid-template-columns:1fr;gap:16px;margin-bottom:38px}
+ .section-index{justify-self:start}
+ .mission:after{right:-5%;top:7%}
+ .teacher-body{min-height:0}
+ .price.featured{transform:none}
+ .price.featured:hover{transform:translateY(-4px)}
+}
+@media(prefers-reduced-motion:reduce){.manifesto,.teacher,.tool-card .links a,.op-card .links a,.price{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
@@ -1021,7 +1094,7 @@ Sincerely,
 <button type="button" class="a11y-button" id="a11yReset" data-es="Restablecer vista" data-en="Reset view">Restablecer vista</button>
 <span id="a11yStatus" class="a11y-status" role="status" aria-live="polite" data-es="Puedes activar una o ambas ayudas." data-en="You can turn on either or both aids.">Puedes activar una o ambas ayudas.</span>
 </div></section>
-<section class="pricing"><div class="wrap"><div class="section-top"><div><div class="kicker" data-es="Acceso para distintas posibilidades" data-en="Access for different circumstances">Acceso para distintas posibilidades</div><h2 data-es="Aprender debe tener opciones." data-en="Learning should have options.">Aprender debe tener opciones.</h2><p data-es="Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios." data-en="Proposed reference prices. Payments are not enabled yet and this page does not request banking details.">Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios.</p></div><div class="section-index">06 / PLANES</div></div><div class="price-grid"><article class="price"><h3 data-es="Esencial" data-en="Essential">Esencial</h3><div class="amount">$0</div><p data-es="Para comenzar y explorar." data-en="To begin and explore.">Para comenzar y explorar.</p><ul><li data-es="Recursos introductorios" data-en="Introductory resources">Recursos introductorios</li><li data-es="Práctica con herramientas gratuitas" data-en="Practice with free tools">Práctica con herramientas gratuitas</li></ul></article><article class="price featured"><h3 data-es="Creativo" data-en="Creative">Creativo</h3><div class="amount">$9 <small>USD / mes</small></div><p data-es="Para avanzar con rutas guiadas." data-en="For guided learning pathways.">Para avanzar con rutas guiadas.</p><ul><li data-es="Aulas y ejercicios ampliados" data-en="Extended classrooms and exercises">Aulas y ejercicios ampliados</li><li data-es="Proyectos para portafolio" data-en="Portfolio projects">Proyectos para portafolio</li></ul></article><article class="price"><h3 data-es="Profesional" data-en="Professional">Profesional</h3><div class="amount">$12 <small>USD / mes</small></div><p data-es="Para profundizar y desarrollar proyectos." data-en="To deepen skills and develop projects.">Para profundizar y desarrollar proyectos.</p><ul><li data-es="Rutas avanzadas" data-en="Advanced pathways">Rutas avanzadas</li><li data-es="Material de proyecto profesional" data-en="Professional project materials">Material de proyecto profesional</li></ul></article></div><div class="payment-note" style="margin-top:22px;padding:24px;border:1px solid var(--gold);background:#172729;border-radius:12px">
+<section class="pricing"><div class="wrap"><div class="section-top"><div><div class="kicker" data-es="Acceso para distintas posibilidades" data-en="Access for different circumstances">Acceso para distintas posibilidades</div><h2 data-es="Aprender debe tener opciones." data-en="Learning should have options.">Aprender debe tener opciones.</h2><p data-es="Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios." data-en="Proposed reference prices. Payments are not enabled yet and this page does not request banking details.">Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios.</p></div><div class="section-index">06 / PLANES</div></div><div class="price-grid"><article class="price"><h3 data-es="Esencial" data-en="Essential">Esencial</h3><div class="amount">$0</div><p data-es="Para comenzar y explorar." data-en="To begin and explore.">Para comenzar y explorar.</p><ul><li data-es="Recursos introductorios" data-en="Introductory resources">Recursos introductorios</li><li data-es="Práctica con herramientas gratuitas" data-en="Practice with free tools">Práctica con herramientas gratuitas</li></ul></article><article class="price featured"><h3 data-es="Creativo" data-en="Creative">Creativo</h3><div class="amount">$6 <small>USD / mes</small></div><p data-es="Para avanzar con rutas guiadas." data-en="For guided learning pathways.">Para avanzar con rutas guiadas.</p><ul><li data-es="Aulas y ejercicios ampliados" data-en="Extended classrooms and exercises">Aulas y ejercicios ampliados</li><li data-es="Proyectos para portafolio" data-en="Portfolio projects">Proyectos para portafolio</li></ul></article><article class="price"><h3 data-es="Profesional" data-en="Professional">Profesional</h3><div class="amount">$12 <small>USD / mes</small></div><p data-es="Para profundizar y desarrollar proyectos." data-en="To deepen skills and develop projects.">Para profundizar y desarrollar proyectos.</p><ul><li data-es="Rutas avanzadas" data-en="Advanced pathways">Rutas avanzadas</li><li data-es="Material de proyecto profesional" data-en="Professional project materials">Material de proyecto profesional</li></ul></article></div><div class="payment-note" style="margin-top:22px;padding:24px;border:1px solid var(--gold);background:#172729;border-radius:12px">
 <h3 style="margin:0 0 8px;color:var(--gold)" data-es="Pagos todavía no habilitados" data-en="Payments not enabled yet">Pagos todavía no habilitados</h3>
 <p data-es="Los planes Creativo ($9 USD/mes) y Profesional ($12 USD/mes) son precios propuestos. El plan Esencial seguirá siendo gratuito." data-en="Creative ($9 USD/month) and Professional ($12 USD/month) are proposed prices. The Essential plan will remain free.">Los planes Creativo ($9 USD/mes) y Profesional ($12 USD/mes) son precios propuestos. El plan Esencial seguirá siendo gratuito.</p>
 <p style="margin-bottom:0" data-es="PayPal es el método de pago que tenemos previsto integrar; todavía no está conectado ni habilitado. No hay enlaces de cobro activos. No introduzcas datos bancarios en esta página: no se realizará ningún cargo. Cuando integremos y probemos el sistema, actualizaremos esta sección." data-en="PayPal is the payment method we plan to integrate; it is not connected or enabled yet. There are no active payment links. Do not enter banking details on this page: no charge will be made. Once we integrate and test the system, we will update this section.">PayPal es el método de pago que tenemos previsto integrar; todavía no está conectado ni habilitado. No hay enlaces de cobro activos. No introduzcas datos bancarios en esta página: no se realizará ningún cargo. Cuando integremos y probemos el sistema, actualizaremos esta sección.</p>
