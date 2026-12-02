@@ -1371,9 +1371,20 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if([...voiceSelect.options].some(o=>o.value===old))voiceSelect.value=old;
  }
  if(supported){
-  refreshVoices();synth.onvoiceschanged=refreshVoices;
-  document.getElementById("language")?.addEventListener("change",()=>{if(active)stopReading();refreshVoices()});
- }else{play.disabled=true;message("La lectura en voz alta depende de las funciones de tu navegador.","Read aloud depends on your browser's speech features.");}
+  refreshVoices();
+  synth.onvoiceschanged=refreshVoices;
+  /* El idioma también puede cambiar al restaurar la preferencia guardada.
+     Este evento sincroniza las voces al cargar y al usar el selector. */
+  document.addEventListener("uc:language-changed",()=>{
+   if(active)stopReading();
+   refreshVoices();
+   message("La voz leerá en español.","The voice will read in English.");
+  });
+ }else{
+  play.disabled=true;
+  if(qPlay)qPlay.disabled=true;
+  message("La lectura en voz alta depende de las funciones de tu navegador.","Read aloud depends on your browser's speech features.");
+ }
  sync();
 })();
 // Preferencias locales de accesibilidad: no se envían datos.
