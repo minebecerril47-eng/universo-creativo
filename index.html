@@ -1186,22 +1186,83 @@ document.getElementById("interview-answer")?.addEventListener("input",()=>saveIn
 document.getElementById("interview-answer")?.addEventListener("blur",()=>saveInterviewAnswer(undefined,true));
 function showInterviewGuide(){const id=document.getElementById("interview-specialty")?.value||"ivonne",item=interviewBank[id]?.[interviewIndex],box=document.getElementById("interview-guide"),en=lang==="en";if(!box)return;if(!item||!Array.isArray(item.a)){box.textContent=en?"An example is not available for this question.":"No hay un ejemplo disponible para esta pregunta.";box.hidden=false;return}box.textContent=(en?"Example of a strong answer: ":"Ejemplo de una respuesta sólida: ")+(item.a[en?1:0]||"");box.hidden=false}
 function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElementById("interview-specialty")?.value||"ivonne",items=interviewBank[id];if(!Array.isArray(items)||!items.length){interviewIndex=0;renderInterviewQuestion();return}if(!Number.isInteger(interviewIndex)||interviewIndex<0||interviewIndex>=items.length)interviewIndex=0;else interviewIndex=(interviewIndex+1)%items.length;renderInterviewQuestion()}
-// Lectura en voz alta bilingüe con las voces disponibles en el dispositivo.
-(function(){const play=document.getElementById("a11ySpeak"),pause=document.getElementById("a11yPause"),stop=document.getElementById("a11yStop"),status=document.getElementById("a11yVoiceStatus"),voiceSelect=document.getElementById("a11yVoiceSelect"),rateSelect=document.getElementById("a11yRate");if(!play||!pause||!stop)return;const supported=("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window);let chunks=[],index=0,paused=false;function pageLang(){return document.documentElement.lang==="en"?"en-US":"es-MX"}function message(es,en){if(status)status.textContent=document.documentElement.lang==="en"?en:es}function buttons(active){pause.disabled=!active;stop.disabled=!active;pause.textContent=paused?(document.documentElement.lang==="en"?"▶ Resume":"▶ Continuar"):(document.documentElement.lang==="en"?"Ⅱ Pause":"Ⅱ Pausar")}function next(){if(index>=chunks.length){buttons(false);paused=false;message("Lectura terminada.","Reading finished.");return}const utterance=new SpeechSynthesisUtterance(chunks[index++]);utterance.lang=pageLang();const voices=speechSynthesis.getVoices(),prefix=utterance.lang.slice(0,2);const selected=voiceSelect?.value;utterance.voice=(selected?voices.find(v=>v.name===selected):null)||voices.find(v=>v.lang.toLowerCase()===utterance.lang.toLowerCase())||voices.find(v=>v.lang.toLowerCase().startsWith(prefix))||null;utterance.rate=Number(rateSelect?.value||0.95);utterance.onend=()=>{if(!paused)next()};utterance.onerror=()=>{buttons(false);message("No se pudo reproducir esta voz. Comprueba el audio y las voces de tu dispositivo.","This voice could not be played. Check your device audio and available voices.")};speechSynthesis.speak(utterance)}play.addEventListener("click",()=>{if(!supported){message("Tu navegador no ofrece lectura en voz alta. Activa un lector de pantalla del dispositivo.","Your browser does not support text-to-speech. Turn on your device screen reader.");return}speechSynthesis.cancel();const main=document.querySelector("main#contenido")||document.querySelector("main");if(!main){message("No se encontró el contenido para leer.","Page content could not be found.");return}const copy=main.cloneNode(true);copy.querySelectorAll("button,input,select,textarea,script,style,.access-tools,.modal,[aria-hidden='true']").forEach(el=>el.remove());const raw=(copy.innerText||copy.textContent||"").replace(/\s+/g," ").trim();chunks=raw.match(/[\s\S]{1,2200}(?:\s|$)/g)||[raw];chunks=chunks.map(x=>x.trim()).filter(Boolean);index=0;paused=false;buttons(true);message("Lectura en español con una voz disponible en tu dispositivo.","Reading in English with a voice available on your device.");next()});pause.addEventListener("click",()=>{if(!supported)return;if(speechSynthesis.paused){speechSynthesis.resume();paused=false;buttons(true);message("Lectura reanudada.","Reading resumed.")}else if(speechSynthesis.speaking){speechSynthesis.pause();paused=true;buttons(true);message("Lectura en pausa.","Reading paused.")}});stop.addEventListener("click",()=>{if(supported)speechSynthesis.cancel();chunks=[];index=0;paused=false;buttons(false);message("Lectura detenida.","Reading stopped.")});if(!supported){play.title="La lectura en voz alta depende del navegador. / Text-to-speech depends on your browser.";message("Si no hay voz, utiliza el lector de pantalla del dispositivo.","If speech is unavailable, use your device screen reader.")}else{function refreshVoices(){if(!voiceSelect)return;const current=voiceSelect.value,all=speechSynthesis.getVoices(),wanted=pageLang().slice(0,2),matching=all.filter(v=>v.lang.toLowerCase().startsWith(wanted));voiceSelect.innerHTML="";const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);matching.forEach(v=>{const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(option)});if([...voiceSelect.options].some(o=>o.value===current))voiceSelect.value=current;if(!matching.length)message("No se detectó una voz para este idioma. Instala una voz "+(wanted==="es"?"en español":"en inglés")+" en tu dispositivo.","No voice was found for this language. Install a "+(wanted==="es"?"Spanish":"English")+" voice on your device.")}refreshVoices();speechSynthesis.addEventListener?.("voiceschanged",refreshVoices);const language=document.getElementById("language");language?.addEventListener("change",()=>{if(speechSynthesis.speaking)speechSynthesis.cancel();refreshVoices()})}})();
+// Lectura en voz alta bilingüe: reproducción por fragmentos, pausa/reanudación y parada.
+(function(){
+ const play=document.getElementById("a11ySpeak"),pause=document.getElementById("a11yPause"),stop=document.getElementById("a11yStop"),status=document.getElementById("a11yVoiceStatus"),voiceSelect=document.getElementById("a11yVoiceSelect"),rateSelect=document.getElementById("a11yRate");
+ const qPlay=document.getElementById("quickSpeak"),qPause=document.getElementById("quickPause"),qStop=document.getElementById("quickStop");
+ if(!play||!pause||!stop)return;
+ const supported=("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window);
+ let chunks=[],index=0,paused=false,active=false;
+ const synth=window.speechSynthesis;
+ function lang(){return document.documentElement.lang==="en"?"en-US":"es-MX"}
+ function msg(es,en){if(status)status.textContent=document.documentElement.lang==="en"?en:es}
+ function sync(){
+  pause.disabled=!active;stop.disabled=!active;
+  const pauseText=paused?(document.documentElement.lang==="en"?"▶ Resume":"▶ Continuar"):(document.documentElement.lang==="en"?"Ⅱ Pause":"Ⅱ Pausar");
+  pause.textContent=pauseText;
+  if(qPause){qPause.disabled=!active;qPause.textContent=paused?(document.documentElement.lang==="en"?"▶":"▶"):"Ⅱ";qPause.setAttribute("aria-label",pauseText)}
+  if(qStop){qStop.disabled=!active;qStop.textContent="■"}
+  if(qPlay)qPlay.disabled=!supported;
+ }
+ function finish(es,en){active=false;paused=false;chunks=[];index=0;sync();msg(es,en)}
+ function speakNext(){
+  if(!active||paused)return;
+  if(index>=chunks.length){finish("Lectura terminada.","Reading finished.");return}
+  const u=new SpeechSynthesisUtterance(chunks[index++]);u.lang=lang();
+  const voices=synth.getVoices(),wanted=u.lang.toLowerCase(),selected=voiceSelect?.value;
+  u.voice=(selected?voices.find(v=>v.name===selected):null)||voices.find(v=>v.lang.toLowerCase()===wanted)||voices.find(v=>v.lang.toLowerCase().startsWith(wanted.slice(0,2)))||null;
+  u.rate=Number(rateSelect?.value||1);
+  u.onend=()=>{if(active&&!paused)speakNext()};
+  u.onerror=()=>{if(active)finish("La voz se interrumpió. Puedes volver a iniciar la lectura.","Speech was interrupted. You can start reading again.")};
+  synth.speak(u);
+ }
+ function startReading(){
+  if(!supported){msg("Tu navegador no ofrece lectura en voz alta.","Your browser does not support text-to-speech.");return}
+  const main=document.querySelector("main#contenido")||document.querySelector("main");
+  if(!main){msg("No se encontró el contenido para leer.","Page content could not be found.");return}
+  synth.cancel();
+  const copy=main.cloneNode(true);
+  copy.querySelectorAll("button,input,select,textarea,script,style,.access-tools,.modal,[aria-hidden='true']").forEach(el=>el.remove());
+  const raw=(copy.innerText||copy.textContent||"").replace(/\s+/g," ").trim();
+  // Fragmentos breves para que los controles respondan con rapidez.
+  chunks=(raw.match(/[^.!?。！？]+[.!?。！？]?/g)||[raw]).flatMap(part=>part.match(/.{1,260}(?:\s|$)/g)||[part]).map(x=>x.trim()).filter(Boolean);
+  index=0;paused=false;active=chunks.length>0;sync();
+  msg("Lectura en marcha. Usa Pausar o Detener cuando quieras.","Reading. Use Pause or Stop whenever you like.");
+  speakNext();
+ }
+ function togglePause(){
+  if(!active||!supported)return;
+  if(!paused){paused=true;synth.pause();sync();msg("Lectura en pausa. Pulsa Continuar para seguir.","Reading paused. Press Resume to continue.");}
+  else{paused=false;synth.resume();sync();msg("Lectura reanudada.","Reading resumed.");}
+ }
+ function stopReading(){
+  if(supported)synth.cancel();
+  finish("Lectura detenida.","Reading stopped.");
+ }
+ play.addEventListener("click",startReading);pause.addEventListener("click",togglePause);stop.addEventListener("click",stopReading);
+ qPlay?.addEventListener("click",startReading);qPause?.addEventListener("click",togglePause);qStop?.addEventListener("click",stopReading);
+ if(!supported){play.disabled=true;if(qPlay)qPlay.disabled=true;msg("La lectura en voz alta depende de las funciones de tu navegador.","Read aloud depends on your browser's speech features.");}
+ else{
+  function refreshVoices(){
+   if(!voiceSelect)return;
+   const old=voiceSelect.value,wanted=lang().slice(0,2),matches=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(wanted));
+   voiceSelect.innerHTML="";
+   const opt=document.createElement("option");opt.value="";opt.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(opt);
+   matches.forEach(v=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(o)});
+   if([...voiceSelect.options].some(o=>o.value===old))voiceSelect.value=old;
+   if(!matches.length)msg("No se detectó una voz para este idioma. Revisa las voces instaladas en tu dispositivo.","No voice found for this language. Check the voices installed on your device.");
+  }
+  refreshVoices();synth.addEventListener?.("voiceschanged",refreshVoices);
+  document.getElementById("language")?.addEventListener("change",()=>{if(active)stopReading();refreshVoices()});
+ }
+ sync();
+})();
 // Preferencias locales de accesibilidad: no se envían datos.
 (function(){const root=document.documentElement;const textBtn=document.getElementById("a11yText"),contrastBtn=document.getElementById("a11yContrast"),resetBtn=document.getElementById("a11yReset"),status=document.getElementById("a11yStatus");if(!textBtn||!contrastBtn||!resetBtn)return;let prefs={large:false,contrast:false};try{prefs=Object.assign(prefs,JSON.parse(localStorage.getItem("uc_a11y")||"{}"))}catch(e){}function apply(){root.classList.toggle("a11y-large-text",!!prefs.large);root.classList.toggle("a11y-contrast",!!prefs.contrast);textBtn.setAttribute("aria-pressed",String(!!prefs.large));contrastBtn.setAttribute("aria-pressed",String(!!prefs.contrast));try{localStorage.setItem("uc_a11y",JSON.stringify(prefs))}catch(e){}}textBtn.addEventListener("click",()=>{prefs.large=!prefs.large;apply();if(status)status.textContent=prefs.large?(document.documentElement.lang==="en"?"Larger text enabled.":"Texto ampliado activado."):(document.documentElement.lang==="en"?"Normal text size restored.":"Tamaño de texto normal restaurado.")});contrastBtn.addEventListener("click",()=>{prefs.contrast=!prefs.contrast;apply();if(status)status.textContent=prefs.contrast?(document.documentElement.lang==="en"?"High contrast enabled.":"Alto contraste activado."):(document.documentElement.lang==="en"?"Standard contrast restored.":"Contraste habitual restaurado.")});resetBtn.addEventListener("click",()=>{prefs={large:false,contrast:false};apply();if(status)status.textContent=document.documentElement.lang==="en"?"Accessibility view reset.":"Vista de accesibilidad restablecida."});apply()})();
 try{const savedLanguage=localStorage.getItem("uc_language");if(savedLanguage==="en"||savedLanguage==="es")setLanguage(savedLanguage)}catch(e){}
 renderInterviewQuestion();
 </script>
 <script>
-(function(){
- const qPlay=document.getElementById("quickSpeak"),qPause=document.getElementById("quickPause"),qStop=document.getElementById("quickStop");
- const play=document.getElementById("a11ySpeak"),pause=document.getElementById("a11yPause"),stop=document.getElementById("a11yStop");
- if(qPlay&&play)qPlay.addEventListener("click",()=>play.click());
- if(qPause&&pause)qPause.addEventListener("click",()=>pause.click());
- if(qStop&&stop)qStop.addEventListener("click",()=>stop.click());
- function sync(){if(qPause&&pause)qPause.disabled=pause.disabled;if(qStop&&stop)qStop.disabled=stop.disabled;}
- sync();setInterval(sync,400);
-})();
+
 </script>
 </body></html>
