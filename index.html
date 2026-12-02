@@ -1316,6 +1316,34 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
 try{const savedLanguage=localStorage.getItem("uc_language");if(savedLanguage==="en"||savedLanguage==="es")setLanguage(savedLanguage)}catch(e){}
 renderInterviewQuestion();
 </script>
+<script id="reliable-language-switch">
+(function(){
+ const selector=document.getElementById("language");
+ if(!selector)return;
+ function applyLanguage(value){
+  if(value!=="es"&&value!=="en")return;
+  try{if(typeof setLanguage==="function")setLanguage(value)}catch(error){console.error("Secondary language renderer:",error)}
+  document.documentElement.lang=value;
+  try{localStorage.setItem("uc_language",value)}catch(error){}
+  document.querySelectorAll("[data-es][data-en]").forEach(function(el){
+   const translated=el.getAttribute("data-"+value);
+   if(translated!==null){el.innerHTML=translated}
+  });
+  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(function(img){
+   img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt;
+  });
+  selector.value=value;
+  selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
+  const nav=document.querySelector("nav[aria-label]");
+  if(nav)nav.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
+  document.dispatchEvent(new CustomEvent("uc:language-changed",{detail:{language:value}}));
+ }
+ selector.addEventListener("change",function(event){applyLanguage(event.target.value)});
+ selector.addEventListener("input",function(event){applyLanguage(event.target.value)});
+ const saved=(()=>{try{return localStorage.getItem("uc_language")}catch(error){return null}})();
+ applyLanguage(saved==="en"||saved==="es"?saved:selector.value||"es");
+})();
+</script>
 <script>
 
 </script>
