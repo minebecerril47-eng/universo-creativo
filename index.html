@@ -879,6 +879,37 @@ button:not(.ghost),.btn:not(.ghost),.actions a:not(.ghost){background:linear-gra
 }
 </style>
 
+
+<!-- GALLERY SECTION LOW-LUMINANCE BACKDROP -->
+<style id="gallery-section-low-luminance-backdrop">
+/* Fondo sereno y oscuro para toda la sección Galería Profesional */
+.project-showcase{
+ background:#05070c!important;
+ background-image:linear-gradient(180deg,#05070c 0%,#070b13 55%,#080d17 100%)!important;
+ color:#fff!important;
+}
+.project-showcase:before{
+ background:radial-gradient(ellipse at 78% 9%,rgba(20,75,155,.075),transparent 34%)!important;
+ opacity:.55!important;
+}
+.project-showcase .wrap{position:relative;z-index:1}
+.project-showcase .section-top h2,
+.project-showcase .section-top p,
+.project-showcase .kicker,
+.project-showcase .section-index,
+.project-showcase .showcase-intro{color:#f5f8ff!important}
+.project-showcase .showcase-card{
+ background:#090e18!important;
+ border-color:rgba(48,105,190,.42)!important;
+ box-shadow:0 14px 34px rgba(0,0,0,.38)!important;
+}
+.project-showcase .showcase-art,
+.project-showcase .showcase-card:nth-child(n) .showcase-art{
+ background:linear-gradient(135deg,#09172c 0%,#102b52 68%,#123c78 100%)!important;
+}
+.project-showcase .showcase-note{background:#080c14!important}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
