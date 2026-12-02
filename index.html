@@ -1375,7 +1375,8 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   const all=synth.getVoices(),wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
   const preferred=wantedPrefix==="es"?"es-MX":"en-US";
   const matching=all.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(wantedPrefix));
-  const old=voiceSelect.value,oldVoice=all.find(v=>v.name===old);
+  let saved="";
+  try{saved=localStorage.getItem("uc_voice_"+wantedPrefix)||""}catch(e){}
   voiceSelect.replaceChildren();
   const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
   matching.sort((a,b)=>{
@@ -1385,15 +1386,19 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   }).forEach(v=>{
    const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(option);
   });
-  /* Never carry a voice from the previous language into the new language. */
-  if(oldVoice&&oldVoice.lang.toLowerCase().startsWith(wantedPrefix))voiceSelect.value=old;
+  /* Keep a separate voice choice for Spanish and English. */
+  if(matching.some(v=>v.name===saved))voiceSelect.value=saved;
   else voiceSelect.value="";
   voiceSelect.disabled=!matching.length;
   if(!matching.length)message(
-   "Tu dispositivo no ofrece una voz en español. Instala o activa una voz española en la configuración del sistema.",
-   "Your device has no English voice available. Install or enable an English voice in your system settings."
+   "Tu dispositivo no ofrece una voz en español. Activa o instala una voz española en la configuración del sistema.",
+   "Your device has no English voice available. Enable or install an English voice in your system settings."
   );
  }
+ voiceSelect?.addEventListener("change",()=>{
+  const prefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
+  try{localStorage.setItem("uc_voice_"+prefix,voiceSelect.value)}catch(e){}
+ });
  if(supported){
   refreshVoices();
   synth.onvoiceschanged=refreshVoices;
