@@ -737,7 +737,8 @@ function quickCheckMarkup(en){
  }).join("")+'<button class="btn" type="button" onclick="evaluateQuickCheck()">'+(en?"Check answers":"Revisar respuestas")+'</button><p class="status" id="quickCheckResult" role="status" aria-live="polite"></p></div>';
 }
 function saveQuickAnswer(index,value){
- try{localStorage.setItem("uc_quiz_"+active+"_"+(document.getElementById("levelSelect")?.value||"beginner")+"_"+index,value)}
+ if(!Number.isInteger(index)||index<0||index>1||!["","0","1","2"].includes(String(value)))return;
+ try{localStorage.setItem("uc_quiz_"+active+"_"+(document.getElementById("levelSelect")?.value||"beginner")+"_"+index,String(value))}
  catch(e){const out=document.getElementById("quickCheckResult");if(out)out.textContent=lang==="en"?"This browser could not save your answer.":"Este navegador no pudo guardar tu respuesta."}
 }
 function evaluateQuickCheck(){const en=lang==="en",a=quickChecks[active];let score=0,missing=0;const notes=[];a.forEach((x,i)=>{const el=document.getElementById("qc"+i);if(!el||el.value===""){missing++;return;}const ok=Number(el.value)===x[5];if(ok)score++;notes.push((en?"Question ":"Pregunta ")+(i+1)+": "+(ok?(en?"Correct. ":"Correcta. "):(en?"Review the concept and try again.":"Repasa el concepto e inténtalo de nuevo.")));});const out=document.getElementById("quickCheckResult");if(missing){out.textContent=en?"Answer both questions first.":"Contesta las dos preguntas primero.";return;}out.textContent=(en?"Score: ":"Resultado: ")+score+"/2. "+(score===2?(en?"Excellent! ":"¡Excelente! "):(en?"Review and try again. ":"Repasa e inténtalo de nuevo. "))+notes.join(" ");}
