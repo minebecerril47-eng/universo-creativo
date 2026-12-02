@@ -168,6 +168,17 @@ footer{padding:42px 6%;background:#0b1215;text-align:center;border-top:1px solid
 .career-warning strong{display:block;margin-bottom:5px}.career-warning p{font-size:.86rem;line-height:1.6;margin:0}
 @media(max-width:850px){.career-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.career-steps,.career-regions{grid-template-columns:1fr}.role-row{grid-template-columns:1fr;gap:3px}}
+
+.application-kit{margin-top:25px;padding:clamp(18px,3vw,28px);border:1px solid rgba(201,169,110,.3);border-radius:18px;background:rgba(8,13,25,.25)}
+.application-kit-head h3{font-family:var(--serif,Georgia,serif);font-size:clamp(1.35rem,2.5vw,1.8rem);margin:5px 0}
+.application-kit-head p{max-width:850px;line-height:1.65}
+.application-kit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.application-template{min-width:0;padding:17px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.035)}
+.application-template h4{margin:0 0 6px}.application-template>p{font-size:.86rem;line-height:1.6}
+.application-template pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:380px;overflow:auto;padding:14px;border-radius:10px;background:rgba(0,0,0,.23);font: .78rem/1.65 ui-monospace,monospace}
+.secondary-copy{margin-left:7px;background:transparent;color:var(--gold,#e4d1a9);border:1px solid var(--gold,#c9a96e)}
+.application-note{margin:16px 0 0;padding:12px 14px;border-left:3px solid var(--gold,#c9a96e);font-size:.85rem;line-height:1.6}
+@media(max-width:720px){.application-kit-grid{grid-template-columns:1fr}.secondary-copy{margin:8px 0 0}}
 </style>
 </head>
 <body>
@@ -313,6 +324,79 @@ USO DE IA (si corresponde):</pre>
 <div class="career-regions"><article><h4 data-es="Estados Unidos" data-en="United States">Estados Unidos</h4><p data-es="Busca filtros como Remote (US), entry-level, internship o contract. Comprueba si aceptan candidatos fuera del país y si exigen autorización laboral estadounidense." data-en="Use filters such as Remote (US), entry-level, internship or contract. Check whether applicants outside the country are accepted and whether US work authorization is required.">Busca filtros como Remote (US), entry-level, internship o contract. Comprueba si aceptan candidatos fuera del país y si exigen autorización laboral estadounidense.</p></article><article><h4 data-es="Europa" data-en="Europe">Europa</h4><p data-es="Filtra por país y modalidad remota. Revisa idioma, zona horaria, residencia y permiso de trabajo; remoto no significa automáticamente que puedas trabajar desde cualquier país." data-en="Filter by country and remote arrangement. Check language, time zone, residence and work authorization; remote does not automatically mean you can work from any country.">Filtra por país y modalidad remota. Revisa idioma, zona horaria, residencia y permiso de trabajo; remoto no significa automáticamente que puedas trabajar desde cualquier país.</p></article></div>
 <div class="career-warning"><strong data-es="Cuidado con las falsas ofertas" data-en="Watch out for job scams">Cuidado con las falsas ofertas</strong><p data-es="Nunca pagues para conseguir un empleo ni entregues contraseñas, códigos o datos bancarios durante una supuesta selección. Verifica el dominio de la empresa y confirma la vacante en su sitio oficial." data-en="Never pay to get a job or share passwords, codes or banking details during a supposed hiring process. Verify the employer's domain and confirm the opening on its official website.">Nunca pagues para conseguir un empleo ni entregues contraseñas, códigos o datos bancarios durante una supuesta selección. Verifica el dominio de la empresa y confirma la vacante en su sitio oficial.</p></div>
 </div>
+<div class="application-kit">
+<div class="application-kit-head"><div><div class="kicker" data-es="Material práctico para postular" data-en="Practical application materials">Material práctico para postular</div><h3 data-es="Prepara tu CV y tu carta de presentación" data-en="Prepare your CV and cover letter">Prepara tu CV y tu carta de presentación</h3><p data-es="Plantillas bilingües para completar con información verdadera. No incluyas datos sensibles ni afirmes experiencia, títulos o resultados que no puedas demostrar." data-en="Bilingual templates to complete with truthful information. Do not include sensitive data or claim experience, qualifications or results you cannot demonstrate.">Plantillas bilingües para completar con información verdadera. No incluyas datos sensibles ni afirmes experiencia, títulos o resultados que no puedas demostrar.</p></div></div>
+<div class="application-kit-grid">
+<article class="application-template"><h4 data-es="1. CV de una página" data-en="1. One-page CV">1. CV de una página</h4><p data-es="Orden recomendado para perfiles iniciales y proyectos demostrables." data-en="Suggested structure for entry-level profiles and demonstrable projects.">Orden recomendado para perfiles iniciales y proyectos demostrables.</p><pre id="cv-template-es">NOMBRE PROFESIONAL
+Ciudad / País · Correo profesional · LinkedIn · Portafolio
+
+PERFIL
+2–3 líneas sobre el tipo de puesto que buscas y tus fortalezas reales.
+
+HABILIDADES
+• Técnicas:
+• Herramientas:
+• Idiomas y nivel real:
+
+PROYECTOS DESTACADOS
+Nombre del proyecto — enlace
+Objetivo, tu aportación, herramientas y resultado verificable.
+
+FORMACIÓN
+Estudios, cursos y certificaciones reales (institución y fecha).
+
+EXPERIENCIA (si aplica)
+Puesto, organización, fechas y logros comprobables.
+Si no tienes experiencia laboral, destaca proyectos y prácticas.</pre><button type="button" class="template-copy" onclick="copyApplicationTemplate('cv')" data-es="Copiar CV en español" data-en="Copy CV in Spanish">Copiar CV en español</button><button type="button" class="template-copy secondary-copy" onclick="copyApplicationTemplate('cv-en')" data-es="Copiar CV en inglés" data-en="Copy CV in English">Copiar CV en inglés</button><pre id="cv-template-en" hidden>PROFESSIONAL NAME
+City / Country · Professional email · LinkedIn · Portfolio
+
+SUMMARY
+2–3 lines describing your target role and genuine strengths.
+
+SKILLS
+• Technical:
+• Tools:
+• Languages and actual proficiency:
+
+SELECTED PROJECTS
+Project name — link
+Goal, your contribution, tools and verifiable outcome.
+
+EDUCATION
+Real degrees, courses and certifications (institution and date).
+
+EXPERIENCE (if applicable)
+Role, organization, dates and verifiable achievements.
+If you have no work experience, highlight projects and practice.</pre></article>
+<article class="application-template"><h4 data-es="2. Carta de presentación" data-en="2. Cover letter">2. Carta de presentación</h4><p data-es="Personaliza cada párrafo para el puesto y la empresa; evita enviar el mismo texto sin revisar." data-en="Tailor each paragraph to the role and employer; do not send the same text without reviewing it.">Personaliza cada párrafo para el puesto y la empresa; evita enviar el mismo texto sin revisar.</p><pre id="letter-template-es">ASUNTO: Candidatura para [nombre del puesto]
+
+Hola [nombre del reclutador o equipo]:
+
+Me interesa el puesto de [puesto] en [empresa] porque [motivo concreto relacionado con su trabajo].
+
+Estoy desarrollando habilidades en [área] y puedo mostrar mi trabajo en [proyecto/enlace]. En ese proyecto me encargué de [aportación real], utilicé [herramientas] y comprobé [resultado o evidencia].
+
+Me gustaría conversar sobre cómo podría contribuir al equipo. Gracias por su tiempo y consideración.
+
+Atentamente,
+[Nombre]
+[Portafolio] · [LinkedIn]</pre><button type="button" class="template-copy" onclick="copyApplicationTemplate('letter')" data-es="Copiar carta en español" data-en="Copy letter in Spanish">Copiar carta en español</button><button type="button" class="template-copy secondary-copy" onclick="copyApplicationTemplate('letter-en')" data-es="Copiar carta en inglés" data-en="Copy letter in English">Copiar carta en inglés</button><pre id="letter-template-en" hidden>SUBJECT: Application for [job title]
+
+Dear [hiring manager or team],
+
+I am interested in the [role] at [company] because [specific reason connected to the company's work].
+
+I am developing skills in [area] and can share my work in [project/link]. In this project, I was responsible for [actual contribution], used [tools], and verified [result or evidence].
+
+I would welcome the opportunity to discuss how I could contribute to your team. Thank you for your time and consideration.
+
+Sincerely,
+[Name]
+[Portfolio] · [LinkedIn]</pre></article>
+</div>
+<p class="application-note" role="status" id="application-template-status" data-es="Consejo: adapta el CV a cada vacante, utiliza palabras del anuncio solo cuando describan habilidades que realmente tienes y guarda una versión de cada candidatura." data-en="Tip: tailor your CV to each opening, use job-posting keywords only when they describe skills you genuinely have, and save a version for each application.">Consejo: adapta el CV a cada vacante, utiliza palabras del anuncio solo cuando describan habilidades que realmente tienes y guarda una versión de cada candidatura.</p>
+</div>
+
 </div></section>
 <section class="access" id="accesibilidad"><div class="wrap"><div class="section-top"><div><div class="kicker" data-es="Aprendizaje accesible" data-en="Accessible learning">Aprendizaje accesible</div><h2 data-es="El conocimiento debe poder llegar a todas las personas." data-en="Knowledge should be accessible to everyone.">El conocimiento debe poder llegar a todas las personas.</h2><p data-es="Diseñamos con atención a la lectura, la navegación y distintas formas de percibir la información." data-en="We design with attention to reading, navigation and different ways of perceiving information.">Diseñamos con atención a la lectura, la navegación y distintas formas de percibir la información.</p></div><div class="section-index">05 / ACCESIBILIDAD</div></div><div class="access-grid"><article class="access-card"><h3 data-es="Para personas invidentes" data-en="For blind people">Para personas invidentes</h3><ul><li data-es="Estructura semántica y encabezados ordenados." data-en="Semantic structure and ordered headings.">Estructura semántica y encabezados ordenados.</li><li data-es="Navegación por teclado y foco visible." data-en="Keyboard navigation and visible focus.">Navegación por teclado y foco visible.</li><li data-es="Textos alternativos descriptivos para imágenes." data-en="Descriptive alternative text for images.">Textos alternativos descriptivos para imágenes.</li><li data-es="Compatibilidad a revisar con lectores de pantalla." data-en="Screen-reader compatibility to be tested.">Compatibilidad a revisar con lectores de pantalla.</li></ul></article><article class="access-card"><h3 data-es="Para personas con discapacidad auditiva" data-en="For people with hearing disabilities">Para personas con discapacidad auditiva</h3><ul><li data-es="Subtítulos revisados en español e inglés." data-en="Reviewed captions in Spanish and English.">Subtítulos revisados en español e inglés.</li><li data-es="Transcripciones para clases, audios y videos." data-en="Transcripts for lessons, audio and video.">Transcripciones para clases, audios y videos.</li><li data-es="Alertas visuales y alternativas a instrucciones habladas." data-en="Visual alerts and alternatives to spoken instructions.">Alertas visuales y alternativas a instrucciones habladas.</li><li data-es="Materiales en Lengua de Señas Mexicana (LSM), cuando sea posible." data-en="Materials in Mexican Sign Language (LSM), whenever possible.">Materiales en Lengua de Señas Mexicana (LSM), cuando sea posible.</li></ul></article></div><div class="access-note" data-es="Compromiso transparente: esta página incluye navegación por teclado, foco visible, etiquetas y diseño adaptable. Cada clase, documento, video y evaluación deberá revisarse con tecnologías de asistencia y personas usuarias antes de afirmar que toda la academia es accesible." data-en="Transparent commitment: this page includes keyboard navigation, visible focus, labels and responsive design. Every lesson, document, video and assessment must be tested with assistive technologies and users before claiming the entire academy is accessible.">Compromiso transparente: esta página incluye navegación por teclado, foco visible, etiquetas y diseño adaptable. Cada clase, documento, video y evaluación deberá revisarse con tecnologías de asistencia y personas usuarias antes de afirmar que toda la academia es accesible.</div></div></section>
 <section class="pricing"><div class="wrap"><div class="section-top"><div><div class="kicker" data-es="Acceso para distintas posibilidades" data-en="Access for different circumstances">Acceso para distintas posibilidades</div><h2 data-es="Aprender debe tener opciones." data-en="Learning should have options.">Aprender debe tener opciones.</h2><p data-es="Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios." data-en="Proposed reference prices. Payments are not enabled yet and this page does not request banking details.">Precios de referencia propuestos. Los pagos todavía no están activados y esta página no solicita datos bancarios.</p></div><div class="section-index">06 / PLANES</div></div><div class="price-grid"><article class="price"><h3 data-es="Esencial" data-en="Essential">Esencial</h3><div class="amount">$0</div><p data-es="Para comenzar y explorar." data-en="To begin and explore.">Para comenzar y explorar.</p><ul><li data-es="Recursos introductorios" data-en="Introductory resources">Recursos introductorios</li><li data-es="Práctica con herramientas gratuitas" data-en="Practice with free tools">Práctica con herramientas gratuitas</li></ul></article><article class="price featured"><h3 data-es="Creativo" data-en="Creative">Creativo</h3><div class="amount">$9 <small>USD / mes</small></div><p data-es="Para avanzar con rutas guiadas." data-en="For guided learning pathways.">Para avanzar con rutas guiadas.</p><ul><li data-es="Aulas y ejercicios ampliados" data-en="Extended classrooms and exercises">Aulas y ejercicios ampliados</li><li data-es="Proyectos para portafolio" data-en="Portfolio projects">Proyectos para portafolio</li></ul></article><article class="price"><h3 data-es="Profesional" data-en="Professional">Profesional</h3><div class="amount">$12 <small>USD / mes</small></div><p data-es="Para profundizar y desarrollar proyectos." data-en="To deepen skills and develop projects.">Para profundizar y desarrollar proyectos.</p><ul><li data-es="Rutas avanzadas" data-en="Advanced pathways">Rutas avanzadas</li><li data-es="Material de proyecto profesional" data-en="Professional project materials">Material de proyecto profesional</li></ul></article></div><div class="payment-note" style="margin-top:22px;padding:24px;border:1px solid var(--gold);background:#172729;border-radius:12px">
@@ -428,6 +512,18 @@ function copyPortfolioTemplate(){
  const range=document.createRange();range.selectNodeContents(source);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
  try{if(document.execCommand("copy"))done();else failed();}catch(e){failed();}
  selection.removeAllRanges();
+}
+
+function copyApplicationTemplate(kind){
+ const ids={"cv":"cv-template-es","cv-en":"cv-template-en","letter":"letter-template-es","letter-en":"letter-template-en"};
+ const node=document.getElementById(ids[kind]);const status=document.getElementById("application-template-status");
+ const en=document.getElementById("language")?.value==="en";
+ const copied=()=>{status.textContent=en?"Template copied. Replace every bracketed field with your own accurate information.":"Plantilla copiada. Sustituye cada campo entre corchetes por información propia y verdadera.";};
+ const failed=()=>{status.textContent=en?"Select the template text and copy it manually.":"Selecciona el texto de la plantilla y cópialo manualmente.";};
+ const value=node.innerText;
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(value).then(copied).catch(failed);return;}
+ const range=document.createRange();range.selectNodeContents(node);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+ try{document.execCommand("copy")?copied():failed();}catch(e){failed();}sel.removeAllRanges();
 }
 </script>
 </body></html>
