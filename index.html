@@ -426,6 +426,56 @@ footer{background:#0b1916;border-top:1px solid #d6b36f66}
 @media(max-width:700px){.nav{gap:12px}.nav nav{order:3;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;width:100%;padding:4px 0 8px}.nav nav a{white-space:nowrap}.hero{min-height:820px;padding:65px 6% 35px;align-items:flex-start}.hero-inner{min-height:0;justify-content:flex-start}.hero-inner>*:not(.hero-visual){max-width:100%}.hero h1{font-size:clamp(48px,13vw,70px);letter-spacing:-1.7px}.hero p{font-size:15px}.hero-visual{position:relative;top:auto;right:auto;transform:none;width:100%;height:280px;margin:35px 0 0}.hero-note{margin-top:30px}.value-ribbon{gap:10px 16px;font-size:9px}.mission-grid{grid-template-columns:1fr;gap:35px}.manifesto{padding:35px}.teacher-grid,.path-grid,.tool-grid,.op-grid,.access-grid,.price-grid{grid-template-columns:1fr}.teacher img{height:270px}.price.featured{transform:none}.section-top h2{font-size:42px}section{padding:72px 5%}}
 @media(prefers-reduced-motion:reduce){.teacher:hover,.path-card:hover,.op-card:hover,.btn:hover{transform:none}}
 </style>
+
+<style id="universo-editorial-refresh">
+/* Identidad editorial original: Europa + precisión japonesa + claridad digital */
+:root{--night:#101d1b;--deep:#19352f;--green:#31594c;--paper:#f7f3ea;--white:#fffdf8;--gold:#d8b978;--coral:#d9826c;--mint:#b7cbbb;--ink:#1b302b;--muted:#66756d}
+body{color:var(--ink);background:var(--paper)}
+section:not(.hero):not(.project-library){scroll-margin-top:100px}
+.section-top h2,.specialty-heading h3{letter-spacing:-.6px}
+.section-top p{line-height:1.8}
+.teacher,.specialty-card,.demo-card{transition:transform .25s ease,box-shadow .25s ease}
+.teacher:hover,.specialty-card:hover{transform:translateY(-5px);box-shadow:0 22px 42px #14251d20}
+.teacher img{filter:saturate(.82) contrast(1.02)}
+.teacher-body{padding:25px 24px 28px}
+.teacher-body h3{letter-spacing:1px}
+.teacher-body p{line-height:1.75}
+.hero{min-height:790px;background:linear-gradient(112deg,#10221f 0%,#183c34 58%,#536a58 100%)}
+.hero-inner{min-height:580px}
+.hero-visual{position:absolute;right:0;top:50%;transform:translateY(-50%);width:49%;max-width:650px;z-index:1}
+.hero-collage{display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:220px 220px;gap:13px;transform:rotate(1deg)}
+.hero-collage img{width:100%;height:100%;object-fit:cover;border-radius:3px;box-shadow:0 18px 50px #07151055}
+.hero-collage .collage-main{grid-row:1/3;min-height:453px}
+.hero-collage .collage-code{object-position:center}
+.hero-collage .collage-ideas{object-position:center}
+.visual-caption{margin:16px 0 0 auto;width:max-content;max-width:100%;padding:11px 16px;border:1px solid #dfc58b88;color:#f7e9c8;background:#10231fcc;font-size:10px;letter-spacing:2px}
+.quick-audio{right:22px;bottom:22px;gap:11px;padding:13px 15px;border-radius:12px;background:#102b27;border:2px solid #d8b978;box-shadow:0 12px 38px #06140f65;max-width:calc(100vw - 32px)}
+.quick-audio button{min-height:56px;min-width:56px;border-radius:8px;font-size:16px;padding:12px 16px}
+.quick-audio .quick-audio-main{font-size:16px;letter-spacing:.5px;padding:15px 22px;min-width:220px;background:#e4c783;color:#142923;border:2px solid #f5dfa8}
+.quick-audio span{font-size:12px;letter-spacing:.5px}
+.quick-audio button:disabled{opacity:.72}
+@media(max-width:900px){
+ .hero{min-height:0;padding:70px 6% 55px}
+ .hero-inner{min-height:0}
+ .hero-inner>*:not(.hero-visual){max-width:100%}
+ .hero-visual{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:760px;margin:42px auto 0}
+ .hero-collage{grid-template-rows:180px 180px}
+ .hero-collage .collage-main{min-height:373px}
+}
+@media(max-width:560px){
+ .hero{padding:62px 5% 42px}
+ .hero-collage{grid-template-rows:125px 125px;gap:8px}
+ .hero-collage .collage-main{min-height:258px}
+ .visual-caption{font-size:9px;letter-spacing:1px;white-space:normal}
+ .quick-audio{left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:1fr 58px 58px;gap:8px;padding:9px;background:#102b27}
+ .quick-audio .quick-audio-main{min-width:0;width:100%;min-height:58px;font-size:15px;padding:10px 8px}
+ .quick-audio button{min-width:58px;min-height:58px;font-size:18px;padding:8px}
+ .quick-audio span{display:none}
+ body{padding-bottom:94px}
+}
+@media(prefers-reduced-motion:reduce){.teacher,.specialty-card,.demo-card{transition:none}}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
