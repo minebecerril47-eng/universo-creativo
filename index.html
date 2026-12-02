@@ -130,6 +130,14 @@ footer{padding:42px 6%;background:#0b1215;text-align:center;border-top:1px solid
 .portfolio-step p{font-size:.92rem}
 .portfolio-checks{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
 .portfolio-checks span{padding:8px 11px;border-radius:999px;background:rgba(201,169,110,.12);border:1px solid rgba(201,169,110,.25);font-size:.84rem}
+.portfolio-template{margin-top:22px;padding:20px;border-radius:16px;background:rgba(8,13,25,.48);border:1px solid rgba(201,169,110,.28)}
+.template-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.template-heading strong{font-size:1.05rem}.template-heading p{margin:5px 0 0;font-size:.9rem}
+.template-copy{border:0;border-radius:999px;padding:11px 17px;background:var(--gold,#c9a96e);color:#171a22;font-weight:800;cursor:pointer}
+.template-copy:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.portfolio-template pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:16px 0 8px;padding:16px;border-radius:12px;background:rgba(255,255,255,.07);color:inherit;font: .88rem/1.9 ui-monospace,monospace}
+.template-status{font-size:.82rem!important;opacity:.85}
+@media(max-width:600px){.template-copy{width:100%}}
 @media(max-width:700px){.portfolio-steps{grid-template-columns:1fr}}
 </style>
 </head>
@@ -216,6 +224,27 @@ footer{padding:42px 6%;background:#0b1215;text-align:center;border-top:1px solid
 <p><strong data-es="Antes de publicarlo:" data-en="Before publishing:">Antes de publicarlo:</strong> <span data-es="revisa permisos, privacidad, licencias de recursos y datos personales." data-en="check permissions, privacy, asset licenses and personal data.">revisa permisos, privacidad, licencias de recursos y datos personales.</span></p>
 <div class="portfolio-checks"><span>✓ <span data-es="Capturas propias" data-en="Your own screenshots">Capturas propias</span></span><span>✓ <span data-es="Descripción clara" data-en="Clear description">Descripción clara</span></span><span>✓ <span data-es="Pruebas y evidencias" data-en="Tests and evidence">Tests and evidence</span></span><span>✓ <span data-es="Fuentes y licencias" data-en="Sources and licenses">Fuentes y licencias</span></span></div>
 </div>
+<div class="portfolio-template">
+<div class="template-heading"><div><strong data-es="Tu ficha profesional, lista para completar" data-en="Your professional project sheet, ready to complete">Tu ficha profesional, lista para completar</strong><p data-es="Copia esta estructura y úsala para documentar cada proyecto de tus aulas." data-en="Copy this structure and use it to document every classroom project.">Copia esta estructura y úsala para documentar cada proyecto de tus aulas.</p></div><button type="button" class="template-copy" onclick="copyPortfolioTemplate()" data-es="Copiar plantilla" data-en="Copy template">Copiar plantilla</button></div>
+<pre id="portfolio-template-text">TÍTULO DEL PROYECTO:
+ESPECIALIDAD / NIVEL:
+RESUMEN (2–3 líneas):
+PROBLEMA U OBJETIVO:
+PÚBLICO AL QUE VA DIRIGIDO:
+MI FUNCIÓN Y APORTACIÓN:
+HERRAMIENTAS Y TECNOLOGÍAS:
+PROCESO Y DECISIONES IMPORTANTES:
+PRUEBAS REALIZADAS Y RESULTADOS:
+ENLACE A DEMOSTRACIÓN (si existe):
+REPOSITORIO / CÓDIGO (si se puede compartir):
+CAPTURAS O VÍDEO:
+QUÉ APRENDÍ:
+QUÉ MEJORARÍA DESPUÉS:
+CRÉDITOS, FUENTES Y LICENCIAS:
+USO DE IA (si corresponde):</pre>
+<p class="template-status" id="portfolio-template-status" role="status" aria-live="polite" data-es="Consejo: comparte solo enlaces y materiales que tengas permiso de publicar." data-en="Tip: share only links and materials you have permission to publish.">Consejo: comparte solo enlaces y materiales que tengas permiso de publicar.</p>
+</div>
+
 </section>
 <section class="tools" id="herramientas"><div class="wrap"><div class="section-top"><div><div class="kicker" data-es="Practica antes de invertir" data-en="Practice before you invest">Practica antes de invertir</div><h2 data-es="Herramientas gratuitas y opciones profesionales." data-en="Free tools and professional options.">Herramientas gratuitas y opciones profesionales.</h2><p data-es="Empieza con recursos gratuitos. Más adelante puedes elegir servicios de pago para publicar, colaborar o presentar tu trabajo." data-en="Start with free resources. Later, you can choose paid services to publish, collaborate or present your work.">Empieza con recursos gratuitos. Más adelante puedes elegir servicios de pago para publicar, colaborar o presentar tu trabajo.</p></div><div class="section-index">03 / RECURSOS</div></div>
 <div class="tool-grid"><article class="tool-card"><h3 data-es="Empieza sin presupuesto" data-en="Start with no budget">Empieza sin presupuesto</h3><p data-es="Plataformas para practicar, aprender y construir proyectos sin pagar al inicio." data-en="Platforms to practice, learn and build projects without paying at the beginning.">Plataformas para practicar, aprender y construir proyectos sin pagar al inicio.</p><div class="links"><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener">freeCodeCamp</a><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN</a><a href="https://www.theodinproject.com/" target="_blank" rel="noopener">The Odin Project</a><a href="https://www.python.org/about/gettingstarted/" target="_blank" rel="noopener">Python</a><a href="https://skills.github.com/" target="_blank" rel="noopener">GitHub Skills</a><a href="https://penpot.app/" target="_blank" rel="noopener">Penpot</a><a href="https://scratch.mit.edu/" target="_blank" rel="noopener">Scratch</a><a href="https://gdevelop.io/" target="_blank" rel="noopener">GDevelop</a><a href="https://godotengine.org/" target="_blank" rel="noopener">Godot</a><a href="https://kenney.nl/assets" target="_blank" rel="noopener">Kenney Assets</a><a href="https://itch.io/" target="_blank" rel="noopener">itch.io</a></div></article>
@@ -324,5 +353,17 @@ function renderClass(){const c=courseData[active],level=document.getElementById(
 function saveDraft(){const box=document.getElementById("studentWork");try{localStorage.setItem("uc_"+active+"_"+document.getElementById("levelSelect").value,box.value);document.getElementById("saveStatus").textContent=lang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador."}catch(e){document.getElementById("saveStatus").textContent=lang==="en"?"This browser could not save the draft.":"Este navegador no pudo guardar el borrador."}}
 function setLanguage(value){if(value!=="es"&&value!=="en")return;lang=value;document.documentElement.lang=value;document.querySelectorAll("[data-es]").forEach(el=>{const text=el.getAttribute("data-"+value);if(text!==null)el.innerHTML=text});if(document.getElementById("classModal").classList.contains("show"))renderClass()}
 document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+
+function copyPortfolioTemplate(){
+ const source=document.getElementById("portfolio-template-text");
+ const status=document.getElementById("portfolio-template-status");
+ const en=document.getElementById("language")?.value==="en";
+ const done=()=>{status.textContent=en?"Template copied. Paste it into your project notes and fill it in.":"Plantilla copiada. Pégala en tus notas y complétala con tu proyecto.";};
+ const failed=()=>{status.textContent=en?"Select the template text and copy it manually.":"Selecciona el texto de la plantilla y cópialo manualmente.";};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(source.innerText).then(done).catch(failed);return;}
+ const range=document.createRange();range.selectNodeContents(source);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+ try{if(document.execCommand("copy"))done();else failed();}catch(e){failed();}
+ selection.removeAllRanges();
+}
 </script>
 </body></html>
