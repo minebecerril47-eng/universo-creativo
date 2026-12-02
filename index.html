@@ -1322,26 +1322,46 @@ renderInterviewQuestion();
  if(!selector)return;
  function applyLanguage(value){
   if(value!=="es"&&value!=="en")return;
-  try{if(typeof setLanguage==="function")setLanguage(value)}catch(error){console.error("Secondary language renderer:",error)}
+  window.lang=value;
   document.documentElement.lang=value;
   try{localStorage.setItem("uc_language",value)}catch(error){}
-  document.querySelectorAll("[data-es][data-en]").forEach(function(el){
+  /* Traducir primero los contenedores superiores para evitar que un padre
+     reemplace el contenido de sus elementos hijos ya traducidos. */
+  const nodes=Array.from(document.querySelectorAll("[data-es][data-en]"));
+  const topLevel=nodes.filter(function(el){
+   return !el.parentElement?.closest("[data-es][data-en]");
+  });
+  topLevel.forEach(function(el){
    const translated=el.getAttribute("data-"+value);
-   if(translated!==null){el.innerHTML=translated}
+   if(translated!==null)el.innerHTML=translated;
   });
   document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(function(img){
    img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt;
   });
+  const esOption=selector.querySelector('option[value="es"]');
+  const enOption=selector.querySelector('option[value="en"]');
+  if(esOption)esOption.textContent=value==="en"?"Spanish":"Español";
+  if(enOption)enOption.textContent=value==="en"?"English":"Inglés";
   selector.value=value;
   selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
   const nav=document.querySelector("nav[aria-label]");
   if(nav)nav.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
+  const portfolio=document.getElementById("portfolio-template-text");
+  if(portfolio&&typeof portfolioTemplateText==="function")portfolio.textContent=portfolioTemplateText(value==="en");
+  try{
+   const modal=document.getElementById("classModal");
+   if(modal?.classList.contains("show")&&typeof renderClass==="function")renderClass();
+  }catch(error){console.error("No se pudo actualizar el aula al cambiar idioma:",error)}
+  try{
+   if(typeof renderInterviewQuestion==="function"&&document.getElementById("interview-question-text"))renderInterviewQuestion();
+  }catch(error){console.error("No se pudo actualizar la entrevista:",error)}
   document.dispatchEvent(new CustomEvent("uc:language-changed",{detail:{language:value}}));
  }
- selector.addEventListener("change",function(event){applyLanguage(event.target.value)});
- selector.addEventListener("input",function(event){applyLanguage(event.target.value)});
+ selector.addEventListener("change",function(event){applyLanguage(event.target.value)},true);
+ selector.addEventListener("input",function(event){applyLanguage(event.target.value)},true);
  const saved=(()=>{try{return localStorage.getItem("uc_language")}catch(error){return null}})();
  applyLanguage(saved==="en"||saved==="es"?saved:selector.value||"es");
+ window.applyAcademyLanguage=applyLanguage;
 })();
 </script>
 <script>
