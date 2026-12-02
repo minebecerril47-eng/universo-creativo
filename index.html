@@ -985,10 +985,12 @@ function ivonneDeepClassMarkup(level,en){
  return '<section class="deep-class"><div class="deep-class-title"><div class="kicker">'+(en?"COMPLETE LEARNING MODULE":"MÓDULO DE APRENDIZAJE COMPLETO")+'</div><h3>'+esc(d.title[en?1:0])+'</h3><p>'+esc(d.intro[en?1:0])+'</p></div>'+lessons+'<article class="deep-project"><h4>'+(en?"Level project and evidence":"Proyecto del nivel y evidencias")+'</h4><p>'+esc(d.project[en?1:0])+'</p></article><article class="deep-videos"><h4>'+(en?"Original academy video lessons":"Videoclases originales de la academia")+'</h4><p>'+videoNote+'</p></article></section>';
 }
 function saveSelfCheck(index,checked){
- const level=document.getElementById("levelSelect").value,key="uc_check_"+active+"_"+level;
- let checks=[false,false,false];try{const stored=JSON.parse(localStorage.getItem(key)||"null");if(Array.isArray(stored))checks=[0,1,2].map(i=>stored[i]===true)}catch(e){checks=[false,false,false]}
- if(index<0||index>2)return;
- checks[index]=!!checked;
+ if(!Number.isInteger(index)||index<0||index>2||typeof checked!=="boolean"||!courseData[active])return;
+ const level=document.getElementById("levelSelect")?.value;
+ if(!["beginner","intermediate","advanced"].includes(level))return;
+ const key="uc_check_"+active+"_"+level;
+ let checks=[false,false,false];try{const stored=JSON.parse(localStorage.getItem(key)||"null");if(Array.isArray(stored)&&stored.length===3)checks=stored.map(v=>v===true)}catch(e){checks=[false,false,false]}
+ checks[index]=checked;
  try{localStorage.setItem(key,JSON.stringify(checks));const status=document.getElementById("saveStatus");if(status)status.textContent=lang==="en"?"Checklist saved in this browser.":"Lista guardada en este navegador."}
  catch(e){const status=document.getElementById("saveStatus");if(status)status.textContent=lang==="en"?"This browser could not save the checklist.":"Este navegador no pudo guardar la lista."}
 }
