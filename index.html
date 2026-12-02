@@ -1338,7 +1338,12 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(id!==runId||!active||paused)return;
   if(position>=queue.length){active=false;paused=false;sync();message("Lectura terminada.","Reading finished.");return}
   const utterance=new SpeechSynthesisUtterance(queue[position++]);
-  utterance.lang=pageLang();utterance.voice=selectedVoice(utterance.lang);
+  const preferredLocale=pageLang();
+  const voice=selectedVoice(preferredLocale);
+  /* Match the utterance locale to the actual selected voice (en-GB or en-US),
+     so the browser uses the requested accent instead of only the page language. */
+  utterance.lang=voice?.lang||preferredLocale;
+  utterance.voice=voice;
   utterance.rate=Number(rateSelect?.value||0.95);
   utterance.onend=()=>{if(id===runId&&active&&!paused)speakNext(id)};
   utterance.onerror=(event)=>{if(id!==runId||!active||event.error==="canceled"||event.error==="interrupted")return;active=false;paused=false;sync();message("La voz se interrumpió. Pulsa Escuchar para volver a empezar.","Speech was interrupted. Press Listen to start again.")};
