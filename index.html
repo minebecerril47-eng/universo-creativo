@@ -1958,10 +1958,24 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   });
   return parts;
  }
+ function voicePriority(v,locale){
+  const name=(v.name||"").toLowerCase(),lang=(v.lang||"").toLowerCase();
+  const wanted=(locale||"es-MX").toLowerCase();
+  let score=0;
+  if(lang===wanted)score-=100;
+  else if(wanted.startsWith("es")&&/^es-(419|mx|us|ar|co|cl|pe)/.test(lang))score-=75;
+  else if(lang.startsWith(wanted.slice(0,2)))score-=40;
+  if(/natural|online|enhanced|premium/.test(name))score-=35;
+  if(/dalia|elena|sabina|paulina|monica|lucia|laura|helena|zira|ana/.test(name))score-=12;
+  if(/robot|compact|basic/.test(name))score+=20;
+  return score;
+ }
  function selectedVoice(locale){
-  const voices=synth.getVoices(),wanted=locale.toLowerCase(),prefix=wanted.slice(0,2),selected=voiceSelect?.value;
+  const voices=synth.getVoices(),prefix=locale.toLowerCase().slice(0,2),selected=voiceSelect?.value;
   const chosen=selected?voices.find(v=>v.name===selected):null;
-  return (chosen&&chosen.lang.toLowerCase().startsWith(prefix)?chosen:null)||voices.find(v=>v.lang.toLowerCase()===wanted)||voices.find(v=>v.lang.toLowerCase().startsWith(prefix))||null;
+  if(chosen&&chosen.lang.toLowerCase().startsWith(prefix))return chosen;
+  return voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(prefix))
+   .sort((a,b)=>voicePriority(a,locale)-voicePriority(b,locale))[0]||null;
  }
  function speakNext(id){
   if(id!==runId||!active||paused)return;
@@ -2049,11 +2063,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   try{saved=localStorage.getItem("uc_voice_"+wantedPrefix)||""}catch(e){}
   voiceSelect.replaceChildren();
   const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
-  matching.sort((a,b)=>{
-   const ap=a.lang.toLowerCase()===preferred.toLowerCase()?0:1;
-   const bp=b.lang.toLowerCase()===preferred.toLowerCase()?0:1;
-   return ap-bp||a.name.localeCompare(b.name);
-  }).forEach(v=>{
+  matching.sort((a,b)=>voicePriority(a,preferred)-voicePriority(b,preferred)||a.name.localeCompare(b.name)).forEach(v=>{
    const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+(v.lang.toLowerCase()==="en-gb"?"English (UK) · "+v.lang:v.lang.toLowerCase()==="en-us"?"English (US) · "+v.lang:v.lang);voiceSelect.appendChild(option);
   });
   /* Keep a separate voice choice for Spanish and English. */
