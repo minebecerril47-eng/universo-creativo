@@ -835,12 +835,71 @@ footer{position:relative}
 }
 @media(prefers-reduced-motion:reduce){.manifesto,.teacher,.tool-card .links a,.op-card .links a,.price{transition:none}}
 </style>
+
+<style id="voice-panel-classroom-fix">
+#voicePanelHome{display:none}
+.header-audio-panel.classroom-voice-panel{
+ display:flex!important;position:relative;order:0;width:100%;max-width:none;flex-wrap:wrap;
+ justify-content:flex-start;gap:10px;margin:0 0 22px;padding:15px 16px;
+ border:1px solid #e8c96f;border-radius:4px;background:#f4ead7;color:#182a30;
+ box-shadow:7px 7px 0 #f07861
+}
+.classroom-voice-panel .blind-audio-tools,.classroom-voice-panel .quick-audio,.classroom-voice-panel .a11y-voice{
+ display:flex!important;flex-wrap:wrap;align-items:center;gap:8px;margin:0!important;padding:0!important;border:0!important;flex-basis:auto!important
+}
+.classroom-voice-panel .quick-audio span{display:inline-flex!important;color:#182a30;background:#d9e879;border:1px solid #182a30;max-width:none}
+.classroom-voice-panel .a11y-voice strong,.classroom-voice-panel .a11y-voice label[for="a11yRate"],
+.classroom-voice-panel #a11ySpeak,.classroom-voice-panel #a11yPause,.classroom-voice-panel #a11yStop,
+.classroom-voice-panel #a11yVoiceStatus{display:inline-flex!important;color:#182a30!important}
+.classroom-voice-panel #a11yVoiceSelect,.classroom-voice-panel #a11yRate{
+ display:inline-flex!important;max-width:180px;min-height:38px;background:#fff!important;color:#182a30!important;border:1px solid #182a30!important
+}
+.classroom-voice-panel button{min-height:38px!important;border-radius:3px!important}
+.classroom-voice-panel .quick-audio button{background:#182a30!important;color:#fff!important;border-color:#182a30!important}
+.classroom-voice-panel .a11y-button{background:#fff!important;color:#182a30!important;border:1px solid #182a30!important}
+@media(max-width:560px){.header-audio-panel.classroom-voice-panel{padding:12px;gap:8px}.classroom-voice-panel #a11yVoiceSelect{max-width:145px}}
+</style>
+<style id="universo-color-personality-fix">
+/* Identidad cromática: dejar de teñir toda la experiencia de verde */
+:root{--uv-coral:#ff705d;--uv-lime:#e4ef72;--uv-sky:#8dcfe0;--uv-plum:#67465f}
+body{background:#faf5ed}
+.hero{background:
+ radial-gradient(circle at 83% 18%,#ff705d 0 9%,transparent 25%),
+ radial-gradient(circle at 13% 82%,#8dcfe055 0 13%,transparent 32%),
+ linear-gradient(125deg,#172a3b 0%,#263c55 52%,#4c5069 100%)!important}
+.hero h1 em{color:#e4ef72!important}
+.teachers{background:#382d43!important}
+.teacher{background:#514052!important;border-color:#806b7d!important}
+.teacher .order,.teacher button{color:#ffd27b!important}
+.academy{background:#fff0dc!important}
+.path-card{background:#fffaf1!important;border-color:#e5cdb4!important}
+.path-card:nth-child(1){border-top-color:#ff705d!important}
+.path-card:nth-child(2){border-top-color:#8dcfe0!important}
+.path-card:nth-child(3){border-top-color:#d8d96a!important}
+.tools{background:#243e61!important}
+.tool-card{background:#172d49!important;border-color:#86bfd0!important}
+.tool-card h3{color:#f4d58d!important}
+.opportunities{background:#f4d6c5!important;color:#263348!important}
+.op-card{background:#fff7ee!important;border:1px solid #d9a58e!important}
+.op-card h3{color:#9d4e47!important}
+.op-card p{color:#4d4b51!important}
+.op-card .links a{color:#263348!important}
+.access{background:#e1edf0!important}
+.access-card{background:#fbffff!important;border-color:#9dbdc3!important}
+.pricing{background:#202c40!important}
+.price{background:#35445b!important;border-color:#8c9bb0!important}
+.price.featured{background:#51405a!important;border-color:#f0cf78!important}
+.price .amount{color:#f4d58d!important}
+footer{background:#111c2c!important}
+.section-top h2{letter-spacing:-.045em}
+@media(prefers-reduced-motion:reduce){.header-audio-panel.classroom-voice-panel{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <header><div class="nav"><a class="brand" href="#inicio">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></a>
 <nav aria-label="Navegación principal"><a href="#filosofia" data-es="Filosofía" data-en="Philosophy">Filosofía</a><a href="#profesores" data-es="Profesores" data-en="Teachers">Profesores</a><a href="#academia" data-es="Academia" data-en="Academy">Academia</a><a href="#galeria-proyectos" data-es="Galería" data-en="Gallery">Galería</a><a href="#herramientas" data-es="Herramientas" data-en="Tools">Herramientas</a><a href="#oportunidades" data-es="Oportunidades" data-en="Opportunities">Oportunidades</a><a href="#accesibilidad" data-es="Accesibilidad" data-en="Accessibility">Accesibilidad</a></nav>
-<select id="language" class="lang" aria-label="Idioma"><option value="es">Español / Spanish</option><option value="en">Inglés / English</option></select><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" disabled>■</button><span data-es="🔊 VOZ · LECTURA" data-en="🔊 VOICE · READ ALOUD">🔊 VOZ · LECTURA</span></div>
+<select id="language" class="lang" aria-label="Idioma"><option value="es">Español / Spanish</option><option value="en">Inglés / English</option></select><span id="voicePanelHome" aria-hidden="true"></span><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta / Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" disabled>■</button><span data-es="🔊 VOZ · LECTURA" data-en="🔊 VOICE · READ ALOUD">🔊 VOZ · LECTURA</span></div>
 <div class="a11y-voice" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;padding-top:14px;border-top:1px solid #c9bda8">
 <strong data-es="Escucha el contenido de la academia:" data-en="Listen to the academy content:" style="color:#24352e">Escucha el contenido de la academia:</strong>
 <button type="button" class="a11y-button" id="a11ySpeak" data-es="▶ Escuchar en español" data-en="▶ Listen in English">▶ Escuchar en español</button>
@@ -1113,8 +1172,8 @@ genoveva:{name:"GENOVEVA",es:"Investigación, organización y gestión del conoc
 estre:{name:"ESTRELLITA",es:"Laboratorio de videojuegos",en:"Video game lab",introEs:"Diseña, programa y prueba videojuegos. Ruta de doce semanas desde la idea hasta un prototipo jugable.",introEn:"Design, code and test video games. A twelve-week path from idea to playable prototype.",topics:{beginner:["Semanas 1–4: concepto, reglas, objetivos, personajes y niveles.","Scratch o GDevelop: eventos, movimiento, colisiones y puntuación.","Godot: escenas, nodos, señales e interfaz."],intermediate:["Semanas 5–8: mecánicas, animación, audio y niveles.","Programación de estados, enemigos y comportamiento básico.","Pruebas de juego, accesibilidad y ajustes."],advanced:["Semanas 9–12: pulido, rendimiento y guardado.","Exportación, página de presentación y prueba con usuarios.","Proyecto: prototipo jugable, documentación y licencias de recursos."]},task:"Crea un videojuego pequeño con objetivo, controles, mecánica principal, menú y pruebas. Indica qué recursos usaste y sus licencias.",links:[["Scratch","https://scratch.mit.edu/"],["GDevelop","https://gdevelop.io/"],["Godot","https://godotengine.org/"],["Kenney Assets","https://kenney.nl/assets"],["itch.io","https://itch.io/"],["Game Jolt Creators","https://ssr.gamejolt.net/creators"],["Reddit Devvit — Quickstart","https://developers.reddit.com/docs/quickstart"],["r/devvit","https://www.reddit.com/r/devvit/"],["Construct 3","https://www.construct.net/en"],["Reddit Devvit — Launch guide","https://developers.reddit.com/docs/guides/launch/launch-guide"]]}
 };
 let active="sara",lang="es",focusBefore=null,lastLevel="beginner";
-function openClass(id){if(!courseData[id])return;const selectedLanguage=document.getElementById("language")?.value;if(selectedLanguage==="es"||selectedLanguage==="en"){lang=selectedLanguage;document.documentElement.lang=lang;document.documentElement.setAttribute("xml:lang",lang)}active=id;focusBefore=document.activeElement;const m=document.getElementById("classModal");m.classList.add("show");m.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";document.getElementById("levelSelect").value="beginner";lastLevel="beginner";renderClass();document.querySelector(".close").focus()}
-function closeClass(){const m=document.getElementById("classModal");m.classList.remove("show");m.setAttribute("aria-hidden","true");document.body.style.overflow="";if(focusBefore)focusBefore.focus()}
+function openClass(id){if(!courseData[id])return;const selectedLanguage=document.getElementById("language")?.value;if(selectedLanguage==="es"||selectedLanguage==="en"){lang=selectedLanguage;document.documentElement.lang=lang;document.documentElement.setAttribute("xml:lang",lang)}active=id;focusBefore=document.activeElement;const m=document.getElementById("classModal");m.classList.add("show");m.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome"),modalBox=m.querySelector(".modal-box"),modalKicker=document.getElementById("modalKicker");if(voicePanel&&modalBox&&modalKicker){voicePanel.classList.add("classroom-voice-panel");modalBox.insertBefore(voicePanel,modalKicker)}document.getElementById("levelSelect").value="beginner";lastLevel="beginner";renderClass();document.querySelector(".close").focus()}
+function closeClass(){const m=document.getElementById("classModal");m.classList.remove("show");m.setAttribute("aria-hidden","true");document.body.style.overflow="";const voicePanel=document.querySelector(".header-audio-panel"),voiceHome=document.getElementById("voicePanelHome");if(voicePanel&&voiceHome){voicePanel.classList.remove("classroom-voice-panel");voiceHome.parentNode.insertBefore(voicePanel,voiceHome.nextSibling)}if(focusBefore)focusBefore.focus()}
 document.getElementById("classModal").addEventListener("click",e=>{if(e.target.id==="classModal")closeClass()});
 document.addEventListener("keydown",e=>{
  const modal=document.getElementById("classModal");
