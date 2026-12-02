@@ -1098,6 +1098,24 @@ project:["Proyecto avanzado: sistema de diseño y prototipo accesible para un se
 .teacher .order{color:#efcf8d}
 .teacher p{color:#e0e8df}
 @media(max-width:700px){.teacher img{height:360px}}
+
+/* Ajustes de acabado: selector compacto, voz discreta y controles bilingües coherentes */
+.lang{font-size:11px!important;line-height:1.2!important;padding:6px 8px!important;min-height:32px!important;width:auto!important;max-width:112px!important;border-radius:5px!important}
+.header-audio-panel{display:flex;align-items:center;gap:6px;max-width:230px;padding:0!important;margin:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.header-audio-panel .blind-audio-tools{display:block!important;margin:0!important;padding:0!important;border:0!important}
+.header-audio-panel .quick-audio{display:flex!important;align-items:center;gap:5px!important;margin:0!important;padding:0!important}
+.header-audio-panel .quick-audio button{min-width:32px!important;min-height:32px!important;padding:5px 8px!important;border-radius:6px!important;font-size:11px!important}
+.header-audio-panel .quick-audio .quick-audio-main{font-size:11px!important;min-width:0!important;white-space:nowrap}
+.header-audio-panel .quick-audio span,.header-audio-panel .a11y-voice{display:none!important}
+@media(max-width:1100px){.nav{gap:12px!important}.brand{font-size:13px!important}nav{gap:10px!important}nav a{font-size:11px!important}}
+@media(max-width:900px){.header-audio-panel{width:auto!important;order:4!important}.lang{max-width:104px!important}}
+@media(max-width:620px){.nav{padding:10px 4%!important}.nav nav{order:3;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:3px 0 7px}.nav nav a{white-space:nowrap}.header-audio-panel{order:5!important;width:auto!important}.header-access-chip{order:6!important;width:auto!important;max-width:160px!important}.lang{order:4!important}}
+/* Acentos vivos sin perder el carácter editorial premium */
+:root{--gold:#d6b36f;--coral:#e58c73;--mint:#b6d3c2;--blue:#91b6cf}
+.btn:not(.ghost){box-shadow:0 8px 22px #b98c4c24}
+.path-card,.tool-card,.op-card,.showcase-card{transition:transform .2s ease,box-shadow .2s ease}
+.path-card:hover,.tool-card:hover,.op-card:hover,.showcase-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #0b1c1720}
+
 </style>
 <div class="kicker" data-es="COMPROMISO DE ORIGINALIDAD Y DERECHOS" data-en="ORIGINALITY AND RIGHTS COMMITMENT">COMPROMISO DE ORIGINALIDAD Y DERECHOS</div>
 <h3 data-es="Enseñamos con contenido creado para nuestra academia" data-en="We teach with content created for our academy">Enseñamos con contenido creado para nuestra academia</h3>
@@ -1141,8 +1159,55 @@ function saveSelfCheck(index,checked){
 function autoSaveDraft(){const box=document.getElementById("studentWork"),level=document.getElementById("levelSelect")?.value;if(!box||!courseData[active]||!["beginner","intermediate","advanced"].includes(level))return;try{localStorage.setItem("uc_"+active+"_"+level,box.value)}catch(e){const status=document.getElementById("saveStatus");if(status)status.textContent=lang==="en"?"This browser could not save your draft. Copy your work somewhere safe.":"Este navegador no pudo guardar tu borrador. Copia tu trabajo en un lugar seguro."}}
 
 function announceDraftSaved(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus");if(!box||!status)return;try{const key="uc_"+active+"_"+document.getElementById("levelSelect").value;if(localStorage.getItem(key)===box.value){status.textContent=lang==="en"?"Draft saved automatically in this browser only.":"Borrador guardado automáticamente únicamente en este navegador."}else{status.textContent=lang==="en"?"The draft could not be confirmed as saved. Copy your work somewhere safe.":"No se pudo confirmar el guardado del borrador. Copia tu trabajo en un lugar seguro."}}catch(e){status.textContent=lang==="en"?"Browser storage is unavailable. Copy your work somewhere safe.":"El almacenamiento del navegador no está disponible. Copia tu trabajo en un lugar seguro."}}function saveDraft(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus"),level=document.getElementById("levelSelect")?.value;if(!box||!status||!courseData[active]||!["beginner","intermediate","advanced"].includes(level))return;try{localStorage.setItem("uc_"+active+"_"+level,box.value);status.textContent=lang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador."}catch(e){status.textContent=lang==="en"?"This browser could not save the draft. Copy your work somewhere safe.":"Este navegador no pudo guardar el borrador. Copia tu trabajo en un lugar seguro."}}
-function setLanguage(value){if(value!=="es"&&value!=="en")return;const languageSelect=document.getElementById("language");if(languageSelect)languageSelect.value=value;try{localStorage.setItem("uc_language",value)}catch(e){}const modal=document.getElementById("classModal"),interviewAnswer=document.getElementById("interview-answer"),interviewDraft=interviewAnswer?interviewAnswer.value:null;if(modal?.classList.contains("show")){const box=document.getElementById("studentWork");if(box){try{const level=document.getElementById("levelSelect")?.value;if(["beginner","intermediate","advanced"].includes(level))localStorage.setItem("uc_"+active+"_"+level,box.value)}catch(e){}}}lang=value;try{if(interviewDraft!==null)saveInterviewAnswer(lastInterviewSpecialty)}catch(error){console.warn("No se pudo guardar el borrador antes de cambiar idioma",error)}const portfolioTemplate=document.getElementById("portfolio-template-text");if(portfolioTemplate)portfolioTemplate.textContent=portfolioTemplateText(value==="en");document.documentElement.lang=value;document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});document.querySelectorAll("[data-es]").forEach(el=>{const text=el.getAttribute("data-"+value);if(text!==null)el.innerHTML=text});document.querySelector(".close")?.setAttribute("aria-label",value==="en"?"Close":"Cerrar");document.getElementById("language")?.setAttribute("aria-label",value==="en"?"Language":"Idioma");document.querySelector("nav[aria-label]")?.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");document.getElementById("interview-answer")?.setAttribute("placeholder",value==="en"?"Write your answer here...":"Escribe tu respuesta aquí...");document.querySelector(".original-content-policy")?.setAttribute("aria-label",value==="en"?"Originality commitment":"Compromiso de originalidad");document.querySelector(".value-ribbon")?.setAttribute("aria-label",value==="en"?"Our learning approach":"Nuestra forma de aprender");if(modal?.classList.contains("show"))renderClass();if(typeof renderInterviewQuestion==="function"&&document.getElementById("interview-question-text")){renderInterviewQuestion();const refreshed=document.getElementById("interview-answer");if(refreshed&&interviewDraft!==null)refreshed.value=interviewDraft}}
-document.getElementById("language").addEventListener("change",e=>{try{setLanguage(e.target.value)}catch(error){console.error("Language switch error:",error);document.documentElement.lang=e.target.value;document.querySelectorAll("[data-es][data-en]").forEach(el=>{el.textContent=el.getAttribute("data-"+e.target.value)||el.textContent})}});window.setLanguage=setLanguage;
+function setLanguage(value){
+ if(value!=="es"&&value!=="en")return;
+ const selector=document.getElementById("language");
+ if(selector)selector.value=value;
+ try{localStorage.setItem("uc_language",value)}catch(e){}
+ const modal=document.getElementById("classModal");
+ const work=document.getElementById("studentWork");
+ if(modal?.classList.contains("show")&&work){
+  try{const level=document.getElementById("levelSelect")?.value;if(["beginner","intermediate","advanced"].includes(level))localStorage.setItem("uc_"+active+"_"+level,work.value)}catch(e){}
+ }
+ const answer=document.getElementById("interview-answer");
+ const draft=answer?answer.value:null;
+ lang=value;
+ document.documentElement.lang=value;
+ document.documentElement.setAttribute("xml:lang",value);
+ /* Traducir de dentro hacia fuera. Nunca sustituir un contenedor que tenga
+    controles o elementos hijos traducibles: eso destruía el selector y aulas. */
+ const nodes=Array.from(document.querySelectorAll("[data-es][data-en]"));
+ nodes.sort((a,b)=>{
+  const depth=e=>{let n=0;for(let p=e;p;p=p.parentElement)n++;return n};
+  return depth(b)-depth(a);
+ });
+ nodes.forEach(el=>{
+  if(el.querySelector("[data-es][data-en]"))return;
+  const translated=el.getAttribute("data-"+value);
+  if(translated!==null)el.innerHTML=translated;
+ });
+ document.querySelectorAll("[data-placeholder-es][data-placeholder-en]").forEach(el=>{el.placeholder=el.getAttribute("data-placeholder-"+value)||""});
+ document.querySelectorAll("[data-aria-es][data-aria-en]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+value)||""));
+ document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});
+ if(selector){
+  const es=selector.querySelector('option[value="es"]'),en=selector.querySelector('option[value="en"]');
+  if(es)es.textContent=value==="en"?"Español":"Español";
+  if(en)en.textContent=value==="en"?"English":"English";
+  selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
+ }
+ document.querySelector("nav[aria-label]")?.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
+ const portfolio=document.getElementById("portfolio-template-text");
+ if(portfolio&&typeof portfolioTemplateText==="function")portfolio.textContent=portfolioTemplateText(value==="en");
+ if(modal?.classList.contains("show")&&typeof renderClass==="function")renderClass();
+ if(typeof renderInterviewQuestion==="function"&&document.getElementById("interview-question-text")){
+  renderInterviewQuestion();
+  const refreshed=document.getElementById("interview-answer");
+  if(refreshed&&draft!==null)refreshed.value=draft;
+ }
+ document.dispatchEvent(new CustomEvent("uc:language-changed",{detail:{language:value}}));
+}
+document.getElementById("language")?.addEventListener("change",e=>setLanguage(e.target.value));
+window.setLanguage=setLanguage;
 
 function portfolioTemplateText(en){return (en?["PROJECT TITLE:","SPECIALTY / LEVEL:","SUMMARY (2–3 lines):","PROBLEM OR GOAL:","INTENDED AUDIENCE:","MY ROLE AND CONTRIBUTION:","TOOLS AND TECHNOLOGIES:","PROCESS AND KEY DECISIONS:","TESTS AND RESULTS:","DEMO LINK (if available):","REPOSITORY / CODE (if shareable):","SCREENSHOTS OR VIDEO:","WHAT I LEARNED:","WHAT I WOULD IMPROVE NEXT:","CREDITS, SOURCES AND LICENSES:","AI USE (if applicable):"]:["TÍTULO DEL PROYECTO:","ESPECIALIDAD / NIVEL:","RESUMEN (2–3 líneas):","PROBLEMA U OBJETIVO:","PÚBLICO AL QUE VA DIRIGIDO:","MI FUNCIÓN Y APORTACIÓN:","HERRAMIENTAS Y TECNOLOGÍAS:","PROCESO Y DECISIONES IMPORTANTES:","PRUEBAS REALIZADAS Y RESULTADOS:","ENLACE A DEMOSTRACIÓN (si existe):","REPOSITORIO / CÓDIGO (si se puede compartir):","CAPTURAS O VÍDEO:","QUÉ APRENDÍ:","QUÉ MEJORARÍA DESPUÉS:","CRÉDITOS, FUENTES Y LICENCIAS:","USO DE IA (si corresponde):"]).join("\n")}
 function copyPortfolioTemplate(){
@@ -1316,54 +1381,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
 try{const savedLanguage=localStorage.getItem("uc_language");if(savedLanguage==="en"||savedLanguage==="es")setLanguage(savedLanguage)}catch(e){}
 renderInterviewQuestion();
 </script>
-<script id="reliable-language-switch">
-(function(){
- const selector=document.getElementById("language");
- if(!selector)return;
- function applyLanguage(value){
-  if(value!=="es"&&value!=="en")return;
-  lang=value;
-  document.documentElement.lang=value;
-  try{localStorage.setItem("uc_language",value)}catch(error){}
-  /* Traducir primero los contenedores superiores para evitar que un padre
-     reemplace el contenido de sus elementos hijos ya traducidos. */
-  const nodes=Array.from(document.querySelectorAll("[data-es][data-en]"));
-  const topLevel=nodes.filter(function(el){
-   return !el.parentElement?.closest("[data-es][data-en]");
-  });
-  topLevel.forEach(function(el){
-   const translated=el.getAttribute("data-"+value);
-   if(translated!==null)el.innerHTML=translated;
-  });
-  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(function(img){
-   img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt;
-  });
-  const esOption=selector.querySelector('option[value="es"]');
-  const enOption=selector.querySelector('option[value="en"]');
-  if(esOption)esOption.textContent=value==="en"?"Spanish":"Español";
-  if(enOption)enOption.textContent=value==="en"?"English":"Inglés";
-  selector.value=value;
-  selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
-  const nav=document.querySelector("nav[aria-label]");
-  if(nav)nav.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
-  const portfolio=document.getElementById("portfolio-template-text");
-  if(portfolio&&typeof portfolioTemplateText==="function")portfolio.textContent=portfolioTemplateText(value==="en");
-  try{
-   const modal=document.getElementById("classModal");
-   if(modal?.classList.contains("show")&&typeof renderClass==="function")renderClass();
-  }catch(error){console.error("No se pudo actualizar el aula al cambiar idioma:",error)}
-  try{
-   if(typeof renderInterviewQuestion==="function"&&document.getElementById("interview-question-text"))renderInterviewQuestion();
-  }catch(error){console.error("No se pudo actualizar la entrevista:",error)}
-  document.dispatchEvent(new CustomEvent("uc:language-changed",{detail:{language:value}}));
- }
- selector.addEventListener("change",function(event){applyLanguage(event.target.value)},true);
- selector.addEventListener("input",function(event){applyLanguage(event.target.value)},true);
- const saved=(()=>{try{return localStorage.getItem("uc_language")}catch(error){return null}})();
- applyLanguage(saved==="en"||saved==="es"?saved:selector.value||"es");
- window.applyAcademyLanguage=applyLanguage;
-})();
-</script>
+
 <script>
 
 </script>
