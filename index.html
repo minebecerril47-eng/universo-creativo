@@ -1305,7 +1305,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  const supported=!!(synth&&window.SpeechSynthesisUtterance);
  if(!play||!pause||!stop)return;
  let queue=[],position=0,active=false,paused=false,runId=0;
- const pageLang=()=>document.documentElement.lang==="en"?"en-US":"es-MX";
+ const pageLang=()=>document.documentElement.lang==="en"?"en-GB":"es-MX";
  const message=(es,en)=>{if(status)status.textContent=document.documentElement.lang==="en"?en:es};
  function sync(){
   pause.disabled=!active;stop.disabled=!active;
@@ -1373,7 +1373,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  function refreshVoices(){
   if(!voiceSelect||!supported)return;
   const all=synth.getVoices(),wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
-  const preferred=wantedPrefix==="es"?"es-MX":"en-US";
+  const preferred=wantedPrefix==="es"?"es-MX":"en-GB";
   const matching=all.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(wantedPrefix));
   let saved="";
   try{saved=localStorage.getItem("uc_voice_"+wantedPrefix)||""}catch(e){}
@@ -1384,7 +1384,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
    const bp=b.lang.toLowerCase()===preferred.toLowerCase()?0:1;
    return ap-bp||a.name.localeCompare(b.name);
   }).forEach(v=>{
-   const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(option);
+   const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+(v.lang.toLowerCase()==="en-gb"?"English (UK) · "+v.lang:v.lang.toLowerCase()==="en-us"?"English (US) · "+v.lang:v.lang);voiceSelect.appendChild(option);
   });
   /* Keep a separate voice choice for Spanish and English. */
   if(matching.some(v=>v.name===saved))voiceSelect.value=saved;
