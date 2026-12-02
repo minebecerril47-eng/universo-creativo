@@ -1282,6 +1282,40 @@ footer p{max-width:1380px;margin:8px auto;color:#c6c8ca}
  .hero-bottomline{flex-direction:column}
 }
 
+
+/* IDENTIDAD TIPOGRÁFICA EDITORIAL — referencia Learning pathways */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--font-editorial:'Manrope','DM Sans',Arial,sans-serif;--font-body:'DM Sans','Manrope',Arial,sans-serif}
+html,body,button,input,select,textarea{font-family:var(--font-body)!important}
+h1,h2,h3,h4,h5,h6,.brand,.section-title,.section-top h2,.hero h1,.teacher h3,.path-card h3,.level h3,.tool-card h3,.op-card h3,.discovery-heading h3,.discovery-card strong,.manifesto h3,.modal-box h2,.modal-box h3,.price h3{
+ font-family:var(--font-editorial)!important;
+ font-weight:800!important;
+ letter-spacing:-.045em!important;
+}
+body{font-size:15px;letter-spacing:-.012em}
+p,li,label,.teacher p,.path-card p,.tool-card p,.op-card p{font-family:var(--font-body)!important;font-weight:400;letter-spacing:-.01em;line-height:1.78}
+h1{font-weight:800!important;letter-spacing:-.075em!important}
+h2{font-weight:800!important;letter-spacing:-.06em!important}
+h3{font-weight:750!important;letter-spacing:-.045em!important}
+h4,h5,h6{font-weight:700!important;letter-spacing:-.025em!important}
+.kicker,.eyebrow,.section-index,.hero-edition,.hero-footnote,.hero-bottomline,.teacher .order,.discovery-kicker,.discovery-card>span,.discovery-card>b,.nav nav a{
+ font-family:var(--font-body)!important;font-weight:800!important;letter-spacing:.13em!important;
+}
+.hero .eyebrow,.section-top .kicker,.kicker{font-size:10px!important}
+.hero p,.section-top p{font-size:15px!important;line-height:1.8!important}
+.hero h1{font-size:clamp(64px,8vw,120px)!important;line-height:.91!important}
+.section-top h2{font-size:clamp(42px,5.4vw,74px)!important;line-height:.98!important}
+.teacher h3,.path-card h3,.tool-card h3,.op-card h3{font-size:clamp(21px,2vw,27px)!important;line-height:1.08!important}
+.discovery-card strong{font-size:clamp(19px,2vw,24px)!important;line-height:1.08!important}
+.hero-edition,.hero-bottomline{font-size:9px!important}
+.hero .btn,.btn{font-family:var(--font-body)!important;font-weight:800!important;letter-spacing:.08em!important}
+input,select,textarea{font-size:14px!important}
+code,pre,.mono,.machine,.typewriter{font-family:var(--font-body)!important}
+@media(max-width:700px){
+ .hero h1{font-size:clamp(56px,15vw,82px)!important}
+ .section-top h2{font-size:clamp(38px,10vw,58px)!important}
+}
+
 </style>
 <div class="kicker" data-es="COMPROMISO DE ORIGINALIDAD Y DERECHOS" data-en="ORIGINALITY AND RIGHTS COMMITMENT">COMPROMISO DE ORIGINALIDAD Y DERECHOS</div>
 <h3 data-es="Enseñamos con contenido creado para nuestra academia" data-en="We teach with content created for our academy">Enseñamos con contenido creado para nuestra academia</h3>
