@@ -1191,8 +1191,8 @@ function setLanguage(value){
  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});
  if(selector){
   const es=selector.querySelector('option[value="es"]'),en=selector.querySelector('option[value="en"]');
-  if(es)es.textContent=value==="en"?"Español":"Español";
-  if(en)en.textContent=value==="en"?"English":"English";
+  if(es)es.textContent=value==="en"?"Spanish":"Español";
+  if(en)en.textContent=value==="en"?"English":"Inglés";
   selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
  }
  document.querySelector("nav[aria-label]")?.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
