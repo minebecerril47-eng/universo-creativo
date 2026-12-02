@@ -1965,8 +1965,11 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(lang===wanted)score-=100;
   else if(wanted.startsWith("es")&&/^es-(419|mx|us|ar|co|cl|pe)/.test(lang))score-=75;
   else if(lang.startsWith(wanted.slice(0,2)))score-=40;
-  if(/natural|online|enhanced|premium/.test(name))score-=35;
-  if(/dalia|elena|sabina|paulina|monica|lucia|laura|helena|zira|ana/.test(name))score-=12;
+  if(/natural|online|enhanced|premium/.test(name))score-=45;
+  /* Prefer a warm feminine Mexican voice, similar in character to the British female voice. */
+  if(wanted.startsWith("es")&&/dalia/.test(name))score-=80;
+  else if(wanted.startsWith("es")&&/elena|sabina|paulina|monica|lucia|laura|helena|zira|ana|female|woman/.test(name))score-=25;
+  if(/jorge|male|man/.test(name))score+=25;
   if(/robot|compact|basic/.test(name))score+=20;
   return score;
  }
