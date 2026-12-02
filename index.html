@@ -1045,6 +1045,42 @@ button:not(.ghost),.btn:not(.ghost),.actions a:not(.ghost){background:linear-gra
 }
 </style>
 
+
+<!-- ACCESSIBILITY PANEL FORCE BLUE EVEN IN HIGH CONTRAST MODE -->
+<style id="accessibility-panel-force-blue">
+/* Esta barra conserva el azul de marca incluso si se activa Alto contraste. */
+html body .access-tools,
+html body.a11y-contrast .access-tools,
+html body .access-tools[role="group"]{
+ background:#0757e8!important;
+ background-color:#0757e8!important;
+ background-image:none!important;
+ color:#fff!important;
+ border:2px solid #64b5ff!important;
+}
+html body .access-tools *,
+html body.a11y-contrast .access-tools *,
+html body .access-tools strong,
+html body .access-tools span,
+html body .access-tools .a11y-status{
+ color:#fff!important;
+}
+html body .access-tools button,
+html body.a11y-contrast .access-tools button{
+ background:#0739a8!important;
+ background-color:#0739a8!important;
+ color:#fff!important;
+ border:1px solid #a8d8ff!important;
+}
+html body .access-tools button:hover,
+html body .access-tools button:focus-visible{
+ background:#087fbd!important;
+ color:#fff!important;
+ outline:3px solid #fff!important;
+ outline-offset:3px!important;
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
