@@ -466,7 +466,68 @@ header .nav{max-width:1600px!important;min-height:74px!important;padding:12px cl
 @media(max-width:900px){header .nav{flex-wrap:wrap!important}header nav{order:3!important;width:100%!important;overflow-x:auto!important}.hero-editorial{grid-template-columns:1fr!important}.hero-copy{padding:55px 7% 35px!important}.hero-art{min-height:560px!important}.mission-grid{grid-template-columns:1fr!important}.teacher{grid-column:span 6!important}.teacher:nth-child(1),.teacher:nth-child(2){grid-column:span 6!important;display:block!important}.teacher:nth-child(-n+2) img{height:300px!important}.discovery-cards,.showcase-grid,.op-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:600px){.hero-edition{font-size:8px!important;gap:8px!important;flex-wrap:wrap!important;height:auto!important;min-height:42px!important}.hero-editorial{display:flex!important;flex-direction:column!important}.hero h1{font-size:clamp(60px,17vw,92px)!important}.hero-art{min-height:440px!important}.hero-art-frame{height:340px!important;width:78%!important}.hero-orbit{width:84px!important;height:84px!important}.hero-bottomline{font-size:8px!important;gap:12px!important}.teachers .section-top,.academy .section-top,.project-showcase .section-top,.tools .section-top,.opportunities .section-top,.access .section-top{grid-template-columns:1fr!important}.teacher,.teacher:nth-child(1),.teacher:nth-child(2){grid-column:span 12!important;display:grid!important;grid-template-columns:110px 1fr!important}.teacher img,.teacher:nth-child(-n+2) img{height:100%!important;min-height:200px!important}.discovery-cards,.showcase-grid,.tool-grid,.op-grid,.access-grid{grid-template-columns:1fr!important}.mission,.teachers,.academy,.project-library,.project-showcase,.tools,.opportunities,.access,.pricing{padding:68px 0!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{transition:none!important;animation:none!important}}
-</style></head>
+</style><style id="universo-contrast-and-presentation-fix-2026">
+/* ACCESIBILIDAD DE CONTRASTE: texto oscuro visible en paneles claros y presentaciones */
+:root{--panel-ink:#20242b;--panel-muted:#505761;--panel-accent:#3156f5}
+.showcase-card,.showcase-body,.portfolio-guide,.portfolio-step,.portfolio-template,
+.portfolio-profile,.portfolio-profile-grid,.portfolio-checks,.template-heading,
+.path-card,.tool-card,.access-card,.price:not(.featured),.demo-card,.discovery-card,
+.specialty-card,.application-template,.career-regions article,.career-warning,
+.ivonne-course-callout,.sara-course-callout{
+ color:var(--panel-ink)!important;
+}
+.showcase-card,.portfolio-guide,.portfolio-template,.portfolio-profile,
+.portfolio-step,.template-heading,.portfolio-checks,.application-template{
+ background:#fffdf7!important;
+}
+.showcase-body h1,.showcase-body h2,.showcase-body h3,.showcase-body h4,
+.portfolio-guide h1,.portfolio-guide h2,.portfolio-guide h3,.portfolio-guide h4,
+.portfolio-template h1,.portfolio-template h2,.portfolio-template h3,.portfolio-template h4,
+.portfolio-profile h1,.portfolio-profile h2,.portfolio-profile h3,.portfolio-profile h4,
+.portfolio-step h1,.portfolio-step h2,.portfolio-step h3,.portfolio-step h4,
+.path-card h1,.path-card h2,.path-card h3,.path-card h4,
+.tool-card h1,.tool-card h2,.tool-card h3,.tool-card h4,
+.access-card h1,.access-card h2,.access-card h3,.access-card h4,
+.demo-card h1,.demo-card h2,.demo-card h3,.demo-card h4,
+.application-template h1,.application-template h2,.application-template h3,.application-template h4{
+ color:#20242b!important;
+}
+.showcase-body p,.portfolio-guide p,.portfolio-template p,.portfolio-profile p,
+.portfolio-step p,.path-card p,.tool-card p,.access-card p,.access-card li,
+.demo-card p,.application-template p,.portfolio-checks span{
+ color:#505761!important;
+}
+.portfolio-profile span,.portfolio-step b,.showcase-meta,.screen-tag,
+.portfolio-guide .kicker,.portfolio-showcase .kicker{
+ color:#3156f5!important;font-weight:800!important;
+}
+.portfolio-template pre,#portfolio-template-text{
+ background:#20242b!important;color:#fffdf7!important;border:1px solid #20242b!important;
+}
+.portfolio-template button,.showcase-body button,.portfolio-guide button,
+.portfolio-profile button,.portfolio-step button{
+ background:#20242b!important;color:#fffdf7!important;border:1px solid #20242b!important;
+}
+.portfolio-template a,.showcase-body a,.portfolio-guide a,.portfolio-profile a{
+ color:#2448cf!important;text-decoration:underline;text-underline-offset:3px;
+}
+.path-card,.tool-card,.access-card,.demo-card,.application-template{
+ background:#fffdf7!important;color:#20242b!important;
+}
+.path-card:nth-child(3){background:#fffdf7!important;color:#20242b!important}
+.path-card:nth-child(3) h3,.path-card:nth-child(3) p{color:#20242b!important}
+.discovery-card{background:#fffdf7!important;color:#20242b!important}
+.discovery-card strong,.discovery-card h3,.discovery-card p,.discovery-card small{color:#20242b!important}
+.price:not(.featured) h3,.price:not(.featured) p,.price:not(.featured) li{color:#20242b!important}
+.teacher-body{color:#20242b!important}
+.teacher-body h3{color:#20242b!important}
+.teacher-body p{color:#505761!important}
+@media(max-width:700px){
+ .portfolio-profile-grid,.portfolio-steps{grid-template-columns:1fr!important}
+ .portfolio-profile,.portfolio-step{min-width:0}
+}
+</style>
+</head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <header><div class="nav"><a class="brand" href="#inicio">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></a>
