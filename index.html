@@ -1045,9 +1045,10 @@ estre:[
 ]
 };
 let interviewIndex=0;
-function interviewAnswerKey(){const id=document.getElementById("interview-specialty")?.value||"ivonne";return "uc_interview_"+id+"_"+interviewIndex}
-function saveInterviewAnswer(){const ans=document.getElementById("interview-answer");if(!ans)return;try{localStorage.setItem(interviewAnswerKey(),ans.value)}catch(e){}}
-function resetInterview(){saveInterviewAnswer();interviewIndex=0;const box=document.getElementById("interview-guide");if(box)box.hidden=true;renderInterviewQuestion()}
+let lastInterviewSpecialty="ivonne";
+function interviewAnswerKey(id){return "uc_interview_"+(id||document.getElementById("interview-specialty")?.value||"ivonne")+"_"+interviewIndex}
+function saveInterviewAnswer(id){const ans=document.getElementById("interview-answer");if(!ans)return;try{localStorage.setItem(interviewAnswerKey(id),ans.value)}catch(e){}}
+function resetInterview(){saveInterviewAnswer(lastInterviewSpecialty);lastInterviewSpecialty=document.getElementById("interview-specialty")?.value||"ivonne";interviewIndex=0;const box=document.getElementById("interview-guide");if(box)box.hidden=true;renderInterviewQuestion()}
 function renderInterviewQuestion(){const id=document.getElementById("interview-specialty")?.value||"ivonne";const items=interviewBank[id]||interviewBank.ivonne;const en=lang==="en";const item=items[interviewIndex];document.getElementById("interview-question-text").textContent=item.q[en?1:0];document.getElementById("interview-tip").textContent=(en?"Think about: ":"Piensa en: ")+item.t[en?1:0];document.getElementById("interview-count").textContent=(en?"Question ":"Pregunta ")+(interviewIndex+1)+(en?" of ":" de ")+items.length;const ans=document.getElementById("interview-answer");ans.placeholder=en?"Write or outline your answer here...":"Escribe o estructura tu respuesta aquí...";try{ans.value=localStorage.getItem(interviewAnswerKey())||""}catch(e){ans.value=""}document.getElementById("interview-guide").hidden=true}
 document.getElementById("interview-answer")?.addEventListener("input",saveInterviewAnswer);
 function showInterviewGuide(){const id=document.getElementById("interview-specialty")?.value||"ivonne";const item=(interviewBank[id]||interviewBank.ivonne)[interviewIndex];const en=lang==="en";const box=document.getElementById("interview-guide");box.textContent=(en?"Example of a strong answer: ":"Ejemplo de una respuesta sólida: ")+item.a[en?1:0];box.hidden=false}
