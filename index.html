@@ -306,6 +306,15 @@ section{position:relative;isolation:isolate}
 .specialty-card button:hover{background:#b66a53}
 @media(max-width:900px){.specialty-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.specialty-grid{grid-template-columns:1fr}.specialty-card p{min-height:0}.specialty-card{padding:24px 20px}}
+
+/* Acceso inmediato y permanente a la lectura en voz alta */
+.quick-audio{position:fixed;right:18px;bottom:18px;z-index:1000;display:flex;align-items:center;gap:8px;padding:9px 11px;background:#102a2b;border:2px solid #d8b56e;border-radius:14px;box-shadow:0 8px 30px #0008;color:#fff;max-width:calc(100vw - 24px)}
+.quick-audio button{min-height:44px;min-width:44px;border:1px solid #e7c982;border-radius:8px;background:#f0c875;color:#142626;font-weight:800;cursor:pointer;padding:9px 12px}
+.quick-audio button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.quick-audio .quick-audio-main{font-size:13px}
+.quick-audio span{font-size:10px;color:#f7e8c9;white-space:nowrap}
+.quick-audio button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:560px){.quick-audio{left:10px;right:10px;bottom:10px;justify-content:center}.quick-audio .quick-audio-main{flex:1}.quick-audio span{display:none}body{padding-bottom:78px}}
 </style>
 <style id="premium-redesign">
 :root{--night:#101b1a;--deep:#17302c;--green:#1d5145;--paper:#f7f4ed;--white:#fffefa;--gold:#d6b36f;--coral:#e58c73;--mint:#b6d3c2;--muted:#c2cec6;--line:#ffffff25}
@@ -658,6 +667,7 @@ Sincerely,
 <button type="button" class="a11y-button" id="a11yContrast" aria-pressed="false" data-es="Alto contraste" data-en="High contrast">Alto contraste</button>
 <button type="button" class="a11y-button" id="a11yReset" data-es="Restablecer vista" data-en="Reset view">Restablecer vista</button>
 <span id="a11yStatus" class="a11y-status" role="status" aria-live="polite" data-es="Puedes activar una o ambas ayudas." data-en="You can turn on either or both aids.">Puedes activar una o ambas ayudas.</span>
+<div class="quick-audio" role="region" aria-label="Controles rápidos de lectura"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" disabled>■</button><span data-es="Lectura en voz alta" data-en="Read aloud">Lectura en voz alta</span></div>
 <div class="a11y-voice" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;padding-top:14px;border-top:1px solid #c9bda8">
 <strong data-es="Escucha el contenido de la academia:" data-en="Listen to the academy content:" style="color:#24352e">Escucha el contenido de la academia:</strong>
 <button type="button" class="a11y-button" id="a11ySpeak" data-es="▶ Escuchar en español" data-en="▶ Listen in English">▶ Escuchar en español</button>
@@ -1132,5 +1142,16 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
 (function(){const root=document.documentElement;const textBtn=document.getElementById("a11yText"),contrastBtn=document.getElementById("a11yContrast"),resetBtn=document.getElementById("a11yReset"),status=document.getElementById("a11yStatus");if(!textBtn||!contrastBtn||!resetBtn)return;let prefs={large:false,contrast:false};try{prefs=Object.assign(prefs,JSON.parse(localStorage.getItem("uc_a11y")||"{}"))}catch(e){}function apply(){root.classList.toggle("a11y-large-text",!!prefs.large);root.classList.toggle("a11y-contrast",!!prefs.contrast);textBtn.setAttribute("aria-pressed",String(!!prefs.large));contrastBtn.setAttribute("aria-pressed",String(!!prefs.contrast));try{localStorage.setItem("uc_a11y",JSON.stringify(prefs))}catch(e){}}textBtn.addEventListener("click",()=>{prefs.large=!prefs.large;apply();if(status)status.textContent=prefs.large?(document.documentElement.lang==="en"?"Larger text enabled.":"Texto ampliado activado."):(document.documentElement.lang==="en"?"Normal text size restored.":"Tamaño de texto normal restaurado.")});contrastBtn.addEventListener("click",()=>{prefs.contrast=!prefs.contrast;apply();if(status)status.textContent=prefs.contrast?(document.documentElement.lang==="en"?"High contrast enabled.":"Alto contraste activado."):(document.documentElement.lang==="en"?"Standard contrast restored.":"Contraste habitual restaurado.")});resetBtn.addEventListener("click",()=>{prefs={large:false,contrast:false};apply();if(status)status.textContent=document.documentElement.lang==="en"?"Accessibility view reset.":"Vista de accesibilidad restablecida."});apply()})();
 try{const savedLanguage=localStorage.getItem("uc_language");if(savedLanguage==="en"||savedLanguage==="es")setLanguage(savedLanguage)}catch(e){}
 renderInterviewQuestion();
+</script>
+<script>
+(function(){
+ const qPlay=document.getElementById("quickSpeak"),qPause=document.getElementById("quickPause"),qStop=document.getElementById("quickStop");
+ const play=document.getElementById("a11ySpeak"),pause=document.getElementById("a11yPause"),stop=document.getElementById("a11yStop");
+ if(qPlay&&play)qPlay.addEventListener("click",()=>play.click());
+ if(qPause&&pause)qPause.addEventListener("click",()=>pause.click());
+ if(qStop&&stop)qStop.addEventListener("click",()=>stop.click());
+ function sync(){if(qPause&&pause)qPause.disabled=pause.disabled;if(qStop&&stop)qStop.disabled=stop.disabled;}
+ sync();setInterval(sync,400);
+})();
 </script>
 </body></html>
