@@ -1372,29 +1372,41 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  qPlay?.addEventListener("click",start);qPause?.addEventListener("click",togglePause);qStop?.addEventListener("click",stopReading);
  function refreshVoices(){
   if(!voiceSelect||!supported)return;
-  const old=voiceSelect.value,all=synth.getVoices();
-  voiceSelect.innerHTML="";
+  const all=synth.getVoices(),wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
+  const preferred=wantedPrefix==="es"?"es-MX":"en-US";
+  const matching=all.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(wantedPrefix));
+  const old=voiceSelect.value,oldVoice=all.find(v=>v.name===old);
+  voiceSelect.replaceChildren();
   const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
-  const wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
-  all.filter(v=>v.lang.toLowerCase().startsWith(wantedPrefix+"-")||v.lang.toLowerCase()===wantedPrefix).sort((a,b)=>{
-   const preferred=(wantedPrefix==="es"?"es-MX":"en-US");
+  matching.sort((a,b)=>{
    const ap=a.lang.toLowerCase()===preferred.toLowerCase()?0:1;
    const bp=b.lang.toLowerCase()===preferred.toLowerCase()?0:1;
    return ap-bp||a.name.localeCompare(b.name);
   }).forEach(v=>{
    const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+v.lang;voiceSelect.appendChild(option);
   });
-  if([...voiceSelect.options].some(o=>o.value===old))voiceSelect.value=old;
+  /* Never carry a voice from the previous language into the new language. */
+  if(oldVoice&&oldVoice.lang.toLowerCase().startsWith(wantedPrefix))voiceSelect.value=old;
+  else voiceSelect.value="";
+  voiceSelect.disabled=!matching.length;
+  if(!matching.length)message(
+   "Tu dispositivo no ofrece una voz en español. Instala o activa una voz española en la configuración del sistema.",
+   "Your device has no English voice available. Install or enable an English voice in your system settings."
+  );
  }
  if(supported){
   refreshVoices();
   synth.onvoiceschanged=refreshVoices;
   /* El idioma también puede cambiar al restaurar la preferencia guardada.
      Este evento sincroniza las voces al cargar y al usar el selector. */
-  document.addEventListener("uc:language-changed",()=>{
+  document.addEventListener("uc:language-changed",event=>{
    if(active)stopReading();
    refreshVoices();
-   message("La voz leerá en español.","The voice will read in English.");
+   const english=(event.detail?.language||document.documentElement.lang)==="en";
+   message(
+    english?"La voz leerá en inglés.":"La voz leerá en español.",
+    english?"The voice will read in English.":"The voice will read in Spanish."
+   );
   });
  }else{
   play.disabled=true;
