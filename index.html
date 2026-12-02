@@ -2063,14 +2063,18 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   const preferred=wantedPrefix==="es"?"es-MX":"en-GB";
   const matching=all.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(wantedPrefix));
   let saved="";
-  try{saved=localStorage.getItem("uc_voice_"+wantedPrefix)||""}catch(e){}
+  try{
+   saved=localStorage.getItem("uc_voice_"+wantedPrefix)||"";
+   /* Reset the old Spanish selection once so the new natural-voice preference can take effect. */
+   if(wantedPrefix==="es"){localStorage.removeItem("uc_voice_es");saved="";}
+  }catch(e){}
   voiceSelect.replaceChildren();
   const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
   matching.sort((a,b)=>voicePriority(a,preferred)-voicePriority(b,preferred)||a.name.localeCompare(b.name)).forEach(v=>{
    const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+(v.lang.toLowerCase()==="en-gb"?"English (UK) · "+v.lang:v.lang.toLowerCase()==="en-us"?"English (US) · "+v.lang:v.lang);voiceSelect.appendChild(option);
   });
   /* Keep a separate voice choice for Spanish and English. */
-  if(matching.some(v=>v.name===saved))voiceSelect.value=saved;
+  if(wantedPrefix!=="es"&&matching.some(v=>v.name===saved))voiceSelect.value=saved;
   else voiceSelect.value="";
   voiceSelect.disabled=!matching.length;
   if(!matching.length)message(
