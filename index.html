@@ -1829,7 +1829,7 @@ advanced:{title:["Producción profesional y lanzamiento independiente","Professi
 };
 function expandedTeacherMarkup(id,level,en){
  const d=expandedTeacherLessons[id]?.levels[level];if(!d)return "";
- const offset=level==="beginner"?0:level==="intermediate"?3:6;
+ const offset=level==="beginner"?0:level==="intermediate"?4:8;
  const lessons=d.lessons.map((l,i)=>'<article class="deep-lesson"><div class="kicker">'+(en?"LESSON ":"LECCIÓN ")+(offset+i+1)+'</div><h4>'+safe(l[en?1:0])+'</h4><p>'+safe(l[en?3:2])+'</p><div class="deep-example"><strong>'+(en?"PRACTICAL EXAMPLE":"EJEMPLO PRÁCTICO")+'</strong><p>'+safe(l[en?5:4])+'</p></div></article>').join("");
  return '<section class="deep-class"><div class="deep-class-title"><div class="kicker">'+(en?"COMPLETE LEARNING MODULE":"MÓDULO DE APRENDIZAJE COMPLETO")+'</div><h3>'+safe(d.title[en?1:0])+'</h3><p>'+safe(d.intro[en?1:0])+'</p></div>'+lessons+'<article class="deep-project"><h4>'+(en?"Level project and evidence":"Proyecto del nivel y evidencias")+'</h4><p>'+safe(d.project[en?1:0])+'</p></article><article class="deep-videos"><h4>'+(en?"Original academy video lessons":"Videoclases originales de la academia")+'</h4><p>'+(en?"This version contains written lessons and practical exercises; academy videos are not included yet.":"Esta versión incluye lecciones escritas y ejercicios prácticos; todavía no contiene videoclases de la academia.")+'</p></article></section>';
 }
@@ -1867,7 +1867,7 @@ project:["Entrega un plan de negocio o proyecto creativo con evidencia de valida
 };
 function aimeDeepClassMarkup(level,en){
  const d=aimeDeepLessons[level];if(!d)return "";
- const lessons=d.lessons.map((l,i)=>'<article class="deep-lesson"><div class="kicker">'+(en?"LESSON ":"LECCIÓN ")+(i+1+(level==="beginner"?0:level==="intermediate"?3:6))+'</div><h4>'+safe(l.h[en?1:0])+'</h4><p>'+safe(l.body[en?1:0])+'</p><div class="deep-example"><strong>'+(en?"PRACTICAL EXAMPLE":"EJEMPLO PRÁCTICO")+'</strong><p>'+safe(l.ex[en?1:0])+'</p></div></article>').join("");
+ const lessons=d.lessons.map((l,i)=>'<article class="deep-lesson"><div class="kicker">'+(en?"LESSON ":"LECCIÓN ")+(i+1+(level==="beginner"?0:level==="intermediate"?4:8))+'</div><h4>'+safe(l.h[en?1:0])+'</h4><p>'+safe(l.body[en?1:0])+'</p><div class="deep-example"><strong>'+(en?"PRACTICAL EXAMPLE":"EJEMPLO PRÁCTICO")+'</strong><p>'+safe(l.ex[en?1:0])+'</p></div></article>').join("");
  return '<section class="deep-class"><div class="deep-class-title"><div class="kicker">'+(en?"COMPLETE LEARNING MODULE":"MÓDULO DE APRENDIZAJE COMPLETO")+'</div><h3>'+safe(d.title[en?1:0])+'</h3><p>'+safe(d.intro[en?1:0])+'</p></div>'+lessons+'<article class="deep-project"><h4>'+(en?"Level project and evidence":"Proyecto del nivel y evidencias")+'</h4><p>'+safe(d.project[en?1:0])+'</p></article><article class="deep-videos"><h4>'+(en?"Original academy video lessons":"Videoclases originales de la academia")+'</h4><p>'+(en?"This version contains written lessons and practical exercises; AIME video lessons are not included.":"Esta versión incluye lecciones escritas y ejercicios prácticos; no incluye videoclases de AIME.")+'</p></article></section>';
 }
 const ivonneDeepLessons={
