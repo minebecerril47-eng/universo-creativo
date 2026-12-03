@@ -2545,4 +2545,44 @@ renderInterviewQuestion();
 <script>
 
 </script>
+
+<style id="accessibility-panel-final-hard-override">
+/* Panel solicitado: azul tecnológico muy intenso y texto blanco */
+html body #accesibilidad .access-tools,
+html body #accesibilidad div.access-tools[role="group"],
+html body.a11y-contrast #accesibilidad .access-tools{
+  background:#001b55 !important;
+  background-color:#001b55 !important;
+  background-image:none !important;
+  color:#ffffff !important;
+  border:2px solid #3b91ff !important;
+  border-radius:16px !important;
+  box-shadow:0 14px 34px rgba(0,0,0,.42) !important;
+}
+html body #accesibilidad .access-tools *,
+html body.a11y-contrast #accesibilidad .access-tools *{
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+}
+html body #accesibilidad .access-tools button,
+html body.a11y-contrast #accesibilidad .access-tools button{
+  background:#000d32 !important;
+  background-color:#000d32 !important;
+  background-image:none !important;
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  border:1px solid #9acbff !important;
+  border-radius:10px !important;
+  font-weight:800 !important;
+}
+html body #accesibilidad .access-tools button:hover,
+html body #accesibilidad .access-tools button:focus-visible{
+  background:#064fc4 !important;
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  outline:3px solid #ffffff !important;
+  outline-offset:3px !important;
+}
+</style>
+
 </body></html>
