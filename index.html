@@ -3065,4 +3065,42 @@ html body #inicio .hero-art-main{object-fit:cover!important;object-position:cent
 html body #inicio .hero-art-tag{background:#101d31!important;border-color:#e6c987!important;color:#fff1d2!important}
 </style>
 
+<style id="complete-classrooms-elegant-callouts">
+html body #profesores .ivonne-course-callout,
+html body #profesores .sara-course-callout{
+ position:relative!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;flex-wrap:wrap!important;
+ overflow:hidden!important;padding:clamp(22px,3vw,34px)!important;margin:0 0 22px!important;
+ color:#f7f3ea!important;background:linear-gradient(112deg,#14243a 0%,#192b40 58%,#202d40 100%)!important;
+ border:1px solid rgba(201,169,110,.42)!important;border-left:1px solid rgba(201,169,110,.42)!important;
+ border-radius:16px!important;box-shadow:0 14px 34px rgba(0,0,0,.22)!important
+}
+html body #profesores .ivonne-course-callout:before,
+html body #profesores .sara-course-callout:before{
+ content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+ background:linear-gradient(180deg,#e7c77f 0%,#d98b78 52%,#78b9c7 100%)!important
+}
+html body #profesores .ivonne-course-callout:after,
+html body #profesores .sara-course-callout:after{
+ content:"";position:absolute;left:28px;right:28px;top:0;height:1px;
+ background:linear-gradient(90deg,rgba(231,199,127,.8),rgba(120,185,199,.16),transparent)
+}
+html body #profesores .ivonne-course-callout>div,
+html body #profesores .sara-course-callout>div{position:relative;z-index:1;flex:1 1 440px;min-width:0}
+html body #profesores .ivonne-course-callout .kicker,
+html body #profesores .sara-course-callout .kicker{display:inline-block;color:#e7c77f!important;font-size:11px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.5!important}
+html body #profesores .ivonne-course-callout h3,
+html body #profesores .sara-course-callout h3{margin:9px 0 10px!important;color:#fffdf8!important;font:600 clamp(21px,2.5vw,30px)/1.2 'DM Sans',sans-serif!important;letter-spacing:-.035em!important}
+html body #profesores .ivonne-course-callout p,
+html body #profesores .sara-course-callout p{margin:0!important;color:#d7e0e8!important;font-size:15px!important;line-height:1.7!important}
+html body #profesores .ivonne-course-callout .btn,
+html body #profesores .sara-course-callout .btn{position:relative;z-index:1;flex:0 1 auto;width:auto!important;min-height:48px!important;padding:13px 20px!important;border:1px solid #e7c77f!important;border-radius:7px!important;background:#e7c77f!important;color:#172335!important;font-weight:800!important;letter-spacing:.035em!important;box-shadow:0 5px 0 rgba(0,0,0,.2)!important;text-align:center!important}
+html body #profesores .ivonne-course-callout .btn:hover,
+html body #profesores .sara-course-callout .btn:hover{background:#f3dfad!important;transform:translateY(-1px)}
+@media(max-width:640px){
+ html body #profesores .ivonne-course-callout,
+ html body #profesores .sara-course-callout{gap:17px!important}
+ html body #profesores .ivonne-course-callout .btn,
+ html body #profesores .sara-course-callout .btn{width:100%!important}
+}
+</style>
 </body></html>
