@@ -4218,5 +4218,46 @@ html body #academia .uc-catalog-note{
 }
 </style>
 
+
+<!-- CORRECCIÓN DE DESBORDAMIENTO DEL CATÁLOGO · 04-12-2026 -->
+<style id="uc-catalog-overflow-repair-20261204">
+/* El contenido de Academia debe crecer con sus cursos; nunca quedar encerrado ni recortado. */
+html body section#academia.academy{
+  display:block!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+  overflow-x:clip!important;
+  overflow-y:visible!important;
+  contain:none!important;
+  clip-path:none!important;
+}
+html body section#academia.academy > .wrap,
+html body section#academia.academy .uc-expanded-catalog,
+html body section#academia.academy .uc-catalog-grid{
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+  contain:none!important;
+}
+html body section#academia.academy .uc-catalog-grid{
+  grid-auto-rows:auto!important;
+  align-items:stretch!important;
+}
+html body section#academia.academy .uc-catalog-grid > article.uc-course-card{
+  height:auto!important;
+  min-height:370px!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+@media(max-width:560px){
+  html body section#academia.academy .uc-catalog-grid > article.uc-course-card{
+    min-height:0!important;
+  }
+}
+</style>
+
 </body>
 </html>
