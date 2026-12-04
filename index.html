@@ -3969,6 +3969,42 @@ html body main section .portfolio-template .template-copy{
 }
 </style>
 
+<!-- ESPACIADO Y PROPORCIONES DEL CATÁLOGO -->
+<style id="uc-catalog-spacing-fix">
+html body #academia .uc-expanded-catalog{margin:48px 0 64px!important;padding:clamp(24px,4vw,44px)!important}
+html body #academia .uc-catalog-head{margin-bottom:34px!important}
+html body #academia .uc-catalog-grid{gap:24px!important;align-items:stretch!important}
+html body #academia .uc-course-card{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ gap:0!important;min-height:330px!important;height:100%!important;
+ padding:26px!important;overflow:visible!important;
+}
+html body #academia .uc-course-card>span{display:block!important;margin:0 0 10px!important;line-height:1.5!important}
+html body #academia .uc-course-card h4{display:block!important;margin:0 0 14px!important;line-height:1.4!important}
+html body #academia .uc-course-card p{display:block!important;margin:0 0 20px!important;line-height:1.8!important}
+html body #academia .uc-course-card small{
+ display:block!important;width:100%!important;box-sizing:border-box!important;
+ margin-top:auto!important;padding:16px 0 12px!important;
+ border-top:1px solid #6e5938!important;line-height:1.7!important;
+}
+html body #academia .uc-course-card button{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ align-self:flex-start!important;white-space:normal!important;text-align:center!important;
+ margin:8px 0 0!important;padding:12px 18px!important;min-height:44px!important;
+ line-height:1.4!important;
+}
+html body #academia .uc-catalog-note{margin:32px 0 0!important;padding-top:22px!important;line-height:1.85!important}
+html body #academia .uc-expanded-catalog+section{margin-top:64px!important}
+@media(max-width:900px){
+ html body #academia .uc-catalog-grid{gap:20px!important}
+ html body #academia .uc-course-card{min-height:310px!important}
+}
+@media(max-width:620px){
+ html body #academia .uc-expanded-catalog{margin:36px 0 48px!important;padding:20px!important}
+ html body #academia .uc-course-card{min-height:0!important;padding:22px!important}
+ html body #academia .uc-course-card small{margin-top:18px!important}
+}
+</style>
 <!-- IDENTIDAD VISUAL REFINADA · NEGRO, BLANCO Y ACENTOS DORADOS -->
 <style id="uc-unified-black-gold-final">
 :root{color-scheme:dark}
