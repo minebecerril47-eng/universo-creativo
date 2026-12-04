@@ -4124,5 +4124,99 @@ html body #academia .uc-catalog-note{
 }
 </style>
 
+
+<!-- CORRECCION REAL DEL CATÁLOGO · RECTÁNGULOS UNIFORMES -->
+<style id="uc-catalog-final-rectangles-20261204">
+/* La sección y sus tarjetas quedan en negro; solo el dorado funciona como acento. */
+html body #academia.academy{
+  background:#050505!important;
+  background-image:none!important;
+  color:#fff!important;
+}
+html body #academia .uc-expanded-catalog{
+  display:block!important;width:100%!important;max-width:100%!important;
+  margin:54px 0 60px!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+}
+html body #academia .uc-catalog-head{
+  max-width:900px!important;margin:0 0 30px!important;padding:0!important;
+}
+html body #academia .uc-catalog-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(370px,auto)!important;
+  align-items:stretch!important;justify-items:stretch!important;
+  gap:20px!important;width:100%!important;margin:0!important;padding:0!important;
+  background:transparent!important;border:0!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card{
+  box-sizing:border-box!important;display:flex!important;flex-direction:column!important;
+  align-items:stretch!important;justify-content:flex-start!important;
+  width:100%!important;min-width:0!important;min-height:370px!important;height:100%!important;
+  margin:0!important;padding:25px!important;overflow:visible!important;
+  background:#080808!important;background-image:none!important;
+  color:#fff!important;border:1px solid #6e5938!important;border-radius:8px!important;
+  box-shadow:none!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card > span{
+  display:block!important;flex:0 0 auto!important;margin:0 0 14px!important;
+  padding:0!important;color:#c9a96e!important;background:transparent!important;
+  border:0!important;font-size:11px!important;line-height:1.5!important;
+  font-weight:700!important;letter-spacing:1.3px!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card h4{
+  display:block!important;flex:0 0 auto!important;margin:0 0 14px!important;
+  padding:0!important;color:#fff!important;background:transparent!important;
+  border:0!important;font-size:19px!important;line-height:1.35!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card p{
+  display:block!important;flex:1 1 auto!important;margin:0 0 18px!important;
+  padding:0!important;color:#fff!important;background:transparent!important;
+  border:0!important;font-size:14px!important;line-height:1.7!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card small{
+  display:block!important;flex:0 0 auto!important;width:100%!important;
+  box-sizing:border-box!important;margin:auto 0 16px!important;padding:13px 0 0!important;
+  color:#fff!important;background:transparent!important;
+  border:0!important;border-top:1px solid #6e5938!important;
+  font-size:13px!important;line-height:1.6!important;
+}
+html body #academia .uc-catalog-grid > article.uc-course-card button{
+  display:flex!important;flex:0 0 auto!important;align-self:flex-start!important;
+  justify-content:center!important;align-items:center!important;
+  width:auto!important;max-width:100%!important;min-height:44px!important;
+  margin:0!important;padding:11px 17px!important;
+  color:#fff!important;background:#080808!important;
+  border:1px solid #c9a96e!important;border-radius:3px!important;
+  box-shadow:none!important;font-size:11px!important;font-weight:700!important;
+  line-height:1.4!important;white-space:normal!important;text-align:center!important;
+}
+html body #academia .uc-catalog-note{
+  display:block!important;width:100%!important;box-sizing:border-box!important;
+  margin:28px 0 0!important;padding:18px 0 0!important;
+  color:#fff!important;background:transparent!important;
+  border:0!important;border-top:1px solid #6e5938!important;
+  font-size:13px!important;line-height:1.8!important;
+}
+@media(max-width:900px){
+ html body #academia .uc-catalog-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(350px,auto)!important;gap:18px!important;
+ }
+ html body #academia .uc-catalog-grid > article.uc-course-card{
+  min-height:350px!important;padding:22px!important;
+ }
+}
+@media(max-width:560px){
+ html body #academia .uc-catalog-grid{
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-rows:auto!important;gap:16px!important;
+ }
+ html body #academia .uc-catalog-grid > article.uc-course-card{
+  min-height:0!important;height:auto!important;padding:21px!important;
+ }
+}
+</style>
+
 </body>
 </html>
