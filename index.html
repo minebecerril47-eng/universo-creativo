@@ -3969,53 +3969,58 @@ html body main section .portfolio-template .template-copy{
 }
 </style>
 
-<!-- IDENTIDAD VISUAL UNIFICADA · NEGRO, BLANCO Y DORADO -->
+<!-- IDENTIDAD VISUAL REFINADA · NEGRO, BLANCO Y ACENTOS DORADOS -->
 <style id="uc-unified-black-gold-final">
 :root{color-scheme:dark}
 html,body{background:#050505!important;color:#fff!important}
 body{background-image:none!important}
-header,main,footer,section,article,aside,.wrap,.nav,.mission-grid,
-.teacher,.teacher-body,.specialty-card,.path-card,.level,.discovery-card,
-.uc-course-card,.demo-card,.showcase-card,.showcase-body,.showcase-note,
+header,main,footer,section{background-color:#050505!important;color:#fff!important}
+h1,h2,h3,h4,h5,h6,p,li,label,strong,small,figcaption{color:#fff!important}
+.kicker,.section-index,.specialty-number,.demo-meta,.showcase-meta,
+.uc-course-card>span,.discovery-card>span,.brand small{color:#c9a96e!important}
+a{color:#e8d3a7!important}
+.teacher,.specialty-card,.path-card,.level,.discovery-card,
+.uc-course-card,.demo-card,.showcase-card,.showcase-note,
 .portfolio-guide,.portfolio-template,.portfolio-showcase,.portfolio-profile,
 .portfolio-step,.tool-card,.op-card,.access-card,.access-note,.price,
-.application-template,.interview-question,.career-warning,.role-map,
-.application-kit,.interview-simulator,.access-tools{
- background-color:#050505!important;
- color:#fff!important;
+.application-template,.interview-question,.career-warning,.role-map{
+ box-sizing:border-box;background:#080808!important;color:#fff!important;
+ border:1px solid #6e5938!important;border-radius:12px!important;
+ box-shadow:none!important;
 }
-header,footer,.teacher,.specialty-card,.path-card,.level,.discovery-card,
-.uc-course-card,.demo-card,.showcase-card,.showcase-note,.portfolio-guide,
-.portfolio-template,.portfolio-showcase,.portfolio-profile,.portfolio-step,
-.tool-card,.op-card,.access-card,.access-note,.price,.application-template,
-.interview-question,.career-warning,.role-map{
- border-color:#c9a96e!important;
-}
-h1,h2,h3,h4,h5,h6,p,li,label,strong,small,span,summary,figcaption,
+.teacher-body,.showcase-body{background:transparent!important;color:#fff!important}
 .teacher-body *, .specialty-card *, .path-card *, .level *,
 .discovery-card *, .uc-course-card *, .demo-card *, .showcase-card *,
 .portfolio-guide *, .portfolio-template *, .portfolio-showcase *,
 .portfolio-profile *, .portfolio-step *, .tool-card *, .op-card *,
-.access-card *, .price *, .application-template *{
- color:#fff!important;
-}
-.kicker,.specialty-number,.demo-meta,.showcase-meta,
-.uc-course-card>span,.discovery-card>span,.brand small{
- color:#c9a96e!important;
-}
-a{color:#e8d3a7!important}
+.access-card *, .price *, .application-template *{color:#fff!important}
+.uc-course-card>span,.discovery-card>span,.demo-meta,.showcase-meta,
+.teacher .order,.specialty-number{color:#c9a96e!important}
+.uc-course-card{min-width:0;min-height:280px;height:auto;padding:22px!important}
+.uc-course-card h4{line-height:1.35}
+.path-card{min-width:0;min-height:250px;height:auto;border-width:1px!important;padding:25px!important}
+.level{min-width:0;height:auto}
+.discovery-card{min-width:0;min-height:245px;height:auto}
+.teacher{overflow:hidden}
+.teacher img{display:block;max-width:100%;object-fit:cover}
+.demo-card,.showcase-card,.tool-card,.op-card,.access-card,.price{min-width:0;height:auto}
+.showcase-art{border:0!important}
 button,.btn,.a11y-button,.template-copy,select,input,textarea{
- background:#050505!important;
- color:#fff!important;
- border-color:#c9a96e!important;
+ background:#080808!important;color:#fff!important;border:1px solid #c9a96e!important;
 }
 button:hover,.btn:hover,.a11y-button:hover,.template-copy:hover{
- background:#17120b!important;color:#e8d3a7!important;
+ background:#17120b!important;color:#e8d3a7!important
 }
 :focus-visible{outline:3px solid #e8d3a7!important;outline-offset:3px!important}
-.header-audio-panel,.quick-audio,.a11y-voice{background:#050505!important;color:#fff!important;border-color:#c9a96e!important}
+.header-audio-panel,.quick-audio,.a11y-voice{background:#050505!important;color:#fff!important;border-color:#6e5938!important}
 .header-audio-panel strong,.header-audio-panel label,.quick-audio span{color:#fff!important}
 img,video,svg{filter:none}
+@media(max-width:760px){
+ html body #academia .uc-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:560px){
+ html body #academia .uc-catalog-grid{grid-template-columns:1fr!important}
+}
 </style>
 
 </body>
