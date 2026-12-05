@@ -598,3 +598,18 @@ Separamos los recursos gratuitos de práctica de las soluciones comerciales. Fun
 **Actividad:** comparar sistemas en equipo propio o máquina virtual. No instalar ni modificar equipos ajenos.
 
 **Regla profesional:** no introducir datos de clientes, credenciales, capturas privadas ni información de una organización en cuentas personales o herramientas externas sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad ni licenciamiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Operating systems and work environments
+
+Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
+
+**Free practice:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox for local labs: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (free training; some cloud labs may require a subscription): https://learn.microsoft.com/training/
+
+**Professional/commercial options:** Red Hat Enterprise Linux and enterprise support: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
+
+**Practice:** compare systems on your own device or in a virtual machine. Do not install or modify software on someone else's device.
+
+**Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
