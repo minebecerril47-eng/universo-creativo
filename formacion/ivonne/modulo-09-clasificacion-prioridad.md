@@ -323,10 +323,11 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
-- Explicar oralmente cada eje de la matriz; no depender solo de la posición o el color.
-- Usar etiquetas textuales para cada nivel.
-- Acompañar cualquier código de color con palabras.
-- Incluir subtítulos sincronizados y transcripción íntegra.
+- Entregar la matriz y la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, filas y columnas identificadas y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible; no depender solo de la posición de una celda.
+- Explicar oralmente cada eje y cada combinación de la matriz; no depender solo del color.
+- Usar etiquetas textuales para cada nivel y acompañar cualquier código de color con palabras.
+- Incluir subtítulos sincronizados y transcripción íntegra en los videos.
 - Usar ejemplos sintéticos y códigos ficticios.
 - No mostrar incidentes, nombres o datos de empresas reales.
 - No incluir códigos de autenticación, contraseñas ni datos personales.
@@ -336,17 +337,19 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 ## 7. Referencias para preparar la clase
 
-Consultar la política y documentación de la herramienta utilizada en el entorno de demostración. Las siguientes fuentes son referencias de conceptos y gestión de servicios; no establecen una matriz universal de prioridad.
+Las siguientes fuentes ayudan a explicar impacto, urgencia, prioridad y escalamiento. Sus matrices son ejemplos de productos concretos, no reglas universales. La docente debe contrastarlas con el procedimiento real del entorno de demostración.
 
-**Español**
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Dynamics 365: https://learn.microsoft.com/es-es/dynamics365/
-- NIST — Computer Security Resource Center (material de referencia, principalmente en inglés): https://csrc.nist.gov/
+**Español — fuentes oficiales**
+- Atlassian — cómo se utilizan impacto y urgencia para calcular prioridad: https://support.atlassian.com/jira-service-management-cloud/docs/how-impact-and-urgency-are-used-to-calculate-priority/
+- Atlassian — crear una matriz de impacto, urgencia y prioridad: https://support.atlassian.com/jira-service-management-cloud/docs/how-do-i-create-a-matrix-using-impact-and-urgency-values/
+- PagerDuty — conceptos de incidentes y escalamiento: https://support.pagerduty.com/main/docs/escalation-policies
+- NIST — SP 800-61 Rev. 3, recomendaciones para respuesta a incidentes (documento oficial en inglés): https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
-**English (US)**
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Dynamics 365: https://learn.microsoft.com/en-us/dynamics365/
-- NIST — Computer Security Resource Center: https://csrc.nist.gov/
+**English (US) — official references**
+- Atlassian — How impact and urgency are used to calculate priority: https://support.atlassian.com/jira-service-management-cloud/docs/how-impact-and-urgency-are-used-to-calculate-priority/
+- Atlassian — Create an impact urgency priority matrix: https://support.atlassian.com/jira-service-management-cloud/docs/how-do-i-create-a-matrix-using-impact-and-urgency-values/
+- PagerDuty — Escalation Policy Basics: https://support.pagerduty.com/main/docs/escalation-policies
+- NIST — SP 800-61 Rev. 3, Incident Response Recommendations: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
 Las categorías, niveles de prioridad, tiempos y rutas de escalamiento deben validarse contra el procedimiento vigente de la organización. No afirmar que una guía general sustituye las obligaciones contractuales o de seguridad.
 
@@ -751,11 +754,16 @@ Categories, priority levels, response times, and escalation paths must be valida
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
-**Práctica gratuita:** Jira Service Management (comparar límites de plan y uso): https://www.atlassian.com/software/jira/service-management · GLPI: https://glpi-project.org/ · PagerDuty Incident Response (recursos y documentación): https://www.pagerduty.com/
+**Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- Jira Service Management Free: USD 0 para hasta 3 agentes; revisa los límites de funciones, almacenamiento y automatización.
+- GLPI On-Premise Community: software libre y gratuito si se aloja y mantiene en infraestructura propia; requiere servidor, configuración y respaldos. GLPI Network Cloud es de pago.
+- PagerDuty Incident Management Free: USD 0 para hasta 5 usuarios, una guardia y una política de escalamiento; incluye límites de notificaciones y funciones.
+Enlaces oficiales: https://www.atlassian.com/collections/service/pricing · https://www.glpi-project.org/es/ticketing-tool/ · https://www.pagerduty.com/pricing/
 
-**Opciones profesionales de pago:** PagerDuty: https://www.pagerduty.com/pricing/ · Freshservice: https://www.freshworks.com/freshservice/pricing/
-
-**Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- PagerDuty Incident Management Professional: USD 21 por usuario/mes con facturación anual o USD 25 con facturación mensual.
+- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado.
+Los precios pueden variar por región, impuestos, complementos y condiciones de contrato. La matriz y la actividad del curso se pueden completar sin comprar una plataforma.**Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
 
@@ -766,10 +774,15 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
-**Free practice:** Jira Service Management (check current plan limits): https://www.atlassian.com/software/jira/service-management · GLPI: https://glpi-project.org/ · PagerDuty incident-response resources: https://www.pagerduty.com/
+**Free practice and no-cost editions (terms checked December 5, 2026):**
+- Jira Service Management Free: USD 0 for up to 3 agents; check feature, storage, and automation limits.
+- GLPI On-Premise Community: free, open-source software when self-hosted and maintained; requires a server, configuration, and backups. GLPI Network Cloud is paid.
+- PagerDuty Incident Management Free: USD 0 for up to 5 users, one on-call schedule, and one escalation policy; notifications and features are limited.
+Official links: https://www.atlassian.com/collections/service/pricing · https://www.glpi-project.org/en/ticketing-tool/ · https://www.pagerduty.com/pricing/
 
-**Paid professional options:** PagerDuty: https://www.pagerduty.com/pricing/ · Freshservice: https://www.freshworks.com/freshservice/pricing/
-
-**Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
+**Paid professional options (published prices checked December 5, 2026):**
+- PagerDuty Incident Management Professional: USD 21 per user/month billed annually or USD 25 billed monthly.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing.
+Prices may vary by region, taxes, add-ons, and contract terms. The matrix and course activity can be completed without purchasing a platform.**Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
 
 **Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
