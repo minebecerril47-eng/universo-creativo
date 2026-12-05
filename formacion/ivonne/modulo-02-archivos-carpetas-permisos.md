@@ -313,13 +313,16 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 ## 7. Referencias oficiales para preparar la clase
 
-Consultar la documentación vigente antes de grabar. Las funciones y nombres de permisos pueden cambiar según el producto, el tipo de cuenta y la configuración de una organización.
+Consultar la documentación vigente antes de grabar. Los nombres y niveles de permisos dependen de la plataforma, el tipo de cuenta y la configuración de la organización.
 
 - Microsoft Support — compartir archivos y carpetas en OneDrive: https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive
-- Ayuda de Google Drive — compartir y administrar el acceso a archivos y carpetas: https://support.google.com/drive/answer/7166529?hl=es-MX
+- Microsoft Support — administrar el acceso a archivos y carpetas: https://support.microsoft.com/es-es/office/administrar-el-acceso-a-los-archivos-en-onedrive-o-sharepoint
+- Google Drive — compartir archivos y carpetas y administrar permisos: https://support.google.com/drive/answer/7166529?hl=es-MX
 - Apple — organizar archivos en carpetas en el Mac: https://support.apple.com/es-mx/guide/mac-help/mh26885/27/mac/27
+- Ubuntu — permisos de archivos: https://help.ubuntu.com/community/FilePermissions
+- 7-Zip — sitio y documentación oficial: https://www.7-zip.org/
 
-Estas referencias son materiales de consulta. No se exige contratar un servicio ni crear una cuenta para completar la actividad. La academia debe comprobar la página específica de permisos del producto que se muestre en el video antes de grabarlo.
+No se exige contratar un servicio ni crear una cuenta para completar la actividad. Antes de grabar, comprobar los permisos exactos en la versión de la plataforma que se muestre.
 
 ## 8. Lista final de aprobación antes de grabar
 
@@ -660,13 +663,16 @@ Do not use real customer or employer names, email addresses, or documents.
 
 ## 7. Official references for lesson preparation
 
-Check current documentation before recording. Features and permission names may vary by product, account type, and organization settings.
+Check current documentation before recording. Permission names and levels depend on the platform, account type, and organization settings.
 
-- Microsoft Support — Share files and folders in OneDrive: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive
-- Google Drive Help — Share and manage access to files and folders: https://support.google.com/drive/answer/7166529?hl=en-US
-- Apple Support — Organize your files in the Finder on Mac: https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/mac
+- Microsoft Support — share OneDrive files and folders: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-onedrive
+- Microsoft Support — manage access to files and folders: https://support.microsoft.com/en-us/office/manage-access-to-files-in-onedrive-or-sharepoint
+- Google Drive — share files and folders and manage permissions: https://support.google.com/drive/answer/7166529?hl=en
+- Apple — organize files in folders on Mac: https://support.apple.com/guide/mac-help/mh26885/27/mac/27
+- Ubuntu — file permissions: https://help.ubuntu.com/community/FilePermissions
+- 7-Zip — official site and documentation: https://www.7-zip.org/
 
-These are reference materials. Students are not required to purchase a service or create an account to complete the activity. The academy must check the specific permission documentation for any product shown in the video before recording.
+No subscription or account creation is required to complete the activity. Before recording, verify the exact permissions in the platform version shown.
 
 ## 8. Final approval checklist before recording
 
@@ -689,29 +695,37 @@ These are reference materials. Students are not required to purchase a service o
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Archivos, carpetas y permisos
+## 9. Plataformas para practicar y herramientas profesionales · Archivos, carpetas y permisos
 
-Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+**Práctica gratuita:**
+- LibreOffice Writer y Calc: herramientas gratuitas de escritorio para crear archivos y practicar organización local: https://www.libreoffice.org/
+- 7-Zip: compresión y extracción gratuita de archivos: https://www.7-zip.org/
+- Windows Help y Ubuntu Desktop Docs: documentación gratuita sobre archivos y almacenamiento: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs
+- Para la práctica basta con carpetas locales y documentos ficticios; no se requiere cuenta de nube.
 
-**Práctica gratuita:** LibreOffice: https://www.libreoffice.org/ · 7-Zip: https://www.7-zip.org/ · Windows archivos y almacenamiento: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
-
-**Opciones profesionales de pago:** Microsoft 365 para empresas: https://www.microsoft.com/microsoft-365/business · Google Workspace y sus planes: https://workspace.google.com/pricing.html
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Microsoft 365 Business Basic: USD 7 por usuario/mes; Standard: USD 14; Premium: USD 22, con facturación anual.
+- Google Workspace Business Starter: USD 7 por usuario/mes; Standard: USD 14; Plus: USD 22, con compromiso anual. Con plan flexible mensual: USD 8.40, USD 16.80 y USD 26.40 respectivamente.
+Los precios están publicados en USD y pueden variar por país, impuestos, modalidad, Teams y promociones. Los servicios personales gratuitos no ofrecen necesariamente los controles administrativos y de acceso de las ediciones empresariales.
 
 **Actividad:** crear la estructura ficticia localmente y simular los permisos en la matriz. No hace falta crear cuentas, compartir enlaces ni cambiar permisos reales para completar la clase.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
 
+## 10. Practice platforms and professional tools · Files, folders, and permissions
 
----
+**Free practice:**
+- LibreOffice Writer and Calc: free desktop tools for creating files and practicing local organization: https://www.libreoffice.org/
+- 7-Zip: free file compression and extraction: https://www.7-zip.org/
+- Windows Help and Ubuntu Desktop Docs: free documentation about files and storage: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs
+- Local folders and fictional documents are enough for the exercise; no cloud account is required.
 
-## 11. Practice platforms and professional tools · Files, folders, and permissions
-
-Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
-
-**Free practice:** LibreOffice: https://www.libreoffice.org/ · 7-Zip: https://www.7-zip.org/ · Windows files and storage help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
-
-**Paid professional options:** Microsoft 365 for business: https://www.microsoft.com/microsoft-365/business · Google Workspace plans: https://workspace.google.com/pricing.html
+**Paid professional options (published prices checked December 5, 2026):**
+- Microsoft 365 Business Basic: USD 7 per user/month; Standard: USD 14; Premium: USD 22, billed annually.
+- Google Workspace Business Starter: USD 7 per user/month; Standard: USD 14; Plus: USD 22, with an annual commitment. Flexible monthly billing: USD 8.40, USD 16.80, and USD 26.40 respectively.
+Published USD prices may vary by country, taxes, billing model, Teams, and promotions. Free personal services do not necessarily provide the administrative and access controls available in business editions.
 
 **Practice:** create the fictional folder structure locally and simulate the permissions in the matrix. You do not need to create accounts, share links, or change real permissions to complete the lesson.
 
 **Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
+
