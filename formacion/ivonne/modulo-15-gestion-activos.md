@@ -57,11 +57,15 @@ No corregimos basándonos en suposiciones. No fusionamos registros si no sabemos
 Documentamos el valor anterior, el nuevo valor, la fuente que lo confirmó y quién autorizó el cambio.”
 
 ### Escena 5 · Demostración con datos sintéticos (16:00–22:00)
-**En pantalla:** inventario de prueba:
-- AST-1001, laptop de muestra, asignada, estado operativo.
-- AST-1002, monitor de muestra, disponible.
-- AST-1003, laptop de muestra, estado por verificar.
-- AST-1003, segundo registro duplicado, fuente no confirmada.
+**En pantalla:** extracto del inventario sintético de ocho filas:
+- AST-1001, laptop, asignada, Soporte TI.
+- AST-1002, monitor, disponible, Soporte TI.
+- AST-1003, laptop, por verificar, Soporte TI.
+- AST-1003, docking station, asignada, Puesto de trabajo.
+- AST-1004, licencia de software, activa, Administración de software.
+- AST-1005, impresora, en mantenimiento, Soporte TI.
+- AST-1006, switch de red, pendiente de confirmación, responsable por rol sin completar.
+- AST-1007, laptop, retirada, Gestión de activos.
 
 **IVONNE dice:**
 “Vamos a revisar un inventario ficticio.
@@ -106,21 +110,32 @@ Recuerda: no borramos ni reasignamos activos por intuición. Documentamos cada c
 
 ## 2. Práctica del estudiante
 
-Inventario ficticio de 8 filas con identificadores AST-1001 a AST-1007, un duplicado, dos estados pendientes y un responsable por rol faltante.
+Utiliza estas ocho filas completamente ficticias. El identificador AST-1003 aparece en dos tipos de activo distintos; hay dos estados pendientes y un registro sin responsable por rol. No elimines ni fusiones filas.
+
+| ID ficticio | Tipo | Estado | Responsable por rol | Última revisión | Fuente de ejemplo | Observaciones |
+|---|---|---|---|---|---|---|
+| AST-1001 | Laptop | Asignado | Soporte TI | 2026-11-30 | Acta simulada A-01 | Registro de práctica |
+| AST-1002 | Monitor | Disponible | Soporte TI | 2026-11-30 | Inventario simulado I-02 | Registro de práctica |
+| AST-1003 | Laptop | Por verificar | Soporte TI | 2026-11-29 | Inventario simulado I-03 | Identificador repetido |
+| AST-1003 | Docking station | Asignado | Puesto de trabajo | 2026-11-29 | Acta simulada A-04 | Mismo ID, tipo distinto |
+| AST-1004 | Licencia de software | Activa | Administración de software | 2026-11-25 | Registro de licencias L-04 | Renovación ficticia 2027-03-31 |
+| AST-1005 | Impresora | En mantenimiento | Soporte TI | 2026-12-01 | Orden simulada M-05 | Fecha de retorno pendiente |
+| AST-1006 | Switch de red | Pendiente de confirmación | — | 2026-11-20 | Fuente no confirmada | Falta responsable por rol |
+| AST-1007 | Laptop | Retirado | Gestión de activos | 2026-11-18 | Acta simulada R-07 | Borrado seguro no confirmado |
 
 **Tareas:**
-1. Identificar duplicados posibles sin eliminarlos.
-2. Marcar datos incompletos.
-3. Definir qué fuente autorizada confirmaría cada campo.
-4. Proponer un registro de cambios.
-5. Diseñar una revisión periódica con responsable, fecha y evidencia.
-6. Explicar qué información no debe incluirse en el inventario de práctica.
+1. Marcar AST-1003 como posible colisión de identificador; no decidir que sea el mismo activo.
+2. Identificar los dos estados pendientes y el responsable faltante.
+3. Indicar qué fuente autorizada confirmaría cada dato.
+4. Proponer una bitácora que conserve valor anterior, valor nuevo, evidencia y autorización.
+5. Diseñar una revisión periódica con responsable, fecha y evidencia según la política ficticia.
+6. Explicar qué información no debe incluirse en un inventario público.
 
-**Entregable:** inventario depurado con observaciones, bitácora de cambios propuesta y checklist de revisión.
+**Entregable:** inventario con observaciones, bitácora de cambios propuesta y checklist de revisión.
 
 ## 3. Plantilla de inventario
 
-| ID ficticio | Tipo | Estado | Responsable por rol | Última revisión | Fuente confirmada | Observaciones |
+| ID ficticio | Tipo | Estado | Responsable por rol | Última revisión | Renovación/vencimiento (si aplica) | Fuente confirmada | Observaciones |
 |---|---|---|---|---|---|---|
 
 **Bitácora:** fecha, ID, campo, valor anterior, valor nuevo, evidencia, autorización y responsable.
@@ -136,11 +151,23 @@ Inventario ficticio de 8 filas con identificadores AST-1001 a AST-1007, un dupli
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Tablas con encabezados; explicación oral; no depender del color.
-- Datos completamente sintéticos.
-- NIST CSRC: https://csrc.nist.gov/
-- Microsoft Learn: https://learn.microsoft.com/es-es/
-- Atlassian Assets: https://www.atlassian.com/software/jira/service-management/features/asset-and-configuration-management
+- Entregar inventarios y bitácoras en formato compatible con lectores de pantalla, con encabezados estructurados, columnas identificadas y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- No depender solo del color para indicar estado; acompañar con texto.
+- Describir verbalmente tablas, diagramas y cambios relevantes para personas invidentes; para personas con discapacidad auditiva, usar subtítulos sincronizados y transcripción completa.
+- Usar solo identificadores, fuentes y roles ficticios en la práctica.
+- No incluir números de serie reales, nombres, direcciones privadas, credenciales, claves de recuperación ni ubicaciones sensibles.
+- Aplicar mínimo privilegio al inventario real; separar consulta, edición y exportación.
+- Conservar trazabilidad de retiro y borrado seguro según política; no publicar inventarios internos.
+
+**Referencias oficiales**
+- CIS Control 1 — inventario y control de activos empresariales: https://www.cisecurity.org/controls/inventory-and-control-of-enterprise-assets
+- CIS Control 2 — inventario y control de activos de software: https://www.cisecurity.org/controls/inventory-and-control-of-software-assets
+- NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
+- GLPI — documentación del módulo de activos: https://help.glpi-project.org/documentation/modules/assets
+- Microsoft Intune — inventario y administración de dispositivos: https://learn.microsoft.com/en-us/intune/device-management/overview
+- Snipe-IT — documentación: https://snipe-it.readme.io/
+- Lansweeper — límites del plan gratuito: https://docs.lansweeper.com/docs/whats-included-in-the-free-plan
 
 ## 6. Control de producción
 - [x] Guion bilingüe, práctica, plantilla y rúbrica interna.
@@ -200,11 +227,15 @@ Do not correct records based on assumptions. Do not merge entries if you do not 
 Document the previous value, new value, confirming source, and who authorized the change.”
 
 ### Scene 5 · Demonstration with synthetic data (16:00–22:00)
-**On screen:** practice inventory:
-- AST-1001, sample laptop, assigned, operational.
-- AST-1002, sample monitor, available.
-- AST-1003, sample laptop, status pending verification.
-- AST-1003, second duplicate record, source unconfirmed.
+**On screen:** excerpt from the eight-row synthetic inventory:
+- AST-1001, laptop, assigned, IT Support.
+- AST-1002, monitor, available, IT Support.
+- AST-1003, laptop, pending verification, IT Support.
+- AST-1003, docking station, assigned, Workplace.
+- AST-1004, software license, active, Software Administration.
+- AST-1005, printer, under maintenance, IT Support.
+- AST-1006, network switch, pending confirmation, role-based owner missing.
+- AST-1007, laptop, retired, Asset Management.
 
 **IVONNE says:**
 “Let's review a fictional inventory.
@@ -249,21 +280,32 @@ See you in the next module!”
 
 ## 2. Learner practice
 
-Use a fictional inventory with eight rows, IDs AST-1001 through AST-1007, one duplicate, two pending statuses, and one missing role-based owner.
+Use these eight fully fictional rows. The identifier AST-1003 appears with two different asset types; there are two pending statuses and one record with a missing role-based owner. Do not delete or merge rows.
+
+| Fictional ID | Type | Status | Role-based owner | Last review | Example source | Notes |
+|---|---|---|---|---|---|---|
+| AST-1001 | Laptop | Assigned | IT Support | 2026-11-30 | Simulated handover A-01 | Practice record |
+| AST-1002 | Monitor | Available | IT Support | 2026-11-30 | Simulated inventory I-02 | Practice record |
+| AST-1003 | Laptop | Pending verification | IT Support | 2026-11-29 | Simulated inventory I-03 | Repeated identifier |
+| AST-1003 | Docking station | Assigned | Workplace | 2026-11-29 | Simulated handover A-04 | Same ID, different type |
+| AST-1004 | Software license | Active | Software Administration | 2026-11-25 | License record L-04 | Fictional renewal 2027-03-31 |
+| AST-1005 | Printer | Under maintenance | IT Support | 2026-12-01 | Simulated work order M-05 | Return date pending |
+| AST-1006 | Network switch | Pending confirmation | — | 2026-11-20 | Source unconfirmed | Role-based owner missing |
+| AST-1007 | Laptop | Retired | Asset Management | 2026-11-18 | Simulated retirement R-07 | Secure erasure not confirmed |
 
 **Tasks:**
-1. Identify possible duplicates without deleting them.
-2. Flag incomplete data.
-3. Identify which authorized source could confirm each field.
-4. Propose a change log.
-5. Design a periodic review with owner, date, and evidence.
-6. Explain what information must not be included in the practice inventory.
+1. Flag AST-1003 as a possible identifier collision; do not assume both rows represent the same asset.
+2. Identify the two pending statuses and the missing owner role.
+3. State which authorized source could confirm each field.
+4. Propose a change log that preserves the previous value, new value, evidence, and authorization.
+5. Design a periodic review with an owner, date, and evidence according to the fictional policy.
+6. Explain what must not be included in a public inventory.
 
-**Deliverable:** annotated cleaned inventory, proposed change log, and review checklist.
+**Deliverable:** annotated inventory, proposed change log, and review checklist.
 
 ## 3. Inventory template
 
-| Fictional ID | Type | Status | Role-based owner | Last review | Confirmed source | Notes |
+| Fictional ID | Type | Status | Role-based owner | Last review | Renewal/expiration (if applicable) | Confirmed source | Notes |
 |---|---|---|---|---|---|---|
 
 **Change log:** date, ID, field, previous value, new value, evidence, authorization, and owner.
@@ -279,11 +321,23 @@ Use a fictional inventory with eight rows, IDs AST-1001 through AST-1007, one du
 
 ## 5. Accessibility, privacy, and references
 
-- Tables with headers; spoken explanation; do not rely on color.
-- Entirely synthetic data.
-- NIST CSRC: https://csrc.nist.gov/
-- Microsoft Learn: https://learn.microsoft.com/en-us/
-- Atlassian Assets: https://www.atlassian.com/software/jira/service-management/features/asset-and-configuration-management
+- Provide inventories and change logs in a screen-reader-friendly format, with structured headings, identified columns, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Do not rely on color alone to show status; include text.
+- Verbally describe tables, diagrams, and important changes for blind people; provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use only fictional identifiers, sources, and roles in the practice.
+- Do not include real serial numbers, names, private addresses, credentials, recovery keys, or sensitive locations.
+- Apply least privilege to real inventories; separate viewing, editing, and exporting.
+- Preserve retirement and secure-erasure traceability according to policy; do not publish internal inventories.
+
+**Official references**
+- CIS Control 1 — Inventory and Control of Enterprise Assets: https://www.cisecurity.org/controls/inventory-and-control-of-enterprise-assets
+- CIS Control 2 — Inventory and Control of Software Assets: https://www.cisecurity.org/controls/inventory-and-control-of-software-assets
+- NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
+- GLPI — asset module documentation: https://help.glpi-project.org/documentation/modules/assets
+- Microsoft Intune — device inventory and management: https://learn.microsoft.com/en-us/intune/device-management/overview
+- Snipe-IT — documentation: https://snipe-it.readme.io/
+- Lansweeper — free plan limits: https://docs.lansweeper.com/docs/whats-included-in-the-free-plan
 
 ## 6. Production control
 - [x] Bilingual script, practice, template, and internal rubric.
@@ -301,9 +355,19 @@ Use a fictional inventory with eight rows, IDs AST-1001 through AST-1007, one du
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
-**Práctica gratuita:** GLPI (inventario y gestión de servicios, software libre): https://glpi-project.org/ · Snipe-IT (gestión de activos de código abierto): https://snipeitapp.com/ · LibreOffice Calc: https://www.libreoffice.org/
+**Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- GLPI On-Premise Community: software libre y gratuito autohospedado; requiere servidor, configuración, actualizaciones y respaldos.
+- Snipe-IT Self-Hosted: software libre y gratuito; la organización mantiene servidor, seguridad y actualizaciones.
+- Lansweeper Free: sin costo ni tarjeta para empezar; incluye detalles completos de los primeros 100 activos licenciados, mientras los activos adicionales muestran información básica. Incluye una prueba Enterprise de 14 días.
+- LibreOffice Calc para inventario y bitácora sin subir datos.
+Enlaces: https://glpi-project.org/ · https://snipeitapp.com/ · https://docs.lansweeper.com/docs/get-started-with-lansweeper-free · https://www.libreoffice.org/
 
-**Opciones profesionales/comerciales:** Lansweeper (planes y capacidades según edición): https://www.lansweeper.com/pricing/ · ServiceNow IT Asset Management: https://www.servicenow.com/products/it-asset-management.html
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Snipe-IT Hosted Basic: USD 39.99/mes; Small Business: USD 99.99/mes; Dedicated: USD 249.99/mes. La facturación anual ofrece descuento; incluye alojamiento, mantenimiento y actualizaciones.
+- GLPI Network Public Cloud: desde EUR 19 por usuario/mes, sin IVA; infraestructura y respaldos administrados.
+- Lansweeper Starter: desde USD 245/mes con facturación anual, hasta 2,000 activos; los planes superiores dependen del inventario y las funciones.
+- ServiceNow IT Asset Management: cotización empresarial según módulos, usuarios y alcance.
+Los precios y límites pueden cambiar por región, moneda, impuestos y contrato. La práctica se completa con datos sintéticos en una hoja local; no se necesita contratar una plataforma.
 
 **Actividad:** construir inventario ficticio con tipo, estado, responsable por rol y ciclo de vida. No registrar números de serie reales ni ubicaciones sensibles en repositorios públicos.
 
@@ -316,9 +380,19 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
-**Free practice:** GLPI (free software for inventory and service management): https://glpi-project.org/ · Snipe-IT (open-source asset management): https://snipeitapp.com/ · LibreOffice Calc: https://www.libreoffice.org/
+**Free practice and no-cost editions (terms checked December 5, 2026):**
+- GLPI On-Premise Community: free, open-source, self-hosted software; requires a server, configuration, updates, and backups.
+- Snipe-IT Self-Hosted: free, open-source software; the organization maintains the server, security, and updates.
+- Lansweeper Free: no cost and no credit card to start; full details for the first 100 licensed assets, while additional assets show basic information. Includes a 14-day Enterprise trial.
+- LibreOffice Calc for inventory and change logs without uploading data.
+Links: https://glpi-project.org/ · https://snipeitapp.com/ · https://docs.lansweeper.com/docs/get-started-with-lansweeper-free · https://www.libreoffice.org/
 
-**Professional/commercial options:** Lansweeper (plans and capabilities vary by edition): https://www.lansweeper.com/pricing/ · ServiceNow IT Asset Management: https://www.servicenow.com/products/it-asset-management.html
+**Paid professional options (published prices checked December 5, 2026):**
+- Snipe-IT Hosted Basic: USD 39.99/month; Small Business: USD 99.99/month; Dedicated: USD 249.99/month. Annual billing is discounted; hosting, maintenance, and upgrades are included.
+- GLPI Network Public Cloud: starting at EUR 19 per user/month, excluding VAT; managed infrastructure and backups.
+- Lansweeper Starter: starting at USD 245/month billed annually, up to 2,000 assets; higher plans depend on inventory size and features.
+- ServiceNow IT Asset Management: enterprise quote based on modules, users, and scope.
+Prices and limits may change by region, currency, taxes, and contract. The practice can be completed with synthetic data in a local spreadsheet; no platform purchase is required.
 
 **Practice:** build a fictional inventory with asset type, status, role-based owner, and lifecycle. Do not place real serial numbers or sensitive locations in public repositories.
 
