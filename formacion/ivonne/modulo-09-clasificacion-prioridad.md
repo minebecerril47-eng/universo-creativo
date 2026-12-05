@@ -335,6 +335,7 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 - No enseñar a investigar incidentes de seguridad fuera de la autorización.
 - Mantener la rúbrica y respuestas de POLO fuera de la versión del estudiante.
 
+- Describir verbalmente los ejes, celdas y niveles de prioridad para personas invidentes; para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa, sin comunicar prioridades solo mediante sonidos.
 ## 7. Referencias para preparar la clase
 
 Las siguientes fuentes ayudan a explicar impacto, urgencia, prioridad y escalamiento. Sus matrices son ejemplos de productos concretos, no reglas universales. La docente debe contrastarlas con el procedimiento real del entorno de demostración.
@@ -697,6 +698,7 @@ After classifying Case B, you learn that two additional departments are also aff
 - Do not teach investigation of security incidents beyond authorization.
 - Keep POLO's rubric and answer key out of learner-facing material.
 
+- Verbally describe the axes, cells, and priority levels for blind people; for people with hearing disabilities, provide synchronized captions and a complete transcript, and never communicate priorities through sound alone.
 ## 7. References for lesson preparation
 
 These sources help explain impact, urgency, priority, and escalation. Their matrices are examples for specific products, not universal rules. The instructor must compare them with the real procedure in the demonstration environment.
