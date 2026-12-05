@@ -2658,7 +2658,7 @@ function setLanguage(value){
   if(!trimmed)continue;
   const english=fallbackEnglish[trimmed];
   if(english!==undefined){
-   const leading=original.match(/^\\s*/)?.[0]||"";
+   const leading=original.match(/^\s*/)?.[0]||"";
    const trailing=original.match(/\\s*$/)?.[0]||"";
    fallbackNode.nodeValue=leading+(value==="en"?english:trimmed)+trailing;
   }
