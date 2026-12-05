@@ -766,3 +766,18 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 **Actividad:** crear tickets ficticios con categoría, impacto, prioridad, responsable, estado y consentimiento. No cargar datos de clientes reales en cuentas de práctica.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
+
+
+---
+
+## 11. Practice platforms and professional tools · Professional ticket recording
+
+Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
+
+**Free practice:** GLPI (service and asset management, free software): https://glpi-project.org/ · osTicket (open-source ticketing): https://osticket.com/ · Jira Service Management (check the current scope of its free edition): https://www.atlassian.com/software/jira/service-management
+
+**Paid professional options:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · Zendesk: https://www.zendesk.com/pricing/
+
+**Practice:** create fictional tickets with category, impact, priority, owner, status, and consent. Never upload real customer data to practice accounts.
+
+**Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
