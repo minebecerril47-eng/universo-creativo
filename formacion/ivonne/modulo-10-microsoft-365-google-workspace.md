@@ -751,9 +751,11 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 ## 5. Accessibility, privacy, and production control
 
-- Explain controls and on-screen changes aloud.
-- Do not rely on color or icons alone.
-- Prepare captions and a complete transcript.
+- Provide ticket templates and guides in a screen-reader-friendly format, with structured headings, labeled fields, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus in controls.
+- Verbally describe panels, permissions, and important screen changes for blind people; images that convey information need text alternatives.
+- Provide synchronized captions and a full transcript for people with hearing disabilities; do not communicate instructions through speech or sound alone.
+- Do not rely on color or icons alone; pair each status with text.
 - Keep zoom and text size readable.
 - Do not show real names, email addresses, calendars, or notifications.
 - Use controlled demo accounts and synthetic files.
