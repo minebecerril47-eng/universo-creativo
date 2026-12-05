@@ -637,3 +637,18 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 **Actividad:** activar MFA solo en cuenta propia de prueba. Guardar códigos de recuperación de forma segura; nunca entregarlos ni incluirlos en ejercicios.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Accounts, passwords, and multifactor authentication
+
+Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
+
+**Free practice:** Microsoft Authenticator: https://www.microsoft.com/security/mobile-authenticator-app · Google Authenticator: https://support.google.com/accounts/answer/1066447 · Bitwarden (personal plan and limits): https://bitwarden.com/pricing/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+
+**Paid professional options:** Microsoft Entra ID (advanced capabilities depend on licensing): https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Bitwarden Teams/Enterprise: https://bitwarden.com/business/
+
+**Practice:** enable MFA only on your own test account. Store recovery codes securely; never share them or include them in assignments.
+
+**Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
