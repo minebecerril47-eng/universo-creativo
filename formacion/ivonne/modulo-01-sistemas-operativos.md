@@ -1,0 +1,583 @@
+# IVONNE · Módulo 01 — Sistemas operativos y entorno de trabajo
+## 1. Ficha académica
+
+**Título de la clase:** Conoce tu sistema operativo antes de solucionar un problema.
+
+**Objetivo observable:** al terminar, el estudiante podrá identificar el sistema operativo y su versión, localizar información básica del dispositivo, distinguir memoria de almacenamiento y elaborar una ficha inicial sin revelar datos privados ni cambiar configuraciones sensibles.
+
+**Resultado entregable:** una ficha de diagnóstico básico de un equipo propio autorizado o de un escenario completamente ficticio.
+
+**Conocimientos previos:** ninguno.
+
+**Materiales:** computadora o capturas de un entorno de demostración; plantilla de ficha incluida al final; procesador de texto o papel. No se necesita instalar software.
+
+**Regla de seguridad:** el estudiante no debe compartir números de serie, identificadores de dispositivo, nombres de usuario, direcciones IP, claves de producto, contraseñas, códigos de autenticación ni capturas que revelen información personal. Para la actividad se recomienda usar el caso ficticio incluido.
+
+## 2. Guion hablado de IVONNE
+
+### Escena 1 · Bienvenida (00:00–01:20)
+
+**En pantalla:** portada de la clase: “Módulo 01 · Sistemas operativos”. Debajo: “Observar primero. Cambiar después”.
+
+**IVONNE dice:**
+
+“¡Hola! Bienvenidas y bienvenidos. Soy IVONNE y hoy vamos a comenzar por una habilidad esencial para trabajar en soporte digital: conocer el sistema operativo y la información básica de un dispositivo.
+
+Tal vez alguna vez te han dicho: ‘mi computadora está lenta’, ‘no encuentro un archivo’ o ‘un programa no funciona’. Antes de intentar arreglar algo, necesitamos saber en qué equipo estamos trabajando y qué información podemos consultar de manera segura.
+
+No te preocupes si nunca has hecho esto. Vamos paso a paso. Hoy no vamos a modificar configuraciones delicadas ni a instalar programas. Nuestro primer trabajo será observar, identificar y registrar.”
+
+### Escena 2 · ¿Qué es un sistema operativo? (01:20–03:30)
+
+**En pantalla:** esquema sencillo: persona → aplicaciones → sistema operativo → componentes del equipo. Añadir etiquetas legibles, no depender solo del color.
+
+**IVONNE dice:**
+
+“Un sistema operativo es el software principal que permite que una computadora o un dispositivo funcione y que podamos utilizar sus recursos. Nos ayuda a abrir aplicaciones, organizar archivos, conectar dispositivos y administrar tareas.
+
+Algunos sistemas operativos de computadora conocidos son Windows, macOS y distintas distribuciones de Linux. En teléfonos también encontramos sistemas como Android y iOS.
+
+Una aplicación no es lo mismo que un sistema operativo. Por ejemplo, un navegador, un procesador de texto o una aplicación de videollamadas funciona sobre el sistema operativo.
+
+¿Por qué nos importa esto en soporte? Porque los pasos para resolver un problema pueden cambiar según el sistema y su versión. Por eso, cuando recibimos una solicitud, primero identificamos el entorno.”
+
+**Nota visual:** mostrar los nombres escritos. No usar logotipos de terceros como elemento central si no son necesarios.
+
+### Escena 3 · Sistema, versión y dispositivo (03:30–05:00)
+
+**En pantalla:** tres tarjetas: “Sistema operativo”, “Versión”, “Tipo de dispositivo”.
+
+**IVONNE dice:**
+
+“Vamos a distinguir tres datos:
+
+Primero, el sistema operativo: por ejemplo, Windows 11, macOS o una distribución de Linux.
+
+Segundo, la versión o compilación que el propio sistema muestra. Es importante copiarla con cuidado, porque dos equipos con el mismo sistema pueden tener versiones distintas.
+
+Tercero, el tipo de dispositivo: computadora portátil, computadora de escritorio o equipo de otro tipo.
+
+No necesitamos publicar el número de serie ni ningún identificador único para completar esta primera ficha. Si una empresa necesita esos datos para inventario, se consultan únicamente mediante su procedimiento autorizado.”
+
+### Escena 4 · Demostración segura en Windows (05:00–08:00)
+
+**En pantalla:** grabación de un equipo de demostración. Antes de grabar, cerrar documentos personales, notificaciones, correo y aplicaciones privadas. Usar una cuenta de práctica y ocultar nombre de usuario y datos identificativos.
+
+**IVONNE dice:**
+
+“Ahora haré una demostración en Windows. Los nombres de algunos menús pueden variar ligeramente según la versión.
+
+Uno: abrimos el menú Inicio.
+
+Dos: entramos en Configuración.
+
+Tres: buscamos la sección Sistema y después Información o Acerca de. En esta pantalla podemos localizar el nombre del sistema y datos de versión del dispositivo.
+
+Cuatro: anotamos únicamente lo necesario para nuestra ficha: sistema operativo, edición si aparece y versión.
+
+Cinco: cerramos la ventana. No necesitamos cambiar nada.
+
+Si tu pantalla tiene otro diseño, no pasa nada. No adivines ni pulses opciones que no reconoces. Puedes consultar la ayuda oficial del fabricante o pedir orientación.”
+
+**En pantalla:** rótulo “Solo consultar. No cambiar”.
+
+### Escena 5 · Demostración segura en macOS y Linux (08:00–10:00)
+
+**En pantalla:** dos segmentos breves con equipos de demostración o capturas preparadas, sin datos de usuario.
+
+**IVONNE dice:**
+
+“En macOS, el menú Apple permite abrir la opción ‘Acerca de esta Mac’, donde se muestra información general del sistema y del modelo. Solo vamos a consultar los datos necesarios.
+
+En Linux, la ubicación depende del entorno de escritorio y de la distribución. Podemos encontrar una sección llamada ‘Acerca de’, ‘Información del sistema’ o equivalente. Si no aparece, consultamos la documentación oficial de la distribución que estemos usando.
+
+Recuerda: no existe una única pantalla idéntica para todos los equipos. Lo profesional es identificar el sistema, confirmar la información y registrar de dónde la obtuvimos.”
+
+### Escena 6 · Memoria y almacenamiento no son lo mismo (10:00–12:30)
+
+**En pantalla:** ilustración simple:
+- Memoria RAM: espacio de trabajo temporal.
+- Almacenamiento: lugar donde se conservan archivos y aplicaciones.
+
+**IVONNE dice:**
+
+“Hay dos conceptos que suelen confundirse: memoria y almacenamiento.
+
+La memoria RAM es un recurso que el equipo utiliza mientras ejecuta programas y tareas. Podemos imaginarla como el espacio de trabajo que tenemos disponible en una mesa.
+
+El almacenamiento es donde se guardan el sistema, las aplicaciones y los archivos, incluso cuando apagamos el equipo. Podemos imaginarlo como un archivador.
+
+Si una computadora está lenta, no debemos concluir automáticamente que le falta memoria o que el disco está lleno. Primero recopilamos síntomas y datos. El diagnóstico requiere pruebas; una sola cifra no explica todo.”
+
+### Escena 7 · Qué información sí y qué información no registrar (12:30–14:00)
+
+**En pantalla:** dos columnas: “Registrar” y “No compartir en la ficha pública”.
+
+**IVONNE dice:**
+
+“En nuestra ficha de práctica podemos registrar el sistema operativo, la versión visible, el tipo general de dispositivo, la fecha de consulta y una observación sencilla.
+
+No compartimos contraseñas, códigos, números de serie, claves de producto, identificadores únicos, direcciones IP internas, nombres personales ni capturas de pantallas privadas.
+
+Si una organización requiere un dato adicional, seguimos sus políticas y pedimos autorización. En soporte, cuidar la información también es parte de resolver bien un problema.”
+
+### Escena 8 · Actividad guiada (14:00–17:00)
+
+**En pantalla:** caso ficticio “Equipo de práctica A”.
+
+**IVONNE dice:**
+
+“Vamos a practicar con un caso ficticio. No necesitas utilizar tu equipo real.
+
+El equipo de práctica A es una computadora portátil. Su ficha de demostración indica Windows 11, versión 23H2. Tiene 8 gigabytes de RAM y una unidad de almacenamiento de 256 gigabytes. La revisión se realizó el 4 de diciembre de 2026. La persona usuaria comenta que algunas aplicaciones tardan en abrir.
+
+¿Qué podemos afirmar? Podemos registrar los datos que nos dieron y el síntoma reportado.
+
+¿Qué no podemos afirmar todavía? No podemos asegurar que la lentitud se deba a la memoria, al almacenamiento, a un virus o a una aplicación específica. Eso requeriría más preguntas y pruebas.
+
+Completa la ficha con esos datos. En observaciones, escribe que el rendimiento lento fue reportado, pero que la causa aún no está determinada.”
+
+### Escena 9 · Comprobación y cierre (17:00–19:00)
+
+**En pantalla:** lista de cinco pasos.
+
+**IVONNE dice:**
+
+“Antes de terminar, comprueba cinco cosas:
+
+Uno: ¿identifiqué el sistema operativo?
+Dos: ¿registré la versión que muestra el entorno?
+Tres: ¿distinguí memoria RAM de almacenamiento?
+Cuatro: ¿evité cambiar configuraciones sin autorización?
+Cinco: ¿protegí los datos privados?
+
+Si respondiste que sí, ya tienes tu primera ficha de observación técnica.
+
+En la siguiente clase aprenderemos a organizar archivos y comprender permisos de acceso. Recuerda: en soporte profesional no se trata de tocar todo rápidamente. Se trata de observar, documentar y actuar con cuidado. ¡Nos vemos en el siguiente módulo!”
+
+---
+
+## 3. Demostración: lista de producción
+
+La persona que grabe debe preparar un entorno limpio y autorizado.
+
+1. Usar un equipo de demostración o una máquina virtual de práctica.
+2. Cerrar correo, mensajería, archivos personales y notificaciones.
+3. Ocultar nombres de cuenta, identificadores, números de serie y cualquier dato personal.
+4. Mostrar únicamente las pantallas necesarias para consultar la información.
+5. No cambiar configuraciones, instalar programas, desactivar protecciones ni ejecutar comandos administrativos.
+6. Añadir subtítulos revisados, transcripción y rótulos legibles.
+7. Describir verbalmente los elementos importantes que aparecen en pantalla.
+8. No presentar la versión de Windows del ejemplo como recomendación universal; los menús cambian con el tiempo.
+
+**Alternativa si no se dispone de equipo para grabar:** usar capturas creadas expresamente para la clase con datos ficticios y rotularlas como “entorno de demostración”. No simular que se ha inspeccionado el dispositivo del estudiante.
+
+## 4. Práctica del estudiante
+
+### Caso de trabajo
+
+**Equipo de práctica A**
+- Tipo: computadora portátil.
+- Sistema operativo informado: Windows 11.
+- Versión informada en la ficha de demostración: 23H2.
+- Memoria RAM: 8 GB.
+- Almacenamiento: 256 GB.
+- Fecha de revisión del caso: 4 de diciembre de 2026.
+- Síntoma reportado: algunas aplicaciones tardan en abrir.
+- Causa: todavía no identificada.
+
+### Instrucciones
+
+1. Copia los datos del caso en la plantilla.
+2. Separa los datos observados de los síntomas reportados.
+3. Escribe una conclusión prudente de dos o tres frases.
+4. Indica dos preguntas que harías antes de investigar la lentitud.
+5. Señala qué información no pedirías ni publicarías.
+
+### Plantilla entregable
+
+| Campo | Respuesta |
+|---|---|
+| Identificador ficticio del caso | Equipo de práctica A |
+| Tipo de dispositivo | |
+| Sistema operativo | |
+| Versión informada | |
+| Memoria RAM | |
+| Almacenamiento | |
+| Fecha de revisión | |
+| Síntoma reportado | |
+| Datos confirmados | |
+| Datos pendientes de confirmar | |
+| Dos preguntas de seguimiento | |
+| Información que debe protegerse | |
+| Conclusión inicial | |
+
+**Nombre sugerido del archivo:** `M01-ficha-sistemas-operativos-iniciales.pdf` o `.docx`.
+
+No incluir información real de un empleador, cliente, familiar o dispositivo ajeno.
+
+## 5. Autoevaluación del estudiante
+
+**Pregunta 1.** ¿Cuál es la función principal de un sistema operativo?
+- A) Permitir que el dispositivo administre sus recursos y ejecute aplicaciones.
+- B) Sustituir todas las aplicaciones.
+- C) Garantizar que nunca ocurran errores.
+
+**Respuesta correcta:** A. El sistema operativo administra recursos y ofrece el entorno para ejecutar aplicaciones; no elimina todos los errores.
+
+**Pregunta 2.** ¿La memoria RAM y el almacenamiento son lo mismo?
+- A) Sí.
+- B) No; cumplen funciones diferentes.
+
+**Respuesta correcta:** B. La RAM se utiliza durante la ejecución de tareas; el almacenamiento conserva archivos y programas.
+
+**Pregunta 3.** Una persona dice que su computadora está lenta. ¿Podemos afirmar de inmediato que necesita más RAM?
+- A) Sí.
+- B) No; primero debemos recopilar información y realizar comprobaciones.
+
+**Respuesta correcta:** B. El síntoma no demuestra por sí solo la causa.
+
+**Pregunta 4.** ¿Debemos incluir el número de serie y la contraseña en una ficha pública de práctica?
+- A) Sí.
+- B) No.
+
+**Respuesta correcta:** B. Son datos que no deben exponerse en el entregable.
+
+**Pregunta 5.** Si no reconocemos una opción de configuración, ¿qué hacemos?
+- A) La cambiamos para probar.
+- B) Nos detenemos, consultamos documentación confiable y solicitamos autorización cuando corresponda.
+
+**Respuesta correcta:** B. No se realizan cambios desconocidos o no autorizados.
+
+## 7. Accesibilidad y control de calidad audiovisual
+
+- Incluir subtítulos sincronizados y una transcripción descargable.
+- Narrar los pasos importantes; no transmitir información solo mediante color, iconos o sonidos.
+- Mantener texto grande, contraste alto y una sola instrucción principal por pantalla.
+- Describir los cambios de pantalla para personas invidentes o con discapacidad auditiva mediante alternativas apropiadas: descripción verbal y subtítulos.
+- Evitar música de fondo que dificulte entender la voz.
+- No acelerar la demostración hasta hacer ilegibles los menús.
+- Proporcionar una versión textual de la actividad y de las preguntas.
+- Revisar ortografía, subtítulos, enlaces y datos ficticios antes de publicar.
+
+## 8. Referencias oficiales para preparar la clase
+
+Consultar la documentación vigente antes de grabar, porque las pantallas y versiones cambian:
+
+- Microsoft Windows — ayuda y aprendizaje: https://support.microsoft.com/windows
+- Apple — manual de uso de macOS: https://support.apple.com/guide/mac-help/welcome/mac
+- Ubuntu — documentación oficial: https://help.ubuntu.com/
+
+Los enlaces son recursos de consulta; no se exige al estudiante crear una cuenta ni contratar un servicio para completar esta clase.
+
+## 9. Lista final de aprobación antes de grabar
+
+- [ ] El guion coincide con el objetivo y el nivel principiante.
+- [ ] La demostración usa un entorno autorizado y sin datos personales.
+- [ ] Las pantallas muestran consultas, no cambios sensibles.
+- [ ] El caso ficticio y la plantilla coinciden.
+- [ ] Las respuestas de autoevaluación están verificadas.
+- [ ] La rúbrica interna de POLO está separada de la versión del estudiante.
+- [ ] Subtítulos, transcripción y alternativas accesibles están preparados.
+- [ ] Los enlaces oficiales abren y corresponden al tema.
+- [ ] El video no se anuncia como grabado hasta que exista una grabación revisada.
+
+---
+
+**Estado del módulo:** guion completo en primera versión. Pendiente de revisión pedagógica, comprobación de capturas en los sistemas que se decida mostrar y aprobación de POLO antes de grabar o publicar.
+
+
+---
+
+# M01 · ENGLISH (US)
+
+# IVONNE · Module 01 — Operating Systems and the Work Environment
+## 1. Course information
+
+**Lesson title:** Get to know your operating system before troubleshooting.
+
+**Observable objective:** By the end of the lesson, the learner will be able to identify an operating system and its version, locate basic device information, distinguish memory from storage, and prepare an initial device record without disclosing private information or changing sensitive settings.
+
+**Deliverable:** a basic diagnostic record for an authorized personal device or a fully fictional scenario.
+
+**Prerequisites:** none.
+
+**Materials:** a computer or screenshots from a demonstration environment; the worksheet included below; a word processor or paper. No software installation is required.
+
+**Safety rule:** Learners must not share serial numbers, device identifiers, usernames, IP addresses, product keys, passwords, authentication codes, or screenshots containing personal information. Use the fictional case supplied in this lesson.
+
+## 2. IVONNE's spoken script
+
+### Scene 1 · Welcome (00:00–01:20)
+
+**On screen:** lesson cover: “Module 01 · Operating Systems”. Subtitle: “Observe first. Change later.”
+
+**IVONNE says:**
+
+“Hello and welcome. I'm IVONNE. Today we'll begin with an essential digital-support skill: identifying an operating system and understanding the basic information about a device.
+
+You may have heard someone say, ‘My computer is slow,’ ‘I can't find a file,’ or ‘An application isn't working.’ Before we try to fix anything, we need to know which device we're working with and what information we can safely check.
+
+Don't worry if you've never done this before. We'll take it one step at a time. Today we won't change sensitive settings or install programs. Our first task is to observe, identify, and document.”
+
+### Scene 2 · What is an operating system? (01:20–03:30)
+
+**On screen:** simple diagram: person → applications → operating system → device components. Use readable labels; do not rely on color alone.
+
+**IVONNE says:**
+
+“An operating system is the main software that allows a computer or device to run and use its resources. It helps us open applications, organize files, connect devices, and manage tasks.
+
+Common computer operating systems include Windows, macOS, and different Linux distributions. Phones use systems such as Android and iOS.
+
+An application is not the same thing as an operating system. A web browser, word processor, or video-call app runs on top of the operating system.
+
+Why does this matter in technical support? Because troubleshooting steps can differ depending on the system and its version. When we receive a support request, we identify the environment first.”
+
+**Visual note:** show the names as text. Third-party logos are unnecessary unless there is a clear teaching reason.
+
+### Scene 3 · System, version, and device type (03:30–05:00)
+
+**On screen:** three cards: “Operating system”, “Version”, “Device type”.
+
+**IVONNE says:**
+
+“Let's distinguish three pieces of information.
+
+First, the operating system—for example, Windows 11, macOS, or a Linux distribution.
+
+Second, the version or build displayed by the system. Record it carefully: two devices using the same operating system may have different versions.
+
+Third, the device type: laptop, desktop computer, or another general device category.
+
+We do not need to publish a serial number or any unique identifier to complete this first worksheet. If an organization needs that information for inventory, it must be accessed only through its authorized procedure.”
+
+### Scene 4 · Safe demonstration in Windows (05:00–08:00)
+
+**On screen:** recording of a demonstration computer. Before recording, close personal documents, notifications, email, and private applications. Use a practice account and hide usernames and identifying details.
+
+**IVONNE says:**
+
+“Now I'll demonstrate how to check basic information in Windows. Menu names may vary slightly depending on the version.
+
+Step one: open the Start menu.
+
+Step two: open Settings.
+
+Step three: choose System, then About or the equivalent information page. This screen displays the Windows edition and version details.
+
+Step four: record only what our worksheet needs: operating system, edition if shown, and version.
+
+Step five: close the window. We don't need to change anything.
+
+If your screen looks different, that's okay. Don't guess or select options you don't recognize. Check the manufacturer's official help or ask for guidance.”
+
+**On screen:** label: “View only. Do not change settings.”
+
+### Scene 5 · Safe demonstration in macOS and Linux (08:00–10:00)
+
+**On screen:** two short segments using demonstration devices or prepared screenshots without user data.
+
+**IVONNE says:**
+
+“On macOS, the Apple menu provides an option called ‘About This Mac’. It displays general information about the system and model. We only need to check the information relevant to our worksheet.
+
+On Linux, the location depends on the desktop environment and distribution. Look for a section called ‘About’, ‘System Information’, or something similar. If you cannot find it, consult the official documentation for the distribution you're using.
+
+Remember: there is not one identical screen for every device. A professional identifies the system, confirms the information, and records where it came from.”
+
+### Scene 6 · Memory and storage are different (10:00–12:30)
+
+**On screen:** simple illustration:
+- RAM: temporary working space.
+- Storage: where files and applications are kept.
+
+**IVONNE says:**
+
+“Two concepts are often confused: memory and storage.
+
+RAM is a resource the device uses while programs and tasks are running. Think of it as the workspace available on a desk.
+
+Storage is where the operating system, applications, and files are kept, including when the device is turned off. Think of it as a filing cabinet.
+
+If a computer is slow, we should not automatically conclude that it needs more memory or that its drive is full. First, collect symptoms and information. A diagnosis requires checks; one number alone does not explain everything.”
+
+### Scene 7 · What to record—and what not to share (12:30–14:00)
+
+**On screen:** two columns: “Record” and “Do not share in a public worksheet”.
+
+**IVONNE says:**
+
+“For our practice worksheet, we can record the operating system, the displayed version, the general device type, the date we checked it, and a brief observation.
+
+Do not share passwords, authentication codes, serial numbers, product keys, unique identifiers, internal IP addresses, personal names, or screenshots of private screens.
+
+If an organization requires additional information, follow its policies and obtain authorization. Protecting information is part of solving a support problem correctly.”
+
+### Scene 8 · Guided activity (14:00–17:00)
+
+**On screen:** fictional case: “Practice Device A”.
+
+**IVONNE says:**
+
+“Let's practice with a fictional case. You do not need to use your own device.
+
+Practice Device A is a laptop. Its demonstration record lists Windows 11, version 23H2. It has 8 gigabytes of RAM and a 256-gigabyte storage drive. The case was reviewed on December 4, 2026. The user reports that some applications take a long time to open.
+
+What can we state? We can record the information provided and the reported symptom.
+
+What can we not state yet? We cannot claim that the delay is caused by memory, storage, malware, or a specific application. That would require more questions and checks.
+
+Complete the worksheet using those details. In the observations field, write that slow performance was reported, but the cause has not yet been determined.”
+
+### Scene 9 · Knowledge check and closing (17:00–19:00)
+
+**On screen:** five-step checklist.
+
+**IVONNE says:**
+
+“Before we finish, check five things.
+
+One: Did I identify the operating system?
+
+Two: Did I record the version shown by the system?
+
+Three: Did I distinguish RAM from storage?
+
+Four: Did I avoid changing settings without authorization?
+
+Five: Did I protect private information?
+
+If your answer is yes to all five, you have completed your first technical observation record.
+
+In the next lesson, we'll learn how to organize files and understand access permissions. Remember: professional support is not about clicking everything as quickly as possible. It's about observing, documenting, and acting carefully. See you in the next module!”
+
+---
+
+## 3. Demonstration and production checklist
+
+The recording team must prepare a clean, authorized environment.
+
+1. Use a demonstration device or practice virtual machine.
+2. Close email, messaging, personal files, and notifications.
+3. Hide account names, identifiers, serial numbers, and all personal information.
+4. Show only the screens needed to view the relevant information.
+5. Do not change settings, install software, disable protections, or run administrative commands.
+6. Add reviewed captions, a transcript, and readable labels.
+7. Describe important on-screen elements aloud.
+8. Do not present the Windows version in the example as a universal recommendation; menus and support status change over time.
+
+**Alternative when no demonstration device is available:** use screenshots created specifically for the lesson with fictional data, clearly labeled “demonstration environment”. Never imply that the student's device has been inspected.
+
+## 4. Student practice
+
+### Case study: Practice Device A
+
+- Device type: laptop.
+- Operating system reported: Windows 11.
+- Version shown in the demonstration record: 23H2.
+- RAM: 8 GB.
+- Storage: 256 GB.
+- Case review date: December 4, 2026.
+- Reported symptom: some applications take a long time to open.
+- Cause: not yet identified.
+
+### Instructions
+
+1. Copy the case information into the worksheet.
+2. Separate observed or supplied facts from reported symptoms.
+3. Write a careful conclusion in two or three sentences.
+4. List two questions you would ask before investigating the slow performance.
+5. Identify information you would not request or publish.
+
+### Deliverable worksheet
+
+| Field | Answer |
+|---|---|
+| Fictional case ID | Practice Device A |
+| Device type | |
+| Operating system | |
+| Reported version | |
+| RAM | |
+| Storage | |
+| Review date | |
+| Reported symptom | |
+| Confirmed or supplied facts | |
+| Information still to verify | |
+| Two follow-up questions | |
+| Information that must be protected | |
+| Initial conclusion | |
+
+**Suggested filename:** `M01-basic-operating-system-record.pdf` or `.docx`.
+
+Do not include real information about an employer, client, family member, or someone else's device.
+
+## 5. Student knowledge check
+
+**Question 1.** What is the main purpose of an operating system?
+- A) To manage device resources and provide an environment for applications.
+- B) To replace every application.
+- C) To guarantee that errors never occur.
+
+**Correct answer: A.** The operating system manages resources and provides an environment for applications; it does not eliminate all errors.
+
+**Question 2.** Are RAM and storage the same thing?
+- A) Yes.
+- B) No; they have different functions.
+
+**Correct answer: B.** RAM is used while tasks are running; storage keeps files and programs.
+
+**Question 3.** A user says their computer is slow. Can we immediately conclude that it needs more RAM?
+- A) Yes.
+- B) No; first collect information and perform checks.
+
+**Correct answer: B.** A symptom alone does not prove its cause.
+
+**Question 4.** Should a public practice worksheet include a serial number and password?
+- A) Yes.
+- B) No.
+
+**Correct answer: B.** These details must not be exposed in the deliverable.
+
+**Question 5.** What should you do if you do not recognize a settings option?
+- A) Change it to see what happens.
+- B) Stop, consult reliable documentation, and obtain authorization when required.
+
+**Correct answer: B.** Do not make unfamiliar or unauthorized changes.
+
+## 7. Accessibility and audiovisual quality control
+
+- Include synchronized captions and a downloadable transcript.
+- Narrate important steps; do not communicate information through color, icons, or sound alone.
+- Use large text, strong contrast, and one main instruction per screen.
+- Provide suitable alternatives for blind people or people with hearing disabilities, including verbal descriptions and captions.
+- Avoid background music that makes speech difficult to understand.
+- Do not speed up the demonstration until menus become unreadable.
+- Provide a text version of the activity and questions.
+- Check spelling, captions, links, and fictional data before publication.
+
+## 8. Official references for lesson preparation
+
+Check current documentation before recording because screens and versions change:
+
+- Microsoft Windows help and learning: https://support.microsoft.com/windows
+- Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac
+- Ubuntu official documentation: https://help.ubuntu.com/
+
+These are reference resources. Students do not need to create an account or purchase a service to complete this lesson.
+
+## 9. Final approval checklist before recording
+
+- [ ] The script matches the objective and beginner level.
+- [ ] The demonstration uses an authorized environment with no personal data.
+- [ ] Screens show information being viewed, not sensitive settings being changed.
+- [ ] The fictional case and worksheet match.
+- [ ] Knowledge-check answers have been reviewed.
+- [ ] POLO's internal rubric is separate from the student version.
+- [ ] Captions, transcript, and accessible alternatives are ready.
+- [ ] Official links have been checked.
+- [ ] The recording has not been described as complete until an actual recording has been reviewed.
+
+---
+
+**Module status:** complete first-draft script in English (US). Pending pedagogical review, verification of official references, and POLO approval before recording or publication.
