@@ -589,3 +589,18 @@ General references do not replace product documentation, internal procedures, or
 - [ ] Control de calidad audiovisual.
 
 **Estado:** primera edición completa del guion bilingüe; no aprobado para grabación y video no grabado.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Resolución de incidencias
+
+Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
+
+**Práctica gratuita:** Microsoft Support: https://support.microsoft.com/ · Ubuntu Help: https://help.ubuntu.com/ · Sysinternals: https://learn.microsoft.com/sysinternals/ · RustDesk (software de escritorio remoto; revisar licencia y configuración): https://rustdesk.com/
+
+**Opciones profesionales de pago:** TeamViewer Remote: https://www.teamviewer.com/en/pricing/ · Splashtop Business: https://www.splashtop.com/pricing
+
+**Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento antes de cualquier acceso remoto. No solicitar contraseñas ni códigos.
+
+**Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
