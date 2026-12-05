@@ -306,3 +306,18 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 **Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
+
+
+---
+
+## 11. Practice platforms and professional tools · Device security and endpoint protection
+
+Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
+
+**Free practice:** Microsoft Security and Windows Security: https://www.microsoft.com/security · ClamAV (open-source antivirus): https://www.clamav.net/ · Wazuh (open-source security monitoring): https://wazuh.com/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+
+**Paid professional options:** Microsoft Defender for Business: https://www.microsoft.com/security/business/microsoft-defender-business · CrowdStrike Falcon: https://www.crowdstrike.com/products/falcon-platform/
+
+**Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
+
+**Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
