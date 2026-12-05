@@ -313,3 +313,18 @@ Create a spreadsheet with columns, visible formulas, case count, average, median
 - [ ] Recording, captions, and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Métricas y mejora del soporte
+
+Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
+
+**Práctica gratuita:** LibreOffice Calc: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Grafana OSS: https://grafana.com/oss/grafana/ · Zabbix (monitoreo de código abierto): https://www.zabbix.com/
+
+**Opciones profesionales de pago:** Microsoft Power BI (planes/licencias): https://www.microsoft.com/power-platform/products/power-bi/pricing · Tableau: https://www.tableau.com/pricing
+
+**Actividad:** calcular métricas con datos ficticios: volumen, primera respuesta, resolución, reaperturas y satisfacción. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
+
+**Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
