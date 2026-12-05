@@ -53,7 +53,7 @@ Autenticarse no significa tener permiso para todo. Y tener una cuenta no signifi
 
 Evita palabras obvias, datos personales, nombres de familiares, fechas conocidas y patrones como ‘123456’. También evita cambiar una sola letra de la misma contraseña para usarla en varios sitios.
 
-Una frase de contraseña larga y única puede ser más fácil de gestionar que una combinación corta y predecible. Lo importante es seguir las recomendaciones actuales del servicio y de la organización.
+Una frase de contraseña larga y única puede ser más fácil de gestionar que una combinación corta y predecible. Lo importante es seguir las recomendaciones actuales del servicio y de la organización. NIST SP 800-63B-4 establece para los verificadores que una contraseña de un solo factor tenga al menos 15 caracteres; si se usa únicamente como parte de MFA, el sistema puede permitir un mínimo de 8. NIST también desaconseja reglas arbitrarias de mezcla de símbolos y cambios periódicos obligatorios, salvo evidencia de compromiso. Es una guía técnica para sistemas que la adoptan; la política aprobada de cada organización debe consultarse.
 
 No voy a pedirte que escribas aquí una contraseña real. Si quieres practicar, utiliza una cadena inventada que nunca hayas usado ni vayas a utilizar en una cuenta.”
 
@@ -374,7 +374,7 @@ Being authenticated does not mean you have permission to do everything. And havi
 
 Avoid obvious words, personal details, family names, well-known dates, and patterns such as ‘123456’. Also avoid changing just one character in the same password to use it on several websites.
 
-A long, unique passphrase may be easier to manage than a short, predictable combination. The important thing is to follow the current recommendations of the service and your organization.
+A long, unique passphrase may be easier to manage than a short, predictable combination. The important thing is to follow the current recommendations of the service and your organization. NIST SP 800-63B-4 requires verifiers to set a minimum of 15 characters for single-factor passwords; if a password is used only as part of MFA, the system may allow a minimum of 8. NIST also discourages arbitrary character-composition rules and mandatory periodic changes unless there is evidence of compromise. This is technical guidance for systems that adopt it; always check the organization's approved policy.
 
 I will not ask you to type a real password here. If you want to practice, use an invented string that you have never used and will never use for an account.”
 
@@ -638,29 +638,39 @@ These references support lesson preparation. The academy must check that each re
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Cuentas, contraseñas y autenticación multifactor
+## 9. Plataformas para practicar y herramientas profesionales · Cuentas, contraseñas y autenticación multifactor
 
-Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+**Práctica gratuita y opciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- Microsoft Authenticator y Google Authenticator: aplicaciones gratuitas para generar o aprobar métodos MFA compatibles.
+- Bitwarden Free: gestor personal de contraseñas sin costo, con límites distintos de los planes empresariales; no lo uses para secretos de una organización sin autorización.
+- Microsoft Entra ID Free: incluye MFA, SSO básico y administración de usuarios/grupos; no incluye todas las funciones avanzadas de acceso condicional y gobierno.
+- CISA Secure Our World: recursos educativos gratuitos.
+Enlaces: https://www.microsoft.com/security/mobile-authenticator-app · https://support.google.com/accounts/answer/1066447 · https://bitwarden.com/pricing/ · https://www.microsoft.com/es-mx/security/business/identity-access/microsoft-entra-id · https://www.cisa.gov/secure-our-world
 
-**Práctica gratuita:** Microsoft Authenticator: https://www.microsoft.com/security/mobile-authenticator-app · Google Authenticator: https://support.google.com/accounts/answer/1066447 · Bitwarden (plan personal y límites): https://bitwarden.com/pricing/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Bitwarden Teams: USD 4 por usuario/mes; Enterprise: USD 6 por usuario/mes, con facturación anual.
+- Microsoft Entra ID P1: USD 7 por usuario/mes anual; P2: USD 10 por usuario/mes anual. P2 añade protección basada en riesgo y funciones de administración de identidades privilegiadas.
+Los precios publicados en USD pueden variar por país, impuestos y contrato. La práctica no requiere comprar un gestor ni crear una cuenta empresarial.
 
-**Opciones profesionales de pago:** Microsoft Entra ID (capacidades avanzadas según licencia): https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Bitwarden Teams/Enterprise: https://bitwarden.com/business/
-
-**Actividad:** activar MFA solo en cuenta propia de prueba. Guardar códigos de recuperación de forma segura; nunca entregarlos ni incluirlos en ejercicios.
+**Actividad:** activar MFA solo en una cuenta propia de prueba. Guardar códigos de recuperación de forma segura; nunca entregarlos ni incluirlos en ejercicios.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
 
+## 10. Practice platforms and professional tools · Accounts, passwords, and multifactor authentication
 
----
+**Free practice and no-cost options (terms checked December 5, 2026):**
+- Microsoft Authenticator and Google Authenticator: free apps for generating or approving supported MFA methods.
+- Bitwarden Free: no-cost personal password manager, with limits that differ from business plans; do not use it for organizational secrets without authorization.
+- Microsoft Entra ID Free: includes MFA, basic SSO, and user/group management; it does not include all advanced Conditional Access and governance features.
+- CISA Secure Our World: free educational resources.
+Links: https://www.microsoft.com/security/mobile-authenticator-app · https://support.google.com/accounts/answer/1066447 · https://bitwarden.com/pricing/ · https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id · https://www.cisa.gov/secure-our-world
 
-## 11. Practice platforms and professional tools · Accounts, passwords, and multifactor authentication
-
-Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
-
-**Free practice:** Microsoft Authenticator: https://www.microsoft.com/security/mobile-authenticator-app · Google Authenticator: https://support.google.com/accounts/answer/1066447 · Bitwarden (personal plan and limits): https://bitwarden.com/pricing/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
-
-**Paid professional options:** Microsoft Entra ID (advanced capabilities depend on licensing): https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Bitwarden Teams/Enterprise: https://bitwarden.com/business/
+**Paid professional options (published prices checked December 5, 2026):**
+- Bitwarden Teams: USD 4 per user/month; Enterprise: USD 6 per user/month, billed annually.
+- Microsoft Entra ID P1: USD 7 per user/month billed annually; P2: USD 10 per user/month billed annually. P2 adds risk-based protection and privileged identity management features.
+Published USD prices may vary by country, taxes, and contract. The practice does not require purchasing a manager or creating an enterprise account.
 
 **Practice:** enable MFA only on your own test account. Store recovery codes securely; never share them or include them in assignments.
 
 **Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
+
