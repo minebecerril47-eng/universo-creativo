@@ -2510,7 +2510,7 @@ function autoSaveDraft(){const box=document.getElementById("studentWork"),level=
 function announceDraftSaved(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus");if(!box||!status)return;try{const key="uc_"+active+"_"+document.getElementById("levelSelect").value;if(localStorage.getItem(key)===box.value){status.textContent=lang==="en"?"Draft saved automatically in this browser only.":"Borrador guardado automáticamente únicamente en este navegador."}else{status.textContent=lang==="en"?"The draft could not be confirmed as saved. Copy your work somewhere safe.":"No se pudo confirmar el guardado del borrador. Copia tu trabajo en un lugar seguro."}}catch(e){status.textContent=lang==="en"?"Browser storage is unavailable. Copy your work somewhere safe.":"El almacenamiento del navegador no está disponible. Copia tu trabajo en un lugar seguro."}}function saveDraft(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus"),level=document.getElementById("levelSelect")?.value;if(!box||!status||!courseData[active]||!["beginner","intermediate","advanced"].includes(level))return;try{localStorage.setItem("uc_"+active+"_"+level,box.value);status.textContent=lang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador."}catch(e){status.textContent=lang==="en"?"This browser could not save the draft. Copy your work somewhere safe.":"Este navegador no pudo guardar el borrador. Copia tu trabajo en un lugar seguro."}}
 function setLanguage(value){
  if(!["es","en","en-gb","en-us"].includes(value))return;
- const baseLanguage=value==="es"?"es":"en";
+ const baseLanguage=baseLanguage==="es"?"es":"en";
  languageVariant=baseLanguage==="es"?"es":(value==="en-us"?"en-us":"en-gb");
  /* Stop the previous language queue before translating any visible content. */
  if(baseLanguage!==(document.documentElement.lang||"es").slice(0,2))window.ucStopReading?.();
@@ -2538,11 +2538,11 @@ function setLanguage(value){
  document.documentElement.setAttribute("xml:lang",document.documentElement.lang);
  document.title=baseLanguage==="en"?"MINERVA B. ESCORZA · CREATIVE UNIVERSE":"MINERVA B. ESCORZA · UNIVERSO CREATIVO";
  const pageDescription=document.querySelector('meta[name="description"]');
- if(pageDescription)pageDescription.content=value==="en"?"Bilingual academy for technology, programming, engineering and video games. Learn through real practice, projects and accessible resources.":"Academia bilingüe de tecnología, programación, ingeniería y videojuegos. Aprende con práctica real, proyectos y recursos accesibles.";
+ if(pageDescription)pageDescription.content=baseLanguage==="en"?"Bilingual academy for technology, programming, engineering and video games. Learn through real practice, projects and accessible resources.":"Academia bilingüe de tecnología, programación, ingeniería y videojuegos. Aprende con práctica real, proyectos y recursos accesibles.";
  const socialDescription=document.querySelector('meta[property="og:description"]');
- if(socialDescription)socialDescription.content=value==="en"?"Talent needs opportunities. A bilingual academy for technology, programming, engineering and professional skills for employment.":"El talento necesita oportunidades. Academia bilingüe de tecnología, programación, ingeniería y competencias profesionales para el empleo.";
+ if(socialDescription)socialDescription.content=baseLanguage==="en"?"Talent needs opportunities. A bilingual academy for technology, programming, engineering and professional skills for employment.":"El talento necesita oportunidades. Academia bilingüe de tecnología, programación, ingeniería y competencias profesionales para el empleo.";
  const socialLocale=document.querySelector('meta[property="og:locale"]');
- if(socialLocale)socialLocale.content=value==="en"?"en_US":"es_MX";
+ if(socialLocale)socialLocale.content=baseLanguage==="en"?"en_US":"es_MX";
  const socialTitle=document.querySelector('meta[property="og:title"]');
  if(socialTitle)socialTitle.content=document.title;
  /* Traducir de dentro hacia fuera. Nunca sustituir un contenedor que tenga
@@ -2554,7 +2554,7 @@ function setLanguage(value){
  });
  nodes.forEach(el=>{
   if(el.querySelector("[data-es][data-en]"))return;
-  const translated=el.getAttribute("data-"+value);
+  const translated=el.getAttribute("data-"+baseLanguage);
   if(translated!==null)el.innerHTML=translated;
  });
  /* Fallback bilingual labels for legacy static text that predates data-es/data-en.
@@ -2658,7 +2658,7 @@ function setLanguage(value){
   const original=fallbackNode.nodeValue;
   const trimmed=original.trim();
   if(!trimmed)continue;
-  const replacement=value==="en"?fallbackEnglish[trimmed]:fallbackSpanish[trimmed];
+  const replacement=baseLanguage==="en"?fallbackEnglish[trimmed]:fallbackSpanish[trimmed];
   if(replacement!==undefined){
    const leading=original.match(/^\s*/)?.[0]||"";
    const trailing=original.match(/\s*$/)?.[0]||"";
@@ -2666,9 +2666,9 @@ function setLanguage(value){
   }
  }
 
- document.querySelectorAll("[data-placeholder-es][data-placeholder-en]").forEach(el=>{el.placeholder=el.getAttribute("data-placeholder-"+value)||""});
- document.querySelectorAll("[data-aria-es][data-aria-en]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+value)||""));
- document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});
+ document.querySelectorAll("[data-placeholder-es][data-placeholder-en]").forEach(el=>{el.placeholder=el.getAttribute("data-placeholder-"+baseLanguage)||""});
+ document.querySelectorAll("[data-aria-es][data-aria-en]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+baseLanguage)||""));
+ document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(baseLanguage==="en"?"data-alt-en":"data-alt-es")||img.alt});
  if(selector){
   const es=selector.querySelector('option[value="es"]'),gb=selector.querySelector('option[value="en-gb"]'),us=selector.querySelector('option[value="en-us"]');
   if(es)es.textContent="Español";
@@ -2676,9 +2676,9 @@ function setLanguage(value){
   if(us)us.textContent="English (US) · American English";
   selector.setAttribute("aria-label",baseLanguage==="en"?"Language":"Idioma");
  }
- document.querySelector("nav[aria-label]")?.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
+ document.querySelector("nav[aria-label]")?.setAttribute("aria-label",baseLanguage==="en"?"Main navigation":"Navegación principal");
  const portfolio=document.getElementById("portfolio-template-text");
- if(portfolio&&typeof portfolioTemplateText==="function")portfolio.textContent=portfolioTemplateText(value==="en");
+ if(portfolio&&typeof portfolioTemplateText==="function")portfolio.textContent=portfolioTemplateText(baseLanguage==="en");
  if(modal?.classList.contains("show")&&typeof renderClass==="function")renderClass();
  if(typeof renderInterviewQuestion==="function"&&document.getElementById("interview-question-text")){
   renderInterviewQuestion();
