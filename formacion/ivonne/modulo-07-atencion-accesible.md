@@ -312,7 +312,7 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 
 **Respuesta correcta: B.** El reconocimiento automático puede cometer errores.
 
-## 7. Accesibilidad, privacidad y calidad audiovisual
+## 6. Accesibilidad, privacidad y calidad audiovisual
 
 - Incluir subtítulos sincronizados y transcripción íntegra en español.
 - Describir verbalmente los elementos visuales que transmiten información; no depender solo de colores, posiciones o animaciones.
@@ -327,7 +327,7 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 - Revisar subtítulos automáticos y transcripciones antes de publicar.
 - La rúbrica interna de POLO no debe aparecer en el material del estudiante.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Consultar la documentación vigente y comprobar las funciones en el entorno de demostración antes de grabar. Las opciones pueden variar según el sistema operativo, la versión, el dispositivo y las políticas de la organización.
 
@@ -345,7 +345,7 @@ Consultar la documentación vigente y comprobar las funciones en el entorno de d
 
 Estas fuentes son puntos de partida para preparar la clase. No garantizan que cada función esté disponible en todos los dispositivos ni sustituyen las pruebas con la tarea y tecnología concretas. No se afirmará cumplimiento legal o certificación de accesibilidad a partir de una demostración básica.
 
-## 9. Lista de aprobación antes de grabar
+## 8. Lista de aprobación antes de grabar
 
 - [ ] El guion explica que la persona usuaria decide qué apoyo prefiere.
 - [ ] Se evita asumir diagnóstico, herramientas o preferencias.
@@ -667,7 +667,7 @@ Do not record diagnoses, medical records, real names, passwords, codes, or unnec
 
 **Correct answer: B.** Automatic speech recognition can make mistakes.
 
-## 7. Accessibility, privacy, and audiovisual quality control
+## 6. Accessibility, privacy, and audiovisual quality control
 
 - Include synchronized captions and a complete English transcript.
 - Verbally describe visual information; do not rely only on colors, positions, or animations.
@@ -682,7 +682,7 @@ Do not record diagnoses, medical records, real names, passwords, codes, or unnec
 - Review automatic captions and transcripts before publication.
 - Do not include POLO's internal rubric in the learner-facing material.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Check current documentation and test features in the demonstration environment before recording. Options vary by operating system, version, device, and organizational policy.
 
@@ -700,7 +700,7 @@ Check current documentation and test features in the demonstration environment b
 
 These sources are starting points for lesson preparation. They do not guarantee that every feature is available on every device, and they do not replace testing the specific task and technology. Do not claim legal compliance or accessibility certification based on a basic demonstration.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] The script explains that the user decides which support they prefer.
 - [ ] It avoids assumptions about diagnoses, tools, or preferences.
@@ -718,7 +718,7 @@ These sources are starting points for lesson preparation. They do not guarantee 
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
