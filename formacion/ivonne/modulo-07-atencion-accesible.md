@@ -750,3 +750,18 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 **Actividad:** probar navegación por teclado y lector de pantalla en entorno propio. Preguntar preferencias; ninguna herramienta sirve necesariamente para todas las personas.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
+
+
+---
+
+## 11. Practice platforms and professional tools · Accessible support and respectful communication
+
+Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
+
+**Free practice:** W3C WAI: https://www.w3.org/WAI/ · NVDA (free screen reader): https://www.nvaccess.org/ · Microsoft Accessibility: https://www.microsoft.com/accessibility · Apple Accessibility: https://www.apple.com/accessibility/ · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+
+**Paid professional options:** JAWS: https://www.freedomscientific.com/products/software/jaws/ · ZoomText: https://www.freedomscientific.com/products/software/zoomtext/
+
+**Practice:** test keyboard navigation and a screen reader in your own environment. Ask each person about their preferences; no single tool works for everyone.
+
+**Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
