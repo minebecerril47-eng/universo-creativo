@@ -292,3 +292,18 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Actividad:** diseñar matriz ficticia de roles y mínimo privilegio. Nunca probar cambios de acceso en cuentas reales o sistemas ajenos.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Identity, access, and privileges
+
+Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
+
+**Free practice:** Keycloak (open-source identity management): https://www.keycloak.org/ · Authentik (community edition): https://goauthentik.io/ · Microsoft Entra ID Free and plan comparison: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id
+
+**Paid professional options:** Microsoft Entra ID P1/P2 depending on licensing: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Okta Workforce Identity: https://www.okta.com/pricing/
+
+**Practice:** design a fictional role matrix using least privilege. Never test access changes on real accounts or systems you do not own or administer.
+
+**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
