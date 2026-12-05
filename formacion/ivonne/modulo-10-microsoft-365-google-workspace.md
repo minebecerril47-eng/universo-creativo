@@ -828,12 +828,14 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 - Microsoft Learn: formación gratuita; los sandboxes de Azure ya no están disponibles y algunos ejercicios requieren suscripción. No son necesarios para este módulo: https://learn.microsoft.com/es-es/training/support/faq?pivots=sandbox
 - Centro de aprendizaje de Google Workspace: material de aprendizaje gratuito: https://support.google.com/a/users/?hl=es
 
-**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Microsoft 365 Empresa Básico con Teams: USD 5.83 por usuario/mes con facturación anual; USD 7 con facturación mensual. Incluye aplicaciones web y móviles, correo empresarial, Teams y 1 TB de almacenamiento en OneDrive por usuario.
-- Microsoft 365 Empresa Estándar: USD 14 por usuario/mes con facturación anual; incluye aplicaciones de escritorio además de servicios web y móviles y 1 TB de almacenamiento en OneDrive por usuario.
-- Google Workspace Business Starter: MXN 140 por usuario/mes con plan anual o MXN 168 con plan flexible; 30 GB de almacenamiento compartido por usuario.
-- Google Workspace Business Standard: MXN 280 por usuario/mes con plan anual o MXN 336 con plan flexible; 2 TB de almacenamiento compartido por usuario.
-- Google Workspace Business Plus: MXN 440 por usuario/mes con plan anual o MXN 528 con plan flexible; 5 TB de almacenamiento compartido por usuario.
+**Opciones profesionales de pago (precios oficiales publicados consultados el 5 de diciembre de 2026):**
+- Microsoft 365 Empresa Básico con Teams: USD 5.83 por usuario/mes con compromiso anual; USD 7 con facturación mensual. La edición sin Teams aparece en USD 4.50 por usuario/mes anual.
+- Microsoft 365 Empresa Estándar con Teams: USD 14 por usuario/mes anual; sin Teams: USD 10.79 anual.
+- Microsoft 365 Empresa Premium con Teams: USD 22 por usuario/mes anual; sin Teams: USD 18.79 anual. Incluye controles avanzados de identidad, dispositivos y protección frente a amenazas. Las ediciones Business incluyen 1 TB de OneDrive por usuario.
+- Google Workspace Business Starter: MXN 140 por usuario/mes con compromiso anual o MXN 168 con plan flexible; 30 GB de almacenamiento compartido por usuario. La página oficial puede mostrar una promoción de MXN 126 para los primeros 20 usuarios nuevos durante 12 meses, sujeta a elegibilidad.
+- Google Workspace Business Standard: MXN 280 por usuario/mes con plan anual o MXN 336 flexible; 2 TB de almacenamiento compartido por usuario.
+- Google Workspace Business Plus: MXN 440 por usuario/mes con plan anual o MXN 528 flexible; 5 TB de almacenamiento compartido por usuario.
+**Funciones de IA:** las páginas oficiales muestran chat de IA seguro en las ediciones Microsoft 365 Business; no debe confundirse con una licencia completa de Microsoft 365 Copilot. Google Workspace integra Gemini de forma distinta según la edición: Starter en Gmail y Gemini, Standard en Gmail/Docs/Meet y Gemini Notebook, Plus añade controles y capacidades adicionales. La disponibilidad depende de región, idioma, plan y administración.
 Los importes pueden cambiar por región, moneda, impuestos, compromiso, número de usuarios y promociones. Google Workspace Enterprise requiere cotización. Las cuentas personales gratuitas bastan para practicar las actividades básicas; no se requiere contratar una suite empresarial.
 
 **Actividad:** comparar colaboración, permisos, almacenamiento, administración y seguridad con cuentas de prueba. No usar cuentas laborales ni documentos reales.
@@ -853,12 +855,14 @@ Free resources are suitable for learning and practice; commercial plans may add 
 - Microsoft Learn: free training; Azure sandboxes are no longer available and some exercises require a subscription. They are not required for this module: https://learn.microsoft.com/en-us/training/support/faq?pivots=sandbox
 - Google Workspace Learning Center: free learning materials: https://support.google.com/a/users/
 
-**Paid professional options (published prices checked December 5, 2026):**
-- Microsoft 365 Business Basic with Teams: USD 5.83 per user/month billed annually; USD 7 with monthly billing. Includes web/mobile apps, business email, Teams, and 1 TB of OneDrive storage per user.
-- Microsoft 365 Business Standard: USD 14 per user/month billed annually; includes desktop apps as well as web/mobile services and 1 TB of OneDrive storage per user.
-- Google Workspace Business Starter: MXN 140 per user/month on the annual plan or MXN 168 on the flexible plan; 30 GB pooled storage per user.
-- Google Workspace Business Standard: MXN 280 per user/month on the annual plan or MXN 336 on the flexible plan; 2 TB pooled storage per user.
-- Google Workspace Business Plus: MXN 440 per user/month on the annual plan or MXN 528 on the flexible plan; 5 TB pooled storage per user.
+**Paid professional options (official published prices checked December 5, 2026):**
+- Microsoft 365 Business Basic with Teams: USD 5.83 per user/month with an annual commitment; USD 7 with monthly billing. The no-Teams edition is listed at USD 4.50 per user/month billed annually.
+- Microsoft 365 Business Standard with Teams: USD 14 per user/month billed annually; no-Teams edition: USD 10.79 annually.
+- Microsoft 365 Business Premium with Teams: USD 22 per user/month billed annually; no-Teams edition: USD 18.79 annually. It adds advanced identity, device, and threat-protection controls. Business editions include 1 TB of OneDrive storage per user.
+- Google Workspace Business Starter: MXN 140 per user/month with an annual commitment or MXN 168 on the flexible plan; 30 GB pooled storage per user. The official page may display a MXN 126 promotion for the first 20 new users for 12 months, subject to eligibility.
+- Google Workspace Business Standard: MXN 280 per user/month annually or MXN 336 flexible; 2 TB pooled storage per user.
+- Google Workspace Business Plus: MXN 440 per user/month annually or MXN 528 flexible; 5 TB pooled storage per user.
+**AI features:** official pages list secure AI chat in Microsoft 365 Business editions; do not confuse this with a full Microsoft 365 Copilot license. Google Workspace integrates Gemini differently by edition: Starter in Gmail and Gemini, Standard in Gmail/Docs/Meet and Gemini Notebook, and Plus adds further controls and capabilities. Availability depends on region, language, plan, and administration.
 Prices may change by region, currency, taxes, commitment, user count, and promotions. Google Workspace Enterprise requires a quote. Free personal accounts are enough to practice the basic activities; you do not need to purchase a business suite.
 
 **Practice:** compare collaboration, permissions, storage, administration, and security using test accounts. Do not use workplace accounts or real documents.
