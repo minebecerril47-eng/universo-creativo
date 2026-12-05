@@ -334,6 +334,8 @@ Remember: evidence before assumption, improvement before blame. See you in the n
 - ASQ — Root Cause Analysis: https://asq.org/quality-resources/root-cause-analysis
 - Google SRE Workbook — blameless postmortem culture: https://sre.google/workbook/postmortem-culture/
 - Atlassian — incident postmortems: https://www.atlassian.com/incident-management/postmortem
+- PagerDuty — Incident Management and PD Reliability Platform pricing: https://www.pagerduty.com/pricing/
+- PagerDuty — precios de Incident Management y PD Reliability Platform: https://www.pagerduty.com/pricing/
 - NIST SP 800-61 Rev. 3 — incident response: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
 ## 6. Production control
@@ -358,7 +360,8 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - Google SRE Workbook y guías de Atlassian para postmortems: recursos gratuitos de aprendizaje, no un sistema de RCA empresarial.
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- PagerDuty Incident Management Free: hasta 5 usuarios, una guardia y una política de escalamiento. Professional: USD 21 por usuario/mes anual o USD 25 mensual.
+- PagerDuty Incident Management Free: hasta 5 usuarios, una guardia y una política de escalamiento; limita notificaciones SMS/teléfono a 100 al mes. Professional: USD 21 por usuario/mes anual o USD 25 mensual. Complementos como AIOps, PagerDuty Advance, Runbook Automation y Status Pages se cotizan por separado.
+- PagerDuty PD Reliability Platform: oferta distinta con tarifa anual de plataforma: Starter USD 2,800/año; Essential USD 12,000/año; Plus USD 48,000/año; Ultimate por cotización. No confundir estos planes con Incident Management Professional por usuario.
 - ServiceNow ITSM: plataforma empresarial por cotización, según módulos, usuarios y contrato.
 Estas herramientas ayudan a registrar incidentes y coordinar acciones; no determinan automáticamente una causa raíz. La práctica se completa sin comprar una plataforma.
 
@@ -380,7 +383,8 @@ Free resources allow learners to practice; commercial editions may add support, 
 - Google SRE Workbook and Atlassian postmortem guidance: free learning resources, not an enterprise RCA system.
 
 **Paid professional options (published prices checked December 5, 2026):**
-- PagerDuty Incident Management Free: up to 5 users, one on-call schedule, and one escalation policy. Professional: USD 21 per user/month billed annually or USD 25 billed monthly.
+- PagerDuty Incident Management Free: up to 5 users, one on-call schedule, and one escalation policy; SMS/phone notifications are limited to 100 per month. Professional: USD 21 per user/month billed annually or USD 25 billed monthly. Add-ons such as AIOps, PagerDuty Advance, Runbook Automation, and Status Pages are priced separately.
+- PagerDuty PD Reliability Platform: a separate annual platform-fee offer: Starter USD 2,800/year; Essential USD 12,000/year; Plus USD 48,000/year; Ultimate is quote-based. Do not confuse these plans with per-user Incident Management Professional.
 - ServiceNow ITSM: enterprise platform with quote-based pricing depending on modules, users, and contract.
 These tools help record incidents and coordinate actions; they do not automatically determine a root cause. The practice can be completed without purchasing a platform.
 
