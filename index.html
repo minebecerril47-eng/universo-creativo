@@ -1516,6 +1516,84 @@ html body .hero-art-main{width:100%!important;height:100%!important;object-fit:c
 }
 </style>
 
+
+<style id="uc-language-and-header-polish-20261205">
+/* Selector de idioma: nombres coherentes con el idioma activo. */
+html body #language.lang{
+  min-width:128px!important;width:auto!important;max-width:100%!important;
+  min-height:42px!important;padding:9px 34px 9px 13px!important;
+  color:#f7f2e8!important;background:#0a0a0a!important;
+  border:1px solid #b99a62!important;border-radius:5px!important;
+  font:600 12px/1.4 "DM Sans",Arial,sans-serif!important;
+  letter-spacing:.2px!important;box-shadow:none!important;
+}
+html body #language.lang:focus-visible{
+  outline:2px solid #e8d3a7!important;outline-offset:3px!important;
+}
+/* El panel de lectura queda ordenado, legible y separado por una línea dorada suave. */
+html body header .header-audio-panel{
+  display:block!important;width:100%!important;min-width:0!important;
+  margin:14px 0 0!important;padding:13px 0 0!important;
+  border-top:1px solid rgba(201,169,110,.48)!important;
+  background:transparent!important;color:#f5f1e9!important;
+}
+html body header .blind-audio-tools,
+html body header .quick-audio{
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;
+  justify-content:flex-start!important;gap:9px!important;min-width:0!important;
+  background:transparent!important;color:#f5f1e9!important;
+}
+html body header .a11y-voice{
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;
+  gap:10px 12px!important;width:100%!important;min-width:0!important;
+  margin:12px 0 0!important;padding:13px 0 0!important;
+  border-top:1px solid rgba(201,169,110,.34)!important;
+  background:transparent!important;color:#f5f1e9!important;
+}
+html body header .a11y-voice strong,
+html body header .a11y-voice label,
+html body header .a11y-voice .a11y-status{
+  color:#f5f1e9!important;
+}
+html body header .a11y-voice strong{font-size:12px!important;line-height:1.5!important}
+html body header .a11y-voice .a11y-status{
+  flex:1 1 260px!important;min-width:180px!important;font-size:11px!important;
+  line-height:1.6!important;opacity:.88!important;
+}
+html body header .a11y-voice button,
+html body header .a11y-voice select,
+html body header .quick-audio button{
+  min-height:38px!important;padding:8px 12px!important;
+  color:#f5f1e9!important;background:#0a0a0a!important;
+  border:1px solid #9f8353!important;border-radius:4px!important;
+  box-shadow:none!important;font-size:11px!important;
+}
+html body header .a11y-voice button:hover,
+html body header .quick-audio button:hover{
+  color:#f2dcae!important;background:#17130d!important;
+  border-color:#d6b879!important;
+}
+html body header .header-access-chip{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:max-content!important;max-width:100%!important;min-height:36px!important;
+  margin:13px 0 0!important;padding:8px 12px!important;
+  color:#e8d3a7!important;background:#090909!important;
+  border:1px solid rgba(201,169,110,.58)!important;border-radius:4px!important;
+  font-size:10px!important;line-height:1.45!important;text-decoration:none!important;
+}
+@media(max-width:900px){
+ html body header .a11y-voice .a11y-status{flex-basis:100%!important}
+}
+@media(max-width:560px){
+ html body #language.lang{min-width:116px!important;font-size:11px!important}
+ html body header .header-audio-panel{margin-top:12px!important;padding-top:11px!important}
+ html body header .a11y-voice{gap:9px!important}
+ html body header .a11y-voice strong{flex-basis:100%!important}
+ html body header .a11y-voice .a11y-status{min-width:0!important}
+ html body header .header-access-chip{margin-top:10px!important}
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
@@ -2121,7 +2199,7 @@ function supplementalChapterMarkup(id,level,en){
 }
 
 
-function renderClass(){const en=lang==="en",levelSelect=document.getElementById("levelSelect"),content=document.getElementById("classContent"),modalTitle=document.getElementById("modalTitle"),modalIntro=document.getElementById("modalIntro"),c=courseData[active];const modal=document.getElementById("classModal"),languageSelector=document.getElementById("language");if(modal)modal.lang=lang;if(content)content.lang=lang;if(languageSelector){languageSelector.value=lang;const esOption=languageSelector.querySelector('option[value="es"]'),enOption=languageSelector.querySelector('option[value="en"]');if(esOption)esOption.textContent="Español / Spanish";if(enOption)enOption.textContent="Inglés / English";languageSelector.setAttribute("aria-label",en?"Language":"Idioma")}if(levelSelect){const levelNames={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};Array.from(levelSelect.options).forEach(option=>{if(levelNames[option.value])option.textContent=levelNames[option.value]})}if(!c||!content||!levelSelect||!modalTitle||!modalIntro){if(content)content.textContent=en?"This classroom is temporarily unavailable.":"Esta aula no está disponible temporalmente.";if(modalTitle)modalTitle.textContent=en?"Classroom unavailable":"Aula no disponible";if(modalIntro)modalIntro.textContent=en?"Please return to the course list and try again.":"Regresa a la lista de cursos e inténtalo de nuevo.";return}let level=levelSelect.value;if(!["beginner","intermediate","advanced"].includes(level)){level="beginner";levelSelect.value=level}if(!c.topics?.[level]||!courseTranslations[active]?.topics?.[level]||!Array.isArray(quickChecks[active])){content.textContent=en?"The course content is incomplete. Please try again later.":"El contenido del curso está incompleto. Inténtalo más tarde.";return}const names={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};document.getElementById("modalKicker").textContent=(en?"CLASSROOM · ":"AULA · ")+c.name;document.getElementById("modalTitle").textContent=c.name+" — "+(en?c.en:c.es);document.getElementById("modalIntro").textContent=en?c.introEn:c.introEs;let saved="";try{saved=localStorage.getItem("uc_"+active+"_"+level)||""}catch(e){}let checks=[false,false,false];try{const storedChecks=JSON.parse(localStorage.getItem("uc_check_"+active+"_"+level)||"null");if(Array.isArray(storedChecks))checks=[0,1,2].map(i=>storedChecks[i]===true)}catch(e){checks=[false,false,false]}const baseTopics=en?courseTranslations[active].topics[level]:c.topics[level];const extraTopics=(en?courseModuleAdditionsEn:courseModuleAdditionsEs)[active][level].split("|");const topics=[...baseTopics,...extraTopics].map(x=>"<li>"+safe(x)+"</li>").join("");const taskText=en?courseTranslations[active].task:c.task;const linkNames=en?courseTranslations[active].links:c.links.map(x=>x[0]);const links=c.links.map((x,i)=>"<a href=\""+safe(x[1])+"\" target=\"_blank\" rel=\"noopener noreferrer\">"+safe(linkNames[i])+"</a>").join("");document.getElementById("classContent").innerHTML=weeklyRoadmapMarkup(active,en)+(active==="polo"?poloAssessmentMarkup(en,level):"")+'<div class="lesson"><div class="kicker">'+names[level]+'</div><h3>'+(en?"10 modules for this level":"10 módulos de este nivel")+'</h3><ol>'+topics+'</ol></div><div class="lesson"><h3>'+(en?"Practical assignment":"Ejercicio práctico")+'</h3><p>'+safe(taskText)+'</p><label for="studentWork">'+(en?"Your notes and project draft":"Tus notas y borrador del proyecto")+'</label><textarea id="studentWork" oninput="autoSaveDraft()" onblur="announceDraftSaved()" placeholder="'+(en?"Write your work here...":"Escribe aquí tu trabajo...")+'">'+safe(saved)+'</textarea><button class="btn" type="button" onclick="saveDraft()">'+(en?"Save draft":"Guardar borrador")+'</button><p class="status" id="saveStatus" role="status" aria-live="polite"></p></div>'+(active==="ivonne"?ivonneDeepClassMarkup(level,en):active==="sara"?saraDeepClassMarkup(level,en):active==="aime"?aimeDeepClassMarkup(level,en):expandedTeacherLessons[active]?expandedTeacherMarkup(active,level,en):"")+supplementalChapterMarkup(active,level,en)+demoMarkup(c,en)+presentationMarkup(en)+quickCheckMarkup(en)+toolMarkup(en)+'<div class="lesson"><h3>'+(en?"Official learning resources":"Recursos oficiales para aprender")+'</h3><div class="links">'+links+'</div></div><div class="lesson"><h3>'+(en?"Self-assessment":"Autoevaluación")+'</h3><label class="checkline"><input type="checkbox" '+(checks[0]?"checked":"")+' onchange="saveSelfCheck(0,this.checked)"> '+(en?"I can explain the work I completed.":"Puedo explicar el trabajo que realicé.")+'</label><label class="checkline"><input type="checkbox" '+(checks[1]?"checked":"")+' onchange="saveSelfCheck(1,this.checked)"> '+(en?"I tested my project and checked licenses.":"Probé mi proyecto y revisé las licencias.")+'</label><label class="checkline"><input type="checkbox" '+(checks[2]?"checked":"")+' onchange="saveSelfCheck(2,this.checked)"> '+(en?"I documented what I will improve next.":"Documenté qué mejoraré después.")+'</label></div>';if(Array.isArray(quickChecks[active])&&quickChecks[active].length>=6&&[0,1].every(i=>{const el=document.getElementById('qc'+i);return el&&el.value!==''}))evaluateQuickCheck()}
+function renderClass(){const en=lang==="en",levelSelect=document.getElementById("levelSelect"),content=document.getElementById("classContent"),modalTitle=document.getElementById("modalTitle"),modalIntro=document.getElementById("modalIntro"),c=courseData[active];const modal=document.getElementById("classModal"),languageSelector=document.getElementById("language");if(modal)modal.lang=lang;if(content)content.lang=lang;if(languageSelector){languageSelector.value=lang;const esOption=languageSelector.querySelector('option[value="es"]'),enOption=languageSelector.querySelector('option[value="en"]');if(esOption)esOption.textContent=en?"Spanish":"Español";if(enOption)enOption.textContent=en?"English":"Inglés";languageSelector.setAttribute("aria-label",en?"Language":"Idioma")}if(levelSelect){const levelNames={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};Array.from(levelSelect.options).forEach(option=>{if(levelNames[option.value])option.textContent=levelNames[option.value]})}if(!c||!content||!levelSelect||!modalTitle||!modalIntro){if(content)content.textContent=en?"This classroom is temporarily unavailable.":"Esta aula no está disponible temporalmente.";if(modalTitle)modalTitle.textContent=en?"Classroom unavailable":"Aula no disponible";if(modalIntro)modalIntro.textContent=en?"Please return to the course list and try again.":"Regresa a la lista de cursos e inténtalo de nuevo.";return}let level=levelSelect.value;if(!["beginner","intermediate","advanced"].includes(level)){level="beginner";levelSelect.value=level}if(!c.topics?.[level]||!courseTranslations[active]?.topics?.[level]||!Array.isArray(quickChecks[active])){content.textContent=en?"The course content is incomplete. Please try again later.":"El contenido del curso está incompleto. Inténtalo más tarde.";return}const names={beginner:en?"Beginner":"Principiante",intermediate:en?"Intermediate":"Intermedio",advanced:en?"Advanced":"Avanzado"};document.getElementById("modalKicker").textContent=(en?"CLASSROOM · ":"AULA · ")+c.name;document.getElementById("modalTitle").textContent=c.name+" — "+(en?c.en:c.es);document.getElementById("modalIntro").textContent=en?c.introEn:c.introEs;let saved="";try{saved=localStorage.getItem("uc_"+active+"_"+level)||""}catch(e){}let checks=[false,false,false];try{const storedChecks=JSON.parse(localStorage.getItem("uc_check_"+active+"_"+level)||"null");if(Array.isArray(storedChecks))checks=[0,1,2].map(i=>storedChecks[i]===true)}catch(e){checks=[false,false,false]}const baseTopics=en?courseTranslations[active].topics[level]:c.topics[level];const extraTopics=(en?courseModuleAdditionsEn:courseModuleAdditionsEs)[active][level].split("|");const topics=[...baseTopics,...extraTopics].map(x=>"<li>"+safe(x)+"</li>").join("");const taskText=en?courseTranslations[active].task:c.task;const linkNames=en?courseTranslations[active].links:c.links.map(x=>x[0]);const links=c.links.map((x,i)=>"<a href=\""+safe(x[1])+"\" target=\"_blank\" rel=\"noopener noreferrer\">"+safe(linkNames[i])+"</a>").join("");document.getElementById("classContent").innerHTML=weeklyRoadmapMarkup(active,en)+(active==="polo"?poloAssessmentMarkup(en,level):"")+'<div class="lesson"><div class="kicker">'+names[level]+'</div><h3>'+(en?"10 modules for this level":"10 módulos de este nivel")+'</h3><ol>'+topics+'</ol></div><div class="lesson"><h3>'+(en?"Practical assignment":"Ejercicio práctico")+'</h3><p>'+safe(taskText)+'</p><label for="studentWork">'+(en?"Your notes and project draft":"Tus notas y borrador del proyecto")+'</label><textarea id="studentWork" oninput="autoSaveDraft()" onblur="announceDraftSaved()" placeholder="'+(en?"Write your work here...":"Escribe aquí tu trabajo...")+'">'+safe(saved)+'</textarea><button class="btn" type="button" onclick="saveDraft()">'+(en?"Save draft":"Guardar borrador")+'</button><p class="status" id="saveStatus" role="status" aria-live="polite"></p></div>'+(active==="ivonne"?ivonneDeepClassMarkup(level,en):active==="sara"?saraDeepClassMarkup(level,en):active==="aime"?aimeDeepClassMarkup(level,en):expandedTeacherLessons[active]?expandedTeacherMarkup(active,level,en):"")+supplementalChapterMarkup(active,level,en)+demoMarkup(c,en)+presentationMarkup(en)+quickCheckMarkup(en)+toolMarkup(en)+'<div class="lesson"><h3>'+(en?"Official learning resources":"Recursos oficiales para aprender")+'</h3><div class="links">'+links+'</div></div><div class="lesson"><h3>'+(en?"Self-assessment":"Autoevaluación")+'</h3><label class="checkline"><input type="checkbox" '+(checks[0]?"checked":"")+' onchange="saveSelfCheck(0,this.checked)"> '+(en?"I can explain the work I completed.":"Puedo explicar el trabajo que realicé.")+'</label><label class="checkline"><input type="checkbox" '+(checks[1]?"checked":"")+' onchange="saveSelfCheck(1,this.checked)"> '+(en?"I tested my project and checked licenses.":"Probé mi proyecto y revisé las licencias.")+'</label><label class="checkline"><input type="checkbox" '+(checks[2]?"checked":"")+' onchange="saveSelfCheck(2,this.checked)"> '+(en?"I documented what I will improve next.":"Documenté qué mejoraré después.")+'</label></div>';if(Array.isArray(quickChecks[active])&&quickChecks[active].length>=6&&[0,1].every(i=>{const el=document.getElementById('qc'+i);return el&&el.value!==''}))evaluateQuickCheck()}
 
 const expandedTeacherLessons={
 uxui:{
@@ -2382,8 +2460,8 @@ function setLanguage(value){
  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});
  if(selector){
   const es=selector.querySelector('option[value="es"]'),en=selector.querySelector('option[value="en"]');
-  if(es)es.textContent="Español / Spanish";
-  if(en)en.textContent="Inglés / English";
+  if(es)es.textContent=value==="en"?"Spanish":"Español";
+  if(en)en.textContent=value==="en"?"English":"Inglés";
   selector.setAttribute("aria-label",value==="en"?"Language":"Idioma");
  }
  document.querySelector("nav[aria-label]")?.setAttribute("aria-label",value==="en"?"Main navigation":"Navegación principal");
