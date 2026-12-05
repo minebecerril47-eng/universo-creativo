@@ -765,7 +765,7 @@ These are vendor documentation pages, not certification that a specific feature 
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Registro profesional de tickets
+## 9. Plataformas para practicar y herramientas profesionales · Registro profesional de tickets
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
@@ -787,7 +787,7 @@ Los importes pueden cambiar por región, moneda, impuestos, facturación y compl
 
 ---
 
-## 11. Practice platforms and professional tools · Professional ticket recording
+## 10. Practice platforms and professional tools · Professional ticket recording
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
