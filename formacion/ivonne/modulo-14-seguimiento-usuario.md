@@ -168,6 +168,9 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 - Freshdesk Support — responder y actualizar tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
 - Zendesk Help — actualizar y resolver tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
 - Zendesk Help — qué ocurre cuando se responde a un ticket cerrado: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- Freshdesk — precios oficiales de Growth, Pro y Enterprise: https://www.freshworks.com/freshdesk/pricing/
+- Zendesk — precios oficiales de Support y Suite: https://www.zendesk.com/pricing/
+- HubSpot — límites del CRM gratuito: https://www.hubspot.com/products/crm
 - Freshdesk Support — programa gratuito de hasta 2 agentes por 6 meses (no permanente): https://support.freshdesk.com/support/solutions/articles/50000010099
 - HubSpot — funciones y límites del CRM gratuito: https://www.hubspot.com/products/crm
 - W3C WAI — escribir para la accesibilidad web: https://www.w3.org/WAI/tips/writing/
@@ -341,6 +344,9 @@ For each, record actual status, next step, owner, message, missing information, 
 - Freshdesk Support — process and reply to tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
 - Zendesk Help — updating and solving tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
 - Zendesk Help — what happens when someone replies to a closed ticket: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- Freshdesk — official Growth, Pro, and Enterprise pricing: https://www.freshworks.com/freshdesk/pricing/
+- Zendesk — official Support and Suite pricing: https://www.zendesk.com/pricing/
+- HubSpot — Free CRM limits: https://www.hubspot.com/products/crm
 - Freshdesk Support — free program for up to 2 agents for 6 months (not permanent): https://support.freshdesk.com/support/solutions/articles/50000010099
 - HubSpot — free CRM features and limits: https://www.hubspot.com/products/crm
 - W3C WAI — Writing for Web Accessibility: https://www.w3.org/WAI/tips/writing/
@@ -362,38 +368,36 @@ For each, record actual status, next step, owner, message, missing information, 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
 **Práctica gratuita:**
-- Freshdesk Free Program: hasta 2 agentes durante 6 meses; no es gratuito para siempre. Freshdesk ofrece además una prueba de 14 días de planes superiores, que no equivale a una licencia permanente: https://support.freshdesk.com/support/solutions/articles/50000010099
+- Freshdesk Free Program: hasta 2 agentes durante 6 meses, pero solo está disponible para clientes actuales de Freshdesk que cambien al programa; no está disponible en Freshdesk Omni ni es un plan gratuito permanente para nuevas cuentas. Freshdesk ofrece además una prueba de 14 días de planes superiores: https://support.freshdesk.com/support/solutions/articles/50000010099
 - Google Forms y Sheets con cuenta personal: USD 0 para practicar formularios, registros y seguimiento con datos ficticios: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
 - Microsoft Forms: funciones disponibles según el tipo de cuenta Microsoft o licencia educativa/laboral; consultar antes de exigir una función: https://forms.office.com/
 - HubSpot CRM gratuito: hasta 2 usuarios y 1,000 contactos, sin fecha de vencimiento; sirve para practicar seguimiento básico, pero no sustituye una mesa de ayuda ITSM: https://www.hubspot.com/products/crm
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. El programa gratuito cubre hasta 2 agentes por 6 meses; los planes de pago son necesarios para continuar o ampliar el equipo.
+- Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. Los tres planes incluyen las primeras 500 sesiones de Freddy AI Agent; Freddy AI Copilot es un complemento de USD 29 por agente/mes en Pro y Enterprise.
 - Zendesk Support Team: USD 19 por agente/mes anual; Suite Team: USD 55; Suite Professional: USD 115. Facturación mensual publicada: USD 25, 69 y 149 respectivamente.
 Los precios pueden cambiar por región, impuestos, moneda, facturación y complementos. No se requiere contratar una plataforma para el ejercicio.
 
 **Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
 
-**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
-
-
----
+**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. Si una herramienta propone respuestas con IA, una persona debe revisarlas antes de enviarlas; no incluyas datos sensibles en herramientas externas sin autorización. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
 
 ## 8. Practice platforms and professional tools · User follow-up and communication
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
 **Free practice:**
-- Freshdesk Free Program: up to 2 agents for 6 months; it is not free forever. Freshdesk also offers a 14-day trial of higher plans, which is not a permanent license: https://support.freshdesk.com/support/solutions/articles/50000010099
+- Freshdesk Free Program: up to 2 agents for 6 months, but it is available only to existing Freshdesk customers who switch to the program; it is not available in Freshdesk Omni and is not a permanent free plan for new accounts. Freshdesk also offers a 14-day trial of higher plans: https://support.freshdesk.com/support/solutions/articles/50000010099
 - Google Forms and Sheets with a personal account: USD 0 for practice forms, records, and follow-up using fictional data: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
 - Microsoft Forms: available features depend on the Microsoft account or work/school license; verify before requiring a feature: https://forms.office.com/
 - HubSpot Free CRM: up to 2 users and 1,000 contacts, with no expiration; useful for basic follow-up practice, but not a replacement for an ITSM service desk: https://www.hubspot.com/products/crm
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. The Free Program covers up to 2 agents for 6 months; paid plans are required to continue or expand the team.
+- Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. All three plans include the first 500 Freddy AI Agent sessions; Freddy AI Copilot is a USD 29 per agent/month add-on on Pro and Enterprise.
 - Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing: USD 25, 69, and 149 respectively.
 Prices may change by region, taxes, currency, billing term, and add-ons. No platform purchase is required for the exercise.
 
 **Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
 
-**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
+**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. If an AI tool suggests a response, a person must review it before sending; do not put sensitive data into external tools without authorization. A tool's price alone does not guarantee security or compliance.
+
