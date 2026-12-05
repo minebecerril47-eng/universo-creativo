@@ -540,7 +540,7 @@ A) When an action is attempted. B) When the expected result is confirmed and doc
 A) Use another person's account. B) Obtain authorization and follow the procedure. C) Find a way around the control.  
 **Correct: B.**
 
-## 6. Accessibility, privacy, and quality
+## 5. Accessibility, privacy, and quality
 
 - Narrate steps and outcomes; do not rely on unexplained screenshots.
 - Use synchronized captions and a transcript.
@@ -552,7 +552,7 @@ A) Use another person's account. B) Obtain authorization and follow the procedur
 - Explain when to stop and escalate.
 - Keep POLO's answer key separate.
 
-## 7. Official references
+## 6. Official references
 
 - Microsoft Support: https://support.microsoft.com/en-us
 - Google Help Center: https://support.google.com/?hl=en
@@ -561,7 +561,7 @@ A) Use another person's account. B) Obtain authorization and follow the procedur
 
 General references do not replace product documentation, internal procedures, or an organization's incident response plan. Before recording, verify each page and select the exact article relevant to the demonstration.
 
-## 8. Pre-recording checklist
+## 7. Pre-recording checklist
 
 - [ ] Three fictional, reproducible scenarios.
 - [ ] Each test has a purpose, authorization, and expected result.
@@ -574,7 +574,7 @@ General references do not replace product documentation, internal procedures, or
 
 ---
 
-## 8. Control de producción / Production status
+## Control de producción / Production status
 
 - [x] Guion hablado completo en español.
 - [x] Complete spoken script in English (US).
