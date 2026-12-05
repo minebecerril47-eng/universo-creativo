@@ -514,7 +514,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
 
-**Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn: https://learn.microsoft.com/training/
+**Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/
 
 **Paid professional options:** Microsoft Intune (applicable license required): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf for Apple device management: https://www.jamf.com/pricing/
 
