@@ -2770,10 +2770,10 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  if(!play||!pause||!stop)return;
  let queue=[],position=0,active=false,paused=false,runId=0;
  const pageLang=()=>document.documentElement.lang==="en-US"?"en-US":"es-MX";
- const message=(es,en)=>{if(status)status.textContent=document.documentElement.lang==="en"?en:es};
+ const message=(es,en)=>{if(status)status.textContent=document.documentElement.lang.toLowerCase().startsWith("en")?en:es};
  function sync(){
   pause.disabled=!active;stop.disabled=!active;
-  const label=paused?(document.documentElement.lang==="en"?"▶ Resume":"▶ Continuar"):(document.documentElement.lang==="en"?"Ⅱ Pause":"Ⅱ Pausar");
+  const label=paused?(document.documentElement.lang.toLowerCase().startsWith("en")?"▶ Resume":"▶ Continuar"):(document.documentElement.lang.toLowerCase().startsWith("en")?"Ⅱ Pause":"Ⅱ Pausar");
   pause.textContent=label;
   if(qPause){qPause.disabled=!active;qPause.textContent=paused?"▶":"Ⅱ";qPause.setAttribute("aria-label",label)}
   if(qStop)qStop.disabled=!active;
@@ -2870,7 +2870,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   queue=makeQueue(raw);
   if(!queue.length){message("No hay texto disponible en esta sección.","The content of this section could not be found.");sync();return}
   active=true;sync();
-  message(document.documentElement.lang==="en"?"Reading this section in English. You can pause, resume or stop.":"Leyendo esta sección en español. Puedes pausar, continuar o detener.","Reading this section in English. You can pause, resume or stop.");
+  message(document.documentElement.lang.toLowerCase().startsWith("en")?"Reading this section in English. You can pause, resume or stop.":"Leyendo esta sección en español. Puedes pausar, continuar o detener.","Reading this section in English. You can pause, resume or stop.");
   speakNext(thisRun);
  }
  function togglePause(){
@@ -2896,13 +2896,13 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(!voiceSelect||!supported)return;
   const all=synth.getVoices(),wantedPrefix=(document.documentElement.lang||"es").slice(0,2).toLowerCase();
   const preferred=wantedPrefix==="es"?"es-MX":"en-US";
-  const matching=all.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(wantedPrefix));
+  const matching=all.filter(v=>v.lang&&(wantedPrefix==="en"?v.lang.toLowerCase().startsWith("en-us"):v.lang.toLowerCase().startsWith("es")));
   let saved="";
   try{saved=localStorage.getItem("uc_voice_"+wantedPrefix)||""}catch(e){}
   voiceSelect.replaceChildren();
-  const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang==="en"?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
+  const auto=document.createElement("option");auto.value="";auto.textContent=document.documentElement.lang.toLowerCase().startsWith("en")?"Automatic voice":"Voz automática";voiceSelect.appendChild(auto);
   matching.sort((a,b)=>voicePriority(a,preferred)-voicePriority(b,preferred)||a.name.localeCompare(b.name)).forEach(v=>{
-   const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+(v.lang.toLowerCase()==="en-gb"?"English (UK) · "+v.lang:v.lang.toLowerCase()==="en-us"?"English (US) · "+v.lang:v.lang);voiceSelect.appendChild(option);
+   const option=document.createElement("option");option.value=v.name;option.textContent=v.name+" · "+(v.lang.toLowerCase().startsWith("en-us")?"English (US) · "+v.lang:v.lang);voiceSelect.appendChild(option);
   });
   /* Restore the learner's saved choice independently for Spanish and English. */
   if(saved&&matching.some(v=>v.name===saved))voiceSelect.value=saved;
@@ -2939,7 +2939,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  sync();
 })();
 // Preferencias locales de accesibilidad: no se envían datos.
-(function(){const root=document.documentElement;const textBtn=document.getElementById("a11yText"),contrastBtn=document.getElementById("a11yContrast"),resetBtn=document.getElementById("a11yReset"),status=document.getElementById("a11yStatus");if(!textBtn||!contrastBtn||!resetBtn)return;let prefs={large:false,contrast:false};try{prefs=Object.assign(prefs,JSON.parse(localStorage.getItem("uc_a11y")||"{}"))}catch(e){}function apply(){root.classList.toggle("a11y-large-text",!!prefs.large);root.classList.toggle("a11y-contrast",!!prefs.contrast);textBtn.setAttribute("aria-pressed",String(!!prefs.large));contrastBtn.setAttribute("aria-pressed",String(!!prefs.contrast));try{localStorage.setItem("uc_a11y",JSON.stringify(prefs))}catch(e){}}textBtn.addEventListener("click",()=>{prefs.large=!prefs.large;apply();if(status)status.textContent=prefs.large?(document.documentElement.lang==="en"?"Larger text enabled.":"Texto ampliado activado."):(document.documentElement.lang==="en"?"Normal text size restored.":"Tamaño de texto normal restaurado.")});contrastBtn.addEventListener("click",()=>{prefs.contrast=!prefs.contrast;apply();if(status)status.textContent=prefs.contrast?(document.documentElement.lang==="en"?"High contrast enabled.":"Alto contraste activado."):(document.documentElement.lang==="en"?"Standard contrast restored.":"Contraste habitual restaurado.")});resetBtn.addEventListener("click",()=>{prefs={large:false,contrast:false};apply();if(status)status.textContent=document.documentElement.lang==="en"?"Accessibility view reset.":"Vista de accesibilidad restablecida."});apply()})();
+(function(){const root=document.documentElement;const textBtn=document.getElementById("a11yText"),contrastBtn=document.getElementById("a11yContrast"),resetBtn=document.getElementById("a11yReset"),status=document.getElementById("a11yStatus");if(!textBtn||!contrastBtn||!resetBtn)return;let prefs={large:false,contrast:false};try{prefs=Object.assign(prefs,JSON.parse(localStorage.getItem("uc_a11y")||"{}"))}catch(e){}function apply(){root.classList.toggle("a11y-large-text",!!prefs.large);root.classList.toggle("a11y-contrast",!!prefs.contrast);textBtn.setAttribute("aria-pressed",String(!!prefs.large));contrastBtn.setAttribute("aria-pressed",String(!!prefs.contrast));try{localStorage.setItem("uc_a11y",JSON.stringify(prefs))}catch(e){}}textBtn.addEventListener("click",()=>{prefs.large=!prefs.large;apply();if(status)status.textContent=prefs.large?(document.documentElement.lang.toLowerCase().startsWith("en")?"Larger text enabled.":"Texto ampliado activado."):(document.documentElement.lang.toLowerCase().startsWith("en")?"Normal text size restored.":"Tamaño de texto normal restaurado.")});contrastBtn.addEventListener("click",()=>{prefs.contrast=!prefs.contrast;apply();if(status)status.textContent=prefs.contrast?(document.documentElement.lang.toLowerCase().startsWith("en")?"High contrast enabled.":"Alto contraste activado."):(document.documentElement.lang.toLowerCase().startsWith("en")?"Standard contrast restored.":"Contraste habitual restaurado.")});resetBtn.addEventListener("click",()=>{prefs={large:false,contrast:false};apply();if(status)status.textContent=document.documentElement.lang.toLowerCase().startsWith("en")?"Accessibility view reset.":"Vista de accesibilidad restablecida."});apply()})();
 try{const savedLanguage=localStorage.getItem("uc_language");if(["en","en-us","es"].includes(savedLanguage))setLanguage(savedLanguage==="en"?"en-us":savedLanguage)}catch(e){}
 renderInterviewQuestion();
 </script>
