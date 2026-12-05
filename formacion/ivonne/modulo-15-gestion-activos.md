@@ -351,7 +351,7 @@ Use these eight fully fictional rows. The identifier AST-1003 appears with two d
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Gestión de activos tecnológicos
+## 7. Plataformas para practicar y herramientas profesionales · Gestión de activos tecnológicos
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
@@ -376,7 +376,7 @@ Los precios y límites pueden cambiar por región, moneda, impuestos y contrato.
 
 ---
 
-## 11. Practice platforms and professional tools · Technology asset management
+## 8. Practice platforms and professional tools · Technology asset management
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
