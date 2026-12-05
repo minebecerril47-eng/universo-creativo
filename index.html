@@ -2552,10 +2552,29 @@ function setLanguage(value){
   const depth=e=>{let n=0;for(let p=e;p;p=p.parentElement)n++;return n};
   return depth(b)-depth(a);
  });
+ function syncTranslatedText(existing,translated){
+  const source=Array.from(existing.childNodes),target=Array.from(translated.childNodes);
+  if(source.length!==target.length)return;
+  source.forEach((node,index)=>{
+   const next=target[index];
+   if(node.nodeType===Node.TEXT_NODE&&next.nodeType===Node.TEXT_NODE){node.nodeValue=next.nodeValue;return;}
+   if(node.nodeType===Node.ELEMENT_NODE&&next.nodeType===Node.ELEMENT_NODE&&node.tagName===next.tagName){
+    syncTranslatedText(node,next);
+   }
+  });
+ }
  nodes.forEach(el=>{
-  if(el.querySelector("[data-es][data-en]"))return;
   const translated=el.getAttribute("data-"+baseLanguage);
-  if(translated!==null)el.innerHTML=translated;
+  if(translated===null)return;
+  if(el.querySelector("[data-es][data-en]")){
+   /* Translate the wrapper's own text without replacing nested controls,
+      links, or elements that carry their own language attributes. */
+   const template=document.createElement("template");
+   template.innerHTML=translated;
+   syncTranslatedText(el,template.content);
+   return;
+  }
+  el.innerHTML=translated;
  });
  /* Fallback bilingual labels for legacy static text that predates data-es/data-en.
     It only touches exact text nodes outside already-translated elements. */
