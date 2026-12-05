@@ -326,9 +326,11 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
-- Leer en voz alta los nombres de los campos y describir su función.
+- Entregar la plantilla de ticket en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados, tablas con encabezados y orden de lectura claro.
+- Comprobar que todos los campos y controles pueden recorrerse con teclado y que el foco es visible.
+- Leer en voz alta los nombres de los campos y describir su función; no depender de etiquetas de color, iconos o posición.
 - No depender únicamente del color para mostrar prioridad o estado; acompañar con texto.
-- Usar subtítulos sincronizados y transcripción completa.
+- Usar subtítulos sincronizados y transcripción completa en los videos.
 - Mostrar tablas legibles, encabezados claros y orden lógico.
 - No presentar datos reales ni capturas de plataformas con información personal.
 - Utilizar alias, empresas y servicios ficticios claramente identificados como ejemplos.
@@ -339,19 +341,25 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 ## 7. Referencias oficiales para preparar la clase
 
-Las herramientas de gestión de servicios pueden utilizar campos y flujos diferentes. Estas referencias ayudan a preparar conceptos; antes de grabar, verificar la documentación de la plataforma elegida y la política del entorno de demostración.
+**Español — documentación y condiciones oficiales**
+- Atlassian Support — Jira Service Management Cloud: https://support.atlassian.com/jira-service-management-cloud/
+- Atlassian — planes de Service Collection/Jira Service Management (edición gratuita para 3 agentes): https://www.atlassian.com/collections/service/pricing
+- GLPI — herramienta de tickets de código abierto y condiciones de alojamiento: https://www.glpi-project.org/es/ticketing-tool/
+- GLPI — tarifas oficiales de nube y suscripciones: https://www.glpi-project.org/es/pricing/
+- osTicket — preguntas frecuentes y requisitos de instalación: https://osticket.com/faq/
+- Freshservice — planes y precios en Latinoamérica: https://www.freshworks.com/latam/freshservice/pricing/
+- Zendesk — planes y precios: https://www.zendesk.com/pricing/
 
-**Español**
-- Atlassian Support — documentación de Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — documentación de Dynamics 365: https://learn.microsoft.com/es-es/dynamics365/
-- Zendesk Help Center — centro de ayuda: https://support.zendesk.com/hc/es
+**English (US) — official documentation and terms**
+- Atlassian Support — Jira Service Management Cloud: https://support.atlassian.com/jira-service-management-cloud/
+- Atlassian — Service Collection/Jira Service Management plans (free edition for 3 agents): https://www.atlassian.com/collections/service/pricing
+- GLPI — open-source ticketing tool and hosting options: https://www.glpi-project.org/en/ticketing-tool/
+- GLPI — official cloud and subscription pricing: https://www.glpi-project.org/en/pricing/
+- osTicket — FAQ and installation requirements: https://osticket.com/faq/
+- Freshservice — plans and pricing: https://www.freshworks.com/freshservice/pricing/
+- Zendesk — plans and pricing: https://www.zendesk.com/pricing/
 
-**English (US)**
-- Atlassian Support — Jira Service Management documentation: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Dynamics 365 documentation: https://learn.microsoft.com/en-us/dynamics365/
-- Zendesk Help Center: https://support.zendesk.com/hc/en-us
-
-Estas páginas son documentación de proveedores, no una certificación de que una función específica esté incluida en todos los planes. Los nombres de campos, automatizaciones, permisos y precios pueden cambiar. No se afirmará que una plataforma es gratuita o que una función está disponible sin verificar el plan y la fecha.
+Estas páginas describen ediciones y condiciones del proveedor; no garantizan que todas las funciones estén incluidas en todos los planes ni que una plataforma sea adecuada para cada organización. Verificar límites, región, impuestos, alojamiento, seguridad, privacidad y fecha antes de recomendar o contratar.
 
 ## 8. Lista de aprobación antes de grabar
 
@@ -689,9 +697,11 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
-- Read field names aloud and describe their purpose.
+- Provide the ticket template in a screen-reader-friendly format, with structured headings, labeled fields, properly identified table headers, and a clear reading order.
+- Check that all fields and controls are keyboard-accessible and that focus is visible.
+- Read field names aloud and describe their purpose; do not rely on color labels, icons, or position alone.
 - Do not use color alone to communicate priority or status; include text.
-- Use synchronized captions and a complete transcript.
+- Use synchronized captions and a complete transcript in videos.
 - Display readable tables, clear headings, and logical order.
 - Do not show real data or screenshots from platforms containing personal information.
 - Use aliases, companies, and services that are fictional and clearly labeled as examples.
@@ -759,9 +769,16 @@ These are vendor documentation pages, not certification that a specific feature 
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
-**Práctica gratuita:** GLPI (gestión de servicios y activos, software libre): https://glpi-project.org/ · osTicket (sistema de tickets de código abierto): https://osticket.com/ · Jira Service Management (consultar alcance vigente de su edición gratuita): https://www.atlassian.com/software/jira/service-management
+**Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- GLPI On-Premise Community: software libre y gratuito si la organización lo aloja y mantiene; requiere servidor, configuración, actualizaciones y respaldos. La nube administrada GLPI Network es de pago.
+- osTicket Open Source: software libre y gratuito para instalar en infraestructura propia; requiere servidor web, PHP, base de datos y mantenimiento. El alojamiento administrado y el soporte profesional son opcionales y de pago.
+- Jira Service Management Free: USD 0 para hasta 3 agentes; verifica límites de funciones, almacenamiento y automatización antes de usarlo.
 
-**Opciones profesionales de pago:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · Zendesk: https://www.zendesk.com/pricing/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado.
+- Zendesk Support Team: USD 19 por agente/mes con facturación anual; Suite Team: USD 55; Suite Professional: USD 115. La facturación mensual publicada es superior.
+- GLPI Network Cloud: desde EUR 19 por usuario/mes, sin IVA, en la oferta Public Cloud; las opciones y precios dependen del tipo de alojamiento y agentes.
+Los importes pueden cambiar por región, moneda, impuestos, facturación y complementos. La actividad del curso no requiere contratar ninguna plataforma.
 
 **Actividad:** crear tickets ficticios con categoría, impacto, prioridad, responsable, estado y consentimiento. No cargar datos de clientes reales en cuentas de práctica.
 
@@ -774,9 +791,16 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
-**Free practice:** GLPI (service and asset management, free software): https://glpi-project.org/ · osTicket (open-source ticketing): https://osticket.com/ · Jira Service Management (check the current scope of its free edition): https://www.atlassian.com/software/jira/service-management
+**Free practice and no-cost editions (terms checked December 5, 2026):**
+- GLPI On-Premise Community: free, open-source software when the organization hosts and maintains it; requires a server, configuration, updates, and backups. Managed GLPI Network Cloud is paid.
+- osTicket Open Source: free, open-source software for self-hosting; requires a web server, PHP, database, and maintenance. Managed hosting and professional support are optional paid services.
+- Jira Service Management Free: USD 0 for up to 3 agents; check feature, storage, and automation limits before use.
 
-**Paid professional options:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · Zendesk: https://www.zendesk.com/pricing/
+**Paid professional options (published prices checked December 5, 2026):**
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing.
+- Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing is higher.
+- GLPI Network Cloud: starting at EUR 19 per user/month, excluding VAT, for the Public Cloud offer; options and prices depend on hosting type and agents.
+Prices may change by region, currency, taxes, billing term, and add-ons. The course activity does not require purchasing any platform.
 
 **Practice:** create fictional tickets with category, impact, priority, owner, status, and consent. Never upload real customer data to practice accounts.
 
