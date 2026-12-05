@@ -315,3 +315,18 @@ Fictional scenario: “Horizonte” protects work documents. The exercise plan s
 - [ ] Captions and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Respaldos y recuperación
+
+Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
+
+**Práctica gratuita:** restic (copias cifradas, software libre): https://restic.net/ · BorgBackup: https://www.borgbackup.org/ · Clonezilla: https://clonezilla.org/ · documentación de Windows Backup: https://support.microsoft.com/windows
+
+**Opciones profesionales de pago:** Acronis Cyber Protect: https://www.acronis.com/products/cyber-protect/ · Veeam Data Platform: https://www.veeam.com/products/data-backup-recovery.html
+
+**Actividad:** crear y restaurar una copia de archivos ficticios en almacenamiento propio de prueba. Verificar restauración, cifrado y custodia de claves; una copia no comprobada no es una recuperación demostrada.
+
+**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
