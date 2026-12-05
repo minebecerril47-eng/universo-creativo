@@ -249,9 +249,10 @@ A) Código ficticio de incidencia. B) Resumen del síntoma. C) Contraseña de Wi
 - Mostrar únicamente topologías y datos sintéticos; no grabar la red real de una organización.
 - No mostrar nombres de redes privadas, direcciones IP internas, credenciales, paneles administrativos ni datos de clientes.
 - No ejecutar escaneos ni comandos intrusivos en la demostración.
-- Proporcionar pasos escritos y compatibles con teclado y lector de pantalla.
-- Para personas con discapacidad auditiva, ofrecer subtítulos y transcripción; no depender solo de instrucciones habladas.
-- Para personas invidentes, describir los cambios de estado y el contenido esencial del diagrama.
+- Entregar el mapa y la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente los diagramas, estados de conexión y cambios de pantalla para personas invidentes; no depender solo de iconos o colores.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no depender solo de instrucciones habladas.
 
 ---
 
@@ -539,7 +540,7 @@ Estas referencias incluyen procedimientos que pueden modificar conexiones o conf
 
 Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
 
-**Práctica gratuita:** Wireshark (código abierto): https://www.wireshark.org/ · Cloudflare Learning Center (DNS y redes): https://www.cloudflare.com/learning/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn: https://learn.microsoft.com/training/
+**Práctica gratuita:** Wireshark (código abierto; captura solo tráfico autorizado): https://www.wireshark.org/ · Cisco Packet Tracer (simulador gratuito mediante el curso de inicio de Cisco Networking Academy; requiere inscripción): https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000 · Cloudflare Learning Center — DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/
 
 **Opciones profesionales/comerciales:** Cisco Networking Academy (algunos programas/certificaciones pueden tener costo): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
 
@@ -554,7 +555,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
-**Free practice:** Wireshark (open source): https://www.wireshark.org/ · Cloudflare Learning Center (DNS and networking): https://www.cloudflare.com/learning/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn: https://learn.microsoft.com/training/
+**Free practice:** Wireshark (open source; capture only authorized traffic): https://www.wireshark.org/ · Cisco Packet Tracer (free simulator through the Cisco Networking Academy Getting Started course; enrollment required): https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000 · Cloudflare Learning Center — DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/
 
 **Professional/commercial options:** Cisco Networking Academy (some programs or certifications may cost money): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
 
