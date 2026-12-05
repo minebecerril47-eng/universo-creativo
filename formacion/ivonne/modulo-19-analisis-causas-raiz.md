@@ -313,3 +313,18 @@ Fictional HZ-901 data:
 - [ ] Recording and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Análisis de causas raíz
+
+Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
+
+**Práctica gratuita:** diagrams.net para diagramas de Ishikawa y flujos: https://www.diagrams.net/ · LibreOffice Calc para cronologías y tablas: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · documentación de Atlassian sobre incidentes: https://www.atlassian.com/incident-management
+
+**Opciones profesionales de pago:** PagerDuty Incident Management: https://www.pagerduty.com/pricing/ · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html
+
+**Actividad:** aplicar 5 porqués y diagrama causa-efecto a un caso ficticio; separar causa confirmada, hipótesis y factores contribuyentes. No atribuir culpas sin evidencia.
+
+**Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
