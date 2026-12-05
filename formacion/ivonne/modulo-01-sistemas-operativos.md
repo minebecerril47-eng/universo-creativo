@@ -583,3 +583,18 @@ These are reference resources. Students do not need to create an account or purc
 **Module status:** complete first-draft script in English (US). Pending pedagogical review, verification of official references, and POLO approval before recording or publication.
 
 
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Sistemas operativos y entornos
+
+Separamos los recursos gratuitos de práctica de las soluciones comerciales. Funciones, precios, licencias y disponibilidad regional cambian: comprueba siempre la página oficial antes de recomendar o contratar. No es necesario comprar herramientas para completar la práctica básica.
+
+**Práctica gratuita:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox para laboratorios locales: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (formación gratuita; laboratorios cloud pueden requerir suscripción): https://learn.microsoft.com/training/
+
+**Opciones profesionales/comerciales:** Red Hat Enterprise Linux y soporte empresarial: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
+
+**Actividad:** comparar sistemas en equipo propio o máquina virtual. No instalar ni modificar equipos ajenos.
+
+**Regla profesional:** no introducir datos de clientes, credenciales, capturas privadas ni información de una organización en cuentas personales o herramientas externas sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad ni licenciamiento.
