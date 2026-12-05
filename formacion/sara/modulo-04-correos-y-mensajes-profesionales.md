@@ -253,6 +253,252 @@ Esta competencia se utiliza en:
 - Organiza mensajes extensos con encabezados y listas; evita depender solo del color o de imágenes para transmitir instrucciones.
 - Revisa que los documentos adjuntos tengan títulos claros y puedan utilizarse con tecnologías de asistencia.
 
+# ENGLISH (US)
+
+## 1. Purpose and learning outcomes
+
+A professional message should make an action easier: inform, request, confirm, resolve, or follow up. It does not need to sound cold or complicated. It needs to be clear, respectful, and appropriate for the recipient.
+
+By the end of this module, you will be able to:
+1. Choose an appropriate channel and tone for workplace communication.
+2. Write subject lines that communicate the purpose.
+3. Organize an email with a greeting, context, main message, requested action, and closing.
+4. Write concise workplace chat messages without losing courtesy or accuracy.
+5. Respond to a complaint with empathy, verified facts, and practical next steps.
+6. Follow up without pressuring people or making promises you cannot guarantee.
+
+**Suggested time:** 2–3 hours plus practice.  
+**Prerequisites:** M01, M02, and M03, or equivalent knowledge.
+
+## 2. Before writing: define your purpose
+
+Ask yourself:
+- Who will receive this message, and what is our professional relationship?
+- What do I need to communicate or accomplish?
+- What verified information does the recipient need?
+- What action am I requesting, and by when?
+- Is this channel appropriate for the content?
+
+Choose the channel based on urgency, privacy, and the need for a record:
+- **Email:** formal requests, agreements, files, instructions, and matters that need follow-up.
+- **Workplace chat:** brief coordination, simple questions, and operational updates.
+- **Call or video meeting:** complex or sensitive matters that require a conversation. Summarize important agreements in writing afterward.
+- **Ticketing system or portal:** support requests that need a tracking number.
+
+Do not send private or sensitive information through an unauthorized channel.
+
+## 3. The structure of a professional email
+
+1. **Subject line:** specific and brief.
+2. **Greeting:** appropriate to the relationship.
+3. **Context:** why you are writing.
+4. **Main message:** one central point and the necessary facts.
+5. **Requested action:** what should happen and, when relevant, the deadline.
+6. **Closing:** thanks or availability.
+7. **Signature:** an appropriate professional name or identifier.
+
+### Example: request for information
+
+**Subject:** Confirming requirements for the proposal
+
+“Hello, team,
+
+I’m preparing the project proposal and would like to confirm two points before finalizing the document:
+
+1. Should the submission include a detailed timeline?
+2. Is there a current template we should use?
+
+If possible, I would appreciate your response by Wednesday so I can include accurate information.
+
+Thank you,  
+Andrea”
+
+The message gives context, lists the questions, and suggests a reasonable deadline without making an unreasonable demand.
+
+## 4. Useful subject lines: be precise, not dramatic
+
+Examples:
+- “Review request — content proposal”
+- “Confirming the May 12 meeting”
+- “Follow-up — invoice received”
+- “First draft submitted — welcome guide”
+
+Avoid:
+- “URGENT!!!” when there is no genuine urgency.
+- “Hello” or “A question” when the topic can be described more clearly.
+- Subject lines that expose confidential information.
+- Promising something in the subject that the email does not contain.
+
+## 5. Short workplace chat messages
+
+A chat message does not need the full structure of an email, but it still needs enough context.
+
+**Unclear:** “Is it done?”  
+**Clearer:** “Hi, Luis. Were you able to review the report version I shared this morning? I need to confirm whether I can prepare the final file.”
+
+**Operational update:**  
+“I uploaded the corrected version to the project folder. The file is named ‘Manual_v2’. Could you confirm that you can access it?”
+
+Good practices:
+- Use a greeting when the context calls for one.
+- Mention the project or file to avoid confusion.
+- Ask one clear question.
+- Avoid sending ten separate messages when one organized message would work.
+- Do not expect immediate availability outside agreed working hours.
+- Do not use all caps to express anger.
+
+## 6. Responding to a complaint: a five-step method
+
+1. **Acknowledge:** show that you have understood the concern.
+2. **Clarify:** identify what happened without arguing or blaming.
+3. **Verify:** distinguish what you know from what you still need to check.
+4. **Propose:** explain a realistic next step.
+5. **Follow up:** state when and how you will provide an update only if you can meet that commitment.
+
+### Example
+
+**Client:** “I’ve been waiting several days for the file, and nobody has updated me.”
+
+**Responsible response:**  
+“Hello, Patricia,
+
+I’m sorry you have not received an update. I understand that you need to know the file’s status. I’ll review the delivery record and confirm what happened. I will send you an update tomorrow before 2:00 p.m., even if the review is still pending.
+
+Thank you for bringing this to my attention.  
+Andrea”
+
+Only offer that timeline if you can actually meet it. If the date is unknown, say: “I’m checking the timeline and will confirm a date as soon as I have reliable information.”
+
+## 7. Sensitive situations and professional boundaries
+
+- Do not admit to facts you have not verified or assign blame without evidence.
+- Do not share passwords, banking details, medical information, or private documents through ordinary email.
+- Check recipients and attachments before sending.
+- Use BCC only for a legitimate privacy reason; do not use it to hide inappropriate conversations.
+- If a message contains an important decision, record the agreement through the organization’s approved channel.
+- If you receive threats, harassment, or a suspicious request, preserve the record and follow your organization’s security procedure.
+
+## 8. Original reusable templates
+
+### A. Acknowledging receipt
+**Subject:** Receipt confirmed — [document name]
+
+“Hello, [name],
+
+I confirm that I received [document or request]. I will review the information and send an update by [date/time], if that timeline has been confirmed.
+
+Best,  
+[name]”
+
+### B. Requesting clarification
+**Subject:** Question about [specific topic]
+
+“Hello, [name],
+
+To move forward with [task] correctly, I would like to confirm [specific question]. Could you let me know [the information or decision needed]?
+
+Thank you for your help.  
+[name]”
+
+### C. Polite follow-up
+**Subject:** Follow-up — [project or request]
+
+“Hello, [name],
+
+I’m following up on my message from [date] about [topic]. Have you had a chance to review it? If you need any additional information from me, I can provide it.
+
+Thank you,  
+[name]”
+
+### D. Communicating a delay
+**Subject:** Timeline update — [deliverable]
+
+“Hello, [name],
+
+[Item] needs an additional review of [information or stage]. As a result, the expected deadline changes from [previous date] to [confirmed new date]. The next step is [specific action].
+
+I apologize for the adjustment and will keep you informed through [agreed channel].
+
+Best,  
+[name]”
+
+Do not fill in dates, reasons, or commitments that have not been confirmed.
+
+## 9. Tools and practice
+
+Start with free resources or free tiers. Features, limits, and prices can change; always check official information.
+
+- **Gmail:** email and organization features. https://mail.google.com/
+- **Outlook:** email and calendar; personal and business offerings have different terms. https://outlook.live.com/
+- **Google Docs:** draft and review templates before sending. https://docs.google.com/
+- **LanguageTool:** spelling and grammar support; free access and paid plans. https://languagetool.org/
+- **Grammarly:** English writing suggestions; free access and paid plans. https://www.grammarly.com/
+
+You do not need to pay to learn how to write a good email. Paid plans may provide additional features, but they do not guarantee that a message is correct. Review suggestions yourself and protect client information.
+
+## 10. Practice assignment and deliverables
+
+**Scenario:** You work with a small creative business. A client asks for a project update. The available information confirms that the first draft is ready, but an internal review is still pending. You do not know the exact approval date.
+
+Submit:
+1. A 120–160 word email explaining the actual status.
+2. A workplace chat message of no more than 50 words for the internal team.
+3. A 100–140 word response to a client who is frustrated about the wait.
+4. A short note explaining which details you avoided inventing and why.
+
+**Criteria:** specific subject line, context, verified facts, next action, respectful tone, privacy, and no unconfirmed promises.
+
+## 11. Knowledge check
+
+1. What should an effective subject line communicate?
+2. Why does a chat message also need context?
+3. What are the five steps for responding responsibly to a complaint?
+4. If you do not know a project's approval date, what should you say?
+5. Name two checks to make before sending an email.
+
+**Suggested answers**
+1. The specific topic or purpose of the message.
+2. So the recipient knows which project, file, or request is involved and can respond appropriately.
+3. Acknowledge, clarify, verify, propose, and follow up.
+4. Explain that the timeline is awaiting confirmation and provide an update only when reliable information is available.
+5. Check recipients and attachments; also review links, permissions, and private information.
+
+## 12. POLO assessment · 100-point rubric
+
+| Criterion | Points |
+|---|---:|
+| Subject, purpose, and context | 20 |
+| Message structure and clarity | 20 |
+| Professional tone, empathy, and courtesy | 20 |
+| Accuracy, privacy, and realistic commitments | 20 |
+| Next action, formatting, and final review | 20 |
+| **Total** | **100** |
+
+**Suggested achievement benchmark:** 80/100. This is an internal learning reference, not an official certification.
+
+**POLO feedback:** identify one specific strength, two priority improvements, and one follow-up practice. If the message invents dates, facts, or commitments, it must be revised before being marked as achieved.
+
+## 13. Professional applications and portfolio
+
+These skills are used in:
+- virtual assistance and administrative coordination;
+- customer service and support;
+- creative project management;
+- communication with vendors and collaborators;
+- order, delivery, and request follow-up.
+
+**Portfolio sample:** create a small set of four fictional messages: a request, a confirmation, a follow-up, and a complaint response. Briefly explain the purpose and channel chosen. Do not use real client messages without permission or include personal information.
+
+## 14. Copyright, integrity, and accessibility
+
+- Email templates are educational examples; adapt them to the real situation.
+- Do not impersonate others or send deceptive messages.
+- Do not copy private communications into a public portfolio.
+- Check licenses for any attached assets.
+- Use direct, respectful, understandable language.
+- Organize long messages with headings and lists; do not rely only on color or images to communicate instructions.
+- Check that attachments have clear titles and can be used with assistive technologies.
+
 ## 15. Guion docente original de SARA · Español
 
 **Apertura (2 minutos)**  
