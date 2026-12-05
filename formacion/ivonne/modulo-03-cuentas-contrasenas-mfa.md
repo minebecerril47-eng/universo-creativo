@@ -81,9 +81,11 @@ Y recuerda: nunca compartas la contraseña principal, los códigos de recuperaci
 
 Puede combinar algo que sabes, como una contraseña; algo que tienes, como un dispositivo o una llave de seguridad; o algo que eres, como un rasgo biométrico admitido por el sistema.
 
-No todos los métodos ofrecen la misma resistencia frente a ataques. Cuando un servicio y la política de la organización lo permiten, las llaves de seguridad o los métodos resistentes al phishing ofrecen una protección más fuerte que aprobar una notificación inesperada.
+No todos los métodos ofrecen la misma resistencia frente a ataques. MFA debe combinar factores de categorías distintas: una contraseña y un PIN son dos datos que sabes, no dos factores independientes.
 
-Si recibes una solicitud de aprobación que tú no iniciaste, no la aceptes. Puede ser un intento de acceso de otra persona. Recházala y sigue el procedimiento de seguridad de tu servicio u organización.”
+Cuando estén disponibles y autorizadas, las llaves de seguridad y las llaves de acceso (passkeys) basadas en estándares como FIDO/WebAuthn pueden ofrecer resistencia al phishing. No todos los servicios o dispositivos las admiten; comprueba la documentación oficial antes de recomendarlas.
+
+Una contraseña más un código de un solo uso o una notificación puede añadir protección, pero no equivale a una autenticación resistente al phishing. Si recibes una solicitud de aprobación que tú no iniciaste, no la aceptes. Puede ser un intento de acceso de otra persona. Recházala y sigue el procedimiento de seguridad de tu servicio u organización.”
 
 ### Escena 6 · Códigos y recuperación: secretos que no se comparten (12:30–14:30)
 
@@ -276,17 +278,21 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 - Proporcionar una versión textual de cada ejemplo y de las preguntas.
 - Evitar sonidos de alarma como única indicación de peligro.
 - Mantener lenguaje claro y no culpabilizar a quien haya recibido un mensaje engañoso.
-- Ofrecer instrucciones equivalentes para personas invidentes o con discapacidad auditiva.
+- Entregar la tabla de mensajes en un formato compatible con lectores de pantalla, con encabezados estructurados y orden de lectura claro.
+- Describir verbalmente los indicadores de riesgo para personas invidentes; no depender solo de recuadros, iconos o colores.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no usar alarmas sonoras como única señal.
+- Comprobar navegación por teclado, foco visible y legibilidad de los ejemplos.
 - No mostrar códigos reales, QR de MFA, notificaciones privadas ni pantallas de recuperación.
 
 ## 7. Referencias oficiales para preparar la clase
 
 Consultar la documentación vigente y adaptar el contenido a las políticas de la organización:
 
+- CISA — consejos en español para reconocer y denunciar el phishing: https://www.cisa.gov/sites/default/files/2024-10/Secure-Our-World-Phishing-Tip-Sheet-Spanish.pdf
 - CISA — Secure Our World: https://www.cisa.gov/secure-our-world
-- NIST — Digital Identity Guidelines (SP 800-63): https://pages.nist.gov/800-63-4/
-- Microsoft Support — ayuda de seguridad de cuentas: https://support.microsoft.com/account-billing
-- Google Account Help — seguridad y protección de la cuenta: https://support.google.com/accounts/
+- NIST — SP 800-63B-4, autenticación y gestión de autenticadores (recurso en inglés): https://csrc.nist.gov/pubs/sp/800/63/b/4/final
+- Ayuda de Cuenta de Google — cómo hacer que tu cuenta sea más segura: https://support.google.com/accounts/answer/46526?hl=es-mx
+- Microsoft Support — seguridad de la cuenta Microsoft (recurso en inglés): https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure
 
 Estas referencias sirven para preparar la clase. La academia debe comprobar que cada recomendación se mantiene vigente antes de grabar o publicar. No se requiere contratar una herramienta para completar la actividad.
 
@@ -396,9 +402,11 @@ And remember: never share your master password, recovery codes, or access to you
 
 It can combine something you know, such as a password; something you have, such as a device or security key; or something you are, such as a biometric characteristic supported by the system.
 
-Not all methods offer the same resistance to attacks. When a service and the organization's policy allow it, security keys or phishing-resistant methods provide stronger protection than approving an unexpected notification.
+Not all methods offer the same resistance to attacks. MFA must combine factors from different categories: a password and a PIN are both things you know, not two independent factors.
 
-If you receive an approval request that you did not initiate, do not approve it. It may be an attempt by someone else to access your account. Deny the request and follow your service's or organization's security procedure.”
+When available and authorized, security keys and passkeys based on standards such as FIDO/WebAuthn can provide phishing resistance. Not every service or device supports them; check official documentation before recommending them.
+
+A password plus a one-time code or push notification can add protection, but it is not the same as phishing-resistant authentication. If you receive an approval request that you did not initiate, do not approve it. It may be an attempt by someone else to access your account. Deny the request and follow your service's or organization's security procedure.”
 
 ### Scene 6 · Codes and recovery: secrets that must not be shared (12:30–14:30)
 
@@ -591,7 +599,10 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 - Provide a text version of each example and question.
 - Do not use alarm sounds as the only warning.
 - Use clear language and do not blame people who receive deceptive messages.
-- Provide equivalent instructions for blind people or people with hearing disabilities.
+- Provide the message table in a screen-reader-friendly format, with structured headings and a clear reading order.
+- Verbally describe warning signs for blind people; do not rely only on boxes, icons, or color.
+- Provide synchronized captions and a full transcript for people with hearing disabilities; never use an audio alert as the only warning.
+- Check keyboard navigation, visible focus, and readability of the examples.
 - Do not show real codes, MFA QR codes, private notifications, or account-recovery screens.
 
 ## 7. Official references for lesson preparation
@@ -599,9 +610,10 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 Check current documentation and adapt the lesson to the organization's policies:
 
 - CISA — Secure Our World: https://www.cisa.gov/secure-our-world
-- NIST — Digital Identity Guidelines (SP 800-63): https://pages.nist.gov/800-63-4/
-- Microsoft Support — account security help: https://support.microsoft.com/account-billing
-- Google Account Help — account security and protection: https://support.google.com/accounts/
+- CISA — Implementing Phishing-Resistant MFA: https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf
+- NIST — SP 800-63B-4, Authentication and Authenticator Management: https://csrc.nist.gov/pubs/sp/800/63/b/4/final
+- Google Account Help — Make your account more secure: https://support.google.com/accounts/answer/46526?hl=en
+- Microsoft Support — How to help keep your Microsoft account secure: https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure
 
 These references support lesson preparation. The academy must check that each recommendation is current before recording or publishing. No paid tool is required to complete the activity.
 
