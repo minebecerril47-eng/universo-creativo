@@ -345,12 +345,16 @@ Las siguientes fuentes ayudan a explicar impacto, urgencia, prioridad y escalami
 - Atlassian — crear una matriz de impacto, urgencia y prioridad: https://support.atlassian.com/jira-service-management-cloud/docs/how-do-i-create-a-matrix-using-impact-and-urgency-values/
 - PagerDuty — conceptos de incidentes y escalamiento: https://support.pagerduty.com/main/docs/escalation-policies
 - NIST — SP 800-61 Rev. 3, recomendaciones para respuesta a incidentes (documento oficial en inglés): https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- Atlassian — cargos por uso, asignaciones y controles de consumo: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- PagerDuty — planes y precios de Incident Management y PD Reliability Platform: https://www.pagerduty.com/pricing/
 
 **English (US) — official references**
 - Atlassian — How impact and urgency are used to calculate priority: https://support.atlassian.com/jira-service-management-cloud/docs/how-impact-and-urgency-are-used-to-calculate-priority/
 - Atlassian — Create an impact urgency priority matrix: https://support.atlassian.com/jira-service-management-cloud/docs/how-do-i-create-a-matrix-using-impact-and-urgency-values/
 - PagerDuty — Escalation Policy Basics: https://support.pagerduty.com/main/docs/escalation-policies
 - NIST — SP 800-61 Rev. 3, Incident Response Recommendations: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- Atlassian — usage charges, allowances, and usage controls: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- PagerDuty — Incident Management and PD Reliability Platform plans and pricing: https://www.pagerduty.com/pricing/
 
 Las categorías, niveles de prioridad, tiempos y rutas de escalamiento deben validarse contra el procedimiento vigente de la organización. No afirmar que una guía general sustituye las obligaciones contractuales o de seguridad.
 
@@ -754,38 +758,40 @@ Priority categories, levels, response times, and escalation paths must be valida
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
 **Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
-- Jira Service Management Free: USD 0 para hasta 3 agentes; revisa los límites de funciones, almacenamiento y automatización.
-- GLPI On-Premise Community: software libre y gratuito si se aloja y mantiene en infraestructura propia; requiere servidor, configuración y respaldos. GLPI Network Cloud es de pago.
-- PagerDuty Incident Management Free: USD 0 para hasta 5 usuarios, una guardia y una política de escalamiento; incluye límites de notificaciones y funciones.
-Enlaces oficiales: https://www.atlassian.com/collections/service/pricing · https://www.glpi-project.org/es/ticketing-tool/ · https://www.pagerduty.com/pricing/
+- Jira Service Management Free: USD 0 para hasta 3 agentes, 2 GB de almacenamiento y soporte comunitario; la oferta de Service Collection incluye 1,250 pasos de automatización por suscripción/mes. Revisa límites y consumo antes de activar automatizaciones.
+- GLPI On-Premise: software libre de código abierto, sin costo de licencia si la organización lo aloja y mantiene; requiere servidor, instalación, seguridad, actualizaciones y respaldos.
+- PagerDuty Incident Management Free: USD 0 para hasta 5 usuarios, una guardia y una política de escalamiento; el plan limita notificaciones SMS/teléfono a 100 al mes y otras funciones.
+
+**Aviso de Atlassian (desde el 3 de diciembre de 2026):** ciertas capacidades medidas por uso, como automatización, créditos Rovo y objetos Assets, pueden generar cargos cuando se supera la asignación incluida y el pago por uso está habilitado. La administración debe revisar consumo, previsión y límites. No es necesario activar esas funciones para esta práctica.
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- PagerDuty Incident Management Professional: USD 21 por usuario/mes con facturación anual o USD 25 con facturación mensual.
-- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado.
+- PagerDuty Incident Management Professional: USD 21 por usuario/mes con facturación anual o USD 25 mensual. Incluye funciones adicionales frente a Free; complementos como AIOps, PagerDuty Advance, Runbook Automation y Status Pages se compran por separado.
+- PagerDuty PD Reliability Platform es una oferta distinta, con tarifa anual de plataforma: Starter USD 2,800/año; Essential USD 12,000/año; Plus USD 48,000/año; Ultimate por cotización. Incluye cantidades distintas de asientos, eventos y acciones de IA; no confundirla con Incident Management Professional por usuario.
+- Freshservice Starter: USD 19 por agente/mes anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Freddy AI Copilot puede ser un complemento desde USD 29 por agente/mes.
 Los precios pueden variar por región, impuestos, complementos y condiciones de contrato. La matriz y la actividad del curso se pueden completar sin comprar una plataforma.
 
 **Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
 
-
----
-
 ## 10. Practice platforms and professional tools · Classification, impact, and priority
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
 **Free practice and no-cost editions (terms checked December 5, 2026):**
-- Jira Service Management Free: USD 0 for up to 3 agents; check feature, storage, and automation limits.
-- GLPI On-Premise Community: free, open-source software when self-hosted and maintained; requires a server, configuration, and backups. GLPI Network Cloud is paid.
-- PagerDuty Incident Management Free: USD 0 for up to 5 users, one on-call schedule, and one escalation policy; notifications and features are limited.
-Official links: https://www.atlassian.com/collections/service/pricing · https://www.glpi-project.org/en/ticketing-tool/ · https://www.pagerduty.com/pricing/
+- Jira Service Management Free: USD 0 for up to 3 agents, 2 GB storage, and Community Support; the Service Collection offer includes 1,250 automation steps per subscription/month. Check limits and usage before enabling automations.
+- GLPI On-Premise: free, open-source software with no license fee when the organization hosts and maintains it; requires a server, installation, security, updates, and backups.
+- PagerDuty Incident Management Free: USD 0 for up to 5 users, one on-call schedule, and one escalation policy; the plan limits SMS/phone notifications to 100 per month and has other feature limits.
+
+**Atlassian notice (effective December 3, 2026):** certain metered capabilities, such as automation, Rovo credits, and Assets objects, may incur charges when usage exceeds the included allowance and pay-as-you-go is enabled. Administrators should review consumption, forecasts, and limits. These features are not required for this practice.
 
 **Paid professional options (published prices checked December 5, 2026):**
-- PagerDuty Incident Management Professional: USD 21 per user/month billed annually or USD 25 billed monthly.
-- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing.
+- PagerDuty Incident Management Professional: USD 21 per user/month billed annually or USD 25 monthly. It adds capabilities beyond Free; add-ons such as AIOps, PagerDuty Advance, Runbook Automation, and Status Pages are sold separately.
+- PagerDuty PD Reliability Platform is a separate offer with annual platform fees: Starter USD 2,800/year; Essential USD 12,000/year; Plus USD 48,000/year; Ultimate is custom-priced. It includes different amounts of seats, events, and AI actions; do not confuse it with per-user Incident Management Professional.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Freddy AI Copilot may be an add-on from USD 29 per agent/month.
 Prices may vary by region, taxes, add-ons, and contract terms. The matrix and course activity can be completed without purchasing a platform.
 
 **Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
 
 **Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
+
