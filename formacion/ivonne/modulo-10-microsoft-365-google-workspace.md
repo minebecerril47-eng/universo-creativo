@@ -818,7 +818,7 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Microsoft 365 y Google Workspace
+## 8. Plataformas para practicar y herramientas profesionales · Microsoft 365 y Google Workspace
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
@@ -843,7 +843,7 @@ Los importes pueden cambiar por región, moneda, impuestos, compromiso, número 
 
 ---
 
-## 11. Practice platforms and professional tools · Microsoft 365 and Google Workspace
+## 9. Practice platforms and professional tools · Microsoft 365 and Google Workspace
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
