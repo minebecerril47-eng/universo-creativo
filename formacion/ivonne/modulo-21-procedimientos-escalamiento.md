@@ -443,3 +443,18 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 **Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
+
+
+---
+
+## 11. Practice platforms and professional tools · Procedures and escalation
+
+Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
+
+**Free practice:** MkDocs: https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages: https://pages.github.com/ · GLPI: https://glpi-project.org/ · Microsoft Learn documentation: https://learn.microsoft.com/
+
+**Paid professional options:** Confluence: https://www.atlassian.com/software/confluence/pricing · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html · Freshservice: https://www.freshworks.com/freshservice/pricing/
+
+**Practice:** write a fictional procedure with scope, escalation criteria, owner, minimum evidence, communication, and closure. Do not include secrets or real internal routes.
+
+**Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
