@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101b1a">
-<meta name="description" content="Academia bilingüe de tecnología, programación, ingeniería y videojuegos. Aprende con práctica real, proyectos y recursos accesibles. Bilingual digital academy.">
+<meta name="description" name="description" content="Academia bilingüe de tecnología, programación, ingeniería y videojuegos. Aprende con práctica real, proyectos y recursos accesibles. Bilingual digital academy.">
 <title>MINERVA B. ESCORZA · UNIVERSO CREATIVO</title>
 <link rel="canonical" href="https://minebecerril47-eng.github.io/universo-creativo/">
 <meta property="og:type" content="website">
@@ -1628,7 +1628,7 @@ html body header .header-access-chip{
       <div class="actions"><a class="btn" href="#academia" data-es="DESCUBRIR LAS AULAS ↗" data-en="DISCOVER THE CLASSROOMS ↗">DESCUBRIR LAS AULAS ↗</a><a class="btn ghost" href="#filosofia" data-es="NUESTRA FILOSOFÍA" data-en="OUR PHILOSOPHY">NUESTRA FILOSOFÍA</a></div>
 
 </div>
-    <div class="hero-art" aria-label="Universo de aprendizaje y oportunidades">
+    <div class="hero-art" aria-label="Universo de aprendizaje y oportunidades" data-aria-es="Universo de aprendizaje y oportunidades" data-aria-en="A world of learning and opportunities">
       <div class="hero-art-frame"><img class="hero-art-main" loading="eager" fetchpriority="high" decoding="async" width="1200" height="1500" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=90" alt="Interior de estudio moderno con paredes de cristal y reflejos" data-alt-es="Interior de estudio moderno con paredes de cristal y reflejos" data-alt-en="Modern studio interior with glass walls and reflections"><div class="hero-art-tag"><span data-es="IDEAS EN ACCIÓN" data-en="IDEAS IN ACTION">IDEAS EN ACCIÓN</span><b>✳</b></div></div>
       <div class="hero-photo-credit"><span data-es="Fotografía: " data-en="Photo: ">Fotografía: </span><a href="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=90" target="_blank" rel="noopener noreferrer">Fer Troulik · Unsplash</a></div>
       
@@ -2443,12 +2443,15 @@ function setLanguage(value){
  lang=value;
  document.documentElement.lang=value;
  document.documentElement.setAttribute("xml:lang",value);
+ document.title=value==="en"?"MINERVA B. ESCORZA · CREATIVE UNIVERSE":"MINERVA B. ESCORZA · UNIVERSO CREATIVO";
  const pageDescription=document.querySelector('meta[name="description"]');
  if(pageDescription)pageDescription.content=value==="en"?"Bilingual academy for technology, programming, engineering and video games. Learn through real practice, projects and accessible resources.":"Academia bilingüe de tecnología, programación, ingeniería y videojuegos. Aprende con práctica real, proyectos y recursos accesibles.";
  const socialDescription=document.querySelector('meta[property="og:description"]');
  if(socialDescription)socialDescription.content=value==="en"?"Talent needs opportunities. A bilingual academy for technology, programming, engineering and professional skills for employment.":"El talento necesita oportunidades. Academia bilingüe de tecnología, programación, ingeniería y competencias profesionales para el empleo.";
  const socialLocale=document.querySelector('meta[property="og:locale"]');
  if(socialLocale)socialLocale.content=value==="en"?"en_US":"es_MX";
+ const socialTitle=document.querySelector('meta[property="og:title"]');
+ if(socialTitle)socialTitle.content=document.title;
  /* Traducir de dentro hacia fuera. Nunca sustituir un contenedor que tenga
     controles o elementos hijos traducibles: eso destruía el selector y aulas. */
  const nodes=Array.from(document.querySelectorAll("[data-es][data-en]"));
