@@ -733,7 +733,7 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 **Correct: C.** Closure requires evidence.
 
-## 6. Accessibility, privacy, and production control
+## 5. Accessibility, privacy, and production control
 
 - Explain controls and on-screen changes aloud.
 - Do not rely on color or icons alone.
@@ -746,7 +746,7 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 - Separate end-user instructions from administrator-only actions.
 - Verify official documentation and the current interface before recording.
 
-## 7. Official references
+## 6. Official references
 
 Pages and features may change; verify the edition and configuration before teaching the demonstration.
 
@@ -766,7 +766,7 @@ Pages and features may change; verify the edition and configuration before teach
 
 **Validation note:** help pages may redirect based on country, language, session, and product. Before recording, open each link, confirm it matches the narrated feature, and replace any route that has changed. Do not publish prices or limits without checking the current official page.
 
-## 8. Pre-recording checklist
+## 7. Pre-recording checklist
 
 - [ ] Controlled demo account with no real information.
 - [ ] Entirely fictional files and events.
@@ -782,7 +782,7 @@ Pages and features may change; verify the edition and configuration before teach
 
 ---
 
-## 9. Control de producción / Production status
+## Control de producción / Production status
 
 - [x] Guion hablado completo en español.
 - [x] Complete spoken script in English (US).
