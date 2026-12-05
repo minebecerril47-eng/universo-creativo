@@ -813,3 +813,18 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Actividad:** comparar colaboración, permisos, almacenamiento, administración y seguridad con cuentas de prueba. No usar cuentas laborales ni documentos reales.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
+
+
+---
+
+## 11. Practice platforms and professional tools · Microsoft 365 and Google Workspace
+
+Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
+
+**Free practice:** Microsoft Learn: https://learn.microsoft.com/training/ · Microsoft 365 for the web (free options with a personal account, subject to limits): https://www.microsoft.com/microsoft-365/free-office-online-for-the-web · Google Workspace Learning Center: https://support.google.com/a/users/
+
+**Paid professional options:** Microsoft 365 Business: https://www.microsoft.com/microsoft-365/business · Google Workspace Business: https://workspace.google.com/pricing.html
+
+**Practice:** compare collaboration, permissions, storage, administration, and security using test accounts. Do not use workplace accounts or real documents.
+
+**Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
