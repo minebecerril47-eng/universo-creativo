@@ -1,0 +1,573 @@
+# IVONNE · Módulo 12 — Base de conocimientos
+## Guion audiovisual bilingüe completo · Español / English (US)
+
+**Nivel:** Intermedio · **Duración estimada:** 35 minutos más práctica.  
+**Objetivo observable:** convertir una solución verificada en un artículo de conocimiento claro, seguro, accesible, fácil de buscar y reproducible por otra persona.  
+**Prerrequisitos:** M08 registro de tickets y M11 resolución de incidencias.  
+**Entregable:** un artículo de conocimiento creado a partir de un caso ficticio resuelto, con título, alcance, requisitos, pasos, resultados esperados, advertencias, escalamiento, fecha de revisión y control de versión.  
+**Regla:** nunca documentar una solución no verificada como si funcionara. No incluir secretos, datos personales, información de clientes ni detalles internos sensibles.  
+**Estado:** guion bilingüe completo; pendiente de revisión final y aprobación antes de grabar. Video no grabado.
+
+---
+
+# PARTE I · ESPAÑOL
+
+## 1. Preparación docente
+
+Usar un caso sintético cuya solución haya sido verificada dentro de un entorno de demostración. La clase no debe mostrar bases de conocimiento internas de empresas ni artículos privados. El ejemplo se crea desde cero para el curso.
+
+**Estructura de un artículo útil:**
+1. Título que describa el problema y no una solución vaga.
+2. Propósito y alcance: a quién aplica y a quién no.
+3. Síntomas o condiciones necesarias.
+4. Requisitos y permisos previos.
+5. Advertencias y límites.
+6. Procedimiento numerado y reproducible.
+7. Resultado esperado y comprobación.
+8. Qué hacer si no funciona.
+9. Ruta de escalamiento.
+10. Fecha, versión, autor por rol y próxima revisión.
+
+## 2. Guion hablado de IVONNE
+
+### Escena 1 · Bienvenida: convertir experiencia en conocimiento compartido (00:00–02:30)
+
+**En pantalla:** “Módulo 12 · Base de conocimientos”. Subtítulo: “Una solución clara puede ayudar a todo el equipo”.
+
+**IVONNE dice:**
+
+“¡Hola! Soy IVONNE. En los módulos anteriores aprendimos a registrar y resolver incidencias. Ahora vamos a convertir una solución verificada en un artículo que otra persona pueda consultar y repetir.
+
+Una base de conocimientos reúne instrucciones, respuestas y procedimientos que ayudan a resolver tareas de manera consistente.
+
+No se trata de copiar cualquier conversación ni de guardar todos los tickets. Se trata de seleccionar información útil, comprobarla, quitar datos sensibles y explicarla con claridad.
+
+Un buen artículo ahorra tiempo, reduce confusiones y permite que el equipo comparta lo que aprende.”
+
+### Escena 2 · Qué debe contener un artículo (02:30–06:30)
+
+**En pantalla:** estructura de diez elementos.
+
+**IVONNE dice:**
+
+“Un artículo profesional empieza con un título específico. ‘Problemas de computadora’ es demasiado amplio. ‘Cómo comprobar el acceso a un documento compartido de práctica’ explica mejor qué encontrará la persona.
+
+Después indicamos el propósito y el alcance. Debemos aclarar qué situación cubre y qué casos quedan fuera.
+
+Incluimos los requisitos, los permisos necesarios y las advertencias. Luego escribimos pasos numerados, uno por acción, con el resultado esperado.
+
+Al final explicamos cómo comprobar que funcionó, qué hacer si no funciona y cuándo escalar.
+
+También registramos versión y fecha de revisión. La documentación puede quedarse desactualizada cuando cambian las aplicaciones o las políticas.”
+
+### Escena 3 · Escribir para quien no conoce el problema (06:30–10:00)
+
+**En pantalla:** comparación “frase confusa / frase clara”.
+
+**IVONNE dice:**
+
+“Escribe pensando en una persona que no estuvo presente cuando ocurrió el incidente.
+
+Evita frases como ‘haz lo de siempre’, ‘reinicia todo’ o ‘revisa la configuración’. No son instrucciones reproducibles.
+
+En su lugar, indica qué pantalla o sección debe localizar la persona, qué dato no sensible debe comprobar y qué resultado debería observar.
+
+No asumas que todo el mundo conoce abreviaturas. La primera vez que utilices un término, explícalo.
+
+Usa frases cortas, verbos concretos y una secuencia lógica. Si una acción requiere permisos administrativos, indícalo claramente y no la presentes como una tarea que cualquier usuario puede realizar.”
+
+### Escena 4 · Seguridad, privacidad y alcance (10:00–14:00)
+
+**En pantalla:** “mínimo necesario”, “sin secretos”, “solo entorno autorizado”.
+
+**IVONNE dice:**
+
+“Antes de publicar un artículo, revisamos la privacidad.
+
+Eliminamos nombres, correos, números de teléfono, capturas de cuentas reales, identificadores internos y cualquier dato que permita reconocer a una persona o empresa.
+
+Nunca incluimos contraseñas, códigos de autenticación, tokens, claves API ni enlaces privados.
+
+También revisamos el alcance. Una instrucción que funciona en una cuenta personal puede no funcionar en una cuenta administrada por una organización.
+
+Si no sabemos si un procedimiento es válido para todas las versiones, lo decimos. Si el artículo requiere una autorización, indicamos qué rol debe aprobar la acción.
+
+La documentación debe ayudar sin ampliar permisos ni revelar información.”
+
+### Escena 5 · Demostración: convertir un ticket en artículo (14:00–21:00)
+
+**En pantalla:** ticket ficticio HZ-601, sin datos personales.
+
+**Ticket resuelto de práctica:**
+- Problema: una persona no localizaba un archivo de práctica.
+- Comprobación: confirmó la cuenta de demostración y la carpeta correcta.
+- Resultado: el archivo estaba en una carpeta compartida de práctica.
+- Límite: el artículo no enseña a cambiar permisos ni a recuperar archivos eliminados.
+
+**IVONNE dice:**
+
+“Vamos a convertir este caso en un artículo.
+
+Primero identificamos qué parte de la solución puede servir a otras personas. En este ejemplo, la secuencia para confirmar la cuenta y la ubicación del archivo es reutilizable.
+
+No copiamos el ticket completo. Quitamos el nombre de la persona y el identificador del caso. Tampoco publicamos la ruta privada de una empresa.
+
+Ahora redactamos el título: ‘Cómo comprobar la cuenta y la ubicación de un archivo compartido’.
+
+En el alcance explicamos que el artículo aplica a un entorno de práctica y a archivos que la persona está autorizada a consultar.
+
+En los requisitos indicamos que la persona debe conocer el nombre del archivo y tener acceso legítimo a la cuenta correspondiente.
+
+Después escribimos los pasos:
+Uno: confirma que estás en la cuenta de práctica correcta.
+Dos: abre el servicio de almacenamiento autorizado.
+Tres: localiza la carpeta indicada en el ejercicio.
+Cuatro: busca el nombre exacto del archivo.
+Cinco: comprueba si aparece como archivo compartido.
+Seis: intenta abrirlo solo si tu cuenta tiene autorización.
+
+El resultado esperado es localizar el archivo y abrirlo con la cuenta autorizada.
+
+Si no aparece, no cambies permisos ni intentes acceder con otra cuenta. Registra el resultado y contacta al propietario o administrador autorizado.
+
+Por último, añadimos fecha, versión y responsable por rol. Antes de publicar, otra persona debe seguir el artículo para comprobar que los pasos son claros.”
+
+### Escena 6 · Búsqueda y mantenimiento (21:00–25:00)
+
+**En pantalla:** ejemplo de categorías, etiquetas y fecha de revisión.
+
+**IVONNE dice:**
+
+“Un artículo útil también debe poder encontrarse.
+
+Utiliza palabras que una persona realmente buscaría. Puedes organizar los artículos por servicio, tipo de tarea o audiencia. Evita crear etiquetas duplicadas con el mismo significado.
+
+La base debe tener un responsable de revisión. Cuando cambia una interfaz, un permiso o una política, el artículo debe comprobarse.
+
+Si ya no es válido, se actualiza, se marca como obsoleto o se retira según las reglas del equipo. No dejamos instrucciones antiguas circulando sin advertencia.
+
+La fecha de revisión no garantiza que el artículo sea correcto, pero ayuda a identificar cuándo debe comprobarse de nuevo.”
+
+### Escena 7 · Accesibilidad y calidad editorial (25:00–29:00)
+
+**En pantalla:** títulos jerárquicos, enlaces descriptivos, pasos numerados, texto alternativo.
+
+**IVONNE dice:**
+
+“Una base de conocimientos debe ser accesible.
+
+Usa títulos jerárquicos, enlaces con nombres descriptivos y tablas solo cuando aporten claridad. No escribas ‘haz clic en el botón verde’; indica el nombre del botón y la acción.
+
+Las imágenes deben tener una descripción útil cuando transmiten información. No dependas únicamente de capturas. Cada paso importante debe estar explicado también en texto.
+
+Incluye subtítulos y transcripciones en los materiales audiovisuales que acompañan al artículo.
+
+Escribe con respeto y ofrece alternativas de comunicación para personas invidentes o con discapacidad auditiva, según sus preferencias y las posibilidades del servicio.”
+
+### Escena 8 · Actividad y cierre (29:00–32:00)
+
+**En pantalla:** plantilla del artículo y lista de revisión.
+
+**IVONNE dice:**
+
+“Tu actividad consiste en transformar un ticket ficticio resuelto en un artículo de conocimiento.
+
+Otra persona debe poder seguir tus instrucciones sin preguntarte qué quisiste decir. Si no puede, revisa el artículo.
+
+Recuerda: solo documentamos soluciones verificadas, protegemos los datos y mantenemos la información actualizada.
+
+¡Nos vemos en el siguiente módulo!”
+
+## 3. Práctica del estudiante
+
+### Caso ficticio
+
+Una persona no encuentra el archivo “Guía de bienvenida de práctica”. Después de comprobar la cuenta y la carpeta autorizadas, localiza el archivo en una carpeta compartida. No fue necesario modificar permisos.
+
+### Actividad
+
+Redacta un artículo con:
+1. Título específico.
+2. Propósito y alcance.
+3. A quién aplica y a quién no.
+4. Requisitos previos.
+5. Advertencias de seguridad y privacidad.
+6. Pasos numerados.
+7. Resultado esperado.
+8. Qué hacer si el archivo no aparece.
+9. Ruta de escalamiento.
+10. Fecha, versión y responsable por rol.
+
+**Prueba de reproducibilidad:** entrega el artículo a una persona compañera. Esa persona debe seguirlo usando solo el escenario ficticio y señalar cualquier paso ambiguo.
+
+### Plantilla de artículo
+
+| Sección | Contenido |
+|---|---|
+| Título | |
+| ID del artículo | |
+| Propósito | |
+| Alcance / exclusiones | |
+| Audiencia | |
+| Requisitos | |
+| Advertencias | |
+| Procedimiento | |
+| Resultado esperado | |
+| Si no funciona | |
+| Escalamiento | |
+| Referencias oficiales | |
+| Versión / fecha | |
+| Responsable por rol | |
+| Próxima revisión | |
+
+**Entregable:** artículo de conocimiento y lista de observaciones de la prueba entre compañeros.
+
+## 4. Comprobación de conocimientos
+
+**1. ¿Qué debe convertirse en artículo?**  
+A) Cualquier ticket, sin revisar. B) Una solución verificada y reutilizable. C) Una conversación privada completa.  
+**Correcta: B.** La información debe ser útil, comprobada y depurada.
+
+**2. ¿Qué título es mejor?**  
+A) “Problemas”. B) “Ayuda”. C) “Cómo comprobar la cuenta y la ubicación de un archivo compartido”.  
+**Correcta: C.** Es específico y facilita la búsqueda.
+
+**3. ¿Qué información debe eliminarse?**  
+A) Pasos genéricos. B) Contraseñas y datos personales. C) El resultado esperado.  
+**Correcta: B.** Los secretos y datos identificables no deben publicarse.
+
+**4. ¿Qué se hace cuando una instrucción cambia?**  
+A) Se deja sin modificar. B) Se revisa, actualiza o retira según el procedimiento. C) Se oculta la fecha.  
+**Correcta: B.**
+
+**5. ¿Cómo se mejora la accesibilidad?**  
+A) Instrucciones basadas solo en colores. B) Capturas sin explicación. C) Títulos estructurados, enlaces descriptivos y pasos en texto.  
+**Correcta: C.**
+
+**6. ¿Cómo se comprueba que un artículo es reproducible?**  
+A) El autor lo lee una vez. B) Otra persona sigue los pasos y registra dudas. C) Se publica sin probar.  
+**Correcta: B.**
+
+## 5. Accesibilidad, privacidad y control
+
+- No copiar tickets completos ni conversaciones privadas.
+- No incluir datos personales, secretos, identificadores internos o enlaces privados.
+- Mantener instrucciones de administrador separadas de las instrucciones para usuarios.
+- Explicar cada captura con texto.
+- Utilizar encabezados estructurados y enlaces descriptivos.
+- Acompañar videos con subtítulos y transcripciones.
+- Establecer responsable, versión y revisión.
+- Retirar o marcar documentación obsoleta según el procedimiento.
+
+## 6. Referencias oficiales
+
+- Microsoft Support: https://support.microsoft.com/es-es
+- Google Help Center: https://support.google.com/?hl=es
+- Atlassian Support: https://support.atlassian.com/
+- W3C Web Accessibility Initiative, recursos de accesibilidad: https://www.w3.org/WAI/
+
+Las fuentes generales orientan la preparación; cada artículo debe enlazar la página oficial específica del producto y la versión que describe. Verificar enlaces y vigencia antes de publicar.
+
+## 7. Lista de control previa a grabación
+
+- [ ] La solución de origen fue verificada.
+- [ ] El artículo no contiene datos personales ni secretos.
+- [ ] El alcance y las exclusiones son explícitos.
+- [ ] Los pasos son reproducibles.
+- [ ] El resultado esperado y el escalamiento están claros.
+- [ ] Otra persona probó el artículo.
+- [ ] Se incluyeron accesibilidad, versión y responsable.
+- [ ] Referencias oficiales comprobadas.
+- [ ] Subtítulos y transcripción preparados.
+- [ ] La grabación no se declara terminada antes de existir.
+
+---
+
+# PART II · ENGLISH (US)
+
+## 1. Instructor preparation
+
+Use a synthetic case whose solution has been verified in a demonstration environment. Do not show internal company knowledge bases or private articles. Create the example from scratch for this course.
+
+**A useful knowledge article includes:**
+1. A title that describes the problem, not a vague solution.
+2. Purpose and scope: who it applies to and who it does not apply to.
+3. Symptoms or required conditions.
+4. Prerequisites and permissions.
+5. Warnings and limitations.
+6. Numbered, reproducible steps.
+7. Expected result and verification.
+8. What to do if it does not work.
+9. Escalation path.
+10. Date, version, role-based owner, and next review.
+
+## 2. IVONNE's spoken script
+
+### Scene 1 · Welcome: turn experience into shared knowledge (00:00–02:30)
+
+**On screen:** “Module 12 · Knowledge Base”. Subtitle: “A clear solution can help the whole team”.
+
+**IVONNE says:**
+
+“Hello! I'm IVONNE. In previous modules, we learned how to record and resolve incidents. Now we'll turn a verified solution into an article that someone else can consult and follow.
+
+A knowledge base brings together instructions, answers, and procedures that help people complete tasks consistently.
+
+This does not mean copying every conversation or saving every ticket. It means selecting useful information, checking it, removing sensitive data, and explaining it clearly.
+
+A good article saves time, reduces confusion, and allows the team to share what it learns.”
+
+### Scene 2 · What an article should contain (02:30–06:30)
+
+**On screen:** ten-part structure.
+
+**IVONNE says:**
+
+“A professional article starts with a specific title. ‘Computer problems’ is too broad. ‘How to check access to a shared practice document’ tells readers what they will find.
+
+Next, state the purpose and scope. Explain which situation it covers and which cases are outside its scope.
+
+Include prerequisites, required permissions, and warnings. Then write numbered steps, one action at a time, with the expected result.
+
+At the end, explain how to verify success, what to do if it does not work, and when to escalate.
+
+Also record the version and review date. Documentation can become outdated when applications or policies change.”
+
+### Scene 3 · Write for someone who was not there (06:30–10:00)
+
+**On screen:** “unclear sentence / clear sentence” comparison.
+
+**IVONNE says:**
+
+“Write for someone who was not present when the incident happened.
+
+Avoid phrases such as ‘do the usual thing’, ‘restart everything’, or ‘check the settings’. These are not reproducible instructions.
+
+Instead, identify which screen or section the person should locate, which non-sensitive detail to check, and what result they should expect.
+
+Do not assume everyone knows abbreviations. Explain a term the first time you use it.
+
+Use short sentences, concrete verbs, and a logical sequence. If an action requires administrator permissions, say so clearly and do not present it as something every user can do.”
+
+### Scene 4 · Security, privacy, and scope (10:00–14:00)
+
+**On screen:** “minimum necessary”, “no secrets”, “authorized environment only”.
+
+**IVONNE says:**
+
+“Before publishing an article, review privacy.
+
+Remove names, email addresses, phone numbers, screenshots of real accounts, internal identifiers, and anything that could identify a person or company.
+
+Never include passwords, authentication codes, tokens, API keys, or private links.
+
+Also review the scope. An instruction that works for a personal account may not work for an organization-managed account.
+
+If we do not know whether a procedure applies to every version, say so. If the article requires authorization, identify which role must approve the action.
+
+Documentation should help without expanding permissions or exposing information.”
+
+### Scene 5 · Demonstration: turn a ticket into an article (14:00–21:00)
+
+**On screen:** fictional ticket HZ-601, no personal data.
+
+**Resolved practice ticket:**
+- Issue: one person could not locate a practice file.
+- Check: they confirmed the demo account and correct folder.
+- Result: the file was in a shared practice folder.
+- Limitation: the article does not teach permission changes or recovery of deleted files.
+
+**IVONNE says:**
+
+“Let's turn this case into an article.
+
+First, identify which part of the solution can help other people. In this example, the steps for confirming the account and file location can be reused.
+
+We do not copy the entire ticket. We remove the person's name and the case identifier. We also do not publish a company's private path.
+
+Now write the title: ‘How to check the account and location of a shared file’.
+
+In the scope, explain that the article applies to a practice environment and to files the person is authorized to view.
+
+In the prerequisites, state that the person must know the file name and have legitimate access to the relevant account.
+
+Then write the steps:
+One: confirm that you are using the correct practice account.
+Two: open the authorized storage service.
+Three: locate the folder specified in the exercise.
+Four: search for the exact file name.
+Five: check whether it appears as a shared file.
+Six: try to open it only if your account is authorized.
+
+The expected result is to locate the file and open it using the authorized account.
+
+If it does not appear, do not change permissions or try to access it through another account. Record the result and contact the authorized owner or administrator.
+
+Finally, add the date, version, and role-based owner. Before publishing, another person should follow the article to confirm that the steps are clear.”
+
+### Scene 6 · Search and maintenance (21:00–25:00)
+
+**On screen:** example categories, tags, and review date.
+
+**IVONNE says:**
+
+“A useful article must also be easy to find.
+
+Use words that people are likely to search for. You can organize articles by service, task type, or audience. Avoid duplicate tags with the same meaning.
+
+The knowledge base needs a review owner. When an interface, permission, or policy changes, the article must be checked.
+
+If it is no longer valid, update it, mark it as obsolete, or remove it according to team rules. Do not leave outdated instructions circulating without a warning.
+
+A review date does not guarantee that an article is correct, but it helps identify when it should be checked again.”
+
+### Scene 7 · Accessibility and editorial quality (25:00–29:00)
+
+**On screen:** heading hierarchy, descriptive links, numbered steps, alt text.
+
+**IVONNE says:**
+
+“A knowledge base should be accessible.
+
+Use structured headings, descriptive link text, and tables only when they improve clarity. Do not write ‘click the green button’; state the button's name and the action.
+
+Images should have useful descriptions when they convey information. Do not rely on screenshots alone. Every important step must also be explained in text.
+
+Include captions and transcripts for audiovisual materials that accompany the article.
+
+Write respectfully and offer communication alternatives for blind people or people with hearing disabilities, based on their preferences and the service's capabilities.”
+
+### Scene 8 · Activity and wrap-up (29:00–32:00)
+
+**On screen:** article template and review checklist.
+
+**IVONNE says:**
+
+“Your activity is to turn a resolved fictional ticket into a knowledge article.
+
+Another person should be able to follow your instructions without asking what you meant. If they cannot, revise the article.
+
+Remember: document only verified solutions, protect information, and keep content current.
+
+See you in the next module!”
+
+## 3. Learner practice
+
+### Fictional case
+
+A person cannot find the file “Practice Welcome Guide”. After confirming the account and authorized folder, they locate the file in a shared folder. No permission change was required.
+
+### Activity
+
+Write an article with:
+1. Specific title.
+2. Purpose and scope.
+3. Who it applies to and who it does not.
+4. Prerequisites.
+5. Security and privacy warnings.
+6. Numbered steps.
+7. Expected result.
+8. What to do if the file is missing.
+9. Escalation path.
+10. Date, version, and role-based owner.
+
+**Reproducibility test:** give the article to a peer. They must follow it using only the fictional scenario and identify any unclear step.
+
+### Article template
+
+| Section | Content |
+|---|---|
+| Title | |
+| Article ID | |
+| Purpose | |
+| Scope / exclusions | |
+| Audience | |
+| Prerequisites | |
+| Warnings | |
+| Procedure | |
+| Expected result | |
+| If it does not work | |
+| Escalation | |
+| Official references | |
+| Version / date | |
+| Role-based owner | |
+| Next review | |
+
+**Deliverable:** one knowledge article and a list of observations from the peer test.
+
+## 4. Knowledge check
+
+**1. What should become a knowledge article?**  
+A) Any ticket, without review. B) A verified and reusable solution. C) An entire private conversation.  
+**Correct: B.** Information must be useful, verified, and cleaned.
+
+**2. Which title is best?**  
+A) “Problems”. B) “Help”. C) “How to check the account and location of a shared file”.  
+**Correct: C.** It is specific and easier to find.
+
+**3. Which information must be removed?**  
+A) Generic steps. B) Passwords and personal data. C) Expected results.  
+**Correct: B.** Secrets and identifying data must not be published.
+
+**4. What should happen when an instruction changes?**  
+A) Leave it unchanged. B) Review, update, or retire it according to procedure. C) Hide the date.  
+**Correct: B.**
+
+**5. How can accessibility be improved?**  
+A) Instructions based only on colors. B) Screenshots without explanations. C) Structured headings, descriptive links, and text steps.  
+**Correct: C.**
+
+**6. How do you verify that an article is reproducible?**  
+A) The author reads it once. B) Another person follows the steps and records questions. C) Publish without testing.  
+**Correct: B.**
+
+## 5. Accessibility, privacy, and control
+
+- Do not copy entire tickets or private conversations.
+- Do not include personal data, secrets, internal identifiers, or private links.
+- Keep administrator instructions separate from end-user instructions.
+- Explain every screenshot in text.
+- Use structured headings and descriptive links.
+- Provide captions and transcripts with videos.
+- Set an owner, version, and review date.
+- Retire or flag obsolete documentation according to procedure.
+
+## 6. Official references
+
+- Microsoft Support: https://support.microsoft.com/en-us
+- Google Help Center: https://support.google.com/?hl=en
+- Atlassian Support: https://support.atlassian.com/
+- W3C Web Accessibility Initiative: https://www.w3.org/WAI/
+
+General sources support lesson preparation; each article should link to the specific official product page and version it describes. Verify links and current information before publishing.
+
+## 7. Pre-recording checklist
+
+- [ ] The source solution was verified.
+- [ ] The article contains no personal data or secrets.
+- [ ] Scope and exclusions are explicit.
+- [ ] Steps are reproducible.
+- [ ] Expected result and escalation are clear.
+- [ ] Another person tested the article.
+- [ ] Accessibility, version, and owner are included.
+- [ ] Official references checked.
+- [ ] Captions and transcript prepared.
+- [ ] Recording is not marked complete before it exists.
+
+---
+
+## 9. Control de producción / Production status
+
+- [x] Guion hablado completo en español.
+- [x] Complete spoken script in English (US).
+- [x] Demostración, práctica, plantilla y evaluación.
+- [x] Clave interna de POLO separada.
+- [x] Seguridad, privacidad, accesibilidad y mantenimiento.
+- [ ] Revisión de enlaces y vigencia.
+- [ ] Revisión lingüística final.
+- [ ] Aprobación académica.
+- [ ] Grabación ES y EN-US.
+- [ ] Subtítulos y transcripciones revisadas.
+- [ ] Control de calidad audiovisual.
+
+**Estado:** guion bilingüe completo; no aprobado para grabación y video no grabado.
