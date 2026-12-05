@@ -30,7 +30,7 @@ Primero, confirmamos la recepción y compartimos el identificador del ticket.
 
 Segundo, explicamos qué información necesitamos, evitando solicitar datos sensibles.
 
-Tercero, damos una actualización cuando existe un cambio relevante o cuando el procedimiento establece un momento de comunicación.
+Tercero, confirmamos el canal y formato de comunicación que prefiere la persona, cuando sea necesario. Damos una actualización cuando existe un cambio relevante o cuando el procedimiento establece un momento de comunicación. Si acordamos una fecha u hora para la siguiente actualización, debe estar respaldada por el procedimiento y la capacidad real del equipo.
 
 Cuarto, confirmamos si la acción resolvió el problema.
 
@@ -122,7 +122,7 @@ Cuatro tickets ficticios:
 
 Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato que falta y criterio de cierre. Para T-804, crea dos finales alternativos: confirmación positiva y problema persistente.
 
-**Entregable:** historial de cuatro tickets, tres plantillas de mensajes y dos registros de cierre.
+**Entregable:** historial de cuatro tickets, seis plantillas de mensajes, dos registros de cierre y una fecha/hora o evento para la próxima actualización de cada caso.
 
 ## 3. Plantillas de comunicación
 
@@ -130,9 +130,15 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 
 **Solicitud de información:** “Para continuar, ¿puedes compartir el texto del mensaje de error sin incluir contraseñas, códigos ni datos personales? Lo necesitamos para identificar el comportamiento observado.”
 
-**Actualización:** “La solicitud continúa en revisión por [equipo/rol]. El siguiente paso es [acción confirmada]. Te compartiremos otra actualización cuando exista nueva información.”
+**Actualización:** “La solicitud continúa en revisión por [equipo/rol]. El siguiente paso confirmado es [acción]. La próxima actualización será [fecha/hora o evento confirmado].”
 
-**Cierre:** “Confirmamos que [resultado verificado]. Registramos la comprobación realizada. Si la dificultad vuelve a presentarse, contacta al canal oficial e indica el identificador [ID].”
+**Confirmación de solución:** “Aplicamos [acción autorizada]. ¿Puedes confirmar si ahora logras [tarea concreta] con tu cuenta autorizada?”
+
+**Problema persistente:** “Gracias por confirmarlo. No marcaremos la solicitud como resuelta. Continuaremos el seguimiento con [equipo/rol] y te informaremos el siguiente paso por el canal acordado.”
+
+**Cierre confirmado:** “Gracias por confirmar que [resultado verificado]. Registramos la comprobación y cerramos el ticket conforme al procedimiento. Si la dificultad vuelve a presentarse, contacta al canal oficial e indica [ID ficticio].”
+
+**Sin respuesta:** “Aún no recibimos confirmación. Mantendremos el estado [estado permitido] hasta [fecha/evento] y seguiremos el procedimiento de cierre por falta de respuesta, si está autorizado. Si el problema continúa, responde por el canal oficial con [ID ficticio].”
 
 ## 4. Autoevaluación
 
@@ -145,11 +151,13 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Subtítulos y transcripción; lenguaje sencillo; no depender solo de color.
-- Datos sintéticos; no compartir conversaciones internas ni secretos.
-- Microsoft Support: https://support.microsoft.com/es-es
-- Google Help: https://support.google.com/?hl=es
-- Atlassian Service Management: https://support.atlassian.com/jira-service-management-cloud/
+- Microsoft Support — crear formularios con Microsoft Forms: https://support.microsoft.com/es-es/forms/create-a-form
+- Google Docs Editors Help — editar formularios de Google: https://support.google.com/docs/answer/2839737?hl=es-419
+- Freshdesk Support — responder y actualizar tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
+- Zendesk Help — actualizar y resolver tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
+- Zendesk Help — qué ocurre cuando se responde a un ticket cerrado: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- HubSpot — funciones y límites del CRM gratuito: https://www.hubspot.com/products/crm
+- W3C WAI — escribir para la accesibilidad web: https://www.w3.org/WAI/tips/writing/
 
 ## 6. Control de producción
 - [x] Guion ES y EN-US, práctica, plantillas y rúbrica interna.
@@ -182,7 +190,7 @@ First, acknowledge the request and provide the ticket identifier.
 
 Second, explain what information is needed, without requesting sensitive data.
 
-Third, provide an update when something relevant changes or when the procedure requires one.
+Third, confirm the person's preferred communication channel and format when needed. Provide an update when something relevant changes or when the procedure requires one. If you agree on a date or time for the next update, it must be supported by the procedure and the team's actual capacity.
 
 Fourth, confirm whether the action resolved the issue.
 
@@ -274,7 +282,7 @@ Four fictional tickets:
 
 For each, record actual status, next step, owner, message, missing information, and closure criteria. For T-804, write two possible outcomes: positive confirmation and issue persists.
 
-**Deliverable:** four ticket histories, three message templates, and two closure records.
+**Deliverable:** four ticket histories, six message templates, two closure records, and a date/time or event for the next update in each case.
 
 ## 3. Communication templates
 
@@ -282,9 +290,15 @@ For each, record actual status, next step, owner, message, missing information, 
 
 **Information request:** “To continue, could you share the text of the error message without passwords, codes, or personal information? We need it to identify the observed behavior.”
 
-**Update:** “The request is still under review by [team/role]. The next step is [confirmed action]. We will provide another update when new information is available.”
+**Update:** “The request is still under review by [team/role]. The confirmed next step is [action]. The next update will be [confirmed date/time or event].”
 
-**Closure:** “We confirmed [verified outcome]. The check has been recorded. If the issue happens again, contact the official channel and reference [ID].”
+**Solution confirmation:** “We applied [authorized action]. Can you confirm whether you can now complete [specific task] with your authorized account?”
+
+**Issue persists:** “Thank you for confirming. We will not mark the request as resolved. We will continue follow-up with [team/role] and share the next step through the agreed channel.”
+
+**Confirmed closure:** “Thank you for confirming [verified outcome]. We recorded the check and are closing the ticket according to procedure. If the issue returns, contact the official channel and reference [fictional ID].”
+
+**No response:** “We have not received confirmation yet. We will keep the status at [permitted status] until [date/event] and follow the no-response closure procedure, if authorized. If the issue continues, reply through the official channel with [fictional ID].”
 
 ## 4. Knowledge check
 
@@ -297,11 +311,13 @@ For each, record actual status, next step, owner, message, missing information, 
 
 ## 5. Accessibility, privacy, and references
 
-- Captions and transcript; plain language; do not rely on color alone.
-- Synthetic data; do not share internal conversations or secrets.
-- Microsoft Support: https://support.microsoft.com/en-us
-- Google Help: https://support.google.com/?hl=en
-- Atlassian Service Management: https://support.atlassian.com/jira-service-management-cloud/
+- Microsoft Support — create a form with Microsoft Forms: https://support.microsoft.com/en-us/forms/create-a-form
+- Google Docs Editors Help — edit Google Forms: https://support.google.com/docs/answer/2839737?hl=en
+- Freshdesk Support — process and reply to tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
+- Zendesk Help — updating and solving tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
+- Zendesk Help — what happens when someone replies to a closed ticket: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- HubSpot — free CRM features and limits: https://www.hubspot.com/products/crm
+- W3C WAI — Writing for Web Accessibility: https://www.w3.org/WAI/tips/writing/
 
 ## 6. Production control
 - [x] ES and EN-US scripts, practice, templates, and internal rubric.
@@ -319,11 +335,15 @@ For each, record actual status, next step, owner, message, missing information, 
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
-**Práctica gratuita:** Google Forms y Sheets (cuentas personales, sin datos sensibles): https://www.google.com/forms/about/ · https://www.google.com/sheets/about/ · Microsoft Forms (disponibilidad según cuenta): https://forms.office.com/ · HubSpot CRM (consultar funciones incluidas en plan gratuito): https://www.hubspot.com/products/crm
+**Práctica gratuita:**
+- Google Forms y Sheets con cuenta personal: USD 0 para practicar formularios, registros y seguimiento con datos ficticios: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
+- Microsoft Forms: funciones disponibles según el tipo de cuenta Microsoft o licencia educativa/laboral; consultar antes de exigir una función: https://forms.office.com/
+- HubSpot CRM gratuito: hasta 2 usuarios y 1,000 contactos, sin fecha de vencimiento; sirve para practicar seguimiento básico, pero no sustituye una mesa de ayuda ITSM: https://www.hubspot.com/products/crm
 
-**Opciones profesionales de pago:** Zendesk: https://www.zendesk.com/pricing/ · Freshdesk: https://www.freshworks.com/freshdesk/pricing/
-
-**Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. La prueba gratuita no es un plan gratuito permanente.
+- Zendesk Support Team: USD 19 por agente/mes anual; Suite Team: USD 55; Suite Professional: USD 115. Facturación mensual publicada: USD 25, 69 y 149 respectivamente.
+Los precios pueden cambiar por región, impuestos, moneda, facturación y complementos. No se requiere contratar una plataforma para el ejercicio.**Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
 
@@ -334,10 +354,14 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
-**Free practice:** Google Forms and Sheets (personal accounts; no sensitive data): https://www.google.com/forms/about/ · https://www.google.com/sheets/about/ · Microsoft Forms (availability depends on account): https://forms.office.com/ · HubSpot CRM (check current free-plan features): https://www.hubspot.com/products/crm
+**Free practice:**
+- Google Forms and Sheets with a personal account: USD 0 for practice forms, records, and follow-up using fictional data: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
+- Microsoft Forms: available features depend on the Microsoft account or work/school license; verify before requiring a feature: https://forms.office.com/
+- HubSpot Free CRM: up to 2 users and 1,000 contacts, with no expiration; useful for basic follow-up practice, but not a replacement for an ITSM service desk: https://www.hubspot.com/products/crm
 
-**Paid professional options:** Zendesk: https://www.zendesk.com/pricing/ · Freshdesk: https://www.freshworks.com/freshdesk/pricing/
-
-**Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
+**Paid professional options (published prices checked December 5, 2026):**
+- Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. The free trial is not a permanent free plan.
+- Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing: USD 25, 69, and 149 respectively.
+Prices may change by region, taxes, currency, billing term, and add-ons. No platform purchase is required for the exercise.**Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
 
 **Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
