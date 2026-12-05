@@ -277,3 +277,18 @@ For each request, document the need, minimum permission, role-based approver, au
 - [ ] Recording, captions, and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Identidades, accesos y privilegios
+
+Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
+
+**Práctica gratuita:** Keycloak (gestión de identidad de código abierto): https://www.keycloak.org/ · Authentik (edición comunitaria): https://goauthentik.io/ · Microsoft Entra ID Free y comparación de planes: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id
+
+**Opciones profesionales de pago:** Microsoft Entra ID P1/P2 según licencias: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Okta Workforce Identity: https://www.okta.com/pricing/
+
+**Actividad:** diseñar matriz ficticia de roles y mínimo privilegio. Nunca probar cambios de acceso en cuentas reales o sistemas ajenos.
+
+**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
