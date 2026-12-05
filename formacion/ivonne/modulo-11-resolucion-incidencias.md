@@ -601,7 +601,7 @@ Support references may include actions that restart, reinstall, reset, or modify
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Resolución de incidencias
+## 8. Plataformas para practicar y herramientas profesionales · Resolución de incidencias
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
@@ -622,7 +622,7 @@ Los precios, impuestos, regiones y límites pueden cambiar. Ninguna herramienta 
 
 ---
 
-## 11. Practice platforms and professional tools · Incident resolution
+## 9. Practice platforms and professional tools · Incident resolution
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
