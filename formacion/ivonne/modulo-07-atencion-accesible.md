@@ -100,6 +100,8 @@ Cuarto: la operación básica debe poder realizarse con teclado cuando la aplica
 
 Quinto: los mensajes importantes deben poder identificarse sin depender únicamente de una animación o una señal visual.
 
+Las imágenes que transmiten información necesitan una alternativa textual que explique su contenido y propósito. En los formularios, cada campo debe tener una etiqueta accesible asociada; un texto de ejemplo dentro del campo no sustituye esa etiqueta.
+
 No vamos a afirmar que una aplicación es accesible solo porque tenga un lector de pantalla activado. Debemos probar la tarea real con la tecnología y las preferencias de la persona, dentro de un entorno autorizado.”
 
 ### Escena 5 · Atención a personas con discapacidad auditiva: no depender solo del sonido (12:00–16:00)
@@ -331,19 +333,26 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 
 Consultar la documentación vigente y comprobar las funciones en el entorno de demostración antes de grabar. Las opciones pueden variar según el sistema operativo, la versión, el dispositivo y las políticas de la organización.
 
-**Español — recursos de consulta**
+**Español — recursos oficiales de consulta**
 - W3C WAI — Introducción a la accesibilidad web: https://www.w3.org/WAI/fundamentals/accessibility-intro/es
-- Microsoft Accessibility — Accesibilidad de Microsoft: https://www.microsoft.com/accessibility
-- Apple Accessibility — Accesibilidad en Apple: https://www.apple.com/accessibility/
-- Android Accessibility — Accesibilidad en Android: https://www.android.com/accessibility/
+- Microsoft — Guía completa del Narrador integrado en Windows: https://support.microsoft.com/es-es/accessibility/windows/narrator/complete-guide-to-narrator
+- Microsoft — Usar subtítulos en directo para comprender mejor el audio en Windows 11: https://support.microsoft.com/es-es/accessibility/windows/use-live-captions-to-better-understand-audio
+- Apple — Manual de uso de VoiceOver para Mac: https://support.apple.com/es-mx/guide/voiceover/welcome/mac
+- Apple — Funciones de accesibilidad para la audición en iPhone: https://support.apple.com/es-mx/guide/iphone/iphb210be03a/27/ios/27
+- Google — Activar TalkBack en Android: https://support.google.com/accessibility/android/answer/6007100?hl=es-419
+- Ubuntu — Accesibilidad y tecnologías de asistencia (incluye Orca y alertas visuales): https://help.ubuntu.com/stable/ubuntu-help/a11y.html.es
+- NVDA — Descarga gratuita para Windows 10 o posterior: https://www.nvaccess.org/download/
 
-**English (US) — lesson preparation references**
+**English (US) — official lesson preparation references**
 - W3C WAI — Introduction to Web Accessibility: https://www.w3.org/WAI/fundamentals/accessibility-intro/
-- Microsoft Accessibility: https://www.microsoft.com/accessibility
-- Apple Accessibility: https://www.apple.com/accessibility/
-- Android Accessibility: https://www.android.com/accessibility/
+- Microsoft — Complete guide to Narrator: https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator
+- Microsoft — Use live captions to better understand audio in Windows: https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio
+- Apple — VoiceOver User Guide for Mac: https://support.apple.com/guide/voiceover/welcome/mac
+- Google — Turn on TalkBack for Android: https://support.google.com/accessibility/android/answer/6007100?hl=en
+- Ubuntu — Accessibility and assistive technologies: https://help.ubuntu.com/stable/ubuntu-help/a11y.html.en
+- NVDA — Free download for Windows 10 or later: https://www.nvaccess.org/download/
 
-Estas fuentes son puntos de partida para preparar la clase. No garantizan que cada función esté disponible en todos los dispositivos ni sustituyen las pruebas con la tarea y tecnología concretas. No se afirmará cumplimiento legal o certificación de accesibilidad a partir de una demostración básica.
+Estas fuentes son puntos de partida para preparar la clase. No garantizan que cada función esté disponible en todos los dispositivos, idiomas o regiones ni sustituyen las pruebas con la tarea y tecnología concretas. No se afirmará cumplimiento legal o certificación de accesibilidad a partir de una demostración básica.
 
 ## 8. Lista de aprobación antes de grabar
 
@@ -454,6 +463,8 @@ Third: information must not rely on color alone. If a field contains an error, t
 Fourth: basic tasks should be possible using a keyboard when the application supports it.
 
 Fifth: important messages should be identifiable without relying only on animation or visual signals.
+
+Images that convey information need a text alternative describing their content and purpose. Form fields need associated accessible labels; placeholder text is not a substitute for a label.
 
 We must not claim an application is accessible just because a screen reader is turned on. We need to test the actual task using the person's technology and preferences, within an authorized environment.”
 
@@ -743,9 +754,11 @@ These sources are starting points for lesson preparation. They do not guarantee 
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
-**Práctica gratuita:** W3C WAI: https://www.w3.org/WAI/ · NVDA (lector de pantalla gratuito): https://www.nvaccess.org/ · Microsoft Accessibility: https://www.microsoft.com/accessibility · Apple Accessibility: https://www.apple.com/accessibility/ · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+**Práctica gratuita y funciones integradas:** W3C WAI: https://www.w3.org/WAI/ · NVDA (lector de pantalla gratuito y de código abierto para Windows 10 o posterior): https://www.nvaccess.org/download/ · Narrador integrado en Windows: https://support.microsoft.com/es-es/accessibility/windows/narrator/complete-guide-to-narrator · VoiceOver integrado en macOS: https://support.apple.com/es-mx/guide/voiceover/welcome/mac · TalkBack integrado en Android: https://support.google.com/accessibility/android/answer/6007100?hl=es-419 · Orca para Ubuntu (puede no venir instalado en todas las configuraciones): https://help.ubuntu.com/stable/ubuntu-help/a11y-screen-reader.html.es · Subtítulos en directo de Windows 11: https://support.microsoft.com/es-es/accessibility/windows/use-live-captions-to-better-understand-audio · Subtítulos en vivo de iPhone (disponibilidad por modelo, idioma y región): https://support.apple.com/es-mx/guide/iphone/iphb210be03a/27/ios/27
 
-**Opciones profesionales de pago:** JAWS: https://www.freedomscientific.com/products/software/jaws/ · ZoomText: https://www.freedomscientific.com/products/software/zoomtext/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** JAWS Professional: USD 926 al año en suscripción o USD 2,267.50 por licencia perpetua en la página estadounidense; JAWS Home tiene otras condiciones y precio. ZoomText es comercial; ofrece una prueba sin costo de 40 minutos por sesión, pero el precio de licencia se consulta con el proveedor o distribuidor. Los precios pueden variar por país, impuestos, edición y canal de compra. No se necesita comprar ninguna de estas herramientas para el curso.
+- JAWS — ediciones y precios oficiales: https://www.freedomscientific.com/products/software/jaws/
+- ZoomText — producto, prueba y licencias: https://www.freedomscientific.com/products/software/zoomtext/
 
 **Actividad:** probar navegación por teclado y lector de pantalla en entorno propio. Preguntar preferencias; ninguna herramienta sirve necesariamente para todas las personas.
 
@@ -758,9 +771,11 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
-**Free practice:** W3C WAI: https://www.w3.org/WAI/ · NVDA (free screen reader): https://www.nvaccess.org/ · Microsoft Accessibility: https://www.microsoft.com/accessibility · Apple Accessibility: https://www.apple.com/accessibility/ · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+**Free practice and built-in features:** W3C WAI: https://www.w3.org/WAI/ · NVDA (free, open-source screen reader for Windows 10 or later): https://www.nvaccess.org/download/ · Windows Narrator: https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator · macOS VoiceOver: https://support.apple.com/guide/voiceover/welcome/mac · Android TalkBack: https://support.google.com/accessibility/android/answer/6007100?hl=en · Ubuntu Orca (may not be installed in every configuration): https://help.ubuntu.com/stable/ubuntu-help/a11y-screen-reader.html.en · Windows 11 Live Captions: https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio · iPhone Live Captions (availability depends on model, language, and region): https://support.apple.com/guide/iphone/iphb210be03a/27/ios/27
 
-**Paid professional options:** JAWS: https://www.freedomscientific.com/products/software/jaws/ · ZoomText: https://www.freedomscientific.com/products/software/zoomtext/
+**Paid professional options (published prices checked December 5, 2026):** JAWS Professional: USD 926 per year on subscription or USD 2,267.50 for a perpetual license on the US page; JAWS Home has different terms and pricing. ZoomText is commercial; it offers a free 40-minute-per-session trial, but license pricing is provided by the vendor or an authorized dealer. Prices may vary by country, taxes, edition, and sales channel. Neither tool is required for this course.
+- JAWS — official editions and pricing: https://www.freedomscientific.com/products/software/jaws/
+- ZoomText — product, trial, and licensing: https://www.freedomscientific.com/products/software/zoomtext/
 
 **Practice:** test keyboard navigation and a screen reader in your own environment. Ask each person about their preferences; no single tool works for everyone.
 
