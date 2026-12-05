@@ -53,7 +53,7 @@ Una aplicación no es lo mismo que un sistema operativo. Por ejemplo, un navegad
 
 Primero, el sistema operativo: por ejemplo, Windows 11, macOS o una distribución de Linux.
 
-Segundo, la versión o compilación que el propio sistema muestra. Es importante copiarla con cuidado, porque dos equipos con el mismo sistema pueden tener versiones distintas.
+Segundo, la versión o compilación que el propio sistema muestra. Es importante copiarla con cuidado, porque dos equipos con el mismo sistema pueden tener versiones distintas. Una versión también puede estar fuera de soporte: antes de recomendar cambios, consulta el ciclo de vida oficial, las actualizaciones y los problemas conocidos.
 
 Tercero, el tipo de dispositivo: computadora portátil, computadora de escritorio o equipo de otro tipo.
 
@@ -356,7 +356,7 @@ Why does this matter in technical support? Because troubleshooting steps can dif
 
 First, the operating system—for example, Windows 11, macOS, or a Linux distribution.
 
-Second, the version or build displayed by the system. Record it carefully: two devices using the same operating system may have different versions.
+Second, the version or build displayed by the system. Record it carefully: two devices using the same operating system may have different versions. A version may also be out of support: before recommending changes, check the official lifecycle, updates, and known issues.
 
 Third, the device type: laptop, desktop computer, or another general device category.
 
