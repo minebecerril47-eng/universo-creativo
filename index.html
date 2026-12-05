@@ -2647,6 +2647,7 @@ function setLanguage(value){
   "IDEAS EN ACCIÓN":"IDEAS IN ACTION",
   "Pregunta 1 de 3":"Question 1 of 3"
  };
+ const fallbackSpanish=Object.fromEntries(Object.entries(fallbackEnglish).map(([spanish,english])=>[english,spanish]));
  const fallbackWalker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  let fallbackNode;
  while((fallbackNode=fallbackWalker.nextNode())){
