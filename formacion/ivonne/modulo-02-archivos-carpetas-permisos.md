@@ -704,7 +704,7 @@ No subscription or account creation is required to complete the activity. Before
 - Para la práctica basta con carpetas locales y documentos ficticios; no se requiere cuenta de nube.
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Microsoft 365 Business Basic: USD 7 por usuario/mes; Standard: USD 14; Premium: USD 22, con facturación anual.
+- Microsoft 365 Business Basic con Teams: USD 5.83 por usuario/mes con facturación anual o USD 7 con facturación mensual; Standard: USD 14 y Premium: USD 22 por usuario/mes anual.
 - Google Workspace Business Starter: USD 7 por usuario/mes; Standard: USD 14; Plus: USD 22, con compromiso anual. Con plan flexible mensual: USD 8.40, USD 16.80 y USD 26.40 respectivamente.
 Los precios están publicados en USD y pueden variar por país, impuestos, modalidad, Teams y promociones. Los servicios personales gratuitos no ofrecen necesariamente los controles administrativos y de acceso de las ediciones empresariales.
 
@@ -721,7 +721,7 @@ Los precios están publicados en USD y pueden variar por país, impuestos, modal
 - Local folders and fictional documents are enough for the exercise; no cloud account is required.
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Microsoft 365 Business Basic: USD 7 per user/month; Standard: USD 14; Premium: USD 22, billed annually.
+- Microsoft 365 Business Basic with Teams: USD 5.83 per user/month billed annually or USD 7 with monthly billing; Standard: USD 14 and Premium: USD 22 per user/month billed annually.
 - Google Workspace Business Starter: USD 7 per user/month; Standard: USD 14; Plus: USD 22, with an annual commitment. Flexible monthly billing: USD 8.40, USD 16.80, and USD 26.40 respectively.
 Published USD prices may vary by country, taxes, billing model, Teams, and promotions. Free personal services do not necessarily provide the administrative and access controls available in business editions.
 
