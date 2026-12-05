@@ -494,7 +494,9 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - Confluence Free: USD 0 hasta 10 usuarios y 2 GB; sin permisos personalizados por página/espacio. Standard es de pago, con permisos y almacenamiento ampliado; el precio depende del número de usuarios y la facturación.
 - Freshservice Starter: USD 19 por agente/mes anual; Growth: USD 49; Pro: USD 99; Enterprise: cotización.
 - ServiceNow ITSM: precio empresarial por cotización según módulos, usuarios y contrato.
-Los precios y límites pueden variar. No se necesita contratar una plataforma para completar el SOP ni el paquete de escalamiento.**Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
+Los precios y límites pueden variar. No se necesita contratar una plataforma para completar el SOP ni el paquete de escalamiento.
+
+**Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -515,6 +517,8 @@ Free resources allow learners to practice; commercial editions may add support, 
 - Confluence Free: USD 0 for up to 10 users and 2 GB; no custom page/space permissions. Standard is paid, with permissions and expanded storage; pricing depends on user count and billing.
 - Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: quote-based.
 - ServiceNow ITSM: enterprise quote based on modules, users, and contract.
-Prices and limits may vary. You do not need to purchase a platform to complete the SOP or escalation package.**Practice:** write a fictional procedure with scope, escalation criteria, owner, minimum evidence, communication, and closure. Do not include secrets or real internal routes.
+Prices and limits may vary. You do not need to purchase a platform to complete the SOP or escalation package.
+
+**Practice:** write a fictional procedure with scope, escalation criteria, owner, minimum evidence, communication, and closure. Do not include secrets or real internal routes.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
