@@ -586,3 +586,18 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Actividad:** redactar un artículo de solución con propósito, requisitos, pasos, advertencias, fecha de revisión y fuentes. No publicar secretos ni procedimientos internos confidenciales.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
+
+
+---
+
+## 11. Practice platforms and professional tools · Knowledge base and documentation
+
+Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
+
+**Free practice:** MkDocs (open-source documentation): https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages (static-site publishing; check visibility and limits): https://pages.github.com/ · LibreOffice: https://www.libreoffice.org/
+
+**Paid professional options:** Confluence: https://www.atlassian.com/software/confluence/pricing · Document360: https://document360.com/pricing/
+
+**Practice:** write a solution article with purpose, requirements, numbered steps, warnings, review date, and sources. Do not publish secrets or confidential internal procedures.
+
+**Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
