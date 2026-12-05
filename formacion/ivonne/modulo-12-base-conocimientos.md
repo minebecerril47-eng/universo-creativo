@@ -182,7 +182,7 @@ Recuerda: solo documentamos soluciones verificadas, protegemos los datos y mante
 
 ### Caso ficticio
 
-Una persona no encuentra el archivo “Guía de bienvenida de práctica”. Después de comprobar la cuenta y la carpeta autorizadas, localiza el archivo en una carpeta compartida. No fue necesario modificar permisos.
+Una persona no encuentra el archivo “Guía de bienvenida de práctica”. La cuenta de práctica es Estudiante Demo y la carpeta autorizada es `Equipo-Horizonte/Documentación/Inicio/`. El archivo ficticio es `Guia-bienvenida-practica.pdf`. Después de comprobar la cuenta y la carpeta autorizadas, localiza el archivo en esa ubicación compartida. No fue necesario modificar permisos.
 
 ### Actividad
 
@@ -250,11 +250,14 @@ A) El autor lo lee una vez. B) Otra persona sigue los pasos y registra dudas. C)
 
 ## 5. Accesibilidad, privacidad y control
 
+- Entregar la plantilla de artículo en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Usar títulos descriptivos, enlaces cuyo propósito se entienda fuera de contexto y texto alternativo para imágenes informativas.
+- Explicar cada captura en texto y no depender solo de imágenes, iconos o colores.
+- Para personas invidentes, describir verbalmente diagramas y pasos visuales; para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
 - No copiar tickets completos ni conversaciones privadas.
 - No incluir datos personales, secretos, identificadores internos o enlaces privados.
 - Mantener instrucciones de administrador separadas de las instrucciones para usuarios.
-- Explicar cada captura con texto.
-- Utilizar encabezados estructurados y enlaces descriptivos.
 - Acompañar videos con subtítulos y transcripciones.
 - Establecer responsable, versión y revisión.
 - Retirar o marcar documentación obsoleta según el procedimiento.
@@ -455,7 +458,7 @@ See you in the next module!”
 
 ### Fictional case
 
-A person cannot find the file “Practice Welcome Guide”. After confirming the account and authorized folder, they locate the file in a shared folder. No permission change was required.
+A person cannot find the file “Practice Welcome Guide”. The practice account is Student Demo and the authorized folder is `Horizon-Team/Documentation/Start/`. The fictional file is `Practice-Welcome-Guide.pdf`. After confirming the account and authorized folder, they locate the file in that shared location. No permission change was required.
 
 ### Activity
 
@@ -523,11 +526,14 @@ A) The author reads it once. B) Another person follows the steps and records que
 
 ## 5. Accessibility, privacy, and control
 
+- Provide the article template in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Use descriptive titles, links whose purpose is clear out of context, and text alternatives for informative images.
+- Explain every screenshot in text; do not rely on images, icons, or color alone.
+- Verbally describe diagrams and visual steps for blind people; provide synchronized captions and a complete transcript for people with hearing disabilities.
 - Do not copy entire tickets or private conversations.
 - Do not include personal data, secrets, internal identifiers, or private links.
 - Keep administrator instructions separate from end-user instructions.
-- Explain every screenshot in text.
-- Use structured headings and descriptive links.
 - Provide captions and transcripts with videos.
 - Set an owner, version, and review date.
 - Retire or flag obsolete documentation according to procedure.
@@ -579,9 +585,17 @@ General sources support lesson preparation; each article should link to the spec
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
-**Práctica gratuita:** MkDocs (documentación con código abierto): https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages (publicación de sitios estáticos; revisar visibilidad y límites): https://pages.github.com/ · LibreOffice: https://www.libreoffice.org/
+**Práctica gratuita y herramientas de código abierto (condiciones consultadas el 5 de diciembre de 2026):**
+- MkDocs y Docusaurus: generadores de documentación de código abierto sin costo de licencia; requieren instalación, conocimientos técnicos y un servicio de publicación/hosting.
+- GitHub Pages: alojamiento gratuito para sitios estáticos en repositorios públicos con GitHub Free. El contenido publicado es público; no es alojamiento para comercio electrónico, transacciones ni SaaS.
+- LibreOffice Writer: redactar y revisar artículos sin subir información a servicios externos.
+Enlaces: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Opciones profesionales de pago:** Confluence: https://www.atlassian.com/software/confluence/pricing · Document360: https://document360.com/pricing/
+**Opciones profesionales y planes de pago:**
+- Confluence Free: USD 0 para hasta 10 usuarios y 2 GB de archivos. No permite permisos personalizados de espacios o páginas; las personas que inician sesión pueden ver y editar el contenido. No utilizarlo para documentación sensible.
+- Confluence Standard: plan de pago para equipos de más de 10 usuarios, hasta 250 GB y controles de permisos por página/espacio. El precio se calcula según número de usuarios y modalidad de facturación; dispone de prueba de 7 días.
+- Document360: precio personalizado según cuentas de equipo, espacios de trabajo, idiomas, privacidad y uso de IA; ofrece prueba de 14 días, no un plan gratuito permanente.
+Los precios y límites pueden cambiar. Para practicar la clase basta con el artículo ficticio en un documento local; no se necesita contratar ni publicar una base de conocimiento.
 
 **Actividad:** redactar un artículo de solución con propósito, requisitos, pasos, advertencias, fecha de revisión y fuentes. No publicar secretos ni procedimientos internos confidenciales.
 
@@ -594,9 +608,17 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
-**Free practice:** MkDocs (open-source documentation): https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages (static-site publishing; check visibility and limits): https://pages.github.com/ · LibreOffice: https://www.libreoffice.org/
+**Free practice and open-source tools (terms checked December 5, 2026):**
+- MkDocs and Docusaurus: open-source documentation generators with no license fee; installation, technical skills, and a publishing/hosting service are required.
+- GitHub Pages: free static-site hosting for public repositories on GitHub Free. Published content is public; it is not hosting for e-commerce, transactions, or SaaS.
+- LibreOffice Writer: draft and review articles without uploading information to external services.
+Links: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Paid professional options:** Confluence: https://www.atlassian.com/software/confluence/pricing · Document360: https://document360.com/pricing/
+**Professional options and paid plans:**
+- Confluence Free: USD 0 for up to 10 users and 2 GB of file storage. Custom space/page permissions are not available; signed-in users can view and edit content. Do not use it for sensitive documentation.
+- Confluence Standard: paid plan for teams over 10 users, up to 250 GB, and page/space permission controls. Pricing is calculated by user count and billing term; a 7-day trial is available.
+- Document360: custom pricing based on team accounts, workspaces, languages, privacy, and AI usage; it offers a 14-day trial, not a permanent free plan.
+Prices and limits may change. A local document containing the fictional article is enough for this lesson; no paid subscription or public knowledge base is required.
 
 **Practice:** write a solution article with purpose, requirements, numbered steps, warnings, review date, and sources. Do not publish secrets or confidential internal procedures.
 
