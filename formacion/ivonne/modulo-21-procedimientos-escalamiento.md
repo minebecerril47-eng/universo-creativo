@@ -428,3 +428,18 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 - [ ] Captions, transcripts, and quality control.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Procedimientos y escalamiento
+
+Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
+
+**Práctica gratuita:** MkDocs: https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages: https://pages.github.com/ · GLPI: https://glpi-project.org/ · documentación de Microsoft Learn: https://learn.microsoft.com/
+
+**Opciones profesionales de pago:** Confluence: https://www.atlassian.com/software/confluence/pricing · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html · Freshservice: https://www.freshworks.com/freshservice/pricing/
+
+**Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
+
+**Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
