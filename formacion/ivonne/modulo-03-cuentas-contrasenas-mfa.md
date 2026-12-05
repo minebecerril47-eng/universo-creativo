@@ -291,8 +291,11 @@ Consultar la documentación vigente y adaptar el contenido a las políticas de l
 - CISA — consejos en español para reconocer y denunciar el phishing: https://www.cisa.gov/sites/default/files/2024-10/Secure-Our-World-Phishing-Tip-Sheet-Spanish.pdf
 - CISA — Secure Our World: https://www.cisa.gov/secure-our-world
 - NIST — SP 800-63B-4, autenticación y gestión de autenticadores (recurso en inglés): https://csrc.nist.gov/pubs/sp/800/63/b/4/final
+- NIST — preguntas frecuentes oficiales sobre los cambios de SP 800-63B-4: https://pages.nist.gov/800-63-4-Implementation-Resources/faqs/
 - Ayuda de Cuenta de Google — cómo hacer que tu cuenta sea más segura: https://support.google.com/accounts/answer/46526?hl=es-mx
 - Microsoft Support — seguridad de la cuenta Microsoft (recurso en inglés): https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure
+- Microsoft — planes y precios de Entra ID (USD): https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing
+- Bitwarden — precios personales y empresariales (USD): https://bitwarden.com/es-la/pricing/business/
 
 Estas referencias sirven para preparar la clase. La academia debe comprobar que cada recomendación se mantiene vigente antes de grabar o publicar. No se requiere contratar una herramienta para completar la actividad.
 
@@ -612,8 +615,11 @@ Check current documentation and adapt the lesson to the organization's policies:
 - CISA — Secure Our World: https://www.cisa.gov/secure-our-world
 - CISA — Implementing Phishing-Resistant MFA: https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf
 - NIST — SP 800-63B-4, Authentication and Authenticator Management: https://csrc.nist.gov/pubs/sp/800/63/b/4/final
+- NIST — official FAQs about SP 800-63B-4 changes: https://pages.nist.gov/800-63-4-Implementation-Resources/faqs/
 - Google Account Help — Make your account more secure: https://support.google.com/accounts/answer/46526?hl=en
 - Microsoft Support — How to help keep your Microsoft account secure: https://support.microsoft.com/en-us/accounts-billing/manage/how-to-help-keep-your-microsoft-account-secure
+- Microsoft — Entra ID plans and pricing (USD): https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing
+- Bitwarden — personal and business pricing (USD): https://bitwarden.com/pricing/business/
 
 These references support lesson preparation. The academy must check that each recommendation is current before recording or publishing. No paid tool is required to complete the activity.
 
