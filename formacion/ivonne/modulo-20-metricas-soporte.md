@@ -98,42 +98,56 @@ Recuerda: una métrica sin definición ni contexto puede confundir. ¡Hasta el �
 
 ## 2. Dataset sintético
 
-| Ticket | Primera respuesta (min) | Resolución (h) | Cumplió objetivo | Reabierto |
-|---|---:|---:|---|---|
-| S-01 | 12 | 3 | Sí | No |
-| S-02 | 18 | 5 | Sí | No |
-| S-03 | 25 | 9 | Sí | Sí |
-| S-04 | 30 | 7 | No | No |
-| S-05 | 15 | 4 | Sí | No |
-| S-06 | 45 | 12 | No | Sí |
-| S-07 | 20 | 6 | Sí | No |
-| S-08 | 35 | 10 | Sí | No |
-| S-09 | 10 | 2 | Sí | No |
-| S-10 | 40 | 8 | No | No |
+Periodo ficticio: 1–30 de noviembre de 2026. Los diez tickets están cerrados y son elegibles para la tasa de reapertura. Las horas/minutos son tiempos transcurridos registrados en el ejercicio, no horas laborales.
 
-**Nota:** valores sintéticos de práctica; no representan resultados de una empresa.
+| Ticket | Primera respuesta (min) | Resolución (h) | Cumplió objetivo | Reabierto | Cerrado elegible |
+|---|---:|---:|---|---|---|
+| S-01 | 12 | 3 | Sí | No | Sí |
+| S-02 | 18 | 5 | Sí | No | Sí |
+| S-03 | 25 | 9 | Sí | Sí | Sí |
+| S-04 | 30 | 7 | No | No | Sí |
+| S-05 | 15 | 4 | Sí | No | Sí |
+| S-06 | 45 | 12 | No | Sí | Sí |
+| S-07 | 20 | 6 | Sí | No | Sí |
+| S-08 | 35 | 10 | Sí | No | Sí |
+| S-09 | 10 | 2 | Sí | No | Sí |
+| S-10 | 40 | 8 | No | No | Sí |
+
+**Nota:** valores sintéticos; no representan resultados de una empresa. El conjunto no contiene encuestas de satisfacción, por lo que esa métrica no es calculable.
 
 ## 3. Indicadores a calcular
 
-1. Volumen: número de tickets del conjunto.
-2. Promedio de primera respuesta: suma de minutos / número de tickets.
-3. Mediana de primera respuesta.
-4. Promedio de resolución: suma de horas / número de tickets.
-5. Cumplimiento: tickets que cumplieron / tickets elegibles × 100.
-6. Tasa de reapertura: tickets reabiertos / tickets cerrados elegibles × 100, si la definición del ejercicio considera todos elegibles.
+1. Volumen: 10 tickets.
+2. Promedio de primera respuesta: suma de minutos / 10.
+3. Mediana de primera respuesta: promedio de los dos valores centrales cuando hay un número par de casos.
+4. Promedio de resolución: suma de horas / 10.
+5. Cumplimiento: tickets que cumplieron objetivo / 10 × 100.
+6. Tasa de reapertura: tickets reabiertos / tickets cerrados elegibles × 100.
 
-El estudiante debe indicar las unidades y el denominador. Si el conjunto no contiene una definición suficiente para un indicador, debe marcarlo como no calculable en lugar de inventar datos.
+**Fórmulas orientativas** (si A es ticket, B primera respuesta, C resolución, D cumplimiento, E reapertura y F cerrado elegible):
+- Volumen: `=CONTARA(A2:A11)`
+- Promedio de primera respuesta: `=PROMEDIO(B2:B11)`
+- Mediana de primera respuesta: `=MEDIANA(B2:B11)`
+- Promedio de resolución: `=PROMEDIO(C2:C11)`
+- Cumplimiento: `=CONTAR.SI(D2:D11;"Sí")/CONTARA(D2:D11)`
+- Reapertura: `=CONTAR.SI(E2:E11;"Sí")/CONTAR.SI(F2:F11;"Sí")`
+
+Los nombres de funciones y separadores pueden variar según el idioma y la configuración regional de la hoja de cálculo. Verifica las fórmulas en la aplicación utilizada.
 
 ## 4. Práctica
 
-Crear una hoja de cálculo con columnas, fórmulas visibles, total de casos, promedio, mediana, porcentaje y una nota interpretativa.
+Crear una hoja con columnas, fórmulas visibles, volumen, promedio, mediana, porcentajes y una nota interpretativa.
 
-**Entregable:** archivo de cálculo y un resumen de 150–200 palabras que incluya:
+**Resultados de control para contrastar el cálculo:** promedio de primera respuesta 25 minutos; mediana 22.5 minutos; promedio de resolución 6.6 horas; cumplimiento 70%; reapertura 20%.
+
+**Entregable:** archivo de cálculo y resumen de 150–200 palabras que incluya:
 - periodo y tamaño de muestra;
-- definiciones utilizadas;
+- definiciones, unidades y denominadores;
 - resultados;
 - dos limitaciones;
 - una mejora propuesta que no culpe personas.
+
+No calcular satisfacción porque no hay respuestas de encuesta. No comparar indicadores de periodos o definiciones diferentes.
 
 ## 5. Autoevaluación
 
@@ -146,12 +160,20 @@ Crear una hoja de cálculo con columnas, fórmulas visibles, total de casos, pro
 
 ## 6. Accesibilidad, privacidad y referencias
 
-- Describir tablas y resultados en texto; encabezados claros.
-- No depender solo de color.
-- Usar datos sintéticos y acceso restringido.
-- Microsoft Excel help: https://support.microsoft.com/es-es/excel
-- Google Sheets Help: https://support.google.com/docs/?hl=es
-- NIST privacy resources: https://www.nist.gov/privacy-framework
+- Entregar tablas y hojas en formato compatible con lectores de pantalla, con encabezados estructurados, nombres de columnas claros y orden de lectura lógico.
+- Comprobar navegación por teclado y foco visible.
+- Acompañar gráficos con título, etiquetas, valores y un resumen textual; no depender solo del color.
+- Explicar las unidades, el periodo y el denominador junto a cada indicador.
+- Para personas invidentes, ofrecer tablas de datos y descripciones textuales; para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
+- Usar únicamente datos sintéticos y acceso restringido.
+- No publicar nombres, correos, notas privadas ni datos de clientes.
+
+**Referencias oficiales**
+- Microsoft Excel — ayuda y funciones: https://support.microsoft.com/es-es/excel
+- Google Sheets — lista de funciones: https://support.google.com/docs/table/25273?hl=es-419
+- LibreOffice Calc — funciones de hoja de cálculo: https://help.libreoffice.org/latest/es/text/scalc/01/04060100.html
+- NIST — Privacy Framework: https://www.nist.gov/privacy-framework
+- W3C WAI — tablas accesibles: https://www.w3.org/WAI/tutorials/tables/
 
 ## 7. Control de producción
 - [x] Guion ES/EN-US, dataset, cálculos de control y rúbrica.
@@ -251,42 +273,56 @@ Remember: a metric without a definition or context can be misleading. See you in
 
 ## 2. Synthetic dataset
 
-| Ticket | First response (min) | Resolution (h) | Met target | Reopened |
-|---|---:|---:|---|---|
-| S-01 | 12 | 3 | Yes | No |
-| S-02 | 18 | 5 | Yes | No |
-| S-03 | 25 | 9 | Yes | Yes |
-| S-04 | 30 | 7 | No | No |
-| S-05 | 15 | 4 | Yes | No |
-| S-06 | 45 | 12 | No | Yes |
-| S-07 | 20 | 6 | Yes | No |
-| S-08 | 35 | 10 | Yes | No |
-| S-09 | 10 | 2 | Yes | No |
-| S-10 | 40 | 8 | No | No |
+Fictional period: November 1–30, 2026. All ten tickets are closed and eligible for the reopen-rate calculation. Minutes/hours are elapsed times recorded for this exercise, not business hours.
 
-**Note:** synthetic practice values; they do not represent a company's results.
+| Ticket | First response (min) | Resolution (h) | Met target | Reopened | Closed eligible |
+|---|---:|---:|---|---|---|
+| S-01 | 12 | 3 | Yes | No | Yes |
+| S-02 | 18 | 5 | Yes | No | Yes |
+| S-03 | 25 | 9 | Yes | Yes | Yes |
+| S-04 | 30 | 7 | No | No | Yes |
+| S-05 | 15 | 4 | Yes | No | Yes |
+| S-06 | 45 | 12 | No | Yes | Yes |
+| S-07 | 20 | 6 | Yes | No | Yes |
+| S-08 | 35 | 10 | Yes | No | Yes |
+| S-09 | 10 | 2 | Yes | No | Yes |
+| S-10 | 40 | 8 | No | No | Yes |
+
+**Note:** synthetic values; they do not represent a company's results. The dataset contains no satisfaction survey responses, so that metric cannot be calculated.
 
 ## 3. Metrics to calculate
 
-1. Volume: number of tickets in the dataset.
-2. Average first response: total minutes / number of tickets.
-3. Median first response.
-4. Average resolution: total hours / number of tickets.
-5. Compliance: tickets meeting target / eligible tickets × 100.
-6. Reopen rate: reopened tickets / eligible closed tickets × 100, if the exercise definition treats all cases as eligible.
+1. Volume: 10 tickets.
+2. Average first response: total minutes / 10.
+3. Median first response: average of the two middle values when the sample has an even number of cases.
+4. Average resolution: total hours / 10.
+5. Compliance: tickets that met the target / 10 × 100.
+6. Reopen rate: reopened tickets / eligible closed tickets × 100.
 
-Learners must state units and denominators. If the dataset does not provide enough information for a metric, mark it as not calculable rather than inventing data.
+**Example formulas** (if A is ticket, B first response, C resolution, D target met, E reopened, and F closed eligible):
+- Volume: `=COUNTA(A2:A11)`
+- Average first response: `=AVERAGE(B2:B11)`
+- Median first response: `=MEDIAN(B2:B11)`
+- Average resolution: `=AVERAGE(C2:C11)`
+- Compliance: `=COUNTIF(D2:D11,"Yes")/COUNTA(D2:D11)`
+- Reopen rate: `=COUNTIF(E2:E11,"Yes")/COUNTIF(F2:F11,"Yes")`
+
+Function names and separators may vary by spreadsheet language and locale. Verify formulas in the application you use.
 
 ## 4. Practice
 
-Create a spreadsheet with columns, visible formulas, case count, average, median, percentage, and an interpretation note.
+Create a spreadsheet with visible formulas, volume, average, median, percentages, and an interpretation note.
+
+**Control results for checking calculations:** average first response 25 minutes; median 22.5 minutes; average resolution 6.6 hours; compliance 70%; reopen rate 20%.
 
 **Deliverable:** spreadsheet and a 150–200 word summary including:
 - period and sample size;
-- definitions used;
+- definitions, units, and denominators;
 - results;
 - two limitations;
 - one improvement that does not blame individuals.
+
+Do not calculate satisfaction because no survey responses are provided. Do not compare metrics from different periods or definitions.
 
 ## 5. Knowledge check
 
@@ -299,12 +335,20 @@ Create a spreadsheet with columns, visible formulas, case count, average, median
 
 ## 6. Accessibility, privacy, and references
 
-- Describe tables and results in text; use clear headers.
-- Do not rely on color alone.
-- Use synthetic data and restricted access.
-- Microsoft Excel help: https://support.microsoft.com/en-us/excel
-- Google Sheets Help: https://support.google.com/docs/?hl=en
-- NIST privacy resources: https://www.nist.gov/privacy-framework
+- Provide tables and spreadsheets in a screen-reader-friendly format, with structured headings, clear column names, and a logical reading order.
+- Check keyboard navigation and visible focus.
+- Give charts a title, labels, values, and a text summary; do not rely on color alone.
+- Show units, period, and denominator alongside every metric.
+- Provide data tables and text descriptions for blind people; provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use synthetic data and restricted access only.
+- Do not publish names, email addresses, private notes, or customer data.
+
+**Official references**
+- Microsoft Excel — help and functions: https://support.microsoft.com/en-us/excel
+- Google Sheets — function list: https://support.google.com/docs/table/25273?hl=en
+- LibreOffice Calc — spreadsheet functions: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060100.html
+- NIST — Privacy Framework: https://www.nist.gov/privacy-framework
+- W3C WAI — accessible tables: https://www.w3.org/WAI/tutorials/tables/
 
 ## 7. Production control
 - [x] ES/EN-US script, dataset, control calculations, and rubric.
@@ -321,11 +365,18 @@ Create a spreadsheet with columns, visible formulas, case count, average, median
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
-**Práctica gratuita:** LibreOffice Calc: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Grafana OSS: https://grafana.com/oss/grafana/ · Zabbix (monitoreo de código abierto): https://www.zabbix.com/
+**Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- LibreOffice Calc: hoja de cálculo de código abierto y gratuita: https://www.libreoffice.org/
+- Google Sheets con cuenta personal: uso gratuito para tablas y fórmulas básicas: https://www.google.com/sheets/about/
+- Grafana OSS: visualización de código abierto autohospedada; requiere infraestructura y mantenimiento: https://grafana.com/oss/grafana/
+- Grafana Cloud Free: USD 0, con límites de uso y 14 días de retención para métricas, registros y trazas: https://grafana.com/pricing/
+- Zabbix: monitoreo de código abierto autohospedado: https://www.zabbix.com/
 
-**Opciones profesionales de pago:** Microsoft Power BI (planes/licencias): https://www.microsoft.com/power-platform/products/power-bi/pricing · Tableau: https://www.tableau.com/pricing
-
-**Actividad:** calcular métricas con datos ficticios: volumen, primera respuesta, resolución, reaperturas y satisfacción. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Grafana Cloud Pro: desde USD 19/mes más consumo; Enterprise desde USD 25,000/año de compromiso mínimo.
+- Power BI Pro: USD 14 por usuario/mes con facturación anual; Premium Per User: USD 24 por usuario/mes anual.
+- Tableau Cloud Standard: Creator USD 75, Explorer USD 42 y Viewer USD 15 por usuario/mes, con facturación anual. Enterprise: Creator USD 115, Explorer USD 70 y Viewer USD 35 por usuario/mes anual.
+Los precios pueden cambiar por región, impuestos, consumo y contrato. No se necesita contratar una herramienta para completar el ejercicio.**Actividad:** calcular métricas con datos ficticios: volumen, primera respuesta, resolución, reaperturas y satisfacción. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -336,10 +387,17 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
-**Free practice:** LibreOffice Calc: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Grafana OSS: https://grafana.com/oss/grafana/ · Zabbix (open-source monitoring): https://www.zabbix.com/
+**Free practice and no-cost editions (terms checked December 5, 2026):**
+- LibreOffice Calc: free, open-source spreadsheet: https://www.libreoffice.org/
+- Google Sheets with a personal account: free use for basic tables and formulas: https://www.google.com/sheets/about/
+- Grafana OSS: open-source, self-hosted visualization; infrastructure and maintenance are required: https://grafana.com/oss/grafana/
+- Grafana Cloud Free: USD 0, with usage limits and 14-day retention for metrics, logs, and traces: https://grafana.com/pricing/
+- Zabbix: open-source, self-hosted monitoring: https://www.zabbix.com/
 
-**Paid professional options:** Microsoft Power BI (plans and licensing): https://www.microsoft.com/power-platform/products/power-bi/pricing · Tableau: https://www.tableau.com/pricing
-
-**Practice:** calculate metrics using fictional data: volume, first response, resolution, reopen rate, and satisfaction. Define the formula, period, source, and limitations; never present averages without context.
+**Paid professional options (published prices checked December 5, 2026):**
+- Grafana Cloud Pro: from USD 19/month plus usage; Enterprise starts at a USD 25,000/year minimum commitment.
+- Power BI Pro: USD 14 per user/month billed annually; Premium Per User: USD 24 per user/month billed annually.
+- Tableau Cloud Standard: Creator USD 75, Explorer USD 42, and Viewer USD 15 per user/month, billed annually. Enterprise: Creator USD 115, Explorer USD 70, and Viewer USD 35 per user/month, billed annually.
+Prices may change by region, taxes, usage, and contract. You do not need to purchase a tool to complete the exercise.**Practice:** calculate metrics using fictional data: volume, first response, resolution, reopen rate, and satisfaction. Define the formula, period, source, and limitations; never present averages without context.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
