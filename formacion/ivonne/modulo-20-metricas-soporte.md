@@ -378,7 +378,9 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - Grafana Cloud Pro: desde USD 19/mes más consumo; Enterprise desde USD 25,000/año de compromiso mínimo.
 - Power BI Pro: USD 14 por usuario/mes con facturación anual; Premium Per User: USD 24 por usuario/mes anual.
 - Tableau Cloud Standard: Creator USD 75, Explorer USD 42 y Viewer USD 15 por usuario/mes, con facturación anual. Enterprise: Creator USD 115, Explorer USD 70 y Viewer USD 35 por usuario/mes anual.
-Los precios pueden cambiar por región, impuestos, consumo y contrato. No se necesita contratar una herramienta para completar el ejercicio.**Actividad:** calcular volumen, primera respuesta, resolución, cumplimiento y reaperturas con datos ficticios. La satisfacción no se calcula con este dataset; solo se incorpora si existen respuestas de encuesta válidas. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
+Los precios pueden cambiar por región, impuestos, consumo y contrato. No se necesita contratar una herramienta para completar el ejercicio.
+
+**Actividad:** calcular volumen, primera respuesta, resolución, cumplimiento y reaperturas con datos ficticios. La satisfacción no se calcula con este dataset; solo se incorpora si existen respuestas de encuesta válidas. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -402,6 +404,8 @@ Free resources allow learners to practice; commercial editions may add support, 
 - Grafana Cloud Pro: from USD 19/month plus usage; Enterprise starts at a USD 25,000/year minimum commitment.
 - Power BI Pro: USD 14 per user/month billed annually; Premium Per User: USD 24 per user/month billed annually.
 - Tableau Cloud Standard: Creator USD 75, Explorer USD 42, and Viewer USD 15 per user/month, billed annually. Enterprise: Creator USD 115, Explorer USD 70, and Viewer USD 35 per user/month, billed annually.
-Prices may change by region, taxes, usage, and contract. You do not need to purchase a tool to complete the exercise.**Practice:** calculate volume, first response, resolution, target compliance, and reopen rate using fictional data. Satisfaction cannot be calculated from this dataset; include it only when valid survey responses exist. Define the formula, period, source, and limitations; never present averages without context.
+Prices may change by region, taxes, usage, and contract. You do not need to purchase a tool to complete the exercise.
+
+**Practice:** calculate volume, first response, resolution, target compliance, and reopen rate using fictional data. Satisfaction cannot be calculated from this dataset; include it only when valid survey responses exist. Define the formula, period, source, and limitations; never present averages without context.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
