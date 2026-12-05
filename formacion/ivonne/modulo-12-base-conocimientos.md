@@ -571,3 +571,18 @@ General sources support lesson preparation; each article should link to the spec
 - [ ] Control de calidad audiovisual.
 
 **Estado:** guion bilingüe completo; no aprobado para grabación y video no grabado.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Base de conocimientos y documentación
+
+Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
+
+**Práctica gratuita:** MkDocs (documentación con código abierto): https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages (publicación de sitios estáticos; revisar visibilidad y límites): https://pages.github.com/ · LibreOffice: https://www.libreoffice.org/
+
+**Opciones profesionales de pago:** Confluence: https://www.atlassian.com/software/confluence/pricing · Document360: https://document360.com/pricing/
+
+**Actividad:** redactar un artículo de solución con propósito, requisitos, pasos, advertencias, fecha de revisión y fuentes. No publicar secretos ni procedimientos internos confidenciales.
+
+**Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
