@@ -240,7 +240,7 @@ A) Probar contraseñas comunes. B) No modificarlo y escalar al responsable. C) R
 A) Código ficticio de incidencia. B) Resumen del síntoma. C) Contraseña de Wi-Fi o dirección interna sensible.  
 **Respuesta:** C. No se deben publicar credenciales ni detalles sensibles de infraestructura.
 
-## 8. Notas de producción y accesibilidad
+## 7. Notas de producción y accesibilidad
 
 - Grabar una versión en español y otra independiente en inglés estadounidense.
 - Incorporar subtítulos revisados y transcripción íntegra en cada idioma.
@@ -485,7 +485,7 @@ A) Try common passwords. B) Leave it unchanged and escalate to the responsible p
 A) A fictional incident ID. B) A symptom summary. C) A Wi-Fi password or sensitive internal address.  
 **Answer:** C. Credentials and sensitive infrastructure details must not be published.
 
-## 8. Production and accessibility notes
+## 7. Production and accessibility notes
 
 - Record one Spanish version and a separate US English version.
 - Add reviewed captions and a complete transcript in each language.
@@ -500,7 +500,7 @@ A) A fictional incident ID. B) A symptom summary. C) A Wi-Fi password or sensiti
 
 ---
 
-## 9. Referencias oficiales / Official references
+## 8. Referencias oficiales / Official references
 
 Consultar la documentación vigente antes de grabar. Los pasos pueden cambiar según la versión, el fabricante, la configuración de red y las políticas de la organización.
 
@@ -518,7 +518,7 @@ Estas referencias incluyen procedimientos que pueden modificar conexiones o conf
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
