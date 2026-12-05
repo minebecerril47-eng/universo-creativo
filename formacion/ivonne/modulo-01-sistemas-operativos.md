@@ -73,9 +73,11 @@ Dos: entramos en Configuración.
 
 Tres: buscamos la sección Sistema y después Información o Acerca de. En esta pantalla podemos localizar el nombre del sistema y datos de versión del dispositivo.
 
-Cuatro: anotamos únicamente lo necesario para nuestra ficha: sistema operativo, edición si aparece y versión.
+Cuatro: en Especificaciones del dispositivo, localizamos la memoria RAM instalada. Anotamos la cantidad sin confundirla con el almacenamiento.
 
-Cinco: cerramos la ventana. No necesitamos cambiar nada.
+Cinco: para consultar el almacenamiento, volvemos a Sistema y abrimos Almacenamiento. Podemos observar el espacio usado y disponible. La capacidad total de una unidad y el espacio libre son datos distintos; no los registramos como si fueran lo mismo.
+
+Seis: anotamos solo los datos necesarios y cerramos la ventana. No eliminamos archivos, no cambiamos ajustes ni iniciamos actualizaciones.
 
 Si tu pantalla tiene otro diseño, no pasa nada. No adivines ni pulses opciones que no reconoces. Puedes consultar la ayuda oficial del fabricante o pedir orientación.”
 
@@ -87,9 +89,9 @@ Si tu pantalla tiene otro diseño, no pasa nada. No adivines ni pulses opciones 
 
 **IVONNE dice:**
 
-“En macOS, el menú Apple permite abrir la opción ‘Acerca de esta Mac’, donde se muestra información general del sistema y del modelo. Solo vamos a consultar los datos necesarios.
+“En macOS, abrimos el menú Apple y entramos en Configuración del Sistema, General y Acerca de para consultar información básica. Para revisar el almacenamiento, entramos en Configuración del Sistema, General y Almacenamiento. El Monitor de Actividad permite consultar el uso de memoria. Los nombres pueden variar según la versión.
 
-En Linux, la ubicación depende del entorno de escritorio y de la distribución. Podemos encontrar una sección llamada ‘Acerca de’, ‘Información del sistema’ o equivalente. Si no aparece, consultamos la documentación oficial de la distribución que estemos usando.
+En Ubuntu, las herramientas dependen de la versión del escritorio. Monitor del sistema puede mostrar capacidad y espacio disponible de los sistemas de archivos; la aplicación Uso también puede incluir una vista de Almacenamiento. En esta clase solo consultamos información: no formateamos discos, no modificamos particiones ni eliminamos archivos.
 
 Recuerda: no existe una única pantalla idéntica para todos los equipos. Lo profesional es identificar el sistema, confirmar la información y registrar de dónde la obtuvimos.”
 
@@ -372,9 +374,11 @@ Step two: open Settings.
 
 Step three: choose System, then About or the equivalent information page. This screen displays the Windows edition and version details.
 
-Step four: record only what our worksheet needs: operating system, edition if shown, and version.
+Step four: under Device specifications, locate the installed RAM. Record the amount without confusing it with storage.
 
-Step five: close the window. We don't need to change anything.
+Step five: to check storage, return to System and open Storage. You can view used and available space. A drive's total capacity and its free space are different measurements; never record them as if they were the same.
+
+Step six: record only the required information and close Settings. Do not delete files, change settings, or start an update.
 
 If your screen looks different, that's okay. Don't guess or select options you don't recognize. Check the manufacturer's official help or ask for guidance.”
 
@@ -386,9 +390,9 @@ If your screen looks different, that's okay. Don't guess or select options you d
 
 **IVONNE says:**
 
-“On macOS, the Apple menu provides an option called ‘About This Mac’. It displays general information about the system and model. We only need to check the information relevant to our worksheet.
+“On macOS, open the Apple menu, then System Settings, General, and About to review basic system information. To view storage, open System Settings, General, and Storage. Activity Monitor can show memory use. Menu details may vary by macOS version.
 
-On Linux, the location depends on the desktop environment and distribution. Look for a section called ‘About’, ‘System Information’, or something similar. If you cannot find it, consult the official documentation for the distribution you're using.
+In Ubuntu, available tools depend on the desktop version. System Monitor can show file-system capacity and available space; the Usage application may also include a Storage view. Use viewing screens only. Do not format disks, resize partitions, delete files, or change settings.
 
 Remember: there is not one identical screen for every device. A professional identifies the system, confirms the information, and records where it came from.”
 
