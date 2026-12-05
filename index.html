@@ -2809,10 +2809,11 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   return score;
  }
  function selectedVoice(locale){
-  const voices=synth.getVoices(),prefix=locale.toLowerCase().slice(0,2),selected=voiceSelect?.value;
+  const voices=synth.getVoices(),isEnglish=locale.toLowerCase().startsWith("en"),prefix=isEnglish?"en-us":"es",selected=voiceSelect?.value;
+  const allowed=v=>!!(v.lang&&v.lang.toLowerCase().startsWith(prefix));
   const chosen=selected?voices.find(v=>v.name===selected):null;
-  if(chosen&&chosen.lang.toLowerCase().startsWith(prefix))return chosen;
-  return voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(prefix))
+  if(chosen&&allowed(chosen))return chosen;
+  return voices.filter(allowed)
    .sort((a,b)=>voicePriority(a,locale)-voicePriority(b,locale))[0]||null;
  }
  function speakNext(id){
@@ -2823,7 +2824,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   const voice=selectedVoice(preferredLocale);
   /* Match the utterance locale to the actual selected voice (en-GB or en-US),
      so the browser uses the requested accent instead of only the page language. */
-  utterance.lang=voice?.lang||preferredLocale;
+  utterance.lang=preferredLocale==="en-US"?"en-US":(voice?.lang||preferredLocale);
   utterance.voice=voice;
   utterance.rate=Number(rateSelect?.value||0.95);
   utterance.onend=()=>{if(id===runId&&active&&!paused)speakNext(id)};
