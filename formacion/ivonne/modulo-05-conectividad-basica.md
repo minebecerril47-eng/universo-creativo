@@ -531,3 +531,18 @@ Estas referencias incluyen procedimientos que pueden modificar conexiones o conf
 - [ ] Grabación del video en inglés.
 - [ ] Subtítulos y transcripciones revisadas.
 - [ ] Prueba de accesibilidad y control de calidad.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Conectividad y redes básicas
+
+Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+
+**Práctica gratuita:** Wireshark (código abierto): https://www.wireshark.org/ · Cloudflare Learning Center (DNS y redes): https://www.cloudflare.com/learning/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn: https://learn.microsoft.com/training/
+
+**Opciones profesionales/comerciales:** Cisco Networking Academy (algunos programas/certificaciones pueden tener costo): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
+
+**Actividad:** resolver escenario simulado o red propia. Capturar tráfico solo en redes autorizadas; las capturas pueden contener información sensible.
+
+**Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
