@@ -357,7 +357,7 @@ For each, record actual status, next step, owner, message, missing information, 
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Seguimiento y comunicación con usuarios
+## 7. Plataformas para practicar y herramientas profesionales · Seguimiento y comunicación con usuarios
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
@@ -379,7 +379,7 @@ Los precios pueden cambiar por región, impuestos, moneda, facturación y comple
 
 ---
 
-## 11. Practice platforms and professional tools · User follow-up and communication
+## 8. Practice platforms and professional tools · User follow-up and communication
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
