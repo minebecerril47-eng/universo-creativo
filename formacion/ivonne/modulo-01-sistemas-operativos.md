@@ -129,7 +129,7 @@ Si una organización requiere un dato adicional, seguimos sus políticas y pedim
 
 “Vamos a practicar con un caso ficticio. No necesitas utilizar tu equipo real.
 
-El equipo de práctica A es una computadora portátil. Su ficha de demostración indica Windows 11, versión 23H2. Tiene 8 gigabytes de RAM y una unidad de almacenamiento de 256 gigabytes. La revisión se realizó el 4 de diciembre de 2026. La persona usuaria comenta que algunas aplicaciones tardan en abrir.
+El equipo de práctica A es una computadora portátil. Su ficha ficticia indica Windows 11, versión 26H2. Tiene 8 GB de RAM y una unidad con capacidad total de 256 GB. El espacio libre no fue medido. La revisión del caso se realizó el 4 de diciembre de 2026. La versión 26H2 es un dato del escenario, no una recomendación para todos los equipos; siempre se registra la versión que realmente muestra el dispositivo y se consulta su estado de soporte. La persona usuaria comenta que algunas aplicaciones tardan en abrir.
 
 ¿Qué podemos afirmar? Podemos registrar los datos que nos dieron y el síntoma reportado.
 
@@ -179,9 +179,10 @@ La persona que grabe debe preparar un entorno limpio y autorizado.
 **Equipo de práctica A**
 - Tipo: computadora portátil.
 - Sistema operativo informado: Windows 11.
-- Versión informada en la ficha de demostración: 23H2.
+- Versión informada en la ficha ficticia: 26H2.
 - Memoria RAM: 8 GB.
-- Almacenamiento: 256 GB.
+- Capacidad total de almacenamiento: 256 GB.
+- Espacio libre: no medido.
 - Fecha de revisión del caso: 4 de diciembre de 2026.
 - Síntoma reportado: algunas aplicaciones tardan en abrir.
 - Causa: todavía no identificada.
@@ -203,7 +204,8 @@ La persona que grabe debe preparar un entorno limpio y autorizado.
 | Sistema operativo | |
 | Versión informada | |
 | Memoria RAM | |
-| Almacenamiento | |
+| Capacidad total de almacenamiento | |
+| Espacio libre (solo si se consultó) | |
 | Fecha de revisión | |
 | Síntoma reportado | |
 | Datos confirmados | |
@@ -264,7 +266,9 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 
 Consultar la documentación vigente antes de grabar, porque las pantallas y versiones cambian:
 
+- Microsoft Support — encontrar información del dispositivo y consultar RAM/almacenamiento: https://support.microsoft.com/es-es/windows/experience/find-information-about-your-windows-device
 - Microsoft Windows — ayuda y aprendizaje: https://support.microsoft.com/windows
+- Microsoft Learn — versiones y ciclo de soporte de Windows 11: https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information
 - Apple — manual de uso de macOS: https://support.apple.com/guide/mac-help/welcome/mac
 - Ubuntu — documentación oficial: https://help.ubuntu.com/
 
@@ -422,7 +426,7 @@ If an organization requires additional information, follow its policies and obta
 
 “Let's practice with a fictional case. You do not need to use your own device.
 
-Practice Device A is a laptop. Its demonstration record lists Windows 11, version 23H2. It has 8 gigabytes of RAM and a 256-gigabyte storage drive. The case was reviewed on December 4, 2026. The user reports that some applications take a long time to open.
+Practice Device A is a laptop. Its fictional record lists Windows 11, version 26H2. It has 8 GB of RAM and a drive with 256 GB of total capacity. Available free space has not been measured. The case was reviewed on December 4, 2026. Version 26H2 is a detail in this fictional scenario, not a recommendation for every device; always record the version actually displayed and check its support status. The user reports that some applications take a long time to open.
 
 What can we state? We can record the information provided and the reported symptom.
 
@@ -475,9 +479,10 @@ The recording team must prepare a clean, authorized environment.
 
 - Device type: laptop.
 - Operating system reported: Windows 11.
-- Version shown in the demonstration record: 23H2.
+- Version shown in the fictional record: 26H2.
 - RAM: 8 GB.
-- Storage: 256 GB.
+- Total storage capacity: 256 GB.
+- Free space: not measured.
 - Case review date: December 4, 2026.
 - Reported symptom: some applications take a long time to open.
 - Cause: not yet identified.
@@ -499,7 +504,8 @@ The recording team must prepare a clean, authorized environment.
 | Operating system | |
 | Reported version | |
 | RAM | |
-| Storage | |
+| Total storage capacity | |
+| Available free space (only if checked) | |
 | Review date | |
 | Reported symptom | |
 | Confirmed or supplied facts | |
@@ -560,7 +566,9 @@ Do not include real information about an employer, client, family member, or som
 
 Check current documentation before recording because screens and versions change:
 
+- Microsoft Support — Find information about your Windows device, including RAM and storage: https://support.microsoft.com/en-us/windows/experience/find-information-about-your-windows-device
 - Microsoft Windows help and learning: https://support.microsoft.com/windows
+- Microsoft Learn — Windows 11 release information and servicing status: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
 - Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac
 - Ubuntu official documentation: https://help.ubuntu.com/
 
