@@ -1622,7 +1622,7 @@ html body header .header-access-chip{
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <header><div class="nav"><a class="brand" href="#inicio">MINERVA B. ESCORZA<small>UNIVERSO CREATIVO</small></a>
 <nav aria-label="Navegación principal" data-aria-es="Navegación principal" data-aria-en="Main navigation"><a href="#filosofia" data-es="Filosofía" data-en="Philosophy">Filosofía</a><a href="#profesores" data-es="Profesores" data-en="Teachers">Profesores</a><a href="#academia" data-es="Academia" data-en="Academy">Academia</a><a href="#galeria-proyectos" data-es="Galería" data-en="Gallery">Galería</a><a href="#herramientas" data-es="Herramientas" data-en="Tools">Herramientas</a><a href="#oportunidades" data-es="Oportunidades" data-en="Opportunities">Oportunidades</a><a href="#accesibilidad" data-es="Accesibilidad" data-en="Accessibility">Accesibilidad</a></nav>
-<select id="language" class="lang" aria-label="Idioma" onchange="setLanguage(this.value)"><option value="es">Español</option><option value="en-gb">English (UK) · British English</option><option value="en-us">English (US) · American English</option></select><span id="voicePanelHome" aria-hidden="true"></span><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta" data-aria-es="Lectura en voz alta" data-aria-en="Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta" data-aria-es="Lectura en voz alta" data-aria-en="Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura" data-aria-es="Controles rápidos de lectura" data-aria-en="Quick reading controls"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" data-aria-es="Pausar lectura" data-aria-en="Pause reading" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" data-aria-es="Detener lectura" data-aria-en="Stop reading" disabled>■</button><span data-es="🔊 VOZ · LECTURA" data-en="🔊 VOICE · READ ALOUD">🔊 VOZ · LECTURA</span></div>
+<select id="language" class="lang" aria-label="Idioma" onchange="setLanguage(this.value)"><option value="es">Español</option><option value="en-us">English (US) · American English</option></select><span id="voicePanelHome" aria-hidden="true"></span><div class="header-audio-panel" role="group" aria-label="Lectura en voz alta" data-aria-es="Lectura en voz alta" data-aria-en="Read aloud"><div class="blind-audio-tools" role="group" aria-label="Lectura en voz alta" data-aria-es="Lectura en voz alta" data-aria-en="Read aloud"><div class="quick-audio" role="region" aria-label="Controles rápidos de lectura" data-aria-es="Controles rápidos de lectura" data-aria-en="Quick reading controls"><button type="button" id="quickSpeak" class="quick-audio-main" data-es="🔊 Escuchar la página" data-en="🔊 Listen to the page">🔊 Escuchar la página</button><button type="button" id="quickPause" data-es="Pausar" data-en="Pause" aria-label="Pausar lectura" data-aria-es="Pausar lectura" data-aria-en="Pause reading" disabled>Ⅱ</button><button type="button" id="quickStop" data-es="Detener" data-en="Stop" aria-label="Detener lectura" data-aria-es="Detener lectura" data-aria-en="Stop reading" disabled>■</button><span data-es="🔊 VOZ · LECTURA" data-en="🔊 VOICE · READ ALOUD">🔊 VOZ · LECTURA</span></div>
 <div class="a11y-voice" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;padding-top:14px;border-top:1px solid #c9bda8">
 <strong data-es="Escucha el contenido de la academia:" data-en="Listen to the academy content:" style="color:#24352e">Escucha el contenido de la academia:</strong>
 <button type="button" class="a11y-button" id="a11ySpeak" data-es="▶ Escuchar en español" data-en="▶ Listen in English">▶ Escuchar en español</button>
@@ -2509,9 +2509,9 @@ function autoSaveDraft(){const box=document.getElementById("studentWork"),level=
 
 function announceDraftSaved(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus");if(!box||!status)return;try{const key="uc_"+active+"_"+document.getElementById("levelSelect").value;if(localStorage.getItem(key)===box.value){status.textContent=lang==="en"?"Draft saved automatically in this browser only.":"Borrador guardado automáticamente únicamente en este navegador."}else{status.textContent=lang==="en"?"The draft could not be confirmed as saved. Copy your work somewhere safe.":"No se pudo confirmar el guardado del borrador. Copia tu trabajo en un lugar seguro."}}catch(e){status.textContent=lang==="en"?"Browser storage is unavailable. Copy your work somewhere safe.":"El almacenamiento del navegador no está disponible. Copia tu trabajo en un lugar seguro."}}function saveDraft(){const box=document.getElementById("studentWork"),status=document.getElementById("saveStatus"),level=document.getElementById("levelSelect")?.value;if(!box||!status||!courseData[active]||!["beginner","intermediate","advanced"].includes(level))return;try{localStorage.setItem("uc_"+active+"_"+level,box.value);status.textContent=lang==="en"?"Draft saved in this browser only.":"Borrador guardado únicamente en este navegador."}catch(e){status.textContent=lang==="en"?"This browser could not save the draft. Copy your work somewhere safe.":"Este navegador no pudo guardar el borrador. Copia tu trabajo en un lugar seguro."}}
 function setLanguage(value){
- if(!["es","en","en-gb","en-us"].includes(value))return;
+ if(!["es","en","en-us"].includes(value))return;
  const baseLanguage=value==="es"?"es":"en";
- languageVariant=baseLanguage==="es"?"es":(value==="en-us"?"en-us":"en-gb");
+ languageVariant=baseLanguage==="es"?"es":"en-us";
  /* Stop the previous language queue before translating any visible content. */
  if(baseLanguage!==(document.documentElement.lang||"es").slice(0,2))window.ucStopReading?.();
  const selector=document.getElementById("language");
@@ -2534,7 +2534,7 @@ function setLanguage(value){
  const answer=document.getElementById("interview-answer");
  const draft=answer?answer.value:null;
  lang=baseLanguage;
- document.documentElement.lang=languageVariant==="es"?"es":(languageVariant==="en-us"?"en-US":"en-GB");
+ document.documentElement.lang=languageVariant==="es"?"es":"en-US";
  document.documentElement.setAttribute("xml:lang",document.documentElement.lang);
  document.title=baseLanguage==="en"?"MINERVA B. ESCORZA · CREATIVE UNIVERSE":"MINERVA B. ESCORZA · UNIVERSO CREATIVO";
  const pageDescription=document.querySelector('meta[name="description"]');
@@ -2670,9 +2670,8 @@ function setLanguage(value){
  document.querySelectorAll("[data-aria-es][data-aria-en]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+baseLanguage)||""));
  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(baseLanguage==="en"?"data-alt-en":"data-alt-es")||img.alt});
  if(selector){
-  const es=selector.querySelector('option[value="es"]'),gb=selector.querySelector('option[value="en-gb"]'),us=selector.querySelector('option[value="en-us"]');
+  const es=selector.querySelector('option[value="es"]'),us=selector.querySelector('option[value="en-us"]');
   if(es)es.textContent="Español";
-  if(gb)gb.textContent="English (UK) · British English";
   if(us)us.textContent="English (US) · American English";
   selector.setAttribute("aria-label",baseLanguage==="en"?"Language":"Idioma");
  }
@@ -2941,7 +2940,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
 })();
 // Preferencias locales de accesibilidad: no se envían datos.
 (function(){const root=document.documentElement;const textBtn=document.getElementById("a11yText"),contrastBtn=document.getElementById("a11yContrast"),resetBtn=document.getElementById("a11yReset"),status=document.getElementById("a11yStatus");if(!textBtn||!contrastBtn||!resetBtn)return;let prefs={large:false,contrast:false};try{prefs=Object.assign(prefs,JSON.parse(localStorage.getItem("uc_a11y")||"{}"))}catch(e){}function apply(){root.classList.toggle("a11y-large-text",!!prefs.large);root.classList.toggle("a11y-contrast",!!prefs.contrast);textBtn.setAttribute("aria-pressed",String(!!prefs.large));contrastBtn.setAttribute("aria-pressed",String(!!prefs.contrast));try{localStorage.setItem("uc_a11y",JSON.stringify(prefs))}catch(e){}}textBtn.addEventListener("click",()=>{prefs.large=!prefs.large;apply();if(status)status.textContent=prefs.large?(document.documentElement.lang==="en"?"Larger text enabled.":"Texto ampliado activado."):(document.documentElement.lang==="en"?"Normal text size restored.":"Tamaño de texto normal restaurado.")});contrastBtn.addEventListener("click",()=>{prefs.contrast=!prefs.contrast;apply();if(status)status.textContent=prefs.contrast?(document.documentElement.lang==="en"?"High contrast enabled.":"Alto contraste activado."):(document.documentElement.lang==="en"?"Standard contrast restored.":"Contraste habitual restaurado.")});resetBtn.addEventListener("click",()=>{prefs={large:false,contrast:false};apply();if(status)status.textContent=document.documentElement.lang==="en"?"Accessibility view reset.":"Vista de accesibilidad restablecida."});apply()})();
-try{const savedLanguage=localStorage.getItem("uc_language");if(["en","en-gb","en-us","es"].includes(savedLanguage))setLanguage(savedLanguage==="en"?"en-gb":savedLanguage)}catch(e){}
+try{const savedLanguage=localStorage.getItem("uc_language");if(["en","en-us","es"].includes(savedLanguage))setLanguage(savedLanguage==="en"?"en-us":savedLanguage)}catch(e){}
 renderInterviewQuestion();
 </script>
 
