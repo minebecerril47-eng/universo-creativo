@@ -269,6 +269,8 @@ A) El autor lo lee una vez. B) Otra persona sigue los pasos y registra dudas. C)
 - GitHub Pages — guía de inicio: https://docs.github.com/en/pages/quickstart
 - GitHub Pages — límites y usos no permitidos: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 - Atlassian — plan gratuito y límites de Confluence: https://support.atlassian.com/confluence-cloud/docs/learn-about-confluence-cloud-plans/
+- Atlassian — precios y funciones actuales de Confluence: https://www.atlassian.com/es/software/confluence/pricing
+- Atlassian — cargos por uso, asignaciones y controles de consumo: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
 - Atlassian — Confluence Standard y permisos de páginas: https://www.atlassian.com/es/software/confluence/standard
 - Document360 — preguntas frecuentes y modelo de precios personalizados: https://document360.com/es/precios/
 - W3C WAI — estructura de páginas y encabezados: https://www.w3.org/WAI/tutorials/page-structure/headings/
@@ -549,6 +551,8 @@ A) The author reads it once. B) Another person follows the steps and records que
 - GitHub Pages — quickstart: https://docs.github.com/en/pages/quickstart
 - GitHub Pages — limits and prohibited uses: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 - Atlassian — Confluence Free plan and limitations: https://support.atlassian.com/confluence-cloud/docs/learn-about-confluence-cloud-plans/
+- Atlassian — current Confluence pricing and features: https://www.atlassian.com/en/software/confluence/pricing
+- Atlassian — usage charges, allowances, and usage controls: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
 - Atlassian — Confluence Standard and page permissions: https://www.atlassian.com/software/confluence/standard
 - Document360 — FAQs and custom pricing model: https://document360.com/faqs/
 - W3C WAI — page structure and headings: https://www.w3.org/WAI/tutorials/page-structure/headings/
@@ -599,10 +603,12 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 - LibreOffice Writer: redactar y revisar artículos sin subir información a servicios externos.
 Enlaces: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Opciones profesionales de pago:**
-- Confluence Free: USD 0 para hasta 10 usuarios y 2 GB de archivos. No permite permisos personalizados de espacios o páginas; las personas que inician sesión pueden ver y editar el contenido. No utilizarlo para documentación sensible.
-- Confluence Standard: plan de pago para equipos de más de 10 usuarios, hasta 250 GB y controles de permisos por página/espacio. El precio se calcula según número de usuarios y modalidad de facturación; dispone de prueba de 7 días.
-- Document360: precio personalizado según cuentas de equipo, espacios de trabajo, idiomas, privacidad y uso de IA; ofrece prueba de 14 días, no un plan gratuito permanente.
+**Opciones profesionales de pago (condiciones consultadas el 5 de diciembre de 2026):**
+- Confluence Free: USD 0 para hasta 10 usuarios y 2 GB de archivos. No permite permisos personalizados de espacios o páginas; quienes pueden iniciar sesión pueden ver, añadir y editar el contenido. Incluye 50 pasos de automatización por suscripción/mes. No utilizarlo para documentación sensible.
+- Confluence Standard: para equipos que superan 10 usuarios; la tarifa visible comienza en USD 5.78 por usuario/mes, pero el importe final depende de número de usuarios y modalidad mensual/anual. Incluye 250 GB, permisos avanzados por espacio/página, soporte regional 9/5 y 100 pasos de automatización por usuario/mes. La página actual también incluye Rovo Search, Chat y Agents, con 25 créditos Rovo por usuario/mes. Prueba de 7 días en modalidad mensual; en suscripción anual, el periodo de evaluación puede ser de 30 días.
+- Confluence Premium: tarifa visible desde USD 11.16 por usuario/mes, sujeta a tamaño y facturación; incluye almacenamiento ilimitado, soporte 24/7 para incidencias críticas, SLA de disponibilidad 99.9%, controles de administración avanzados y 70 créditos Rovo por usuario/mes.
+- Document360: precio personalizado según cuentas de equipo, espacios de trabajo, idiomas, privacidad, seguridad y uso de IA; ofrece prueba de 14 días, no un plan gratuito permanente.
+**Aviso de Atlassian:** la facturación por uso comenzó el 3 de diciembre de 2026. Algunas capacidades medidas, como pasos de automatización y créditos Rovo, pueden generar cargos al superar la asignación incluida cuando el pago por uso está habilitado. La administración debe revisar consumo y previsión; no se necesitan estas funciones para el ejercicio.
 Los precios y límites pueden cambiar. Para practicar la clase basta con el artículo ficticio en un documento local; no se necesita contratar ni publicar una base de conocimiento.
 
 **Actividad:** redactar un artículo de solución con propósito, requisitos, pasos, advertencias, fecha de revisión y fuentes. No publicar secretos ni procedimientos internos confidenciales.
@@ -622,10 +628,12 @@ Free resources are suitable for learning and practice; commercial plans may add 
 - LibreOffice Writer: draft and review articles without uploading information to external services.
 Links: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Paid professional options:**
-- Confluence Free: USD 0 for up to 10 users and 2 GB of file storage. Custom space/page permissions are not available; signed-in users can view and edit content. Do not use it for sensitive documentation.
-- Confluence Standard: paid plan for teams over 10 users, up to 250 GB, and page/space permission controls. Pricing is calculated by user count and billing term; a 7-day trial is available.
-- Document360: custom pricing based on team accounts, workspaces, languages, privacy, and AI usage; it offers a 14-day trial, not a permanent free plan.
+**Paid professional options (terms checked December 5, 2026):**
+- Confluence Free: USD 0 for up to 10 users and 2 GB of file storage. Custom space/page permissions are unavailable; users who can sign in can view, add, and edit content. Includes 50 automation steps per subscription/month. Do not use it for sensitive documentation.
+- Confluence Standard: for teams over 10 users; the displayed starting rate is USD 5.78 per user/month, but the final amount depends on user count and monthly/annual billing. Includes 250 GB, advanced space/page permissions, 9/5 regional support, and 100 automation steps per user/month. The current page also includes Rovo Search, Chat, and Agents, with 25 Rovo credits per user/month. A 7-day trial is available for monthly billing; annual subscriptions may have a 30-day evaluation period.
+- Confluence Premium: displayed starting rate USD 11.16 per user/month, subject to team size and billing; includes unlimited storage, 24/7 critical-issue support, a 99.9% uptime SLA, advanced admin controls, and 70 Rovo credits per user/month.
+- Document360: custom pricing based on team accounts, workspaces, languages, privacy, security, and AI usage; it offers a 14-day trial, not a permanent free plan.
+**Atlassian notice:** usage-based billing began December 3, 2026. Some metered capabilities, such as automation steps and Rovo credits, may incur charges when the included allowance is exceeded and pay-as-you-go is enabled. Administrators should review consumption and forecasts; these features are not required for the exercise.
 Prices and limits may change. A local document containing the fictional article is enough for this lesson; no paid subscription or public knowledge base is required.
 
 **Practice:** write a solution article with purpose, requirements, numbered steps, warnings, review date, and sources. Do not publish secrets or confidential internal procedures.
