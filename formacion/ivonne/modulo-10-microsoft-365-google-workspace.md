@@ -194,7 +194,13 @@ En el ticket registramos la evidencia inicial, el responsable que debe verificar
 - Servicio: calendario.
 - Reporte: “La reunión aparece a una hora diferente”.
 - Evento: “Reunión de prueba”.
-- Zona horaria configurada en el escenario: una zona ficticia indicada en la ficha.
+**Ficha del escenario HZ-402:**
+- Fecha: martes 8 de diciembre de 2026.
+- Hora del organizador: 10:00 a. m., zona America/Mexico_City (UTC−6).
+- Zona de visualización de la cuenta de Luis Demo: America/New_York (UTC−5).
+- Hora que muestra el calendario de Luis: 11:00 a. m.
+- No hay invitados reales ni cambios enviados.
+- Resultado esperado: ambas horas representan el mismo instante. La diferencia de una hora es la conversión entre zonas; no se debe editar el evento por esa sola diferencia.
 - No hay invitados reales.
 
 **IVONNE dice:**
@@ -203,7 +209,7 @@ En el ticket registramos la evidencia inicial, el responsable que debe verificar
 
 No cambiamos el evento de inmediato. Primero verificamos la zona horaria del calendario y la configuración regional del dispositivo de práctica. Después comparamos la hora que muestra el evento con la hora de referencia indicada en el escenario.
 
-También comprobamos si se trata de una diferencia de visualización o de una modificación real del evento. Si el evento pertenece a otra persona, no lo editamos sin autorización.
+También comprobamos si se trata de una diferencia de visualización o de una modificación real del evento. En HZ-402, 10:00 a. m. en Ciudad de México y 11:00 a. m. en Nueva York representan el mismo instante en esas zonas horarias. No hay que cambiar el evento por esa diferencia. Si el evento pertenece a otra persona, no lo editamos sin autorización.
 
 Una vez identificada la causa, explicamos el resultado y, si es necesario, dirigimos al usuario al responsable del calendario. Documentamos qué se comprobó y evitamos publicar información de asistentes.”
 
@@ -265,7 +271,9 @@ A partir del caso HZ-401, completa:
 
 ### Actividad B · Ticket de calendario
 
-A partir del caso HZ-402, completa:
+Utiliza la ficha HZ-402 incluida en el guion: el organizador programa la reunión el 8 de diciembre de 2026 a las 10:00 a. m. en America/Mexico_City (UTC−6); Luis Demo ve las 11:00 a. m. porque su calendario está en America/New_York (UTC−5). Ambas horas representan el mismo instante. No se han enviado cambios ni invitaciones reales.
+
+A partir de este caso, completa:
 1. Qué hora muestra el evento en el escenario.
 2. Qué zona horaria indica la ficha ficticia.
 3. Qué configuración se debe comprobar.
@@ -580,7 +588,13 @@ In the ticket, record the initial evidence, the person responsible for checking 
 - Service: calendar.
 - Report: “The meeting appears at a different time”.
 - Event: “Test Meeting”.
-- Scenario time zone: a fictional zone stated on the exercise sheet.
+**HZ-402 scenario sheet:**
+- Date: Tuesday, December 8, 2026.
+- Organizer's time: 10:00 a.m., America/Mexico_City (UTC−6).
+- Luis Demo's calendar display zone: America/New_York (UTC−5).
+- Time shown in Luis's calendar: 11:00 a.m.
+- There are no real invitees and no changes have been sent.
+- Expected result: both times represent the same instant. The one-hour difference is the time-zone conversion; do not edit the event just because the local display differs.
 - No real invitees.
 
 **IVONNE says:**
@@ -589,7 +603,7 @@ In the ticket, record the initial evidence, the person responsible for checking 
 
 Do not change the event immediately. First, verify the calendar's time zone and the regional settings of the practice device. Then compare the event time with the reference time stated in the scenario.
 
-Also check whether this is a display difference or an actual change to the event. If the event belongs to another person, do not edit it without authorization.
+Also check whether this is a display difference or an actual change to the event. In HZ-402, 10:00 a.m. in Mexico City and 11:00 a.m. in New York represent the same instant in those time zones. The event does not need to be changed because of that difference. If the event belongs to another person, do not edit it without authorization.
 
 Once the cause is identified, explain the result and, if needed, direct the user to the calendar owner. Document what was checked and avoid exposing attendee information.”
 
@@ -651,7 +665,9 @@ Using case HZ-401, complete:
 
 ### Activity B · Calendar ticket
 
-Using case HZ-402, complete:
+Use the HZ-402 scenario sheet from the script: the organizer schedules the meeting on December 8, 2026 at 10:00 a.m. in America/Mexico_City (UTC−6); Luis Demo sees 11:00 a.m. because his calendar is set to America/New_York (UTC−5). Both times represent the same instant. No changes or real invitations have been sent.
+
+Using this case, complete:
 1. What time the event displays in the scenario.
 2. What time zone the fictional exercise sheet specifies.
 3. Which settings must be checked.
