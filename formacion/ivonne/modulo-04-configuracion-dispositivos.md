@@ -495,7 +495,7 @@ Estas fuentes sirven para consultar conceptos y procedimientos oficiales. No aut
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Configuración y preparación de dispositivos
+## 9. Plataformas para practicar y herramientas profesionales · Configuración y preparación de dispositivos
 
 Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
 
@@ -512,7 +512,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 ---
 
-## 11. Practice platforms and professional tools · Device configuration and preparation
+## 10. Practice platforms and professional tools · Device configuration and preparation
 
 Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
 
