@@ -289,7 +289,7 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 
 **Respuesta correcta: C.** Las credenciales y códigos son secretos y no forman parte de la evidencia académica.
 
-## 7. Accesibilidad, privacidad y calidad audiovisual
+## 6. Accesibilidad, privacidad y calidad audiovisual
 
 - Incluir subtítulos sincronizados y transcripción íntegra en español.
 - Describir verbalmente diagramas, estados y elementos relevantes; no depender solo de colores o sonidos.
@@ -302,7 +302,7 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 - No grabar pantallas con cuentas, notificaciones o información real.
 - Revisar subtítulos, transcripción, enlaces y datos del caso antes de publicar.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Consultar documentación vigente antes de grabar. Las rutas y los procedimientos varían por plataforma y organización.
 
@@ -312,7 +312,7 @@ Consultar documentación vigente antes de grabar. Las rutas y los procedimientos
 
 Estas referencias son recursos de consulta, no instrucciones para modificar redes de terceros. El estudiante solo debe ejecutar comprobaciones autorizadas y no invasivas.
 
-## 9. Lista de aprobación antes de grabar
+## 8. Lista de aprobación antes de grabar
 
 - [ ] El guion corresponde al nivel principiante.
 - [ ] Las tres incidencias usan información ficticia.
@@ -609,7 +609,7 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 
 **Correct answer: C.** Credentials and codes are secrets and are not part of academic evidence.
 
-## 7. Accessibility, privacy, and audiovisual quality control
+## 6. Accessibility, privacy, and audiovisual quality control
 
 - Include synchronized captions and a complete English transcript.
 - Verbally describe diagrams, status changes, and relevant screen elements; do not rely only on colors or sounds.
@@ -622,7 +622,7 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 - Do not record screens containing real accounts, notifications, or private information.
 - Review captions, transcripts, links, and case data before publication.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Check current documentation before recording. Paths and procedures vary by platform and organization.
 
@@ -632,7 +632,7 @@ Check current documentation before recording. Paths and procedures vary by platf
 
 These references are for consultation, not permission to modify third-party networks. Learners should perform only authorized, non-invasive checks.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] The script matches the beginner-level objective.
 - [ ] All three incidents use fictional information.
@@ -648,7 +648,7 @@ These references are for consultation, not permission to modify third-party netw
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
