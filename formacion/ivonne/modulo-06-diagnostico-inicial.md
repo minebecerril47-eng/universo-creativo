@@ -679,3 +679,18 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 **Actividad:** documentar hipótesis, evidencias y próximos pasos en un caso ficticio. No recopilar registros personales ni ejecutar herramientas invasivas sin autorización.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
+
+
+---
+
+## 11. Practice platforms and professional tools · Initial diagnosis and evidence collection
+
+Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
+
+**Free practice:** Microsoft Sysinternals: https://learn.microsoft.com/sysinternals/ · Windows troubleshooting: https://support.microsoft.com/windows · Ubuntu Help: https://help.ubuntu.com/ · GLPI (free software; installation and maintenance required): https://glpi-project.org/
+
+**Paid professional options:** Atera: https://www.atera.com/pricing/ · NinjaOne: https://www.ninjaone.com/pricing/
+
+**Practice:** document hypotheses, evidence, and next steps in a fictional case. Do not collect personal logs or run invasive tools without authorization.
+
+**Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
