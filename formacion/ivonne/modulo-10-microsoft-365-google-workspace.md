@@ -798,3 +798,18 @@ Pages and features may change; verify the edition and configuration before teach
 - [ ] Control de calidad audiovisual y accesibilidad.
 
 **Estado:** guion completo bilingüe guardado como material docente; no aprobado todavía para grabación y video no grabado.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Microsoft 365 y Google Workspace
+
+Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
+
+**Práctica gratuita:** Microsoft Learn: https://learn.microsoft.com/training/ · Microsoft 365 para la Web (opciones gratuitas con cuenta personal, límites aplicables): https://www.microsoft.com/microsoft-365/free-office-online-for-the-web · Centro de aprendizaje de Google Workspace: https://support.google.com/a/users/
+
+**Opciones profesionales de pago:** Microsoft 365 Business: https://www.microsoft.com/microsoft-365/business · Google Workspace Business: https://workspace.google.com/pricing.html
+
+**Actividad:** comparar colaboración, permisos, almacenamiento, administración y seguridad con cuentas de prueba. No usar cuentas laborales ni documentos reales.
+
+**Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
