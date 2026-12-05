@@ -693,3 +693,18 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 **Actividad:** crear estructura ficticia, practicar permisos localmente y documentar lectura, edición y uso compartido. No usar datos personales.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Files, folders, and permissions
+
+Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
+
+**Free practice:** LibreOffice: https://www.libreoffice.org/ · 7-Zip: https://www.7-zip.org/ · Windows files and storage help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+
+**Paid professional options:** Microsoft 365 for business: https://www.microsoft.com/microsoft-365/business · Google Workspace plans: https://workspace.google.com/pricing.html
+
+**Practice:** create a fictional folder structure, test permissions locally, and document read, edit, and sharing access. Do not use personal data.
+
+**Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
