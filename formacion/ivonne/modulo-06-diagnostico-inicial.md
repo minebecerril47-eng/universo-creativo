@@ -664,3 +664,18 @@ These references are for consultation, not permission to modify third-party netw
 - [ ] Prueba de accesibilidad y control de calidad.
 
 **Estado del módulo:** primera versión completa del guion bilingüe, pendiente de revisión y aprobación antes de grabación o publicación.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Diagnóstico inicial y recopilación de evidencias
+
+Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
+
+**Práctica gratuita:** Microsoft Sysinternals: https://learn.microsoft.com/sysinternals/ · Windows Troubleshooting: https://support.microsoft.com/windows · Ubuntu Help: https://help.ubuntu.com/ · GLPI (software libre, requiere instalación y mantenimiento): https://glpi-project.org/
+
+**Opciones profesionales de pago:** Atera: https://www.atera.com/pricing/ · NinjaOne: https://www.ninjaone.com/pricing/
+
+**Actividad:** documentar hipótesis, evidencias y próximos pasos en un caso ficticio. No recopilar registros personales ni ejecutar herramientas invasivas sin autorización.
+
+**Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
