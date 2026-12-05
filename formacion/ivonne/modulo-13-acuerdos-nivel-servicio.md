@@ -501,3 +501,18 @@ Verify documentation for the applicable product and edition before recording. Th
 - [ ] Control de calidad audiovisual.
 
 **Estado:** guion bilingüe completo; no aprobado para grabación y video no grabado.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Acuerdos de nivel de servicio
+
+Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
+
+**Práctica gratuita:** plantilla propia en LibreOffice: https://www.libreoffice.org/ · Google Sheets para una hoja de práctica: https://www.google.com/sheets/about/ · Jira Service Management: https://www.atlassian.com/software/jira/service-management
+
+**Opciones profesionales de pago:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · ServiceNow IT Service Management: https://www.servicenow.com/products/itsm.html
+
+**Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
+
+**Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
