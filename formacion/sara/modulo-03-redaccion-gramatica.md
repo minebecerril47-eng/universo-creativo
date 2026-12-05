@@ -393,4 +393,52 @@ These skills support:
 
 ---
 
+
+## 15. Guion docente original de SARA · Español
+
+**Apertura (2–3 minutos)**  
+“Hola. Soy SARA y hoy vamos a trabajar una habilidad que acompaña casi cualquier actividad profesional: escribir para que otras personas comprendan. No vamos a buscar palabras rebuscadas ni una voz artificial. Vamos a aprender a expresar una idea con precisión, respeto y naturalidad. Al final tendrás un mensaje revisado y podrás explicar qué mejoraste.”
+
+**Desarrollo: la oración (5 minutos)**  
+“Primero revisamos la oración. Pregúntate: ¿quién realiza la acción?, ¿qué sucede?, ¿la idea está completa? Observa: ‘Porque el informe llegó tarde’. El lector espera saber qué ocurrió. Podemos escribir: ‘El equipo aplazó la revisión porque el informe llegó tarde’. La segunda versión comunica una relación completa.”
+
+**Desarrollo: concordancia y puntuación (7 minutos)**  
+“Ahora revisemos el núcleo del sujeto. En ‘El grupo de participantes entregó la actividad’, el núcleo es ‘grupo’; por eso usamos ‘entregó’. No elijas el verbo por la palabra más cercana. Después, escucha el ritmo de la puntuación. Una coma no puede unir por sí sola dos oraciones independientes. Si tienes dos ideas completas, prueba un punto o un punto y coma.”
+
+**Desarrollo: párrafos (5 minutos)**  
+“Un párrafo profesional suele presentar una idea, desarrollarla con un dato o una explicación y cerrar o preparar la siguiente idea. Si comienzas a hablar de otro tema, abre un nuevo párrafo. No existe una longitud mágica: importa que el lector pueda seguir el razonamiento.”
+
+**Demostración guiada (5 minutos)**  
+“Tomemos este borrador: ‘Hola te mando lo que me pediste espero que este bien’. Primero identificamos el propósito: entregar un documento. Luego corregimos el saludo y la puntuación. Finalmente aclaramos si es una versión inicial o final. Nuestra revisión no debe inventar que el documento está completo. Una buena edición mejora la forma sin falsear el contenido.”
+
+**Práctica acompañada (5 minutos)**  
+“Escribe un aviso de retraso de una entrega. Incluye un hecho que puedas confirmar, el efecto, el siguiente paso y una fecha solo si está validada. Lee tu mensaje en voz alta. Si una frase obliga a releer, simplifícala. Revisa también que el tono no culpe ni prometa algo que no controlas.”
+
+**Cierre (2 minutos)**  
+“Antes de entregar, realiza cinco pasadas: sentido, estructura, oraciones, corrección y presentación. Las herramientas automáticas pueden sugerir mejoras, pero tú debes comprobar que respeten el contexto. Tu meta no es escribir más; es comunicar mejor. Guarda el borrador y la versión final para tu portafolio, siempre sin datos privados y con autorización cuando corresponda.”
+
+## 16. SARA's original teaching script · English (US)
+
+**Opening (2–3 minutes)**  
+“Hello. I’m SARA. Today we’ll practice a skill used in almost every professional setting: writing so other people can understand. We are not aiming for complicated words or an artificial voice. We are aiming for accuracy, respect, and a natural tone. By the end, you will have a revised message and be able to explain your editing choices.”
+
+**Sentence development (5 minutes)**  
+“Start with the sentence. Ask: who performs the action, what happens, and is the thought complete? Consider: ‘Because the report arrived late.’ The reader is waiting for the main point. We can write: ‘The team postponed the review because the report arrived late.’ The revised sentence communicates a complete relationship.”
+
+**Agreement and punctuation (7 minutes)**  
+“Find the main subject. In ‘The group of participants submitted the exercise,’ the subject is ‘group,’ so the verb is singular. Do not choose the verb based on the closest noun. Next, check punctuation. A comma alone cannot join two independent clauses. If both parts can stand as complete sentences, use a period or, when appropriate, a semicolon.”
+
+**Paragraph development (5 minutes)**  
+“A professional paragraph usually states one point, supports it with an explanation or verified detail, and closes the point or leads to the next one. Start a new paragraph when the subject changes. There is no magic paragraph length; logical flow matters most.”
+
+**Guided demonstration (5 minutes)**  
+“Let’s revise this draft: ‘Hi sending what you asked for hope its ok’. First, identify the purpose: delivering a document. Then correct the greeting and punctuation. Finally, clarify whether this is a first draft or a final version. Never invent that a document is complete. Good editing improves the expression without misrepresenting the content.”
+
+**Supported practice (5 minutes)**  
+“Write a short notice explaining that a deliverable is delayed. Include a fact you can verify, the impact, the next step, and a date only if it has been confirmed. Read your message aloud. If a sentence makes you stop and reread, simplify it. Make sure the tone does not blame someone or promise an outcome you cannot control.”
+
+**Closing (2 minutes)**  
+“Before submitting, make five editing passes: meaning, structure, sentences, accuracy, and presentation. Automated tools can help, but you must check that their suggestions fit the context. Your goal is not to write more; it is to communicate better. Keep the draft and final version for your portfolio, with private information removed and permission obtained where needed.”
+
+---
 **Fin del M03.** El módulo es material educativo de la academia; no constituye una certificación oficial ni garantiza empleo.
