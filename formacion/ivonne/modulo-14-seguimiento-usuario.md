@@ -367,7 +367,9 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. La prueba gratuita no es un plan gratuito permanente.
 - Zendesk Support Team: USD 19 por agente/mes anual; Suite Team: USD 55; Suite Professional: USD 115. Facturación mensual publicada: USD 25, 69 y 149 respectivamente.
-Los precios pueden cambiar por región, impuestos, moneda, facturación y complementos. No se requiere contratar una plataforma para el ejercicio.**Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
+Los precios pueden cambiar por región, impuestos, moneda, facturación y complementos. No se requiere contratar una plataforma para el ejercicio.
+
+**Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
 
@@ -386,6 +388,8 @@ Free resources support practice; commercial products may add support, administra
 **Paid professional options (published prices checked December 5, 2026):**
 - Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. The free trial is not a permanent free plan.
 - Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing: USD 25, 69, and 149 respectively.
-Prices may change by region, taxes, currency, billing term, and add-ons. No platform purchase is required for the exercise.**Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
+Prices may change by region, taxes, currency, billing term, and add-ons. No platform purchase is required for the exercise.
+
+**Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
 
 **Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
