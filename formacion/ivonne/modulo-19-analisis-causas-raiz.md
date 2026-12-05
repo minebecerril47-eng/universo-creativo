@@ -328,3 +328,18 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 **Actividad:** aplicar 5 porqués y diagrama causa-efecto a un caso ficticio; separar causa confirmada, hipótesis y factores contribuyentes. No atribuir culpas sin evidencia.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
+
+
+---
+
+## 11. Practice platforms and professional tools · Root-cause analysis
+
+Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
+
+**Free practice:** diagrams.net for fishbone and process diagrams: https://www.diagrams.net/ · LibreOffice Calc for timelines and tables: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Atlassian incident-management guidance: https://www.atlassian.com/incident-management
+
+**Paid professional options:** PagerDuty Incident Management: https://www.pagerduty.com/pricing/ · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html
+
+**Practice:** apply the 5 Whys and a cause-and-effect diagram to a fictional case. Separate confirmed causes, hypotheses, and contributing factors. Do not assign blame without evidence.
+
+**Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
