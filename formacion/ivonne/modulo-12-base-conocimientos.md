@@ -556,7 +556,7 @@ General sources support lesson preparation; each article should link to the spec
 
 ---
 
-## 9. Control de producción / Production status
+## Control de producción / Production status
 
 - [x] Guion hablado completo en español.
 - [x] Complete spoken script in English (US).
