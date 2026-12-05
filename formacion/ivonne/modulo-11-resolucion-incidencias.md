@@ -604,3 +604,18 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento antes de cualquier acceso remoto. No solicitar contraseñas ni códigos.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
+
+
+---
+
+## 11. Practice platforms and professional tools · Incident resolution
+
+Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
+
+**Free practice:** Microsoft Support: https://support.microsoft.com/ · Ubuntu Help: https://help.ubuntu.com/ · Sysinternals: https://learn.microsoft.com/sysinternals/ · RustDesk (remote desktop software; review license and configuration): https://rustdesk.com/
+
+**Paid professional options:** TeamViewer Remote: https://www.teamviewer.com/en/pricing/ · Splashtop Business: https://www.splashtop.com/pricing
+
+**Practice:** resolve a simulated case, document each test, and obtain consent before any remote access. Never request passwords or authentication codes.
+
+**Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
