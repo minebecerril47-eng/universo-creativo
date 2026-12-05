@@ -264,12 +264,16 @@ A) El autor lo lee una vez. B) Otra persona sigue los pasos y registra dudas. C)
 
 ## 6. Referencias oficiales
 
-- Microsoft Support: https://support.microsoft.com/es-es
-- Google Help Center: https://support.google.com/?hl=es
-- Atlassian Support: https://support.atlassian.com/
-- W3C Web Accessibility Initiative, recursos de accesibilidad: https://www.w3.org/WAI/
+- MkDocs — escribir y organizar documentación: https://www.mkdocs.org/user-guide/writing-your-docs/
+- Docusaurus — documentación oficial y versionado: https://docusaurus.io/docs
+- GitHub Pages — guía de inicio: https://docs.github.com/en/pages/quickstart
+- GitHub Pages — límites y usos no permitidos: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+- Atlassian — plan gratuito y límites de Confluence: https://support.atlassian.com/confluence-cloud/docs/learn-about-confluence-cloud-plans/
+- Atlassian — Confluence Standard y permisos de páginas: https://www.atlassian.com/es/software/confluence/standard
+- Document360 — preguntas frecuentes y modelo de precios personalizados: https://document360.com/es/precios/
+- W3C WAI — estructura de páginas y encabezados: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
-Las fuentes generales orientan la preparación; cada artículo debe enlazar la página oficial específica del producto y la versión que describe. Verificar enlaces y vigencia antes de publicar.
+**Aviso de publicación:** GitHub Pages es gratuito con repositorios públicos en GitHub Free. El sitio publicado es público y GitHub Pages no está permitido como alojamiento gratuito para comercio electrónico, transacciones o un servicio SaaS. No publicar información confidencial, contraseñas, datos de estudiantes ni contenido de pago. Para una academia con pagos, cuentas privadas o funciones comerciales, utilizar un servicio de alojamiento que autorice expresamente ese uso.
 
 ## 7. Lista de control previa a grabación
 
@@ -540,12 +544,16 @@ A) The author reads it once. B) Another person follows the steps and records que
 
 ## 6. Official references
 
-- Microsoft Support: https://support.microsoft.com/en-us
-- Google Help Center: https://support.google.com/?hl=en
-- Atlassian Support: https://support.atlassian.com/
-- W3C Web Accessibility Initiative: https://www.w3.org/WAI/
+- MkDocs — writing and organizing documentation: https://www.mkdocs.org/user-guide/writing-your-docs/
+- Docusaurus — official documentation and versioning: https://docusaurus.io/docs
+- GitHub Pages — quickstart: https://docs.github.com/en/pages/quickstart
+- GitHub Pages — limits and prohibited uses: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+- Atlassian — Confluence Free plan and limitations: https://support.atlassian.com/confluence-cloud/docs/learn-about-confluence-cloud-plans/
+- Atlassian — Confluence Standard and page permissions: https://www.atlassian.com/software/confluence/standard
+- Document360 — FAQs and custom pricing model: https://document360.com/faqs/
+- W3C WAI — page structure and headings: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
-General sources support lesson preparation; each article should link to the specific official product page and version it describes. Verify links and current information before publishing.
+**Publishing notice:** GitHub Pages is free with public repositories on GitHub Free. Published sites are public, and GitHub Pages is not allowed as free hosting for e-commerce, transactions, or a SaaS service. Do not publish confidential information, passwords, learner data, or paid content. For an academy with payments, private accounts, or commercial features, use a hosting service that expressly permits that use.
 
 ## 7. Pre-recording checklist
 
