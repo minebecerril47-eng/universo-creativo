@@ -615,7 +615,9 @@ Enlaces: https://support.microsoft.com/es-es · https://help.ubuntu.com/ · http
 - TeamViewer Business: equivalente publicado de USD 50.90/mes, facturado anualmente; incluye 1 usuario, 1 conexión simultánea y hasta 200 dispositivos administrados, antes de impuestos.
 - Splashtop Remote Support SOS: desde USD 22/mes por licencia de técnico concurrente, con facturación anual; la opción y cantidad de dispositivos administrados cambian el precio.
 - RustDesk Server Pro autohospedado: Individual desde USD 11.88/mes y Basic desde USD 23.88/mes con facturación anual; el servidor e infraestructura propios generan costos adicionales.
-Los precios, impuestos, regiones y límites pueden cambiar. Ninguna herramienta de acceso remoto es necesaria para completar el módulo. Antes de una sesión real se requieren identidad verificada, consentimiento informado, autorización organizacional, alcance limitado, registro y cierre de la sesión.**Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento informado y autorización organizacional antes de cualquier acceso remoto; verificar identidad, propósito y alcance, registrar la sesión y cerrarla al terminar. No solicitar contraseñas ni códigos.
+Los precios, impuestos, regiones y límites pueden cambiar. Ninguna herramienta de acceso remoto es necesaria para completar el módulo. Antes de una sesión real se requieren identidad verificada, consentimiento informado, autorización organizacional, alcance limitado, registro y cierre de la sesión.
+
+**Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento informado y autorización organizacional antes de cualquier acceso remoto; verificar identidad, propósito y alcance, registrar la sesión y cerrarla al terminar. No solicitar contraseñas ni códigos.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
 
@@ -636,6 +638,8 @@ Links: https://support.microsoft.com/en-us · https://help.ubuntu.com/ · https:
 - TeamViewer Business: published equivalent of USD 50.90/month, billed annually; includes 1 user, 1 concurrent connection, and up to 200 managed devices, before tax.
 - Splashtop Remote Support SOS: starting at USD 22/month per concurrent technician license, billed annually; plan and managed-device options affect the price.
 - RustDesk Server Pro self-hosted: Individual from USD 11.88/month and Basic from USD 23.88/month, billed annually; your own server and infrastructure create additional costs.
-Prices, taxes, regions, and limits may change. No remote access tool is required to complete this module. A real session requires verified identity, informed consent, organizational authorization, limited scope, session logging, and closure.**Practice:** resolve a simulated case, document each test, and obtain informed consent and organizational authorization before any remote access; verify identity, purpose, and scope, record the session, and end it when finished. Never request passwords or authentication codes.
+Prices, taxes, regions, and limits may change. No remote access tool is required to complete this module. A real session requires verified identity, informed consent, organizational authorization, limited scope, session logging, and closure.
+
+**Practice:** resolve a simulated case, document each test, and obtain informed consent and organizational authorization before any remote access; verify identity, purpose, and scope, record the session, and end it when finished. Never request passwords or authentication codes.
 
 **Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
