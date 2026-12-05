@@ -349,9 +349,11 @@ Redacta una guía de seis pasos que explique cómo decidir entre lectura, coment
 
 ## 5. Accesibilidad, privacidad y control de producción
 
-- Explicar verbalmente los controles y los cambios que aparecen en pantalla.
-- No depender solo de color o iconos.
-- Preparar subtítulos y transcripción completa.
+- Entregar las plantillas de tickets y guías en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible en los controles.
+- Describir verbalmente los paneles, permisos y cambios importantes para personas invidentes; las imágenes que transmiten información deben tener alternativa textual.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no comunicar instrucciones solo mediante voz o sonidos.
+- No depender solo de color o iconos; acompañar cada estado con texto.
 - Mantener zoom y tamaño de texto legibles.
 - No mostrar nombres, correos, calendarios ni notificaciones reales.
 - Usar cuentas de demostración controladas y archivos sintéticos.
@@ -362,23 +364,21 @@ Redacta una guía de seis pasos que explique cómo decidir entre lectura, coment
 
 ## 6. Referencias oficiales
 
-Las páginas y funciones pueden cambiar; comprobar la edición y la configuración antes de impartir la demostración.
+**Microsoft — fuentes para la edición en español**
+- Microsoft 365 Empresa — planes y precios para México: https://www.microsoft.com/es-mx/microsoft-365/business/microsoft-365-plans-and-pricing?market=mx
+- Microsoft 365 para la Web — opciones gratuitas personales: https://www.microsoft.com/es-mx/microsoft-365/free-office-online-for-the-web
+- Microsoft Learn — preguntas frecuentes; los sandboxes de Azure ya no están disponibles: https://learn.microsoft.com/es-es/training/support/faq?pivots=sandbox
+- OneDrive — compartir archivos y carpetas: https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive
+- Outlook — ayuda y aprendizaje: https://support.microsoft.com/es-es/outlook
 
-**Microsoft**
-- Microsoft 365: https://www.microsoft.com/es-mx/microsoft-365
-- Ayuda y aprendizaje de Microsoft 365: https://support.microsoft.com/es-es/microsoft-365
-- OneDrive: https://support.microsoft.com/es-es/onedrive
-- Compartir archivos y carpetas de OneDrive: https://support.microsoft.com/es-es/office/compartir-archivos-y-carpetas-de-onedrive
-- Outlook: https://support.microsoft.com/es-es/outlook
+**Google — fuentes para la edición en español**
+- Google Workspace — ediciones Business y precios: https://knowledge.workspace.google.com/admin/getting-started/editions/business-editions?hl=es-419
+- Comparar funciones de las ediciones Business: https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions?hl=es
+- Google Drive — compartir archivos y administrar acceso: https://support.google.com/drive/answer/2494822?hl=es-419
+- Google Calendar — usar varias zonas horarias: https://support.google.com/calendar/answer/37064?hl=es-419
+- Centro de aprendizaje de Google Workspace: https://support.google.com/a/users/?hl=es
 
-**Google**
-- Google Workspace: https://workspace.google.com/intl/es/
-- Centro de ayuda de Drive: https://support.google.com/drive/?hl=es
-- Compartir archivos desde Google Drive: https://support.google.com/drive/answer/2494822?hl=es
-- Google Calendar: https://support.google.com/calendar/?hl=es
-- Google Docs: https://support.google.com/docs/?hl=es
-
-**Nota de validación:** las rutas de ayuda pueden redirigir según país, idioma, sesión y producto. Antes de grabar, abrir cada enlace, comprobar que corresponde a la función narrada y sustituir cualquier ruta que haya cambiado. No publicar precios o límites sin verificar la página oficial vigente.
+**Nota:** una cuenta personal gratuita no equivale a una cuenta empresarial administrada. Los controles de administración, correo con dominio, unidades compartidas, políticas y permisos dependen de la edición y de la configuración del administrador. Microsoft Learn ofrece formación gratuita, pero sus sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción. Ninguno de esos laboratorios es necesario para esta clase.
 
 ## 7. Lista de control de la actividad
 
@@ -748,23 +748,21 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 ## 6. Official references
 
-Pages and features may change; verify the edition and configuration before teaching the demonstration.
+**Microsoft — English (US) resources**
+- Microsoft 365 Business — plans and pricing for Mexico: https://www.microsoft.com/en-us/microsoft-365/business/with-teams-plans-and-pricing
+- Microsoft 365 for the web — free personal options: https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web
+- Microsoft Learn — FAQ; Azure sandboxes are no longer available: https://learn.microsoft.com/en-us/training/support/faq?pivots=sandbox
+- OneDrive — share files and folders: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive
+- Outlook — help and learning: https://support.microsoft.com/en-us/outlook
 
-**Microsoft**
-- Microsoft 365: https://www.microsoft.com/en-us/microsoft-365
-- Microsoft 365 help and learning: https://support.microsoft.com/en-us/microsoft-365
-- OneDrive: https://support.microsoft.com/en-us/onedrive
-- Share OneDrive files and folders: https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders
-- Outlook: https://support.microsoft.com/en-us/outlook
+**Google — English (US) resources**
+- Google Workspace — Business editions and pricing: https://knowledge.workspace.google.com/admin/getting-started/editions/business-editions
+- Compare Business edition features: https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions
+- Google Drive — share files and manage access: https://support.google.com/drive/answer/2494822?hl=en
+- Google Calendar — use different time zones: https://support.google.com/calendar/answer/37064?hl=en
+- Google Workspace Learning Center: https://support.google.com/a/users/
 
-**Google**
-- Google Workspace: https://workspace.google.com/
-- Drive Help Center: https://support.google.com/drive/?hl=en
-- Share files from Google Drive: https://support.google.com/drive/answer/2494822?hl=en
-- Google Calendar Help: https://support.google.com/calendar/?hl=en
-- Google Docs Help: https://support.google.com/docs/?hl=en
-
-**Validation note:** help pages may redirect based on country, language, session, and product. Before recording, open each link, confirm it matches the narrated feature, and replace any route that has changed. Do not publish prices or limits without checking the current official page.
+**Note:** a free personal account is not equivalent to a managed business account. Administration controls, custom-domain email, shared drives, policies, and permissions depend on the edition and administrator configuration. Microsoft Learn training is free, but its sandboxes are no longer available and some Azure exercises require a subscription. None of those labs is required for this lesson.
 
 ## 7. Pre-recording checklist
 
@@ -806,9 +804,19 @@ Pages and features may change; verify the edition and configuration before teach
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
-**Práctica gratuita:** Microsoft Learn: https://learn.microsoft.com/training/ · Microsoft 365 para la Web (opciones gratuitas con cuenta personal, límites aplicables): https://www.microsoft.com/microsoft-365/free-office-online-for-the-web · Centro de aprendizaje de Google Workspace: https://support.google.com/a/users/
+**Práctica gratuita (cuentas personales y formación):**
+- Microsoft 365 para la Web: funciones personales gratuitas con cuenta Microsoft; límites y aplicaciones web/móviles, sin asumir herramientas de administración empresarial: https://www.microsoft.com/es-mx/microsoft-365/free-office-online-for-the-web
+- Google Drive, Docs, Sheets, Slides y Calendar con cuenta personal de Google: funciones gratuitas para aprendizaje; no equivalen a Google Workspace administrado ni incluyen consola empresarial: https://www.google.com/intl/es-419/drive/
+- Microsoft Learn: formación gratuita; los sandboxes de Azure ya no están disponibles y algunos ejercicios requieren suscripción. No son necesarios para este módulo: https://learn.microsoft.com/es-es/training/support/faq?pivots=sandbox
+- Centro de aprendizaje de Google Workspace: material de aprendizaje gratuito: https://support.google.com/a/users/?hl=es
 
-**Opciones profesionales de pago:** Microsoft 365 Business: https://www.microsoft.com/microsoft-365/business · Google Workspace Business: https://workspace.google.com/pricing.html
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Microsoft 365 Empresa Básico con Teams: USD 5.83 por usuario/mes con facturación anual; USD 7 con facturación mensual. Incluye aplicaciones web y móviles, correo empresarial y servicios de colaboración.
+- Microsoft 365 Empresa Estándar: USD 14 por usuario/mes con facturación anual; incluye aplicaciones de escritorio además de servicios web y móviles.
+- Google Workspace Business Starter: MXN 140 por usuario/mes con plan anual o MXN 168 con plan flexible.
+- Google Workspace Business Standard: MXN 280 por usuario/mes con plan anual o MXN 336 con plan flexible.
+- Google Workspace Business Plus: MXN 440 por usuario/mes con plan anual o MXN 528 con plan flexible.
+Los importes pueden cambiar por región, moneda, impuestos, compromiso, número de usuarios y promociones. Google Workspace Enterprise requiere cotización. Las cuentas personales gratuitas bastan para practicar las actividades básicas; no se requiere contratar una suite empresarial.
 
 **Actividad:** comparar colaboración, permisos, almacenamiento, administración y seguridad con cuentas de prueba. No usar cuentas laborales ni documentos reales.
 
@@ -821,9 +829,19 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
-**Free practice:** Microsoft Learn: https://learn.microsoft.com/training/ · Microsoft 365 for the web (free options with a personal account, subject to limits): https://www.microsoft.com/microsoft-365/free-office-online-for-the-web · Google Workspace Learning Center: https://support.google.com/a/users/
+**Free practice (personal accounts and learning resources):**
+- Microsoft 365 for the web: free personal features with a Microsoft account; web/mobile app limits apply, and business administration tools are not included: https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web
+- Google Drive, Docs, Sheets, Slides, and Calendar with a personal Google account: free learning features; not equivalent to managed Google Workspace and does not include the business admin console: https://www.google.com/intl/en/drive/
+- Microsoft Learn: free training; Azure sandboxes are no longer available and some exercises require a subscription. They are not required for this module: https://learn.microsoft.com/en-us/training/support/faq?pivots=sandbox
+- Google Workspace Learning Center: free learning materials: https://support.google.com/a/users/
 
-**Paid professional options:** Microsoft 365 Business: https://www.microsoft.com/microsoft-365/business · Google Workspace Business: https://workspace.google.com/pricing.html
+**Paid professional options (published prices checked December 5, 2026):**
+- Microsoft 365 Business Basic with Teams: USD 5.83 per user/month billed annually; USD 7 with monthly billing. Includes web/mobile apps, business email, and collaboration services.
+- Microsoft 365 Business Standard: USD 14 per user/month billed annually; includes desktop apps as well as web/mobile services.
+- Google Workspace Business Starter: MXN 140 per user/month on the annual plan or MXN 168 on the flexible plan.
+- Google Workspace Business Standard: MXN 280 per user/month on the annual plan or MXN 336 on the flexible plan.
+- Google Workspace Business Plus: MXN 440 per user/month on the annual plan or MXN 528 on the flexible plan.
+Prices may change by region, currency, taxes, commitment, user count, and promotions. Google Workspace Enterprise requires a quote. Free personal accounts are enough to practice the basic activities; you do not need to purchase a business suite.
 
 **Practice:** compare collaboration, permissions, storage, administration, and security using test accounts. Do not use workplace accounts or real documents.
 
