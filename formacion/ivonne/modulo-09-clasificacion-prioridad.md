@@ -758,3 +758,18 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 **Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
+
+
+---
+
+## 11. Practice platforms and professional tools · Classification, impact, and priority
+
+Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
+
+**Free practice:** Jira Service Management (check current plan limits): https://www.atlassian.com/software/jira/service-management · GLPI: https://glpi-project.org/ · PagerDuty incident-response resources: https://www.pagerduty.com/
+
+**Paid professional options:** PagerDuty: https://www.pagerduty.com/pricing/ · Freshservice: https://www.freshworks.com/freshservice/pricing/
+
+**Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
+
+**Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
