@@ -339,7 +339,7 @@ C. External vendor: needs read-only access to one test folder for 72 hours. Requ
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Identidades, accesos y privilegios
+## 7. Plataformas para practicar y herramientas profesionales · Identidades, accesos y privilegios
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
@@ -362,7 +362,7 @@ Los importes son precios publicados en USD y pueden variar por región, impuesto
 
 ---
 
-## 11. Practice platforms and professional tools · Identity, access, and privileges
+## 8. Practice platforms and professional tools · Identity, access, and privileges
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
