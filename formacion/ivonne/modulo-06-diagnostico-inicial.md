@@ -688,9 +688,12 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 **Práctica gratuita:** LibreOffice Writer y Calc para crear fichas y tablas sin subir datos: https://www.libreoffice.org/download/download-libreoffice/ · Microsoft Windows Get Help (solo con autorización; algunos solucionadores pueden cambiar ajustes): https://support.microsoft.com/es-es/support/get-help/windows-troubleshooters · Apple Support y Google Account Help como documentación de consulta, sin introducir datos reales del alumnado · Ubuntu Help: https://help.ubuntu.com/ · GLPI (software libre, pero requiere instalación, configuración y mantenimiento; opcional): https://glpi-project.org/ · Microsoft Sysinternals (herramientas avanzadas para demostración docente en laboratorio, no necesarias para principiantes): https://learn.microsoft.com/sysinternals/
 
-**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** Atera cobra por técnico, no por dispositivo; cada licencia de técnico cubre dispositivos y clientes ilimitados, y el precio exacto se consulta en su cotizador oficial. NinjaOne publica un rango orientativo de USD 1.50 por endpoint/mes en instalaciones de 10,000 dispositivos hasta USD 3.75 por endpoint/mes para 50 o menos; depende de región y productos contratados. NinjaOne ofrece prueba de 14 días, no un plan gratuito permanente. Ninguna de estas plataformas se necesita para las fichas del curso.
-- Atera — modelo de precios por técnico: https://support.atera.com/hc/es/articles/209358127--Cu%C3%A1l-es-su-modelo-de-precios
-- Atera — planes y precios: https://www.atera.com/pricing/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Atera IT Department: Professional USD 149 por técnico/mes con facturación anual o USD 169 mensual; Expert USD 189 anual o USD 229 mensual; Master USD 219 anual o USD 269 mensual. Enterprise se cotiza. El cobro es por técnico, no por dispositivo; cada técnico puede administrar dispositivos ilimitados. Todos los planes incluyen AI Copilot, mesa de ayuda y automatizaciones. Atera anuncia una prueba de 30 días sin tarjeta; es una prueba temporal, no un plan gratuito permanente.
+- NinjaOne: rango publicado de USD 1.50 por endpoint/mes para 10,000 dispositivos hasta USD 3.75 para 50 o menos; el precio final depende de región y productos contratados. Ofrece prueba de 14 días, no un plan gratuito permanente.
+Ninguna de estas plataformas se necesita para las fichas del curso.
+- Atera — planes y precios de IT Department: https://www.atera.com/it-department-pricing/?currency=usd
+- Atera — modelo por técnico y alcance de licencia: https://support.atera.com/hc/en-us/articles/209358127-What-is-your-pricing-model
 - NinjaOne — precios y condiciones: https://www.ninjaone.com/es/precios/
 
 **Actividad:** documentar hipótesis, evidencias y próximos pasos en un caso ficticio. No recopilar registros personales ni ejecutar herramientas invasivas sin autorización.
@@ -706,9 +709,12 @@ Free resources support learning and practice; commercial editions may add admini
 
 **Free practice:** LibreOffice Writer and Calc for creating records and tables without uploading data: https://www.libreoffice.org/download/download-libreoffice/ · Microsoft Windows Get Help (authorized use only; some troubleshooters may change settings): https://support.microsoft.com/en-us/support/get-help/windows-troubleshooters · Apple Support and Google Account Help as reference documentation only; do not enter real learner data · Ubuntu Help: https://help.ubuntu.com/ · GLPI (free software, but installation, configuration, and maintenance are required; optional): https://glpi-project.org/ · Microsoft Sysinternals (advanced tools for instructor-led demonstrations in a lab; not required for beginners): https://learn.microsoft.com/sysinternals/
 
-**Paid professional options (published pricing checked December 5, 2026):** Atera charges per technician, not per device; each technician license covers unlimited devices and customers, and the exact price is provided through its official pricing process. NinjaOne publishes an indicative range of USD 1.50 per endpoint/month at 10,000 devices up to USD 3.75 per endpoint/month for 50 or fewer; pricing varies by region and products purchased. NinjaOne offers a 14-day trial, not a permanent free plan. Neither platform is required for the course worksheets.
-- Atera — per-technician pricing model: https://support.atera.com/hc/en-us/articles/209358127-What-is-your-pricing-model
-- Atera — plans and pricing: https://www.atera.com/pricing/
+**Paid professional options (published pricing checked December 5, 2026):**
+- Atera IT Department: Professional USD 149 per technician/month billed annually or USD 169 monthly; Expert USD 189 annually or USD 229 monthly; Master USD 219 annually or USD 269 monthly. Enterprise is quote-based. Billing is per technician, not per device; each technician can manage unlimited devices. All plans include AI Copilot, help desk, and automations. Atera advertises a 30-day trial with no credit card; this is a temporary trial, not a permanent free plan.
+- NinjaOne: published range of USD 1.50 per endpoint/month at 10,000 devices up to USD 3.75 for 50 or fewer; final pricing depends on region and products purchased. It offers a 14-day trial, not a permanent free plan.
+Neither platform is required for the course worksheets.
+- Atera — IT Department plans and pricing: https://www.atera.com/it-department-pricing/?currency=usd
+- Atera — per-technician model and license scope: https://support.atera.com/hc/en-us/articles/209358127-What-is-your-pricing-model
 - NinjaOne — pricing and terms: https://www.ninjaone.com/pricing/
 
 **Practice:** document hypotheses, evidence, and next steps in a fictional case. Do not collect personal logs or run invasive tools without authorization.
