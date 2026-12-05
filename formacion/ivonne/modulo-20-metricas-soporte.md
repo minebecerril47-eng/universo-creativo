@@ -328,3 +328,18 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 **Actividad:** calcular métricas con datos ficticios: volumen, primera respuesta, resolución, reaperturas y satisfacción. Definir fórmula, periodo, fuente y limitaciones; no presentar promedios sin contexto.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
+
+
+---
+
+## 11. Practice platforms and professional tools · Support metrics and improvement
+
+Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
+
+**Free practice:** LibreOffice Calc: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Grafana OSS: https://grafana.com/oss/grafana/ · Zabbix (open-source monitoring): https://www.zabbix.com/
+
+**Paid professional options:** Microsoft Power BI (plans and licensing): https://www.microsoft.com/power-platform/products/power-bi/pricing · Tableau: https://www.tableau.com/pricing
+
+**Practice:** calculate metrics using fictional data: volume, first response, resolution, reopen rate, and satisfaction. Define the formula, period, source, and limitations; never present averages without context.
+
+**Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
