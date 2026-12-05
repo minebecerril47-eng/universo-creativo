@@ -543,9 +543,9 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 **Práctica gratuita:** Wireshark (código abierto; captura solo tráfico autorizado): https://www.wireshark.org/ · Cisco Packet Tracer (simulador gratuito mediante el curso de inicio de Cisco Networking Academy; requiere inscripción): https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000 · Cloudflare Learning Center — DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/
 
-**Opciones profesionales/comerciales:** Cisco Networking Academy (algunos programas/certificaciones pueden tener costo): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
+**Opciones profesionales/comerciales:** Cisco Networking Academy ofrece cursos introductorios gratuitos y otros programas o certificaciones que pueden tener costo: https://www.netacad.com/ · Cisco Networking (equipos, software y soluciones empresariales comerciales; condiciones y cotización según producto): https://www.cisco.com/
 
-**Actividad:** resolver escenario simulado o red propia. Capturar tráfico solo en redes autorizadas; las capturas pueden contener información sensible.
+**Actividad:** resolver el escenario en Cisco Packet Tracer o con el diagrama ficticio. Para Wireshark, utilizar primero archivos de captura de muestra o un laboratorio aislado. No capturar tráfico de redes públicas, compartidas o de otras personas sin autorización explícita; las capturas pueden revelar información sensible.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
 
@@ -558,8 +558,8 @@ Free resources support learning and practice; commercial editions may add admini
 
 **Free practice:** Wireshark (open source; capture only authorized traffic): https://www.wireshark.org/ · Cisco Packet Tracer (free simulator through the Cisco Networking Academy Getting Started course; enrollment required): https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000 · Cloudflare Learning Center — DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/
 
-**Professional/commercial options:** Cisco Networking Academy (some programs or certifications may cost money): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
+**Professional/commercial options:** Cisco Networking Academy offers free introductory courses, while some programs or certifications may cost money: https://www.netacad.com/ · Cisco Networking (commercial equipment, software, and enterprise solutions; terms and quotes vary by product): https://www.cisco.com/
 
-**Practice:** troubleshoot a simulated scenario or your own network. Capture traffic only on networks you are authorized to inspect; captures may contain sensitive information.
+**Practice:** complete the scenario in Cisco Packet Tracer or use the fictional network diagram. For Wireshark, start with sample capture files or an isolated lab. Do not capture traffic from public, shared, or other people's networks without explicit authorization; captures may reveal sensitive information.
 
 **Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
