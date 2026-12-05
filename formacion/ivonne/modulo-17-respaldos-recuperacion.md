@@ -330,3 +330,18 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Actividad:** crear y restaurar una copia de archivos ficticios en almacenamiento propio de prueba. Verificar restauración, cifrado y custodia de claves; una copia no comprobada no es una recuperación demostrada.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Backup and recovery
+
+Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
+
+**Free practice:** restic (encrypted backups, free software): https://restic.net/ · BorgBackup: https://www.borgbackup.org/ · Clonezilla: https://clonezilla.org/ · Windows backup help: https://support.microsoft.com/windows
+
+**Paid professional options:** Acronis Cyber Protect: https://www.acronis.com/products/cyber-protect/ · Veeam Data Platform: https://www.veeam.com/products/data-backup-recovery.html
+
+**Practice:** create and restore a backup of fictional files in your own test storage. Verify restoration, encryption, and key custody; an untested backup is not a demonstrated recovery.
+
+**Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
