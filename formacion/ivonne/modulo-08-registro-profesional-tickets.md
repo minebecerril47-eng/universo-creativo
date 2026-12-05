@@ -787,7 +787,7 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Freddy AI Copilot es un complemento desde USD 29 por agente/mes en los planes donde se ofrece como adicional.
 - Zendesk Support Team: USD 19 por agente/mes anual o USD 25 mensual; Suite Team: USD 55 anual o USD 69 mensual; Suite Professional: USD 115 anual o USD 149 mensual.
-- GLPI Network Public Cloud: EUR 19 por usuario/mes, sin IVA, desde 1 usuario; prueba publicada de 45 días. Las ofertas privadas y autohospedadas tienen condiciones distintas.
+- GLPI Network Public Cloud: EUR 19 por agente técnico/mes, sin IVA, desde 1 agente facturable; los usuarios finales no se facturan. Prueba publicada de 45 días. Las ofertas privadas y autohospedadas tienen condiciones distintas.
 - osTicket Cloud-hosted: desde USD 12 por agente/mes en la edición alojada; prueba publicada de 30 días. Es un servicio administrado distinto de la edición Open Source autohospedada.
 Los importes pueden cambiar por región, moneda, impuestos, facturación y complementos. La actividad del curso no requiere contratar ninguna plataforma.
 
@@ -809,7 +809,7 @@ Free resources support learning and practice; commercial editions may add admini
 **Paid professional options (published prices checked December 5, 2026):**
 - Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Freddy AI Copilot is an add-on from USD 29 per agent/month on plans where it is offered as an add-on.
 - Zendesk Support Team: USD 19 per agent/month billed annually or USD 25 monthly; Suite Team: USD 55 annually or USD 69 monthly; Suite Professional: USD 115 annually or USD 149 monthly.
-- GLPI Network Public Cloud: EUR 19 per user/month, excluding VAT, starting with 1 user; published trial is 45 days. Private and self-hosted offers have different terms.
+- GLPI Network Public Cloud: EUR 19 per IT agent/month, excluding VAT, starting with 1 billable agent; end users are not billed. Published trial is 45 days. Private and self-hosted offers have different terms.
 - osTicket Cloud-hosted: starting at USD 12 per agent/month for the hosted edition; published trial is 30 days. This managed service is separate from the self-hosted Open Source edition.
 Prices may change by region, currency, taxes, billing term, and add-ons. The course activity does not require purchasing any platform.
 
