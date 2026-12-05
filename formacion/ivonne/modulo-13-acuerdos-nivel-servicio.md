@@ -149,20 +149,25 @@ Recuerda: un SLA se interpreta; no se inventa. Respuesta, actualización y resol
 
 ## 3. Práctica del estudiante
 
-### Calendario de práctica
+### Calendario ficticio de práctica
 
-- Cobertura: lunes a viernes, 09:00–17:00.
-- Feriados: consulta el calendario simulado entregado por la instructora.
+- Zona horaria del equipo: America/Mexico_City (UTC−6).
+- Cobertura: lunes a viernes, 09:00–17:00; no hay pausa de comida en este ejercicio.
+- Semana del ejercicio: 7 al 15 de diciembre de 2026.
+- Feriados: ninguno en el calendario simulado de esta semana.
+- El reloj cuenta solo dentro del horario de cobertura; fuera de ese horario y en fines de semana permanece detenido y se reanuda al abrir la siguiente jornada.
 - Alta: 2 horas de cobertura para primera respuesta.
 - Media: 8 horas de cobertura para primera respuesta.
-- Baja: 2 días hábiles de cobertura para primera respuesta.
+- Baja: 2 días hábiles completos de cobertura (16 horas) para primera respuesta.
 - No existe plazo de resolución garantizado en este ejercicio.
 
-### Casos
+### Casos con fecha y hora
 
-A. Prioridad alta, ticket recibido martes 10:00.  
-B. Prioridad media, ticket recibido viernes 16:00.  
-C. Prioridad baja, ticket recibido sábado 11:00.
+A. Prioridad alta, martes 8 de diciembre de 2026, 10:00. Objetivo orientativo: martes 8 de diciembre, 12:00.
+B. Prioridad media, viernes 11 de diciembre de 2026, 16:00. Cuenta 1 hora el viernes y 7 horas el lunes 14; objetivo orientativo: lunes 14 de diciembre, 16:00.
+C. Prioridad baja, sábado 12 de diciembre de 2026, 11:00. El reloj inicia el lunes 14 a las 09:00; dos días completos de cobertura terminan el martes 15 de diciembre, 17:00.
+
+Estos resultados son cálculos del calendario ficticio, no compromisos contractuales ni tiempos universales.
 
 **Entrega:**
 1. Cálculo de cada objetivo, mostrando horas consumidas y restantes.
@@ -217,22 +222,26 @@ A) Cuando el agente está ocupado. B) Solo si el acuerdo y el procedimiento perm
 
 ## 5. Accesibilidad, privacidad y control
 
-- Leer las tablas y cálculos en voz alta.
-- Usar texto además de colores y gráficos.
-- Subtítulos y transcripción completa.
-- Datos y SLA ficticios.
-- No mostrar contratos ni datos comerciales reales.
-- Aclarar la zona horaria y supuestos.
-- No divulgar información de otros clientes o proveedores.
+- Entregar el calendario y la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados y tablas con encabezados.
+- Expresar fecha, hora, zona horaria y objetivo con texto; no depender solo del color, una barra o una posición visual.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente las celdas y cálculos para personas invidentes.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no depender solo de instrucciones habladas.
+- No mostrar contratos, datos de clientes, calendarios reales ni información confidencial.
+- Utilizar fechas, zonas horarias, tickets y equipos ficticios.
+- No presentar el objetivo de primera respuesta como garantía de resolución.
+- No prometer cumplimiento contractual sin revisar el acuerdo y el calendario vigentes.
 - Mantener la clave de POLO fuera del material público.
 
 ## 6. Referencias
 
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Service-level agreements: https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-- Google Workspace Admin Help: https://support.google.com/a/?hl=es
+- Freshservice — configurar una política SLA: https://support.freshservice.com/support/solutions/articles/156457-defining-your-default-sla-policy
+- Freshservice — horas laborales y horas de calendario: https://support.freshservice.com/support/solutions/articles/156462-what-are-business-hours-and-calendar-hours-
+- Freshservice — cálculo de fechas objetivo y políticas SLA: https://support.freshservice.com/support/solutions/articles/156455-understanding-due-by-times-and-sla-policies
+- Atlassian Support — documentación de SLA en Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas/
+- ServiceNow — qué es un acuerdo de nivel de servicio: https://www.servicenow.com/products/itsm/what-is-sla.html
 
-Verificar la documentación aplicable al producto y edición antes de grabar. Los ejemplos de este módulo no sustituyen un contrato.
+Estas referencias muestran ejemplos de proveedores. El reloj puede usar horas laborales o calendario, incluir festivos, tener pausas y aplicar reglas por prioridad. No copiar una matriz sin confirmar el contrato, horario, zona, festivos y reglas de pausa de la organización.
 
 ## 7. Lista de control previa a grabación
 
@@ -387,20 +396,25 @@ See you in the next module!”
 
 ## 3. Learner practice
 
-### Practice calendar
+### Fictional practice calendar
 
-- Coverage: Monday through Friday, 9:00 AM–5:00 PM.
-- Holidays: consult the simulated calendar provided by the instructor.
+- Team time zone: America/Mexico_City (UTC−6).
+- Coverage: Monday through Friday, 9:00 AM–5:00 PM; no lunch break in this exercise.
+- Exercise week: December 7–15, 2026.
+- Holidays: none in the simulated calendar for this week.
+- The clock counts only during coverage hours; outside those hours and on weekends it stops and resumes when the next workday opens.
 - High: 2 coverage hours for first response.
 - Medium: 8 coverage hours for first response.
-- Low: 2 coverage business days for first response.
+- Low: 2 full coverage business days (16 hours) for first response.
 - No guaranteed resolution deadline in this exercise.
 
-### Cases
+### Cases with dates and times
 
-A. High priority, received Tuesday at 10:00 AM.  
-B. Medium priority, received Friday at 4:00 PM.  
-C. Low priority, received Saturday at 11:00 AM.
+A. High priority, Tuesday, December 8, 2026, 10:00 AM. Suggested target: Tuesday, December 8, 12:00 PM.
+B. Medium priority, Friday, December 11, 2026, 4:00 PM. Count 1 hour on Friday and 7 hours on Monday the 14th; suggested target: Monday, December 14, 4:00 PM.
+C. Low priority, Saturday, December 12, 2026, 11:00 AM. The clock starts Monday the 14th at 9:00 AM; two full coverage days end Tuesday, December 15, at 5:00 PM.
+
+These are calculations for the fictional calendar, not contractual commitments or universal response times.
 
 **Submit:**
 1. Calculation for each target, showing consumed and remaining hours.
@@ -455,22 +469,26 @@ A) When the agent is busy. B) Only when the agreement and procedure allow it and
 
 ## 5. Accessibility, privacy, and control
 
-- Read tables and calculations aloud.
-- Use text in addition to colors and charts.
-- Provide full captions and transcript.
-- Use fictional data and SLA.
-- Do not show real contracts or commercial data.
-- State time zone and assumptions.
-- Do not disclose other customers' or vendors' information.
-- Keep POLO's key out of public material.
+- Provide the calendar and worksheet in a screen-reader-friendly format, with structured headings and properly identified table headers.
+- Express date, time, time zone, and target in text; do not rely only on color, a progress bar, or visual position.
+- Check keyboard navigation and visible focus.
+- Verbally describe cells and calculations for blind people.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities; do not rely on spoken instructions alone.
+- Do not show contracts, customer data, real calendars, or confidential information.
+- Use fictional dates, time zones, tickets, and teams.
+- Do not present a first-response target as a resolution guarantee.
+- Do not promise contractual compliance without checking the current agreement and calendar.
+- Keep POLO's answer key out of public material.
 
 ## 6. References
 
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Service-level agreements: https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements
-- Google Workspace Admin Help: https://support.google.com/a/?hl=en
+- Freshservice — define a default SLA policy: https://support.freshservice.com/support/solutions/articles/156457-defining-your-default-sla-policy
+- Freshservice — business hours and calendar hours: https://support.freshservice.com/support/solutions/articles/156462-what-are-business-hours-and-calendar-hours-
+- Freshservice — due-by times and SLA policies: https://support.freshservice.com/support/solutions/articles/156455-understanding-due-by-times-and-sla-policies
+- Atlassian Support — SLAs in Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas/
+- ServiceNow — what is a service level agreement: https://www.servicenow.com/products/itsm/what-is-sla.html
 
-Verify documentation for the applicable product and edition before recording. The examples in this module do not replace a contract.
+These provider references are examples. An SLA clock may use business hours or calendar hours, include holidays, pause, and apply different rules by priority. Do not copy a matrix without checking the organization's contract, schedule, time zone, holidays, and pause rules.
 
 ## 7. Pre-recording checklist
 
@@ -509,11 +527,15 @@ Verify documentation for the applicable product and edition before recording. Th
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
-**Práctica gratuita:** plantilla propia en LibreOffice: https://www.libreoffice.org/ · Google Sheets para una hoja de práctica: https://www.google.com/sheets/about/ · Jira Service Management: https://www.atlassian.com/software/jira/service-management
+**Práctica gratuita:**
+- LibreOffice Calc para calcular horas de cobertura, fechas y objetivos: https://www.libreoffice.org/download/download-libreoffice/
+- Google Sheets con cuenta personal para practicar fórmulas y calendarios; no equivale a un sistema empresarial: https://www.google.com/intl/es-419/sheets/about/
+- Jira Service Management Free: USD 0 para hasta 3 agentes; revisar límites y disponibilidad de funciones SLA en el plan actual: https://www.atlassian.com/collections/service/pricing
 
-**Opciones profesionales de pago:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · ServiceNow IT Service Management: https://www.servicenow.com/products/itsm.html
-
-**Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Confirmar qué funciones SLA incluye cada plan y región.
+- ServiceNow ITSM: plataforma empresarial con precio por cotización; el costo depende de productos, usuarios, módulos y contrato.
+No se necesita contratar una plataforma para resolver los cálculos del ejercicio. Los importes y límites pueden cambiar por región, impuestos y fecha.**Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
 
@@ -524,10 +546,14 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
-**Free practice:** create your own template in LibreOffice: https://www.libreoffice.org/ · Google Sheets for a practice spreadsheet: https://www.google.com/sheets/about/ · Jira Service Management: https://www.atlassian.com/software/jira/service-management
+**Free practice:**
+- LibreOffice Calc for coverage-hour, date, and target calculations: https://www.libreoffice.org/download/download-libreoffice/
+- Google Sheets with a personal account for formula and calendar practice; it is not equivalent to an enterprise service desk: https://www.google.com/intl/en/sheets/about/
+- Jira Service Management Free: USD 0 for up to 3 agents; check current plan limits and SLA feature availability: https://www.atlassian.com/collections/service/pricing
 
-**Paid professional options:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · ServiceNow IT Service Management: https://www.servicenow.com/products/itsm.html
-
-**Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
+**Paid professional options (published prices checked December 5, 2026):**
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Confirm which SLA features are included in each plan and region.
+- ServiceNow ITSM: enterprise platform with quote-based pricing; cost depends on products, users, modules, and contract.
+You do not need to purchase a platform to complete the exercise calculations. Prices and limits may change by region, taxes, and date.**Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
 
 **Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
