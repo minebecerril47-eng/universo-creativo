@@ -733,37 +733,6 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 **Correct: C.** Closure requires evidence.
 
-## 5. POLO's internal answer key · Do not show learners
-
-### 20-point rubric
-
-| Criterion | Points | Evidence |
-|---|---:|---|
-| Diagnosis and context | 0–4 | Distinguishes account, resource, symptom, and facts. |
-| Permissions and minimum access | 0–4 | Does not grant broad access or act without approval. |
-| Calendar and verification | 0–4 | Checks time zone, account, and outcome. |
-| Documentation and communication | 0–4 | Reproducible tickets, clear messages, evidence-based closure. |
-| Privacy and accessibility | 0–4 | Does not expose data; considers accessible alternatives. |
-| **Total** | **20** | |
-
-**Suggested passing standard:** 15/20 or higher, with no zero in permissions, privacy, or security.
-
-### Model answers
-
-**HZ-401:** the cause cannot be asserted from the message alone. Acceptable hypotheses include a wrong account, a file in another location, or an unassigned permission. The learner must confirm account and location; the owner or authorized administrator validates and changes permissions. Close only after testing access with the practice account.
-
-**HZ-402:** verify the time zone and calendar settings; compare local time with the scenario reference. Do not edit the event or invitees without authorization. Record whether the issue is a display difference or event data.
-
-**Sharing guide:** must select the minimum level, identify the authorized recipient, review duration, avoid open links, and document approval.
-
-### POLO feedback examples
-
-**Correct:** “You identified that the access message alone does not prove the cause. You separated the hypotheses, identified who can approve the change, and required verification before closure.”
-
-**Correction needed:** “Your proposal changes the permission to editor without confirming who owns the file or what the recipient needs to do. Apply minimum access again and document the approval.”
-
-**Privacy risk:** “The evidence includes data from a real account. Replace it with fictional data and resubmit the file without personal information.”
-
 ## 6. Accessibility, privacy, and production control
 
 - Explain controls and on-screen changes aloud.
