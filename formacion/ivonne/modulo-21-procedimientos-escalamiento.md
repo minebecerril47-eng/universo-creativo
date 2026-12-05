@@ -127,34 +127,42 @@ Gracias por aprender con nosotros. ¡Este es el comienzo de tu desarrollo profes
 
 ## 2. Práctica del estudiante
 
-### Actividad A · SOP
-Redacta un procedimiento para una tarea ficticia de soporte. Debe incluir:
-1. Propósito y alcance.
-2. Audiencia y roles.
-3. Requisitos y autorización.
-4. Herramientas aprobadas.
-5. Pasos numerados.
-6. Resultado esperado y verificación.
-7. Riesgos y controles.
-8. Plan de reversión o condición para detenerse.
-9. Evidencia que debe registrarse.
-10. Referencias, versión y responsable.
+### Actividad A · SOP para una solicitud de acceso ficticia
 
-### Actividad B · Paquete de escalamiento
-Prepara una transferencia de un incidente ficticio con:
-- resumen de una o dos frases;
-- impacto y prioridad aprobada;
-- cronología;
-- pruebas y resultados;
-- acciones realizadas y pendientes;
-- riesgos y restricciones;
-- equipo receptor y pregunta concreta;
-- canal autorizado.
+Solicitud REQ-2101:
+- Persona: Analista Demo.
+- Recurso: carpeta Reports-Practice.
+- Permiso solicitado: lectura.
+- Propósito: consultar un informe mensual de demostración.
+- Duración solicitada: 30 días.
+- Propietario del recurso: rol Propietario de Reports-Practice.
+- Aprobación: debe emitirla una persona autorizada distinta de quien solicita.
+- Entorno: solo simulación; no crear cuentas ni modificar permisos reales.
+
+Redacta un procedimiento que compruebe la solicitud, confirme al propietario, obtenga aprobación, aplique mínimo privilegio, registre fecha de expiración y describa cómo verificar y retirar el permiso. Si falta aprobación, el procedimiento debe detenerse.
+
+### Actividad B · Paquete de escalamiento HZ-1001
+
+**Caso ficticio:** seis personas de un mismo equipo no pueden abrir una herramienta compartida. Su tarea está detenida y no se ha confirmado una alternativa.
+
+| Hora | Hecho | Fuente | Estado |
+|---|---|---|---|
+| 09:00 | Se recibe ticket T-2101; seis personas reportan el mismo problema | Ticket sintético | Verificado |
+| 09:05 | Se registra el texto “Servicio no disponible” | Reporte de usuario de prueba | Verificado |
+| 09:12 | La página de estado consultada no muestra una interrupción publicada | Página de estado pública | Verificado a esa hora; no prueba que todo funcione |
+| 09:18 | Dos cuentas de prueba autorizadas reproducen el mismo resultado | Registro de prueba aislada | Verificado |
+| 09:25 | No se ha confirmado causa ni propietario técnico responsable | Registro del ticket | Pendiente |
+| 09:30 | Se prepara transferencia al equipo responsable del servicio | Registro de escalamiento | Pendiente de aceptación |
+
+La prioridad queda pendiente hasta aplicar la matriz y la política autorizadas; el estudiante no debe inventarla. No se realizaron cambios administrativos ni se accedió a datos internos.
+
+Prepara un paquete con resumen, impacto, urgencia, prioridad aprobada o pendiente, cronología con fuentes, pruebas y resultados, acciones realizadas, acciones pendientes, restricciones, equipo receptor, pregunta concreta y siguiente actualización.
 
 ### Actividad C · Portafolio final
-Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y Avanzado. Incluye un índice y una reflexión breve. No uses datos reales de empresas o personas.
 
-**Entregable:** SOP, paquete de escalamiento, índice y portafolio sintético.
+Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y Avanzado. Incluye índice, descripción de cada proyecto, herramientas utilizadas, resultados verificados y reflexión breve. No uses datos reales de empresas o personas. No incluyas rúbricas internas ni respuestas de POLO.
+
+**Entregable:** SOP de REQ-2101, paquete de escalamiento HZ-1001, índice y portafolio sintético.
 
 ## 3. Plantilla SOP
 
@@ -183,8 +191,11 @@ Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y A
 | Resumen | |
 | Servicio | |
 | Impacto confirmado | |
-| Prioridad aprobada | |
-| Cronología | |
+| Impacto y urgencia | |
+| Prioridad aprobada / pendiente | |
+| Aprobador y fuente de política | |
+| Cronología con fecha, hora, zona y fuente | |
+| Hechos verificados / datos pendientes | |
 | Pruebas y resultados | |
 | Acciones realizadas | |
 | Acciones pendientes | |
@@ -192,6 +203,8 @@ Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y A
 | Equipo receptor | |
 | Pregunta concreta | |
 | Canal autorizado | |
+| Próxima actualización / evento | |
+| Aceptación del equipo receptor | |
 
 ## 5. Autoevaluación
 
@@ -204,11 +217,22 @@ Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y A
 
 ## 6. Accesibilidad, privacidad y referencias
 
-- Encabezados estructurados, tablas accesibles y explicación oral.
-- Datos sintéticos; no incluir registros internos reales.
-- NIST CSF: https://www.nist.gov/cyberframework
-- Atlassian incident management: https://www.atlassian.com/incident-management
-- Microsoft Learn: https://learn.microsoft.com/es-es/
+- Entregar SOP y paquetes en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Usar lenguaje claro, títulos descriptivos y pasos numerados; explicar siglas la primera vez.
+- Describir verbalmente diagramas y cronologías para personas invidentes; para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
+- No depender solo de color, iconos o posición para indicar estado.
+- Usar datos sintéticos y roles ficticios; no incluir contraseñas, tokens, direcciones privadas, rutas internas ni datos de clientes.
+- No ejecutar cambios reales. Toda modificación requiere aprobación, ventana, verificación y reversión autorizadas.
+- No publicar manuales internos, respuestas de POLO ni contenido privado en repositorios públicos.
+
+**Referencias oficiales**
+- NIST SP 800-128 — gestión de configuración enfocada en seguridad: https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+- NIST SP 800-61 Rev. 3 — respuesta a incidentes: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- Atlassian — gestión de incidentes y postmortems: https://www.atlassian.com/incident-management
+- GLPI — documentación de tickets y asistencia: https://help.glpi-project.org/documentation/modules/assistance
+- Freshservice — documentación de políticas y escalamiento: https://support.freshservice.com/support/solutions
+- W3C WAI — estructura de páginas y encabezados: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
 ## 7. Control de producción
 - [x] Guion completo ES/EN-US, SOP, paquete y proyecto integrador.
@@ -337,34 +361,42 @@ Thank you for learning with us. This is the beginning of your professional devel
 
 ## 2. Learner practice
 
-### Activity A · SOP
-Write a procedure for a fictional support task. Include:
-1. Purpose and scope.
-2. Audience and roles.
-3. Prerequisites and authorization.
-4. Approved tools.
-5. Numbered steps.
-6. Expected result and verification.
-7. Risks and controls.
-8. Rollback plan or stop condition.
-9. Evidence to record.
-10. References, version, and owner.
+### Activity A · SOP for a fictional access request
 
-### Activity B · Escalation package
-Prepare a handoff for a fictional incident with:
-- one- or two-sentence summary;
-- impact and approved priority;
-- timeline;
-- tests and results;
-- completed and pending actions;
-- risks and constraints;
-- receiving team and specific question;
-- authorized channel.
+Request REQ-2101:
+- Person: Analyst Demo.
+- Resource: Reports-Practice folder.
+- Requested permission: read.
+- Purpose: review a demonstration monthly report.
+- Requested duration: 30 days.
+- Resource owner: Reports-Practice Owner role.
+- Approval: must come from an authorized person other than the requester.
+- Environment: simulation only; do not create accounts or change real permissions.
+
+Write a procedure that checks the request, confirms the owner, obtains approval, applies least privilege, records an expiration date, and explains how to verify and remove the permission. If approval is missing, the procedure must stop.
+
+### Activity B · HZ-1001 escalation package
+
+**Fictional case:** six people on the same team cannot open a shared tool. Their task is blocked and no workaround has been confirmed.
+
+| Time | Fact | Source | Status |
+|---|---|---|---|
+| 9:00 AM | Ticket T-2101 received; six people report the same issue | Synthetic ticket | Verified |
+| 9:05 AM | Message “Service unavailable” is recorded | Test-user report | Verified |
+| 9:12 AM | Checked status page shows no published outage | Public status page | Verified at that time; does not prove everything is working |
+| 9:18 AM | Two authorized test accounts reproduce the same result | Isolated test record | Verified |
+| 9:25 AM | Cause and responsible technical owner have not been confirmed | Ticket record | Pending |
+| 9:30 AM | Handoff to the responsible service team is prepared | Escalation record | Pending acceptance |
+
+Priority remains pending until the authorized matrix and policy are applied; the learner must not invent it. No administrative changes or access to internal data have occurred.
+
+Prepare a package with summary, impact, urgency, approved or pending priority, sourced timeline, tests and results, actions taken, pending actions, restrictions, receiving team, specific question, and next update.
 
 ### Activity C · Final portfolio
-Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Advanced. Include an index and a short reflection. Do not use real company or personal data.
 
-**Deliverable:** SOP, escalation package, index, and synthetic portfolio.
+Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Advanced. Include an index, project description, tools used, verified results, and a short reflection. Do not use real company or personal data. Do not include internal rubrics or POLO answer keys.
+
+**Deliverable:** REQ-2101 SOP, HZ-1001 escalation package, index, and synthetic portfolio.
 
 ## 3. SOP template
 
@@ -393,8 +425,11 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 | Summary | |
 | Service | |
 | Confirmed impact | |
-| Approved priority | |
-| Timeline | |
+| Impact and urgency | |
+| Approved / pending priority | |
+| Approver and policy source | |
+| Timeline with date, time, time zone, and source | |
+| Verified facts / pending information | |
 | Tests and results | |
 | Actions completed | |
 | Pending actions | |
@@ -402,6 +437,8 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 | Receiving team | |
 | Specific question | |
 | Authorized channel | |
+| Next update / event | |
+| Receiving-team acknowledgment | |
 
 ## 5. Knowledge check
 
@@ -414,11 +451,22 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 
 ## 6. Accessibility, privacy, and references
 
-- Structured headings, accessible tables, and spoken explanations.
-- Synthetic data; no real internal records.
-- NIST CSF: https://www.nist.gov/cyberframework
-- Atlassian incident management: https://www.atlassian.com/incident-management
-- Microsoft Learn: https://learn.microsoft.com/en-us/
+- Provide SOPs and escalation packages in a screen-reader-friendly format, with structured headings, labeled fields, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Use clear language, descriptive headings, and numbered steps; explain acronyms the first time they appear.
+- Verbally describe diagrams and timelines for blind people; provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Do not rely only on color, icons, or position to indicate status.
+- Use synthetic data and fictional roles; do not include passwords, tokens, private addresses, internal paths, or customer data.
+- Do not execute real changes. Every modification requires authorized approval, a work window, verification, and rollback.
+- Do not publish internal manuals, POLO answer keys, or private content in public repositories.
+
+**Official references**
+- NIST SP 800-128 — Guide for Security-Focused Configuration Management: https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+- NIST SP 800-61 Rev. 3 — Incident Response: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- Atlassian — incident management and postmortems: https://www.atlassian.com/incident-management
+- GLPI — ticketing and assistance documentation: https://help.glpi-project.org/documentation/modules/assistance
+- Freshservice — policy and escalation documentation: https://support.freshservice.com/support/solutions
+- W3C WAI — page structure and headings: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
 ## 7. Production control
 - [x] Complete ES/EN-US script, SOP, escalation package, and capstone.
@@ -436,11 +484,17 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
-**Práctica gratuita:** MkDocs: https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages: https://pages.github.com/ · GLPI: https://glpi-project.org/ · documentación de Microsoft Learn: https://learn.microsoft.com/
+**Práctica gratuita y de código abierto:**
+- MkDocs y Docusaurus: generadores de documentación de código abierto sin costo de licencia; requieren instalación y hosting: https://www.mkdocs.org/ · https://docusaurus.io/
+- GLPI On-Premise Community: software libre autohospedado; requiere servidor, configuración, actualizaciones y respaldos: https://glpi-project.org/
+- Microsoft Learn: documentación y formación técnica gratuita: https://learn.microsoft.com/
+- GitHub Pages: alojamiento estático gratuito para repositorios públicos en GitHub Free. El sitio publicado es público; no es para transacciones, e-commerce o SaaS. No publicar manuales internos, cuentas privadas ni material de pago: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
-**Opciones profesionales de pago:** Confluence: https://www.atlassian.com/software/confluence/pricing · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html · Freshservice: https://www.freshworks.com/freshservice/pricing/
-
-**Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Confluence Free: USD 0 hasta 10 usuarios y 2 GB; sin permisos personalizados por página/espacio. Standard es de pago, con permisos y almacenamiento ampliado; el precio depende del número de usuarios y la facturación.
+- Freshservice Starter: USD 19 por agente/mes anual; Growth: USD 49; Pro: USD 99; Enterprise: cotización.
+- ServiceNow ITSM: precio empresarial por cotización según módulos, usuarios y contrato.
+Los precios y límites pueden variar. No se necesita contratar una plataforma para completar el SOP ni el paquete de escalamiento.**Actividad:** escribir un procedimiento ficticio con alcance, criterios de escalamiento, responsable, evidencia mínima, comunicación y cierre. No incluir secretos ni rutas internas reales.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -451,10 +505,16 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
-**Free practice:** MkDocs: https://www.mkdocs.org/ · Docusaurus: https://docusaurus.io/ · GitHub Pages: https://pages.github.com/ · GLPI: https://glpi-project.org/ · Microsoft Learn documentation: https://learn.microsoft.com/
+**Free practice and open-source tools:**
+- MkDocs and Docusaurus: open-source documentation generators with no license fee; installation and hosting are required: https://www.mkdocs.org/ · https://docusaurus.io/
+- GLPI On-Premise Community: free, self-hosted software; requires a server, configuration, updates, and backups: https://glpi-project.org/
+- Microsoft Learn: free technical documentation and training: https://learn.microsoft.com/
+- GitHub Pages: free static hosting for public repositories on GitHub Free. Published sites are public; it is not for transactions, e-commerce, or SaaS. Do not publish internal manuals, private accounts, or paid content: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
-**Paid professional options:** Confluence: https://www.atlassian.com/software/confluence/pricing · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html · Freshservice: https://www.freshworks.com/freshservice/pricing/
-
-**Practice:** write a fictional procedure with scope, escalation criteria, owner, minimum evidence, communication, and closure. Do not include secrets or real internal routes.
+**Paid professional options (published prices checked December 5, 2026):**
+- Confluence Free: USD 0 for up to 10 users and 2 GB; no custom page/space permissions. Standard is paid, with permissions and expanded storage; pricing depends on user count and billing.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: quote-based.
+- ServiceNow ITSM: enterprise quote based on modules, users, and contract.
+Prices and limits may vary. You do not need to purchase a platform to complete the SOP or escalation package.**Practice:** write a fictional procedure with scope, escalation criteria, owner, minimum evidence, communication, and closure. Do not include secrets or real internal routes.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
