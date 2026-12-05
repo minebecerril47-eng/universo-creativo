@@ -599,7 +599,7 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 - LibreOffice Writer: redactar y revisar artículos sin subir información a servicios externos.
 Enlaces: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Opciones profesionales y planes de pago:**
+**Opciones profesionales de pago:**
 - Confluence Free: USD 0 para hasta 10 usuarios y 2 GB de archivos. No permite permisos personalizados de espacios o páginas; las personas que inician sesión pueden ver y editar el contenido. No utilizarlo para documentación sensible.
 - Confluence Standard: plan de pago para equipos de más de 10 usuarios, hasta 250 GB y controles de permisos por página/espacio. El precio se calcula según número de usuarios y modalidad de facturación; dispone de prueba de 7 días.
 - Document360: precio personalizado según cuentas de equipo, espacios de trabajo, idiomas, privacidad y uso de IA; ofrece prueba de 14 días, no un plan gratuito permanente.
@@ -622,7 +622,7 @@ Free resources are suitable for learning and practice; commercial plans may add 
 - LibreOffice Writer: draft and review articles without uploading information to external services.
 Links: https://www.mkdocs.org/ · https://docusaurus.io/ · https://pages.github.com/ · https://www.libreoffice.org/
 
-**Professional options and paid plans:**
+**Paid professional options:**
 - Confluence Free: USD 0 for up to 10 users and 2 GB of file storage. Custom space/page permissions are not available; signed-in users can view and edit content. Do not use it for sensitive documentation.
 - Confluence Standard: paid plan for teams over 10 users, up to 250 GB, and page/space permission controls. Pricing is calculated by user count and billing term; a 7-day trial is available.
 - Document360: custom pricing based on team accounts, workspaces, languages, privacy, and AI usage; it offers a 14-day trial, not a permanent free plan.
