@@ -2555,6 +2555,114 @@ function setLanguage(value){
   const translated=el.getAttribute("data-"+value);
   if(translated!==null)el.innerHTML=translated;
  });
+ /* Fallback bilingual labels for legacy static text that predates data-es/data-en.
+    It only touches exact text nodes outside already-translated elements. */
+ const fallbackEnglish={
+  "INGENIERÍA · PROYECTOS":"ENGINEERING · PROJECTS",
+  "INVESTIGACIÓN · MÉTODO":"RESEARCH · METHODS",
+  "VIDEOJUEGOS · GAME LAB":"VIDEO GAMES · GAME LAB",
+  "01 / INGENIERÍA":"01 / ENGINEERING",
+  "06 / INVESTIGACIÓN":"06 / RESEARCH",
+  "07 / GAME LAB · 12 SEMANAS":"07 / GAME LAB · 12 WEEKS",
+  "01 / IVONNE + SARA":"01 / IVONNE + SARA",
+  "02 / SARA + ALEJANDRO":"02 / SARA + ALEJANDRO",
+  "03 / GENOVEVA + ALEJANDRO":"03 / GENOVEVA + ALEJANDRO",
+  "04 / AIME + GENOVEVA":"04 / AIME + GENOVEVA",
+  "05 / ALEJANDRO + IVONNE":"05 / ALEJANDRO + IVONNE",
+  "06 / ESTRELLITA":"06 / ESTRELLITA",
+  "01 · IVONNE · SOPORTE TÉCNICO":"01 · IVONNE · TECHNICAL SUPPORT",
+  "02 · ALEJANDRO · SOFTWARE":"02 · ALEJANDRO · SOFTWARE",
+  "03 · GENOVEVA + ALEJANDRO · IA":"03 · GENOVEVA + ALEJANDRO · AI",
+  "04 · AIME + GENOVEVA · DATOS":"04 · AIME + GENOVEVA · DATA",
+  "05 · ALEJANDRO + IVONNE · CLOUD":"05 · ALEJANDRO + IVONNE · CLOUD",
+  "06 · ESTRELLITA · VIDEOJUEGOS":"06 · ESTRELLITA · VIDEO GAMES",
+  "MESA CLARA · TICKETS":"CLEAR DESK · TICKETS",
+  "IT SUPPORT · DEMO":"IT SUPPORT · DEMO",
+  "✓ RESUELTO":"✓ RESOLVED",
+  "✓ VERIFICADO":"✓ VERIFIED",
+  "✓ DOCUMENTADO":"✓ DOCUMENTED",
+  "TIENDA HORIZONTE":"HORIZON STORE",
+  "SOFTWARE · DEMO":"SOFTWARE · DEMO",
+  "DATA · DEMO":"DATA · DEMO",
+  "DEPLOY / STATUS":"DEPLOY / STATUS",
+  "CLOUD · DEMO":"CLOUD · DEMO",
+  "✓ build completed":"✓ build completed",
+  "✓ security checks passed":"✓ security checks passed",
+  "✓ health check: healthy":"✓ health check: healthy",
+  "SOFTWARE QUALITY REPORT":"SOFTWARE QUALITY REPORT",
+  "QA · DEMO":"QA · DEMO",
+  "✓ PASS":"✓ PASS",
+  "CONSULTA CLARA":"CLEAR QUERY",
+  "AI · DEMO":"AI · DEMO",
+  "JARDÍN DE LUZ":"GARDEN OF LIGHT",
+  "GAME LAB · DEMO":"GAME LAB · DEMO",
+  "PORTAFOLIO · GUÍA":"PORTFOLIO · GUIDE",
+  "01 · CONTEXTO":"01 · CONTEXT",
+  "02 · PROCESO":"02 · PROCESS",
+  "03 · RESULTADO":"03 · OUTCOME",
+  "01 · IVONNE":"01 · IVONNE",
+  "02 · SARA":"02 · SARA",
+  "03 · AIME":"03 · AIME",
+  "04 · ALEJANDRO":"04 · ALEJANDRO",
+  "05 · POLO":"05 · POLO",
+  "06 · GENOVEVA":"06 · GENOVEVA",
+  "07 · ESTRELLITA":"07 · ESTRELLITA",
+  "Sitio oficial ↗":"Official website ↗",
+  "Sitio oficial":"Official website",
+  "Planes oficiales ↗":"Official plans ↗",
+  "Precios oficiales ↗":"Official pricing ↗",
+  "Web oficial":"Official website",
+  "Comisión / condición":"Fee / condition",
+  "Plataforma":"Platform",
+  "Especialidad":"Specialty",
+  "Comparte notebooks, análisis reproducibles, documentación técnica y proyectos de IA aplicada. Usa datos públicos o autorizados, explica tus métodos y registra límites y resultados.":"Share notebooks, reproducible analyses, technical documentation and applied AI projects. Use public or authorized data, explain your methods, and record limitations and results.",
+  "Cómo organizar tu portafolio":"How to organize your portfolio",
+  "Una selección breve de tus mejores proyectos, no una colección desordenada.":"A concise selection of your best projects, not a disorganized collection.",
+  "Una sección de herramientas, habilidades e idiomas con nivel honesto.":"A section listing tools, skills and languages with honest proficiency levels.",
+  "Un CV descargable y enlaces que funcionen desde teléfonos móviles y computadoras.":"A downloadable résumé and links that work on phones and computers.",
+  "Qué debe mostrar cada proyecto":"What each project should show",
+  "Título, objetivo y problema que resuelve.":"Title, objective and the problem it solves.",
+  "Tu aportación exacta: qué hiciste y qué decisiones tomaste.":"Your exact contribution: what you did and which decisions you made.",
+  "Proceso: requisitos, investigación, estructura, versiones, diagramas y decisiones técnicas.":"Process: requirements, research, structure, versions, diagrams and technical decisions.",
+  "Herramientas utilizadas y tecnologías, indicando cuáles son gratuitas.":"Tools and technologies used, indicating which are free.",
+  "Resultado visible: enlace, capturas, demostración o vídeo breve.":"Visible result: a link, screenshots, a demo or a short video.",
+  "Pruebas, mejoras, aprendizajes y próximos pasos.":"Tests, improvements, lessons learned and next steps.",
+  "Dónde documentar y compartir tu trabajo":"Where to document and share your work",
+  "EVIDENCIAS DE SOPORTE TÉCNICO":"TECHNICAL SUPPORT EVIDENCE",
+  "SOFTWARE, AUTOMATIZACIÓN Y CÓDIGO":"SOFTWARE, AUTOMATION AND CODE",
+  "VIDEOJUEGOS Y PROTOTIPOS INTERACTIVOS":"VIDEO GAMES AND INTERACTIVE PROTOTYPES",
+  "Datos, IA aplicada y documentación":"Data, applied AI and documentation",
+  "Una presentación para cada especialidad":"A portfolio presentation for every specialty",
+  "Cada área necesita mostrar evidencias distintas. Estas guías te ayudan a destacar habilidades reales, sin inventar experiencia ni resultados.":"Each specialty needs different evidence. These guides help you highlight real skills without inventing experience or results.",
+  "Soporte técnico y operaciones de TI":"IT support and operations",
+  "Escritura y comunicación":"Writing and communication",
+  "Investigación y proyectos":"Research and projects",
+  "Calidad y evaluación":"Quality assurance and evaluation",
+  "Organización e investigación documental":"Knowledge organization and document research",
+  "Creación de videojuegos":"Game development",
+  "Importante: estas fichas son una guía de preparación. La galería todavía muestra proyectos demostrativos; la recepción de trabajos de alumnos, los perfiles públicos y la revisión individual se habilitarán cuando exista una plataforma segura.":"Important: these profiles are preparation guides. The gallery currently shows demonstration projects; student submissions, public profiles and individual reviews will be enabled once a secure platform is available.",
+  "Cómo funcionará la exposición:":"How showcasing will work:",
+  "Fotografía:":"Photography:",
+  "NUESTRA FILOSOFÍA":"OUR PHILOSOPHY",
+  "IDEAS EN ACCIÓN":"IDEAS IN ACTION",
+  "Pregunta 1 de 3":"Question 1 of 3"
+ };
+ const fallbackWalker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let fallbackNode;
+ while((fallbackNode=fallbackWalker.nextNode())){
+  const parent=fallbackNode.parentElement;
+  if(!parent||parent.closest("script,style,pre,code,textarea,option,[data-es][data-en]"))continue;
+  const original=fallbackNode.nodeValue;
+  const trimmed=original.trim();
+  if(!trimmed)continue;
+  const english=fallbackEnglish[trimmed];
+  if(english!==undefined){
+   const leading=original.match(/^\\s*/)?.[0]||"";
+   const trailing=original.match(/\\s*$/)?.[0]||"";
+   fallbackNode.nodeValue=leading+(value==="en"?english:trimmed)+trailing;
+  }
+ }
+
  document.querySelectorAll("[data-placeholder-es][data-placeholder-en]").forEach(el=>{el.placeholder=el.getAttribute("data-placeholder-"+value)||""});
  document.querySelectorAll("[data-aria-es][data-aria-en]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+value)||""));
  document.querySelectorAll("img[data-alt-es][data-alt-en]").forEach(img=>{img.alt=img.getAttribute(value==="en"?"data-alt-en":"data-alt-es")||img.alt});
