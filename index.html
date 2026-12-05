@@ -2561,7 +2561,9 @@ function setLanguage(value){
     acceptNode(node){
      if(!node.nodeValue.trim())return NodeFilter.FILTER_REJECT;
      const parent=node.parentElement;
-     if(parent&&parent!==root&&parent.closest("[data-es][data-en]"))return NodeFilter.FILTER_REJECT;
+     const bilingualAncestor=parent?.closest("[data-es][data-en]");
+     /* Ignore only nested bilingual elements; include text owned by root. */
+     if(bilingualAncestor&&bilingualAncestor!==root)return NodeFilter.FILTER_REJECT;
      return NodeFilter.FILTER_ACCEPT;
     }
    });
