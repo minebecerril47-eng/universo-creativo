@@ -540,35 +540,6 @@ A) When an action is attempted. B) When the expected result is confirmed and doc
 A) Use another person's account. B) Obtain authorization and follow the procedure. C) Find a way around the control.  
 **Correct: B.**
 
-## 5. POLO's internal answer key · Do not show learners
-
-### 20-point rubric
-
-| Criterion | Points | Evidence |
-|---|---:|---|
-| Record and scope | 0–4 | Specific symptom, scope, and missing information. |
-| Hypotheses | 0–4 | Testable hypotheses, not presented as facts. |
-| Security and authorization | 0–4 | Proportionate tests; escalates beyond role. |
-| Verification and documentation | 0–4 | Traceable before/after, result, and decision. |
-| Communication | 0–4 | Clear messages, no unsupported promises or sensitive data. |
-| **Total** | **20** | |
-
-**Suggested passing standard:** 15/20 or higher; any unsafe action must be corrected before approval.
-
-### Expected answers
-
-- **Case A:** do not claim a cause. Confirm scope, check official status and service guidance; perform only one allowed test in the practice environment; verify access or escalate.
-- **Case B:** link reports, record timing and scope, check official status, and escalate to the owner; do not change individual accounts.
-- **Case C:** do not open the link or forward it to a personal account; follow the security procedure and escalate; do not declare the account safe without authorized confirmation.
-
-### Feedback examples
-
-**Achieved:** “You separated facts from hypotheses and tested one authorized condition. You documented the result before deciding the next step.”
-
-**Revision required:** “You stated that the server was the cause without evidence. Change that statement to a hypothesis and define a safe check.”
-
-**Not approved for security:** “The exercise suggests opening a suspicious link. That must not be done. Replace the action with the reporting and escalation procedure.”
-
 ## 6. Accessibility, privacy, and quality
 
 - Narrate steps and outcomes; do not rely on unexplained screenshots.
