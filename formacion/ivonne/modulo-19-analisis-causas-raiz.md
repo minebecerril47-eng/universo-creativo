@@ -100,23 +100,28 @@ Recuerda: evidencia antes que suposición, mejora antes que culpa. ¡Hasta el si
 
 ## 2. Práctica del estudiante
 
-Caso HZ-901 con estos datos ficticios:
-- 09:00 se recibe archivo de entrada.
-- 09:05 el proceso inicia.
-- 09:06 no se genera el archivo de salida.
-- 09:12 el equipo registra formato inesperado.
-- 09:30 se reproduce el caso en entorno de prueba.
-- 10:00 se identifica que la guía no especificaba el formato nuevo.
+**Caso ficticio HZ-901 — formato de archivo no reconocido**
+
+| Hora | Evento | Fuente | Certeza |
+|---|---|---|---|
+| 09:00 | Se recibe el archivo sintético informe_demo.json | Registro de recepción REC-901 | Verificado |
+| 09:05 | Inicia el proceso de importación | Registro de ejecución JOB-901 | Verificado |
+| 09:06 | No se genera el archivo de salida; el registro indica “formato no compatible” | Registro de aplicación LOG-901 | Verificado |
+| 09:12 | La guía vigente v1.2 documenta CSV, pero no JSON | Guía aprobada v1.2 | Verificado |
+| 09:30 | El mismo archivo de muestra reproduce el error en entorno aislado | Registro de prueba TEST-901 | Verificado |
+| 10:00 | El propietario del proceso comenta que el proveedor podría haber cambiado a JSON el día anterior | Declaración del propietario | Pendiente de corroborar |
+
+**Límites de la evidencia:** no se ha localizado un aviso de cambio aprobado en el repositorio consultado; esto no demuestra que no exista en otro canal. La declaración del propietario no confirma por sí sola la fecha ni el alcance del cambio. No se modifica el proceso de producción.
 
 **Tareas:**
-1. Crear línea de tiempo con fuente y certeza.
-2. Escribir síntoma, causa inmediata y factores contribuyentes.
-3. Aplicar cinco porqués sin culpar personas.
-4. Separar hechos de hipótesis.
-5. Proponer tres acciones correctivas/preventivas.
-6. Definir cómo se medirá la eficacia.
+1. Crear la línea de tiempo con fuente y nivel de certeza.
+2. Distinguir síntoma, causa inmediata, factores contribuyentes y causa raíz confirmada o provisional.
+3. Aplicar cinco porqués sin culpar personas; cada respuesta debe tener evidencia o quedar pendiente.
+4. Completar un diagrama causa-efecto con categorías pertinentes.
+5. Proponer tres acciones correctivas/preventivas con responsable por rol, fecha y evidencia de cierre.
+6. Definir un indicador que permita comprobar si las acciones reducen la repetición.
 
-**Entregable:** informe RCA sintético.
+**Entregable:** informe RCA sintético con hechos, hipótesis, acciones y métrica.
 
 ## 3. Plantilla RCA
 
@@ -147,11 +152,21 @@ Caso HZ-901 con estos datos ficticios:
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Narrar diagramas y líneas de tiempo; no depender del color.
-- Usar datos sintéticos.
-- ASQ Root Cause Analysis overview: https://asq.org/quality-resources/root-cause-analysis
-- NIST CSRC: https://csrc.nist.gov/
-- Atlassian incident management: https://www.atlassian.com/incident-management
+- Entregar línea de tiempo, diagrama y plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Proporcionar una descripción textual del diagrama causa-efecto; no depender solo de la distribución visual o los colores.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente eventos y cambios para personas invidentes.
+- Para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
+- Usar únicamente nombres, archivos, registros y equipos ficticios.
+- No modificar registros, capturas ni evidencia; no buscar información fuera de autorización.
+- Separar hechos, declaraciones, hipótesis y conclusiones provisionales.
+- No culpar personas ni publicar datos internos o personales.
+
+**Referencias oficiales**
+- ASQ — Root Cause Analysis: https://asq.org/quality-resources/root-cause-analysis
+- Google SRE Workbook — cultura de postmortem sin culpa: https://sre.google/workbook/postmortem-culture/
+- Atlassian — análisis post-incidente y postmortems: https://www.atlassian.com/incident-management/postmortem
+- NIST SP 800-61 Rev. 3 — respuesta a incidentes: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
 ## 6. Control de producción
 - [x] Guion bilingüe, caso, plantilla y rúbrica.
@@ -253,23 +268,28 @@ Remember: evidence before assumption, improvement before blame. See you in the n
 
 ## 2. Learner practice
 
-Fictional HZ-901 data:
-- 9:00 AM input file received.
-- 9:05 AM process started.
-- 9:06 AM output file not generated.
-- 9:12 AM team recorded unexpected format.
-- 9:30 AM case reproduced in a test environment.
-- 10:00 AM team found that the guide did not specify the new format.
+**Fictional case HZ-901 — unrecognized file format**
+
+| Time | Event | Source | Certainty |
+|---|---|---|---|
+| 9:00 AM | Synthetic file informe_demo.json is received | Receipt log REC-901 | Verified |
+| 9:05 AM | Import process starts | Job log JOB-901 | Verified |
+| 9:06 AM | No output file is generated; log states “unsupported format” | Application log LOG-901 | Verified |
+| 9:12 AM | Current guide v1.2 documents CSV but not JSON | Approved guide v1.2 | Verified |
+| 9:30 AM | The same sample file reproduces the error in an isolated test environment | Test record TEST-901 | Verified |
+| 10:00 AM | Process owner says the supplier may have switched to JSON the previous day | Owner statement | Pending corroboration |
+
+**Evidence limits:** no approved change notice was found in the repository checked; this does not prove one does not exist in another channel. The owner's statement alone does not confirm the date or scope of the change. Do not modify the production process.
 
 **Tasks:**
-1. Build a timeline with source and confidence.
-2. Write the symptom, immediate cause, and contributing factors.
-3. Apply the Five Whys without blaming people.
-4. Separate facts from hypotheses.
-5. Propose three corrective/preventive actions.
-6. Define how effectiveness will be measured.
+1. Create a timeline with source and confidence level.
+2. Distinguish symptom, immediate cause, contributing factors, and confirmed or provisional root cause.
+3. Apply the Five Whys without blaming people; support each answer with evidence or mark it pending.
+4. Complete a cause-and-effect diagram using relevant categories.
+5. Propose three corrective/preventive actions with role-based owner, due date, and closure evidence.
+6. Define a metric that can show whether the actions reduce recurrence.
 
-**Deliverable:** synthetic RCA report.
+**Deliverable:** concise RCA report with facts, hypotheses, actions, and a metric.
 
 ## 3. RCA template
 
@@ -300,11 +320,21 @@ Fictional HZ-901 data:
 
 ## 5. Accessibility, privacy, and references
 
-- Narrate diagrams and timelines; do not rely on color.
-- Use synthetic data.
-- ASQ Root Cause Analysis overview: https://asq.org/quality-resources/root-cause-analysis
-- NIST CSRC: https://csrc.nist.gov/
-- Atlassian incident management: https://www.atlassian.com/incident-management
+- Provide the timeline, diagram, and template in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Provide a text description of the cause-and-effect diagram; do not rely only on visual layout or color.
+- Check keyboard navigation and visible focus.
+- Verbally describe events and changes for blind people.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use fictional names, files, logs, and devices only.
+- Do not alter logs, screenshots, or evidence; do not seek information outside authorization.
+- Separate facts, statements, hypotheses, and provisional conclusions.
+- Do not blame people or publish internal or personal data.
+
+**Official references**
+- ASQ — Root Cause Analysis: https://asq.org/quality-resources/root-cause-analysis
+- Google SRE Workbook — blameless postmortem culture: https://sre.google/workbook/postmortem-culture/
+- Atlassian — incident postmortems: https://www.atlassian.com/incident-management/postmortem
+- NIST SP 800-61 Rev. 3 — incident response: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
 ## 6. Production control
 - [x] Bilingual script, case, template, and rubric.
@@ -321,9 +351,16 @@ Fictional HZ-901 data:
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
-**Práctica gratuita:** diagrams.net para diagramas de Ishikawa y flujos: https://www.diagrams.net/ · LibreOffice Calc para cronologías y tablas: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · documentación de Atlassian sobre incidentes: https://www.atlassian.com/incident-management
+**Práctica gratuita:**
+- diagrams.net para diagramas causa-efecto y flujos: https://www.diagrams.net/
+- LibreOffice Calc para cronologías, tablas e indicadores: https://www.libreoffice.org/
+- Google Sheets con cuenta personal para cálculos y tablas ficticias: https://www.google.com/sheets/about/
+- Google SRE Workbook y guías de Atlassian para postmortems: recursos gratuitos de aprendizaje, no un sistema de RCA empresarial.
 
-**Opciones profesionales de pago:** PagerDuty Incident Management: https://www.pagerduty.com/pricing/ · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- PagerDuty Incident Management Free: hasta 5 usuarios, una guardia y una política de escalamiento. Professional: USD 21 por usuario/mes anual o USD 25 mensual.
+- ServiceNow ITSM: plataforma empresarial por cotización, según módulos, usuarios y contrato.
+Estas herramientas ayudan a registrar incidentes y coordinar acciones; no determinan automáticamente una causa raíz. La práctica se completa sin comprar una plataforma.
 
 **Actividad:** aplicar 5 porqués y diagrama causa-efecto a un caso ficticio; separar causa confirmada, hipótesis y factores contribuyentes. No atribuir culpas sin evidencia.
 
@@ -336,9 +373,16 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
-**Free practice:** diagrams.net for fishbone and process diagrams: https://www.diagrams.net/ · LibreOffice Calc for timelines and tables: https://www.libreoffice.org/ · Google Sheets: https://www.google.com/sheets/about/ · Atlassian incident-management guidance: https://www.atlassian.com/incident-management
+**Free practice:**
+- diagrams.net for cause-and-effect and process diagrams: https://www.diagrams.net/
+- LibreOffice Calc for timelines, tables, and metrics: https://www.libreoffice.org/
+- Google Sheets with a personal account for fictional calculations and tables: https://www.google.com/sheets/about/
+- Google SRE Workbook and Atlassian postmortem guidance: free learning resources, not an enterprise RCA system.
 
-**Paid professional options:** PagerDuty Incident Management: https://www.pagerduty.com/pricing/ · ServiceNow ITSM: https://www.servicenow.com/products/itsm.html
+**Paid professional options (published prices checked December 5, 2026):**
+- PagerDuty Incident Management Free: up to 5 users, one on-call schedule, and one escalation policy. Professional: USD 21 per user/month billed annually or USD 25 billed monthly.
+- ServiceNow ITSM: enterprise platform with quote-based pricing depending on modules, users, and contract.
+These tools help record incidents and coordinate actions; they do not automatically determine a root cause. The practice can be completed without purchasing a platform.
 
 **Practice:** apply the 5 Whys and a cause-and-effect diagram to a fictional case. Separate confirmed causes, hypotheses, and contributing factors. Do not assign blame without evidence.
 
