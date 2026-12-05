@@ -260,9 +260,10 @@ A) Utilizar la cuenta de otra persona. B) Solicitar autorización y seguir el pr
 
 ## 5. Accesibilidad, privacidad y calidad
 
-- Narrar los pasos y resultados; no depender de capturas sin explicación.
-- Usar subtítulos sincronizados y transcripción.
-- No depender solo del color.
+- Entregar las tres fichas de resolución en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente los mensajes, estados y resultados para personas invidentes; no depender solo de capturas, iconos o colores.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no comunicar instrucciones solo mediante voz o sonidos.
 - Utilizar nombres, tickets y mensajes ficticios.
 - No mostrar credenciales, sesiones, direcciones internas ni datos de clientes.
 - Mantener las acciones administrativas fuera de la demostración del estudiante.
@@ -272,12 +273,15 @@ A) Utilizar la cuenta de otra persona. B) Solicitar autorización y seguir el pr
 
 ## 6. Referencias oficiales
 
-- Microsoft Support: https://support.microsoft.com/es-es
-- Google Help Center: https://support.google.com/?hl=es
-- Atlassian Jira Service Management Support: https://support.atlassian.com/jira-service-management-cloud/
-- NIST Cybersecurity Resource Center: https://csrc.nist.gov/
+- Microsoft Support — solucionadores de problemas de Windows: https://support.microsoft.com/es-es/support/get-help/windows-troubleshooters
+- Ubuntu — ayuda y documentación: https://help.ubuntu.com/
+- Microsoft Sysinternals — conjunto de herramientas de diagnóstico (recurso avanzado, solo laboratorio autorizado): https://learn.microsoft.com/es-mx/sysinternals/downloads/sysinternals-suite
+- RustDesk — documentación del servidor OSS autohospedado: https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
+- Atlassian — gestión de incidentes: https://www.atlassian.com/itsm/incident-management
+- NIST — SP 800-61 Rev. 3, respuesta a incidentes (documento oficial en inglés): https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- CISA — guía para reconocer y denunciar phishing: https://www.cisa.gov/sites/default/files/2024-10/Secure-Our-World-Phishing-Tip-Sheet-Spanish.pdf
 
-Las referencias generales no sustituyen la documentación del producto, el procedimiento interno ni el plan de respuesta a incidentes de una organización. Antes de grabar, verificar cada página y seleccionar el artículo exacto que corresponda a la demostración.
+Las referencias de soporte pueden incluir acciones que reinician, reinstalan, restablecen o modifican equipos y cuentas. No se ejecutan sin autorización, procedimiento, respaldo cuando corresponda y evaluación del impacto. Las herramientas de acceso remoto requieren consentimiento informado de la persona y autorización organizacional; nunca se solicitan contraseñas ni códigos.
 
 ## 7. Lista de control previa a grabación
 
@@ -542,9 +546,10 @@ A) Use another person's account. B) Obtain authorization and follow the procedur
 
 ## 5. Accessibility, privacy, and quality
 
-- Narrate steps and outcomes; do not rely on unexplained screenshots.
-- Use synchronized captions and a transcript.
-- Do not rely on color alone.
+- Provide the three incident worksheets in a screen-reader-friendly format, with structured headings, labeled fields, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Verbally describe messages, states, and outcomes for blind people; do not rely only on screenshots, icons, or color.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities; do not communicate instructions through speech or sound alone.
 - Use fictional names, tickets, and messages.
 - Do not show credentials, sessions, internal addresses, or customer data.
 - Keep administrative actions out of the learner demonstration.
@@ -554,12 +559,15 @@ A) Use another person's account. B) Obtain authorization and follow the procedur
 
 ## 6. Official references
 
-- Microsoft Support: https://support.microsoft.com/en-us
-- Google Help Center: https://support.google.com/?hl=en
-- Atlassian Jira Service Management Support: https://support.atlassian.com/jira-service-management-cloud/
-- NIST Cybersecurity Resource Center: https://csrc.nist.gov/
+- Microsoft Support — Windows troubleshooters: https://support.microsoft.com/en-us/support/get-help/windows-troubleshooters
+- Ubuntu — Help and documentation: https://help.ubuntu.com/
+- Microsoft Sysinternals — troubleshooting suite (advanced resource, authorized lab only): https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite
+- RustDesk — self-hosted OSS server documentation: https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
+- Atlassian — incident management: https://www.atlassian.com/itsm/incident-management
+- NIST — SP 800-61 Rev. 3, Incident Response Recommendations: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- CISA — recognize and report phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
 
-General references do not replace product documentation, internal procedures, or an organization's incident response plan. Before recording, verify each page and select the exact article relevant to the demonstration.
+Support references may include actions that restart, reinstall, reset, or modify devices and accounts. Do not perform them without authorization, a defined procedure, backups where applicable, and impact assessment. Remote access tools require the person's informed consent and organizational authorization; never request passwords or authentication codes.
 
 ## 7. Pre-recording checklist
 
@@ -597,11 +605,17 @@ General references do not replace product documentation, internal procedures, or
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
-**Práctica gratuita:** Microsoft Support: https://support.microsoft.com/ · Ubuntu Help: https://help.ubuntu.com/ · Sysinternals: https://learn.microsoft.com/sysinternals/ · RustDesk (software de escritorio remoto; revisar licencia y configuración): https://rustdesk.com/
+**Práctica gratuita y software de código abierto:**
+- Microsoft Support y Ubuntu Help: consulta de guías oficiales; no es necesario ejecutar cambios.
+- Microsoft Sysinternals: herramientas gratuitas pero avanzadas; solo demostración docente en laboratorio autorizado, no necesarias para principiantes.
+- RustDesk Client y RustDesk Server OSS: código abierto y autohospedado sin costo de licencia; requiere desplegar y mantener servidor, red y actualizaciones. No equivale a un servicio SaaS gratuito ni debe usarse para acceder a equipos reales en esta práctica.
+Enlaces: https://support.microsoft.com/es-es · https://help.ubuntu.com/ · https://learn.microsoft.com/es-mx/sysinternals/downloads/sysinternals-suite · https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
 
-**Opciones profesionales de pago:** TeamViewer Remote: https://www.teamviewer.com/en/pricing/ · Splashtop Business: https://www.splashtop.com/pricing
-
-**Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento antes de cualquier acceso remoto. No solicitar contraseñas ni códigos.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- TeamViewer Business: equivalente publicado de USD 50.90/mes, facturado anualmente; incluye 1 usuario, 1 conexión simultánea y hasta 200 dispositivos administrados, antes de impuestos.
+- Splashtop Remote Support SOS: desde USD 22/mes por licencia de técnico concurrente, con facturación anual; la opción y cantidad de dispositivos administrados cambian el precio.
+- RustDesk Server Pro autohospedado: Individual desde USD 11.88/mes y Basic desde USD 23.88/mes con facturación anual; el servidor e infraestructura propios generan costos adicionales.
+Los precios, impuestos, regiones y límites pueden cambiar. Ninguna herramienta de acceso remoto es necesaria para completar el módulo. Antes de una sesión real se requieren identidad verificada, consentimiento informado, autorización organizacional, alcance limitado, registro y cierre de la sesión.**Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento informado y autorización organizacional antes de cualquier acceso remoto; verificar identidad, propósito y alcance, registrar la sesión y cerrarla al terminar. No solicitar contraseñas ni códigos.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
 
@@ -612,10 +626,16 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
-**Free practice:** Microsoft Support: https://support.microsoft.com/ · Ubuntu Help: https://help.ubuntu.com/ · Sysinternals: https://learn.microsoft.com/sysinternals/ · RustDesk (remote desktop software; review license and configuration): https://rustdesk.com/
+**Free practice and open-source software:**
+- Microsoft Support and Ubuntu Help: consult official guidance; no changes need to be performed.
+- Microsoft Sysinternals: free but advanced tools; instructor-led demonstration in an authorized lab only, not required for beginners.
+- RustDesk Client and RustDesk Server OSS: open-source and self-hosted with no license fee; you must deploy and maintain the server, network, and updates. This is not a free SaaS service and must not be used to access real devices in this practice.
+Links: https://support.microsoft.com/en-us · https://help.ubuntu.com/ · https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite · https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
 
-**Paid professional options:** TeamViewer Remote: https://www.teamviewer.com/en/pricing/ · Splashtop Business: https://www.splashtop.com/pricing
-
-**Practice:** resolve a simulated case, document each test, and obtain consent before any remote access. Never request passwords or authentication codes.
+**Paid professional options (published prices checked December 5, 2026):**
+- TeamViewer Business: published equivalent of USD 50.90/month, billed annually; includes 1 user, 1 concurrent connection, and up to 200 managed devices, before tax.
+- Splashtop Remote Support SOS: starting at USD 22/month per concurrent technician license, billed annually; plan and managed-device options affect the price.
+- RustDesk Server Pro self-hosted: Individual from USD 11.88/month and Basic from USD 23.88/month, billed annually; your own server and infrastructure create additional costs.
+Prices, taxes, regions, and limits may change. No remote access tool is required to complete this module. A real session requires verified identity, informed consent, organizational authorization, limited scope, session logging, and closure.**Practice:** resolve a simulated case, document each test, and obtain informed consent and organizational authorization before any remote access; verify identity, purpose, and scope, record the session, and end it when finished. Never request passwords or authentication codes.
 
 **Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
