@@ -649,7 +649,10 @@ Do not use real customer or employer names, email addresses, or documents.
 - Read folder names and permissions aloud when they appear on screen.
 - Do not rely only on colors or icons to distinguish access levels.
 - Use tables with clear headings and readable text.
-- Explain the actions in written form as well, with appropriate alternatives for blind people or people with hearing disabilities.
+- Provide the worksheet in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Check keyboard access and visible focus.
+- Verbally describe the folder structure, permissions, and relevant screen changes for blind people; do not rely on icons or color without text.
+- Provide synchronized captions and a full transcript for people with hearing disabilities; never communicate instructions through speech or sound alone.
 - Keep the demonstration slow enough for viewers to read each name.
 - Provide a downloadable worksheet.
 - Do not use screenshots that expose real email addresses, names, documents, or links.
@@ -658,9 +661,9 @@ Do not use real customer or employer names, email addresses, or documents.
 
 Check current documentation before recording. Features and permission names may vary by product, account type, and organization settings.
 
-- Microsoft Support — sharing files and folders in OneDrive: https://support.microsoft.com/onedrive
-- Google Drive Help — sharing files from Google Drive: https://support.google.com/drive/
-- Apple Support — organizing files on Mac: https://support.apple.com/guide/mac-help/
+- Microsoft Support — Share files and folders in OneDrive: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive
+- Google Drive Help — Share and manage access to files and folders: https://support.google.com/drive/answer/7166529?hl=en-US
+- Apple Support — Organize your files in the Finder on Mac: https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/mac
 
 These are reference materials. Students are not required to purchase a service or create an account to complete the activity. The academy must check the specific permission documentation for any product shown in the video before recording.
 
