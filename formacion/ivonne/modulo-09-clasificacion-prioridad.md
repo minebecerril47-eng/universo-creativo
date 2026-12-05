@@ -762,7 +762,9 @@ Enlaces oficiales: https://www.atlassian.com/collections/service/pricing · http
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - PagerDuty Incident Management Professional: USD 21 por usuario/mes con facturación anual o USD 25 con facturación mensual.
 - Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado.
-Los precios pueden variar por región, impuestos, complementos y condiciones de contrato. La matriz y la actividad del curso se pueden completar sin comprar una plataforma.**Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
+Los precios pueden variar por región, impuestos, complementos y condiciones de contrato. La matriz y la actividad del curso se pueden completar sin comprar una plataforma.
+
+**Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
 
@@ -782,6 +784,8 @@ Official links: https://www.atlassian.com/collections/service/pricing · https:/
 **Paid professional options (published prices checked December 5, 2026):**
 - PagerDuty Incident Management Professional: USD 21 per user/month billed annually or USD 25 billed monthly.
 - Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing.
-Prices may vary by region, taxes, add-ons, and contract terms. The matrix and course activity can be completed without purchasing a platform.**Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
+Prices may vary by region, taxes, add-ons, and contract terms. The matrix and course activity can be completed without purchasing a platform.
+
+**Practice:** classify simulated incidents using explicit impact and urgency criteria. Do not confuse priority with pressure from the person reporting the issue.
 
 **Privacy and licensing:** use fictional information. Do not publish internal documents, personal data, or protected material without permission. Paying for a platform does not automatically grant copyright or permission to use third-party content.
