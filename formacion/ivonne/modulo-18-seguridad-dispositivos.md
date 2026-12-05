@@ -331,7 +331,7 @@ C. **Code request:** a person receives an unexpected message asking for an authe
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Seguridad de dispositivos y protección de endpoints
+## 7. Plataformas para practicar y herramientas profesionales · Seguridad de dispositivos y protección de endpoints
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
@@ -351,7 +351,7 @@ Los precios pueden variar por región, impuestos y promociones. No se necesita i
 
 ---
 
-## 11. Practice platforms and professional tools · Device security and endpoint protection
+## 8. Practice platforms and professional tools · Device security and endpoint protection
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
