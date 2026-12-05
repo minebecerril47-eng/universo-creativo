@@ -106,23 +106,44 @@ Recuerda: una copia no es suficiente si nunca se comprueba que puede recuperarse
 
 ## 2. Práctica del estudiante
 
-Escenario ficticio: “Horizonte” protege documentos de trabajo. El plan del ejercicio establece RPO objetivo de 24 horas y RTO objetivo de 8 horas para el servicio de práctica. Estos valores no representan una recomendación universal.
+**Plan ficticio HZ-BK-01 — Horizonte**
+- Datos protegidos: 20 documentos sintéticos en la carpeta PracticeData/Reports/; no contiene datos personales.
+- Copia incremental: todos los días a las 20:00, zona America/Mexico_City (UTC−6).
+- Copia completa: cada domingo a la 01:00.
+- Retención: 14 copias diarias, 8 semanales y 12 mensuales.
+- Protección: cifrado en tránsito y reposo; la clave queda bajo custodia de un rol autorizado y nunca se copia a la ficha.
+- Destino: repositorio principal más una copia aislada fuera del entorno de trabajo.
+- RPO objetivo: 24 horas. RTO objetivo: 8 horas. Son objetivos ficticios del ejercicio, no recomendaciones universales.
+- Última copia exitosa: jueves 3 de diciembre de 2026, 20:00.
+- Trabajo programado: viernes 4 de diciembre, 20:00; resultado: fallido.
+- Hora de análisis: sábado 5 de diciembre de 2026, 10:00. No se ha confirmado una nueva copia exitosa.
+- Incidente de indisponibilidad declarado: sábado 5 de diciembre, 09:00. Para este ejercicio, el RTO se cuenta en horas calendario.
 
 **Tareas:**
-1. Identificar alcance y exclusiones.
-2. Registrar frecuencia y retención indicadas en la ficha.
-3. Explicar RPO y RTO en palabras sencillas.
-4. Completar una restauración simulada en carpeta aislada.
-5. Registrar resultado y desviaciones.
-6. Proponer escalamiento ante copia fallida.
+1. Identificar alcance, exclusiones, frecuencia, retención, cifrado y responsables.
+2. Calcular la antigüedad de la última copia exitosa y compararla con el RPO.
+3. Calcular el objetivo de RTO desde la hora de declaración del incidente.
+4. Explicar la diferencia entre sincronización y respaldo.
+5. Planear una restauración simulada de un archivo de muestra en carpeta aislada; no usar producción.
+6. Registrar resultado, desviaciones y escalamiento por la copia fallida.
 
-**Entregable:** plan de respaldo, calendario y registro de prueba.
+**Entregable:** plan de respaldo, calendario, cálculos RPO/RTO y registro de prueba.
 
 ## 3. Plantilla de prueba
 
 | Campo | Registro |
 |---|---|
 | ID ficticio | |
+| Plan / versión | |
+| Alcance y exclusiones | |
+| Frecuencia y retención | |
+| Ubicación y tipo de copia | |
+| Última copia exitosa | |
+| Trabajo fallido y hora | |
+| Cifrado y custodia de clave (sin revelar clave) | |
+| Hora de declaración del incidente | |
+| Objetivo RPO / antigüedad de copia | |
+| Objetivo RTO / vencimiento | |
 | Servicio / datos cubiertos | |
 | Copia identificada | |
 | Fecha de la copia | |
@@ -147,11 +168,24 @@ Escenario ficticio: “Horizonte” protege documentos de trabajo. El plan del e
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Diagramas descritos en voz alta; tablas con encabezados.
-- Datos sintéticos y carpeta aislada.
-- NIST Backup and Recovery resources: https://csrc.nist.gov/
-- Microsoft Learn: https://learn.microsoft.com/es-es/
-- Google Workspace Admin Help: https://support.google.com/a/?hl=es
+- Entregar el plan y la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados y tablas con encabezados.
+- Comprobar navegación por teclado y foco visible.
+- Expresar fechas, horas, zona y objetivos con texto; no depender solo de colores o diagramas.
+- Describir verbalmente líneas de tiempo y pasos de restauración para personas invidentes.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa.
+- Usar solo archivos sintéticos y carpetas aisladas.
+- No incluir claves, contraseñas, rutas internas, datos personales ni información de clientes.
+- No restaurar sobre producción, sobrescribir archivos reales ni ejecutar pruebas destructivas.
+- Registrar autorización, copia, destino, resultado y responsable.
+
+**Referencias oficiales**
+- NIST SP 800-34 Rev. 1 — guía de planificación de contingencia: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+- NIST SP 800-209 — pautas de seguridad para infraestructura de almacenamiento: https://csrc.nist.gov/pubs/sp/800/209/final
+- CISA — guía contra ransomware y protección de respaldos: https://www.cisa.gov/stopransomware/ransomware-guide
+- Restic — documentación oficial: https://restic.readthedocs.io/
+- BorgBackup — documentación oficial: https://borgbackup.readthedocs.io/
+- Clonezilla — documentación oficial: https://clonezilla.org/clonezilla-live-doc.php
+- Microsoft — copia de seguridad de Windows: https://support.microsoft.com/es-es/windows/backup-and-restore-in-windows
 
 ## 6. Control de producción
 - [x] Guion bilingüe, plan ficticio, plantilla y rúbrica.
@@ -260,23 +294,44 @@ Remember: a copy is not enough if nobody verifies that it can be recovered. See 
 
 ## 2. Learner practice
 
-Fictional scenario: “Horizonte” protects work documents. The exercise plan sets an RPO target of 24 hours and an RTO target of 8 hours for the practice service. These values are not universal recommendations.
+**Fictional plan HZ-BK-01 — Horizon**
+- Protected data: 20 synthetic documents in the PracticeData/Reports/ folder; no personal data.
+- Incremental backup: daily at 8:00 PM, America/Mexico_City (UTC−6).
+- Full backup: every Sunday at 1:00 AM.
+- Retention: 14 daily copies, 8 weekly copies, and 12 monthly copies.
+- Protection: encryption in transit and at rest; the key is held by an authorized role and is never copied into the worksheet.
+- Destination: primary repository plus an isolated copy outside the working environment.
+- RPO target: 24 hours. RTO target: 8 hours. These are fictional exercise objectives, not universal recommendations.
+- Last successful backup: Thursday, December 3, 2026, 8:00 PM.
+- Scheduled job: Friday, December 4, 8:00 PM; result: failed.
+- Analysis time: Saturday, December 5, 2026, 10:00 AM. No newer successful backup has been confirmed.
+- Service outage declared: Saturday, December 5, 9:00 AM. For this exercise, the RTO uses elapsed calendar hours.
 
 **Tasks:**
-1. Identify scope and exclusions.
-2. Record the frequency and retention stated in the exercise sheet.
-3. Explain RPO and RTO in plain language.
-4. Complete a simulated restore in an isolated folder.
-5. Record the outcome and deviations.
-6. Propose escalation for a failed backup.
+1. Identify scope, exclusions, frequency, retention, encryption, and owners.
+2. Calculate the age of the last successful backup and compare it with the RPO.
+3. Calculate the RTO target from the incident declaration time.
+4. Explain the difference between synchronization and backup.
+5. Plan a simulated restore of a sample file in an isolated folder; do not use production.
+6. Record the outcome, deviations, and escalation for the failed backup.
 
-**Deliverable:** backup plan, schedule, and test record.
+**Deliverable:** backup plan, schedule, RPO/RTO calculations, and test record.
 
 ## 3. Test template
 
 | Field | Record |
 |---|---|
 | Fictional ID | |
+| Plan / version | |
+| Scope and exclusions | |
+| Frequency and retention | |
+| Backup location and type | |
+| Last successful backup | |
+| Failed job and time | |
+| Encryption and key custody (never reveal key) | |
+| Incident declaration time | |
+| RPO target / backup age | |
+| RTO target / deadline | |
 | Service / covered data | |
 | Identified backup | |
 | Backup date | |
@@ -301,11 +356,24 @@ Fictional scenario: “Horizonte” protects work documents. The exercise plan s
 
 ## 5. Accessibility, privacy, and references
 
-- Describe diagrams aloud; use table headers.
-- Synthetic data and isolated folder.
-- NIST Backup and Recovery resources: https://csrc.nist.gov/
-- Microsoft Learn: https://learn.microsoft.com/en-us/
-- Google Workspace Admin Help: https://support.google.com/a/?hl=en
+- Provide the plan and worksheet in a screen-reader-friendly format, with structured headings, labeled fields, and properly identified table headers.
+- Check keyboard navigation and visible focus.
+- Express dates, times, time zone, and targets in text; do not rely only on colors or diagrams.
+- Verbally describe timelines and restore steps for blind people.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use synthetic files and isolated folders only.
+- Do not include keys, passwords, internal paths, personal data, or customer information.
+- Do not restore over production, overwrite real files, or run destructive tests.
+- Record authorization, backup, destination, result, and owner.
+
+**Official references**
+- NIST SP 800-34 Rev. 1 — Contingency Planning Guide: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+- NIST SP 800-209 — Security Guidelines for Storage Infrastructure: https://csrc.nist.gov/pubs/sp/800/209/final
+- CISA — StopRansomware Guide and backup protection: https://www.cisa.gov/stopransomware/ransomware-guide
+- Restic — official documentation: https://restic.readthedocs.io/
+- BorgBackup — official documentation: https://borgbackup.readthedocs.io/
+- Clonezilla — official documentation: https://clonezilla.org/clonezilla-live-doc.php
+- Microsoft — Windows backup and restore: https://support.microsoft.com/en-us/windows/backup-and-restore-in-windows
 
 ## 6. Production control
 - [x] Bilingual script, fictional plan, template, and rubric.
@@ -323,9 +391,16 @@ Fictional scenario: “Horizonte” protects work documents. The exercise plan s
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
-**Práctica gratuita:** restic (copias cifradas, software libre): https://restic.net/ · BorgBackup: https://www.borgbackup.org/ · Clonezilla: https://clonezilla.org/ · documentación de Windows Backup: https://support.microsoft.com/windows
+**Práctica gratuita y software de código abierto:**
+- restic: software libre con cifrado; herramienta técnica para copias de archivos: https://restic.net/
+- BorgBackup: software libre de copias deduplicadas; requiere conocimientos de administración: https://www.borgbackup.org/
+- Clonezilla: software libre para imágenes de disco; solo laboratorio docente con máquina virtual o disco desechable, nunca el disco principal del estudiante: https://clonezilla.org/
+- Copia de seguridad de Windows: función integrada con alcance limitado; revisar qué elementos protege. No equivale automáticamente a un respaldo empresarial completo: https://support.microsoft.com/es-es/windows/backup-and-restore-in-windows
 
-**Opciones profesionales de pago:** Acronis Cyber Protect: https://www.acronis.com/products/cyber-protect/ · Veeam Data Platform: https://www.veeam.com/products/data-backup-recovery.html
+**Opciones profesionales de pago:**
+- Acronis Cyber Protect Cloud: licenciamiento comercial por cargas de trabajo y servicios; precio mediante proveedor/partner y alcance contratado.
+- Veeam Data Platform: licencias comerciales según edición, cargas protegidas y modalidad; cotización con proveedor o partner.
+Los precios dependen de cantidad de datos, cargas, retención, soporte, región y contrato. La práctica se realiza con copias de archivos sintéticos; no se necesita comprar ni instalar estas herramientas.
 
 **Actividad:** crear y restaurar una copia de archivos ficticios en almacenamiento propio de prueba. Verificar restauración, cifrado y custodia de claves; una copia no comprobada no es una recuperación demostrada.
 
@@ -338,9 +413,16 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
-**Free practice:** restic (encrypted backups, free software): https://restic.net/ · BorgBackup: https://www.borgbackup.org/ · Clonezilla: https://clonezilla.org/ · Windows backup help: https://support.microsoft.com/windows
+**Free practice and open-source software:**
+- restic: free, open-source software with encryption; a technical file-backup tool: https://restic.net/
+- BorgBackup: free, open-source deduplicating backup software; requires administration skills: https://www.borgbackup.org/
+- Clonezilla: free disk-imaging software; instructor-led lab with a virtual machine or disposable disk only, never the learner's primary drive: https://clonezilla.org/
+- Windows Backup: built-in feature with limited scope; verify exactly what it protects. It is not automatically a complete enterprise backup: https://support.microsoft.com/en-us/windows/backup-and-restore-in-windows
 
-**Paid professional options:** Acronis Cyber Protect: https://www.acronis.com/products/cyber-protect/ · Veeam Data Platform: https://www.veeam.com/products/data-backup-recovery.html
+**Paid professional options:**
+- Acronis Cyber Protect Cloud: commercial licensing by workload and service; pricing is provided by a reseller/partner based on the contracted scope.
+- Veeam Data Platform: commercial licensing depends on edition, protected workloads, and licensing model; obtain a quote from a provider or partner.
+Prices depend on data volume, workloads, retention, support, region, and contract. Practice uses synthetic file copies; you do not need to buy or install these tools.
 
 **Practice:** create and restore a backup of fictional files in your own test storage. Verify restoration, encryption, and key custody; an untested backup is not a demonstrated recovery.
 
