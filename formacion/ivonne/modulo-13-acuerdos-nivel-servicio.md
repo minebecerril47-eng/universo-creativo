@@ -523,7 +523,7 @@ These provider references are examples. An SLA clock may use business hours or c
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Acuerdos de nivel de servicio
+## 8. Plataformas para practicar y herramientas profesionales · Acuerdos de nivel de servicio
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
@@ -542,7 +542,7 @@ No se necesita contratar una plataforma para resolver los cálculos del ejercici
 
 ---
 
-## 11. Practice platforms and professional tools · Service-level agreements
+## 9. Practice platforms and professional tools · Service-level agreements
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
