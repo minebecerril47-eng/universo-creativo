@@ -361,7 +361,7 @@ Do not calculate satisfaction because no survey responses are provided. Do not c
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Métricas y mejora del soporte
+## 8. Plataformas para practicar y herramientas profesionales · Métricas y mejora del soporte
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
@@ -385,7 +385,7 @@ Los precios pueden cambiar por región, impuestos, consumo y contrato. No se nec
 
 ---
 
-## 11. Practice platforms and professional tools · Support metrics and improvement
+## 9. Practice platforms and professional tools · Support metrics and improvement
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
