@@ -735,3 +735,18 @@ These sources are starting points for lesson preparation. They do not guarantee 
 - [ ] Prueba de accesibilidad y control de calidad.
 
 **Estado del módulo:** primera versión completa del guion bilingüe, pendiente de revisión y aprobación antes de grabación o publicación.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Atención accesible y comunicación respetuosa
+
+Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
+
+**Práctica gratuita:** W3C WAI: https://www.w3.org/WAI/ · NVDA (lector de pantalla gratuito): https://www.nvaccess.org/ · Microsoft Accessibility: https://www.microsoft.com/accessibility · Apple Accessibility: https://www.apple.com/accessibility/ · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+
+**Opciones profesionales de pago:** JAWS: https://www.freedomscientific.com/products/software/jaws/ · ZoomText: https://www.freedomscientific.com/products/software/zoomtext/
+
+**Actividad:** probar navegación por teclado y lector de pantalla en entorno propio. Preguntar preferencias; ninguna herramienta sirve necesariamente para todas las personas.
+
+**Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
