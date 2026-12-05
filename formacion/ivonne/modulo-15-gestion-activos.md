@@ -308,3 +308,18 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Actividad:** construir inventario ficticio con tipo, estado, responsable por rol y ciclo de vida. No registrar números de serie reales ni ubicaciones sensibles en repositorios públicos.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Technology asset management
+
+Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
+
+**Free practice:** GLPI (free software for inventory and service management): https://glpi-project.org/ · Snipe-IT (open-source asset management): https://snipeitapp.com/ · LibreOffice Calc: https://www.libreoffice.org/
+
+**Professional/commercial options:** Lansweeper (plans and capabilities vary by edition): https://www.lansweeper.com/pricing/ · ServiceNow IT Asset Management: https://www.servicenow.com/products/it-asset-management.html
+
+**Practice:** build a fictional inventory with asset type, status, role-based owner, and lifecycle. Do not place real serial numbers or sensitive locations in public repositories.
+
+**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
