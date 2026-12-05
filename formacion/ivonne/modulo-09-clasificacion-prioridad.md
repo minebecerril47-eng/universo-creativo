@@ -743,3 +743,18 @@ Categories, priority levels, response times, and escalation paths must be valida
 - [ ] Prueba de accesibilidad y control de calidad.
 
 **Estado del módulo:** primera versión completa del guion bilingüe, pendiente de revisión y aprobación antes de grabación o publicación.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Clasificación, impacto y prioridad
+
+Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
+
+**Práctica gratuita:** Jira Service Management (comparar límites de plan y uso): https://www.atlassian.com/software/jira/service-management · GLPI: https://glpi-project.org/ · PagerDuty Incident Response (recursos y documentación): https://www.pagerduty.com/
+
+**Opciones profesionales de pago:** PagerDuty: https://www.pagerduty.com/pricing/ · Freshservice: https://www.freshworks.com/freshservice/pricing/
+
+**Actividad:** clasificar incidentes simulados con criterios explícitos de impacto y urgencia. No confundir prioridad con la presión de quien reporta.
+
+**Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
