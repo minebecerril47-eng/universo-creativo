@@ -43,3 +43,12 @@ Este espacio reúne los materiales de aprendizaje para estudiantes del recorrido
 Los materiales públicos son para aprendizaje. Las rúbricas internas, claves de evaluación y notas privadas de producción se mantienen en el repositorio docente privado y no forman parte de esta aula pública.
 
 **Estado audiovisual:** publicar un guion escrito no significa que el video esté grabado. Cada video se incorporará solo después de su producción, revisión de subtítulos, transcripción y control de calidad.
+
+
+## Plataformas y herramientas por módulo
+
+Los 21 módulos incorporan apartados bilingües de recursos gratuitos para practicar y opciones profesionales/comerciales relacionadas con cada tema. Los enlaces apuntan a páginas oficiales de los proyectos o proveedores. Las funciones, planes, licencias, precios y disponibilidad pueden cambiar; deben verificarse antes de recomendar una compra o publicar una oferta concreta. Las prácticas básicas no requieren comprar una licencia.
+
+**Control pendiente:** revisión manual de cada enlace, comprobación de condiciones por país/plan, validación pedagógica de POLO y control lingüístico completo. La inclusión de un enlace no significa que se haya certificado el producto ni probado en un entorno real.
+
+**Producción audiovisual:** los guiones escritos no equivalen a videos grabados. Los videos, subtítulos finales, transcripciones revisadas y pruebas de accesibilidad siguen pendientes.
