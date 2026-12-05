@@ -496,3 +496,18 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 **Actividad:** preparar checklist y revisar ajustes no destructivos en laboratorio. No borrar, restablecer ni inscribir equipos reales sin autorización.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Device configuration and preparation
+
+Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
+
+**Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn: https://learn.microsoft.com/training/
+
+**Paid professional options:** Microsoft Intune (applicable license required): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf for Apple device management: https://www.jamf.com/pricing/
+
+**Practice:** prepare a checklist and review non-destructive settings in a lab. Do not erase, reset, or enroll real devices without authorization.
+
+**Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
