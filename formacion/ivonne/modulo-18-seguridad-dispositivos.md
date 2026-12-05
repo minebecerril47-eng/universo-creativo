@@ -344,7 +344,9 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - Microsoft Defender for Business: USD 3 por usuario/mes con facturación anual; hasta 300 usuarios y hasta 5 dispositivos por usuario, antes de impuestos.
 - CrowdStrike Falcon Go: USD 7.99 por dispositivo/mes con facturación mensual o USD 59.99 por dispositivo/año; compras limitadas a 100 dispositivos. La prueba gratis no es una licencia permanente.
-Los precios pueden variar por región, impuestos y promociones. No se necesita instalar ni comprar herramientas para completar los casos ficticios.**Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
+Los precios pueden variar por región, impuestos y promociones. No se necesita instalar ni comprar herramientas para completar los casos ficticios.
+
+**Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -364,6 +366,8 @@ Free resources allow learners to practice; commercial editions may add support, 
 **Paid professional options (published prices checked December 5, 2026):**
 - Microsoft Defender for Business: USD 3 per user/month billed annually; up to 300 users and up to 5 devices per user, before tax.
 - CrowdStrike Falcon Go: USD 7.99 per device/month billed monthly or USD 59.99 per device/year; purchases are limited to 100 devices. The free trial is not a permanent license.
-Prices may vary by region, taxes, and promotions. You do not need to install or buy tools to complete the fictional cases.**Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
+Prices may vary by region, taxes, and promotions. You do not need to install or buy tools to complete the fictional cases.
+
+**Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
