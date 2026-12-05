@@ -49,6 +49,14 @@ Los materiales públicos son para aprendizaje. Las rúbricas internas, claves de
 
 Los 21 módulos incorporan apartados bilingües de recursos gratuitos para practicar y opciones profesionales/comerciales relacionadas con cada tema. Los enlaces apuntan a páginas oficiales de los proyectos o proveedores. Las funciones, planes, licencias, precios y disponibilidad pueden cambiar; deben verificarse antes de recomendar una compra o publicar una oferta concreta. Las prácticas básicas no requieren comprar una licencia.
 
-**Control pendiente:** revisión manual de cada enlace, comprobación de condiciones por país/plan, validación pedagógica de POLO y control lingüístico completo. La inclusión de un enlace no significa que se haya certificado el producto ni probado en un entorno real.
+## Estado de revisión · 5 de diciembre de 2026
 
-**Producción audiovisual:** los guiones escritos no equivalen a videos grabados. Los videos, subtítulos finales, transcripciones revisadas y pruebas de accesibilidad siguen pendientes.
+Se completó una revisión documental, módulo por módulo, de los 21 apartados de plataformas: recursos gratuitos, alternativas comerciales, condiciones de licencia, límites y precios oficiales disponibles. También se incorporaron correcciones puntuales sobre cambios recientes de productos y planes en español e inglés.
+
+**Lo que esta revisión sí confirma:** cada uno de los 21 módulos tiene un apartado de práctica gratuita y otro de opciones profesionales/comerciales en ambos idiomas; las condiciones sensibles que se revisaron quedaron registradas en el manual docente privado.
+
+**Lo que todavía no confirma:** no se han abierto y probado individualmente todos los enlaces en un navegador ni se han probado todas las herramientas en entornos reales. Los precios, impuestos, límites y disponibilidad por país deben comprobarse de nuevo justo antes de recomendar una compra o grabar una demostración. La inclusión de un enlace no certifica el producto ni garantiza que siga ofreciendo las mismas condiciones.
+
+**Pendiente de aprobación académica:** POLO debe aplicar las rúbricas y comprobar que las prácticas y respuestas modelo sean reproducibles. Falta completar el control lingüístico, técnico y de accesibilidad de cada módulo.
+
+**Producción audiovisual:** los guiones escritos no equivalen a videos grabados. No hay videos de IVONNE grabados ni aprobados. Siguen pendientes grabación ES/EN, subtítulos, transcripciones finales, revisión de audio/imagen y pruebas de accesibilidad con teclado y lectores de pantalla.
