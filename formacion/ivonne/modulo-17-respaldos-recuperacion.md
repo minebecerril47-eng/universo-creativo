@@ -387,7 +387,7 @@ Remember: a copy is not enough if nobody verifies that it can be recovered. See 
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Respaldos y recuperación
+## 7. Plataformas para practicar y herramientas profesionales · Respaldos y recuperación
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
@@ -409,7 +409,7 @@ Los precios dependen de cantidad de datos, cargas, retención, soporte, región 
 
 ---
 
-## 11. Practice platforms and professional tools · Backup and recovery
+## 8. Practice platforms and professional tools · Backup and recovery
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
