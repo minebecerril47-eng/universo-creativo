@@ -1618,6 +1618,54 @@ html body header .header-access-chip{
 @media(max-width:900px){.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.platform-grid,.specialty-platforms{grid-template-columns:1fr}.platform-directory{padding:55px 0!important}.platform-grid article,.specialty-platforms article{padding:17px}}
 </style>
+
+<style id="freelance-specialist-layout-20261205">
+/* Cuadrícula equilibrada para las cuatro redes profesionales */
+.op-card .platform-band .platform-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:18px;
+}
+.op-card .platform-band .platform-grid article{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:230px;
+  height:100%;
+  box-sizing:border-box;
+  border-radius:12px;
+  padding:24px;
+}
+.op-card .platform-band .platform-grid article p{
+  flex:1 1 auto;
+  margin:0 0 18px;
+  overflow-wrap:anywhere;
+}
+.op-card .platform-band .platform-grid article a{
+  align-self:flex-start;
+  margin-top:auto;
+}
+.op-card > .platform-note{
+  max-width:100%;
+  box-sizing:border-box;
+  margin:18px 0 0;
+  padding:18px 22px;
+  border:1px solid #6e5938;
+  border-left:4px solid #c9a96e;
+  border-radius:10px;
+  background:#11100d;
+  color:#f1eee8;
+  font-size:13px;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+@media(max-width:700px){
+  .op-card .platform-band .platform-grid{grid-template-columns:1fr}
+  .op-card .platform-band .platform-grid article{min-height:0;padding:20px}
+  .op-card .platform-band .platform-grid article p{flex:0 1 auto}
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
