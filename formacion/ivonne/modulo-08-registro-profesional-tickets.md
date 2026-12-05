@@ -350,6 +350,9 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 - osTicket — preguntas frecuentes y requisitos de instalación: https://osticket.com/faq/
 - Freshservice — planes y precios en Latinoamérica: https://www.freshworks.com/latam/freshservice/pricing/
 - Zendesk — planes y precios: https://www.zendesk.com/pricing/
+- Atlassian — cargos por uso, asignaciones y controles de consumo: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- osTicket — descargas, versiones y requisitos técnicos: https://osticket.com/download/
+- osTicket — ediciones, alojamiento y prueba: https://osticket.com/editions/
 
 **English (US) — official documentation and terms**
 - Atlassian Support — Jira Service Management Cloud: https://support.atlassian.com/jira-service-management-cloud/
@@ -359,6 +362,9 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 - osTicket — FAQ and installation requirements: https://osticket.com/faq/
 - Freshservice — plans and pricing: https://www.freshworks.com/freshservice/pricing/
 - Zendesk — plans and pricing: https://www.zendesk.com/pricing/
+- Atlassian — usage charges, allowances, and usage controls: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- osTicket — downloads, releases, and technical requirements: https://osticket.com/download/
+- osTicket — editions, hosting, and trial: https://osticket.com/editions/
 
 Estas páginas describen ediciones y condiciones del proveedor; no garantizan que todas las funciones estén incluidas en todos los planes ni que una plataforma sea adecuada para cada organización. Verificar límites, región, impuestos, alojamiento, seguridad, privacidad y fecha antes de recomendar o contratar.
 
@@ -772,38 +778,42 @@ These are vendor documentation pages, not certification that a specific feature 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
 **Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
-- GLPI On-Premise Community: software libre y gratuito si la organización lo aloja y mantiene; requiere servidor, configuración, actualizaciones y respaldos. La nube administrada GLPI Network es de pago.
-- osTicket Open Source: software libre y gratuito para instalar en infraestructura propia; requiere servidor web, PHP, base de datos y mantenimiento. El alojamiento administrado y el soporte profesional son opcionales y de pago.
-- Jira Service Management Free: USD 0 para hasta 3 agentes; verifica límites de funciones, almacenamiento y automatización antes de usarlo.
+- GLPI On-Premise: versión autohospedada de código abierto, sin costo de licencia; la organización aporta servidor, instalación, seguridad, actualizaciones, respaldos y mantenimiento.
+- osTicket Open Source: software libre bajo GPL, sin costo de licencia; requiere servidor web Apache o IIS, PHP compatible y base de datos MySQL, además de mantenimiento. En la página oficial de descargas, osTicket 1.17.9 y 1.18.5 aparecen publicadas el 2 de diciembre de 2026.
+- Jira Service Management Free: USD 0 para hasta 3 agentes, 2 GB de almacenamiento y soporte comunitario; incluye una asignación de automatización de 1,250 pasos por suscripción/mes. Revisa los límites y el uso antes de habilitar automatizaciones.
+
+**Aviso de facturación de Atlassian (vigente desde el 3 de diciembre de 2026):** algunas capacidades medidas por uso —como pasos de automatización, créditos Rovo y objetos de Assets— pueden generar cargos cuando se supera la asignación incluida y el pago por uso está habilitado. La persona administradora debe revisar consumo, previsión y límites en Atlassian Administration. No se necesita activar estas funciones para la práctica del curso.
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado.
-- Zendesk Support Team: USD 19 por agente/mes con facturación anual; Suite Team: USD 55; Suite Professional: USD 115. La facturación mensual publicada es superior.
-- GLPI Network Cloud: desde EUR 19 por usuario/mes, sin IVA, en la oferta Public Cloud; las opciones y precios dependen del tipo de alojamiento y agentes.
+- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Freddy AI Copilot es un complemento desde USD 29 por agente/mes en los planes donde se ofrece como adicional.
+- Zendesk Support Team: USD 19 por agente/mes anual o USD 25 mensual; Suite Team: USD 55 anual o USD 69 mensual; Suite Professional: USD 115 anual o USD 149 mensual.
+- GLPI Network Public Cloud: EUR 19 por usuario/mes, sin IVA, desde 1 usuario; prueba publicada de 45 días. Las ofertas privadas y autohospedadas tienen condiciones distintas.
+- osTicket Cloud-hosted: desde USD 12 por agente/mes en la edición alojada; prueba publicada de 30 días. Es un servicio administrado distinto de la edición Open Source autohospedada.
 Los importes pueden cambiar por región, moneda, impuestos, facturación y complementos. La actividad del curso no requiere contratar ninguna plataforma.
 
 **Actividad:** crear tickets ficticios con categoría, impacto, prioridad, responsable, estado y consentimiento. No cargar datos de clientes reales en cuentas de práctica.
 
 **Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
 
-
----
-
 ## 10. Practice platforms and professional tools · Professional ticket recording
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
 **Free practice and no-cost editions (terms checked December 5, 2026):**
-- GLPI On-Premise Community: free, open-source software when the organization hosts and maintains it; requires a server, configuration, updates, and backups. Managed GLPI Network Cloud is paid.
-- osTicket Open Source: free, open-source software for self-hosting; requires a web server, PHP, database, and maintenance. Managed hosting and professional support are optional paid services.
-- Jira Service Management Free: USD 0 for up to 3 agents; check feature, storage, and automation limits before use.
+- GLPI On-Premise: open-source self-hosted edition with no license fee; the organization supplies the server, installation, security, updates, backups, and maintenance.
+- osTicket Open Source: GPL-licensed software with no license fee; requires an Apache or IIS web server, compatible PHP, a MySQL database, and maintenance. The official download page lists osTicket 1.17.9 and 1.18.5, both released December 2, 2026.
+- Jira Service Management Free: USD 0 for up to 3 agents, 2 GB storage, and Community Support; includes an allowance of 1,250 automation steps per subscription/month. Check limits and usage before enabling automations.
+
+**Atlassian billing notice (effective December 3, 2026):** some metered capabilities — such as automation steps, Rovo credits, and Assets objects — may incur charges when usage exceeds the included allowance and pay-as-you-go is enabled. An organization administrator should review consumption, forecasts, and limits in Atlassian Administration. These features are not required for the course practice.
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing.
-- Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing is higher.
-- GLPI Network Cloud: starting at EUR 19 per user/month, excluding VAT, for the Public Cloud offer; options and prices depend on hosting type and agents.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Freddy AI Copilot is an add-on from USD 29 per agent/month on plans where it is offered as an add-on.
+- Zendesk Support Team: USD 19 per agent/month billed annually or USD 25 monthly; Suite Team: USD 55 annually or USD 69 monthly; Suite Professional: USD 115 annually or USD 149 monthly.
+- GLPI Network Public Cloud: EUR 19 per user/month, excluding VAT, starting with 1 user; published trial is 45 days. Private and self-hosted offers have different terms.
+- osTicket Cloud-hosted: starting at USD 12 per agent/month for the hosted edition; published trial is 30 days. This managed service is separate from the self-hosted Open Source edition.
 Prices may change by region, currency, taxes, billing term, and add-ons. The course activity does not require purchasing any platform.
 
 **Practice:** create fictional tickets with category, impact, priority, owner, status, and consent. Never upload real customer data to practice accounts.
 
 **Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
+
