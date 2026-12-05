@@ -168,6 +168,9 @@ Utiliza estas ocho filas completamente ficticias. El identificador AST-1003 apar
 - Microsoft Intune — inventario y administración de dispositivos: https://learn.microsoft.com/en-us/intune/device-management/overview
 - Snipe-IT — documentación: https://snipe-it.readme.io/
 - Lansweeper — límites del plan gratuito: https://docs.lansweeper.com/docs/whats-included-in-the-free-plan
+- Lansweeper — requisitos de elegibilidad para la prueba Enterprise: https://docs.lansweeper.com/docs/qualify-for-a-lansweeper-enterprise-trial
+- Lansweeper — precios oficiales: https://www.lansweeper.com/pricing/
+- Snipe-IT — precios de alojamiento: https://snipeitapp.com/pricing
 
 ## 6. Control de producción
 - [x] Guion bilingüe, práctica, plantilla y rúbrica interna.
@@ -338,6 +341,9 @@ Use these eight fully fictional rows. The identifier AST-1003 appears with two d
 - Microsoft Intune — device inventory and management: https://learn.microsoft.com/en-us/intune/device-management/overview
 - Snipe-IT — documentation: https://snipe-it.readme.io/
 - Lansweeper — free plan limits: https://docs.lansweeper.com/docs/whats-included-in-the-free-plan
+- Lansweeper — Enterprise trial eligibility: https://docs.lansweeper.com/docs/qualify-for-a-lansweeper-enterprise-trial
+- Lansweeper — official pricing: https://www.lansweeper.com/pricing/
+- Snipe-IT — hosted pricing: https://snipeitapp.com/pricing
 
 ## 6. Production control
 - [x] Bilingual script, practice, template, and internal rubric.
@@ -358,13 +364,13 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Práctica gratuita y ediciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
 - GLPI On-Premise Community: software libre y gratuito autohospedado; requiere servidor, configuración, actualizaciones y respaldos.
 - Snipe-IT Self-Hosted: software libre y gratuito; la organización mantiene servidor, seguridad y actualizaciones.
-- Lansweeper Free: sin costo ni tarjeta para empezar; incluye detalles completos de los primeros 100 activos licenciados, mientras los activos adicionales muestran información básica. Incluye una prueba Enterprise de 14 días.
+- Lansweeper Free: sin costo ni tarjeta para empezar; descubre activos sin límite, con detalles completos de los primeros 100 activos licenciados y datos básicos de los adicionales. Algunas instalaciones pueden calificar para una prueba Enterprise de 14 días si cumplen requisitos de elegibilidad (incluidos credencial de descubrimiento y al menos 500 activos); no es automática.
 - LibreOffice Calc para inventario y bitácora sin subir datos.
 Enlaces: https://glpi-project.org/ · https://snipeitapp.com/ · https://docs.lansweeper.com/docs/get-started-with-lansweeper-free · https://www.libreoffice.org/
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Snipe-IT Hosted Basic: USD 39.99/mes; Small Business: USD 99.99/mes; Dedicated: USD 249.99/mes. La facturación anual ofrece descuento; incluye alojamiento, mantenimiento y actualizaciones.
-- GLPI Network Public Cloud: desde EUR 19 por usuario/mes, sin IVA; infraestructura y respaldos administrados.
+- Snipe-IT Hosted Basic: USD 39.99/mes o USD 399.99/año; Small Business: USD 99.99/mes o USD 999.99/año; Dedicated (small): USD 249.99/mes o USD 2,499.99/año. Incluye alojamiento, mantenimiento y actualizaciones.
+- GLPI Network Public Cloud: EUR 19 por agente técnico/mes, sin IVA, desde 1 agente facturable; usuarios finales y activos ilimitados, infraestructura y respaldos administrados.
 - Lansweeper Starter: desde USD 245/mes con facturación anual, hasta 2,000 activos; los planes superiores dependen del inventario y las funciones.
 - ServiceNow IT Asset Management: cotización empresarial según módulos, usuarios y alcance.
 Los precios y límites pueden cambiar por región, moneda, impuestos y contrato. La práctica se completa con datos sintéticos en una hoja local; no se necesita contratar una plataforma.
@@ -383,13 +389,13 @@ Free resources support practice; commercial products may add support, administra
 **Free practice and no-cost editions (terms checked December 5, 2026):**
 - GLPI On-Premise Community: free, open-source, self-hosted software; requires a server, configuration, updates, and backups.
 - Snipe-IT Self-Hosted: free, open-source software; the organization maintains the server, security, and updates.
-- Lansweeper Free: no cost and no credit card to start; full details for the first 100 licensed assets, while additional assets show basic information. Includes a 14-day Enterprise trial.
+- Lansweeper Free: no cost and no credit card to start; discovers assets without a scan cap, with full details for the first 100 licensed assets and basic details for additional assets. Some sites may qualify for a 14-day Enterprise trial after meeting eligibility requirements (including a discovery credential and at least 500 assets); it is not automatic.
 - LibreOffice Calc for inventory and change logs without uploading data.
 Links: https://glpi-project.org/ · https://snipeitapp.com/ · https://docs.lansweeper.com/docs/get-started-with-lansweeper-free · https://www.libreoffice.org/
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Snipe-IT Hosted Basic: USD 39.99/month; Small Business: USD 99.99/month; Dedicated: USD 249.99/month. Annual billing is discounted; hosting, maintenance, and upgrades are included.
-- GLPI Network Public Cloud: starting at EUR 19 per user/month, excluding VAT; managed infrastructure and backups.
+- Snipe-IT Hosted Basic: USD 39.99/month or USD 399.99/year; Small Business: USD 99.99/month or USD 999.99/year; Dedicated (small): USD 249.99/month or USD 2,499.99/year. Hosting, maintenance, and upgrades are included.
+- GLPI Network Public Cloud: EUR 19 per IT agent/month, excluding VAT, starting with 1 billable agent; unlimited end users and assets, managed infrastructure and backups.
 - Lansweeper Starter: starting at USD 245/month billed annually, up to 2,000 assets; higher plans depend on inventory size and features.
 - ServiceNow IT Asset Management: enterprise quote based on modules, users, and scope.
 Prices and limits may change by region, currency, taxes, and contract. The practice can be completed with synthetic data in a local spreadsheet; no platform purchase is required.
