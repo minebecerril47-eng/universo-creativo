@@ -321,7 +321,7 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 **Respuesta correcta: A.** La reclasificación debe basarse en información nueva y quedar registrada.
 
-## 7. Accesibilidad, privacidad y calidad audiovisual
+## 6. Accesibilidad, privacidad y calidad audiovisual
 
 - Explicar oralmente cada eje de la matriz; no depender solo de la posición o el color.
 - Usar etiquetas textuales para cada nivel.
@@ -334,7 +334,7 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 - No enseñar a investigar incidentes de seguridad fuera de la autorización.
 - Mantener la rúbrica y respuestas de POLO fuera de la versión del estudiante.
 
-## 8. Referencias para preparar la clase
+## 7. Referencias para preparar la clase
 
 Consultar la política y documentación de la herramienta utilizada en el entorno de demostración. Las siguientes fuentes son referencias de conceptos y gestión de servicios; no establecen una matriz universal de prioridad.
 
@@ -350,7 +350,7 @@ Consultar la política y documentación de la herramienta utilizada en el entorn
 
 Las categorías, niveles de prioridad, tiempos y rutas de escalamiento deben validarse contra el procedimiento vigente de la organización. No afirmar que una guía general sustituye las obligaciones contractuales o de seguridad.
 
-## 9. Lista de aprobación antes de grabar
+## 8. Lista de aprobación antes de grabar
 
 - [ ] Categoría, impacto, urgencia y prioridad están diferenciados.
 - [ ] La matriz aparece claramente identificada como ficticia.
@@ -680,7 +680,7 @@ After classifying Case B, you learn that two additional departments are also aff
 
 **Correct answer: A.** Reclassification must be based on new information and documented.
 
-## 7. Accessibility, privacy, and audiovisual quality control
+## 6. Accessibility, privacy, and audiovisual quality control
 
 - Explain each matrix axis aloud; do not rely only on position or color.
 - Use text labels for every level.
@@ -693,7 +693,7 @@ After classifying Case B, you learn that two additional departments are also aff
 - Do not teach investigation of security incidents beyond authorization.
 - Keep POLO's rubric and answer key out of learner-facing material.
 
-## 8. References for lesson preparation
+## 7. References for lesson preparation
 
 Consult the policy and documentation for the tool used in the demonstration environment. These sources provide service-management and security context; they do not establish a universal priority matrix.
 
@@ -709,7 +709,7 @@ Consult the policy and documentation for the tool used in the demonstration envi
 
 Categories, priority levels, response times, and escalation paths must be validated against the organization's current procedure. Do not claim that general guidance replaces contractual or security obligations.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] Category, impact, urgency, and priority are distinguished.
 - [ ] The matrix is clearly labeled as fictional.
@@ -726,7 +726,7 @@ Categories, priority levels, response times, and escalation paths must be valida
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
