@@ -249,7 +249,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 
 **Respuesta correcta:** B. No se realizan cambios desconocidos o no autorizados.
 
-## 7. Accesibilidad y control de calidad audiovisual
+## 6. Accesibilidad y control de calidad audiovisual
 
 - Incluir subtítulos sincronizados y una transcripción descargable.
 - Narrar los pasos importantes; no transmitir información solo mediante color, iconos o sonidos.
@@ -260,7 +260,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 - Proporcionar una versión textual de la actividad y de las preguntas.
 - Revisar ortografía, subtítulos, enlaces y datos ficticios antes de publicar.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Consultar la documentación vigente antes de grabar, porque las pantallas y versiones cambian:
 
@@ -270,7 +270,7 @@ Consultar la documentación vigente antes de grabar, porque las pantallas y vers
 
 Los enlaces son recursos de consulta; no se exige al estudiante crear una cuenta ni contratar un servicio para completar esta clase.
 
-## 9. Lista final de aprobación antes de grabar
+## 8. Lista final de aprobación antes de grabar
 
 - [ ] El guion coincide con el objetivo y el nivel principiante.
 - [ ] La demostración usa un entorno autorizado y sin datos personales.
@@ -545,7 +545,7 @@ Do not include real information about an employer, client, family member, or som
 
 **Correct answer: B.** Do not make unfamiliar or unauthorized changes.
 
-## 7. Accessibility and audiovisual quality control
+## 6. Accessibility and audiovisual quality control
 
 - Include synchronized captions and a downloadable transcript.
 - Narrate important steps; do not communicate information through color, icons, or sound alone.
@@ -556,7 +556,7 @@ Do not include real information about an employer, client, family member, or som
 - Provide a text version of the activity and questions.
 - Check spelling, captions, links, and fictional data before publication.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Check current documentation before recording because screens and versions change:
 
@@ -566,7 +566,7 @@ Check current documentation before recording because screens and versions change
 
 These are reference resources. Students do not need to create an account or purchase a service to complete this lesson.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] The script matches the objective and beginner level.
 - [ ] The demonstration uses an authorized environment with no personal data.
