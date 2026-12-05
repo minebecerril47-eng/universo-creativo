@@ -326,3 +326,18 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 **Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
 
 **Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · User follow-up and communication
+
+Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
+
+**Free practice:** Google Forms and Sheets (personal accounts; no sensitive data): https://www.google.com/forms/about/ · https://www.google.com/sheets/about/ · Microsoft Forms (availability depends on account): https://forms.office.com/ · HubSpot CRM (check current free-plan features): https://www.hubspot.com/products/crm
+
+**Paid professional options:** Zendesk: https://www.zendesk.com/pricing/ · Freshdesk: https://www.freshworks.com/freshdesk/pricing/
+
+**Practice:** simulate follow-up with consent, clear language, minimal recordkeeping, and a next-update date. Do not contact real people or upload real data.
+
+**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
