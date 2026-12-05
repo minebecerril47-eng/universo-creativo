@@ -509,7 +509,7 @@ Consultar la documentación vigente antes de grabar. Los pasos pueden cambiar se
 **Español — fuentes para preparar la clase**
 - Microsoft Support — Solucionar problemas de conexión Wi-Fi en Windows: https://support.microsoft.com/es-es/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
 - Apple Support — Si la Mac no se conecta a internet mediante Wi-Fi: https://support.apple.com/en-us/101588 (recurso en inglés)
-- Ayuda de Android — Conectarse a redes Wi-Fi en Android: https://support.google.com/android/answer/9075847?hl=es
+- Ayuda de Android — Conectarse a redes Wi-Fi en Android: https://support.google.com/android/answer/9075847?hl=es-419
 
 **English (US) — lesson preparation references**
 - Microsoft Support — Fix Wi-Fi connection issues in Windows: https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
