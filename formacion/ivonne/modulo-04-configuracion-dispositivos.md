@@ -501,7 +501,9 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 **Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/
 
-**Opciones profesionales de pago:** Microsoft Intune (licencia aplicable): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf para administración de dispositivos Apple: https://www.jamf.com/pricing/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** Microsoft Intune Plan 1: desde USD 8 por usuario/mes, con compromiso anual; también puede venir incluido en determinadas licencias de Microsoft 365 y Enterprise Mobility + Security. Jamf for Mac: USD 12.50 por dispositivo macOS/mes, facturado anualmente, mínimo de 25 dispositivos. Jamf Now: desde USD 4 por dispositivo/mes. Jamf publica una prueba de 14 días; no es un plan gratuito permanente. Los importes, requisitos, impuestos y disponibilidad pueden cambiar por región y contrato. Ninguna de estas herramientas se necesita para la práctica básica.
+- Microsoft Intune — planes y precios: https://www.microsoft.com/security/business/microsoft-intune-pricing
+- Jamf — precios para empresas: https://www.jamf.com/pricing/
 
 **Actividad:** preparar checklist y revisar ajustes no destructivos en laboratorio. No borrar, restablecer ni inscribir equipos reales sin autorización.
 
@@ -516,7 +518,9 @@ Free resources are suitable for learning and practice; commercial products may a
 
 **Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/
 
-**Paid professional options:** Microsoft Intune (applicable license required): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf for Apple device management: https://www.jamf.com/pricing/
+**Paid professional options (published prices checked December 5, 2026):** Microsoft Intune Plan 1: starting at USD 8 per user/month, billed yearly; it is also included in some Microsoft 365 and Enterprise Mobility + Security licenses. Jamf for Mac: USD 12.50 per macOS device/month, billed annually, with a 25-device minimum. Jamf Now: starting at USD 4 per device/month. Jamf lists a 14-day trial; this is not a permanent free plan. Prices, requirements, taxes, and regional availability may change. None of these tools is required for the basic practice.
+- Microsoft Intune — plans and pricing: https://www.microsoft.com/security/business/microsoft-intune-pricing
+- Jamf — business pricing: https://www.jamf.com/pricing/
 
 **Practice:** prepare a checklist and review non-destructive settings in a lab. Do not erase, reset, or enroll real devices without authorization.
 
