@@ -324,7 +324,7 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 **Respuesta correcta: B.** El cierre debe seguir el procedimiento y no ocultar trabajo pendiente.
 
-## 7. Accesibilidad, privacidad y calidad audiovisual
+## 6. Accesibilidad, privacidad y calidad audiovisual
 
 - Leer en voz alta los nombres de los campos y describir su función.
 - No depender únicamente del color para mostrar prioridad o estado; acompañar con texto.
@@ -337,7 +337,7 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 - Evitar presentar la matriz de ejemplo como estándar universal.
 - La clave y rúbrica interna de POLO no deben aparecer en el material del estudiante.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Las herramientas de gestión de servicios pueden utilizar campos y flujos diferentes. Estas referencias ayudan a preparar conceptos; antes de grabar, verificar la documentación de la plataforma elegida y la política del entorno de demostración.
 
@@ -353,7 +353,7 @@ Las herramientas de gestión de servicios pueden utilizar campos y flujos difere
 
 Estas páginas son documentación de proveedores, no una certificación de que una función específica esté incluida en todos los planes. Los nombres de campos, automatizaciones, permisos y precios pueden cambiar. No se afirmará que una plataforma es gratuita o que una función está disponible sin verificar el plan y la fecha.
 
-## 9. Lista de aprobación antes de grabar
+## 8. Lista de aprobación antes de grabar
 
 - [ ] Solicitud, incidencia y ticket están diferenciados.
 - [ ] Se explican los campos esenciales y sus límites.
@@ -687,7 +687,7 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 
 **Correct answer: B.** Closure must follow the process and must not hide pending work.
 
-## 7. Accessibility, privacy, and audiovisual quality control
+## 6. Accessibility, privacy, and audiovisual quality control
 
 - Read field names aloud and describe their purpose.
 - Do not use color alone to communicate priority or status; include text.
@@ -700,7 +700,7 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 - Do not present the example matrix as a universal standard.
 - Do not show POLO's internal answer key or rubric in learner-facing material.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Service-management tools may use different fields and workflows. These references support lesson preparation; before recording, verify the documentation for the selected platform and the demonstration environment's policy.
 
@@ -716,7 +716,7 @@ Service-management tools may use different fields and workflows. These reference
 
 These are vendor documentation pages, not certification that a specific feature is included in every plan. Field names, automation, permissions, and prices may change. Do not claim a platform is free or that a feature is available without checking the plan and date.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] Request, incident, and ticket are distinguished.
 - [ ] Essential fields and their limits are explained.
@@ -734,7 +734,7 @@ These are vendor documentation pages, not certification that a specific feature 
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
