@@ -311,3 +311,18 @@ For each, record actual status, next step, owner, message, missing information, 
 - [ ] Captions, transcript, and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Seguimiento y comunicación con usuarios
+
+Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
+
+**Práctica gratuita:** Google Forms y Sheets (cuentas personales, sin datos sensibles): https://www.google.com/forms/about/ · https://www.google.com/sheets/about/ · Microsoft Forms (disponibilidad según cuenta): https://forms.office.com/ · HubSpot CRM (consultar funciones incluidas en plan gratuito): https://www.hubspot.com/products/crm
+
+**Opciones profesionales de pago:** Zendesk: https://www.zendesk.com/pricing/ · Freshdesk: https://www.freshworks.com/freshdesk/pricing/
+
+**Actividad:** simular seguimiento con consentimiento, lenguaje claro, registro mínimo y fecha de próxima actualización. No contactar personas reales ni cargar datos reales.
+
+**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
