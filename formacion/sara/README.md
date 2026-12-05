@@ -7,6 +7,7 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 - [M01 · El poder de la escritura y la comunicación](modulo-01-escritura-comunicacion.md)
 - [M02 · Cómo organizar ideas antes de escribir](modulo-02-organizar-ideas.md)
 - [M03 · Redacción clara, gramática, puntuación y párrafos profesionales](modulo-03-redaccion-gramatica.md)
+- [M04 · Correos profesionales, mensajes laborales y comunicación con clientes](modulo-04-correos-y-mensajes-profesionales.md)
 
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
@@ -20,4 +21,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01, M02 y M03: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01, M02, M03 y M04: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
