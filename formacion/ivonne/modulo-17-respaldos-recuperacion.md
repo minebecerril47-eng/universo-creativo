@@ -58,7 +58,7 @@ En nuestro ejercicio utilizaremos valores ficticios solo para practicar su inter
 
 También debe explicar dónde se guardan las copias, cómo se controla el acceso y qué ocurre si una tarea falla.
 
-La frecuencia y retención dependen de la política y del riesgo. No existe una única regla para todas las empresas. Como referencia, algunas organizaciones aplican el patrón 3-2-1: tres copias, dos tipos de medio y una copia fuera del sitio o aislada. Es una guía de diseño, no una garantía ni sustituto de las pruebas de restauración.
+La frecuencia y retención dependen de la política y del riesgo. No existe una única regla para todas las empresas. Como referencia, algunas organizaciones aplican el patrón 3-2-1: tres copias, dos tipos de medio y una copia fuera del sitio o aislada. Es una guía de diseño, no una garantía ni sustituto de las pruebas de restauración. Una extensión utilizada en entornos empresariales es 3-2-1-1-0: añade una copia fuera de línea, aislada o inmutable y busca cero errores en las verificaciones de recuperación. No es una obligación universal ni reemplaza la política de la organización. CISA recomienda conservar copias de seguridad cifradas y fuera de línea, y probar periódicamente su disponibilidad e integridad.
 
 El estudiante no debe configurar una copia real. Debe aprender a leer el plan, identificar campos faltantes y escalar dudas.”
 
@@ -182,6 +182,7 @@ Recuerda: una copia no es suficiente si nunca se comprueba que puede recuperarse
 - NIST SP 800-34 Rev. 1 — guía de planificación de contingencia: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 - NIST SP 800-209 — pautas de seguridad para infraestructura de almacenamiento: https://csrc.nist.gov/pubs/sp/800/209/final
 - CISA — guía contra ransomware y protección de respaldos: https://www.cisa.gov/stopransomware/ransomware-guide
+- Veeam — guía de buenas prácticas 3-2-1-1-0: https://bp.veeam.com/vbr/1_Assessment/A_Infra_Overview/infra_overview.html
 - Restic — documentación oficial: https://restic.readthedocs.io/
 - BorgBackup — documentación oficial: https://borgbackup.readthedocs.io/
 - Clonezilla — documentación oficial: https://clonezilla.org/clonezilla-live-doc.php
@@ -246,7 +247,7 @@ In our exercise, we will use fictional values only to practice interpreting them
 
 It should also explain where copies are stored, how access is controlled, and what happens if a job fails.
 
-Frequency and retention depend on policy and risk. There is no single rule for every company. As a design reference, some organizations use the 3-2-1 pattern: three copies, two types of media, and one copy off-site or isolated. It is a planning guideline, not a guarantee or a replacement for restore testing.
+Frequency and retention depend on policy and risk. There is no single rule for every company. As a design reference, some organizations use the 3-2-1 pattern: three copies, two types of media, and one copy off-site or isolated. It is a planning guideline, not a guarantee or a replacement for restore testing. An extension used in enterprise environments is 3-2-1-1-0: it adds one offline, air-gapped, or immutable copy and aims for zero errors in recovery verification. It is not a universal requirement and does not replace the organization's policy. CISA recommends keeping encrypted backups offline and regularly testing their availability and integrity.
 
 Learners should not configure a real backup. They should learn to read the plan, identify missing fields, and escalate questions.”
 
@@ -370,6 +371,7 @@ Remember: a copy is not enough if nobody verifies that it can be recovered. See 
 - NIST SP 800-34 Rev. 1 — Contingency Planning Guide: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 - NIST SP 800-209 — Security Guidelines for Storage Infrastructure: https://csrc.nist.gov/pubs/sp/800/209/final
 - CISA — StopRansomware Guide and backup protection: https://www.cisa.gov/stopransomware/ransomware-guide
+- Veeam — 3-2-1-1-0 best-practice guide: https://bp.veeam.com/vbr/1_Assessment/A_Infra_Overview/infra_overview.html
 - Restic — official documentation: https://restic.readthedocs.io/
 - BorgBackup — official documentation: https://borgbackup.readthedocs.io/
 - Clonezilla — official documentation: https://clonezilla.org/clonezilla-live-doc.php
