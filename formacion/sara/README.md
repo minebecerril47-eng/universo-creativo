@@ -1,0 +1,22 @@
+# SARA · Escritura profesional y comunicación
+## Materiales escritos de MINERVA B. ESCORZA · UNIVERSO CREATIVO
+
+Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta son materiales originales de la academia: lecciones, ejemplos, guiones, prácticas y evaluaciones redactados para este programa.
+
+## Módulos complementarios publicados
+- [M01 · El poder de la escritura y la comunicación](modulo-01-escritura-comunicacion.md)
+- [M02 · Cómo organizar ideas antes de escribir](modulo-02-organizar-ideas.md)
+
+## Ruta de SARA
+Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
+
+## Criterios editoriales
+- Redacción original; las ideas generales y los métodos de escritura se explican con ejemplos propios.
+- Las fuentes externas se identifican y enlazan; no se copian lecciones, textos ni materiales protegidos.
+- La IA es una herramienta de apoyo, no una fuente de hechos ni sustituto de la revisión humana.
+- Se respetan derechos de autor, licencias, privacidad, accesibilidad y atribución.
+- Las herramientas gratuitas se presentan antes que las opciones de pago. Los precios y condiciones pueden cambiar; se revisan en los sitios oficiales.
+- Los materiales no son una certificación oficial ni garantizan empleo.
+
+## Estado
+M01 y M02: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
