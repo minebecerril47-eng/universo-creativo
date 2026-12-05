@@ -481,3 +481,18 @@ Estas fuentes sirven para consultar conceptos y procedimientos oficiales. No aut
 - [ ] Grabación del video en inglés.
 - [ ] Subtítulos y transcripciones revisadas.
 - [ ] Prueba de accesibilidad y control de calidad.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Configuración y preparación de dispositivos
+
+Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+
+**Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn: https://learn.microsoft.com/training/
+
+**Opciones profesionales de pago:** Microsoft Intune (licencia aplicable): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf para administración de dispositivos Apple: https://www.jamf.com/pricing/
+
+**Actividad:** preparar checklist y revisar ajustes no destructivos en laboratorio. No borrar, restablecer ni inscribir equipos reales sin autorización.
+
+**Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
