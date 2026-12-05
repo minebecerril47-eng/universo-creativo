@@ -16,6 +16,7 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 - [M10 · Comunicación intercultural y trabajo con equipos internacionales](modulo-10-comunicacion-intercultural-equipos-internacionales.md)
 - [M11 · Currículum, entrevistas y perfil profesional internacional](modulo-11-curriculum-entrevistas-perfil-internacional.md)
 - [M12 · Escritura comercial, marketing de contenidos y comunicación de marca](modulo-12-escritura-comercial-marketing-contenidos-marca.md)
+- [M13 · Edición, corrección profesional y control de calidad de textos](modulo-13-edicion-correccion-profesional-control-calidad.md)
 
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
@@ -29,4 +30,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01–M12: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01–M13: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
