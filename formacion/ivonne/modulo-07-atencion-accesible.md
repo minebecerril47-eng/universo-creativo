@@ -756,9 +756,12 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 **Práctica gratuita y funciones integradas:** W3C WAI: https://www.w3.org/WAI/ · NVDA (lector de pantalla gratuito y de código abierto para Windows 10 o posterior): https://www.nvaccess.org/download/ · Narrador integrado en Windows: https://support.microsoft.com/es-es/accessibility/windows/narrator/complete-guide-to-narrator · VoiceOver integrado en macOS: https://support.apple.com/es-mx/guide/voiceover/welcome/mac · TalkBack integrado en Android: https://support.google.com/accessibility/android/answer/6007100?hl=es-419 · Orca para Ubuntu (puede no venir instalado en todas las configuraciones): https://help.ubuntu.com/stable/ubuntu-help/a11y-screen-reader.html.es · Subtítulos en directo de Windows 11: https://support.microsoft.com/es-es/accessibility/windows/use-live-captions-to-better-understand-audio · Subtítulos en vivo de iPhone (disponibilidad por modelo, idioma y región): https://support.apple.com/es-mx/guide/iphone/iphb210be03a/27/ios/27
 
-**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** JAWS Professional: USD 926 al año en suscripción o USD 2,267.50 por licencia perpetua en la página estadounidense; JAWS Home tiene otras condiciones y precio. ZoomText es comercial; ofrece una prueba sin costo de 40 minutos por sesión, pero el precio de licencia se consulta con el proveedor o distribuidor. Los precios pueden variar por país, impuestos, edición y canal de compra. No se necesita comprar ninguna de estas herramientas para el curso.
-- JAWS — ediciones y precios oficiales: https://www.freedomscientific.com/products/software/jaws/
-- ZoomText — producto, prueba y licencias: https://www.freedomscientific.com/products/software/zoomtext/
+**Opciones profesionales de pago (condiciones consultadas el 5 de diciembre de 2026):** JAWS ofrece licencias Professional para organizaciones y una prueba gratuita; la página oficial actual no publica una tarifa universal para Professional, por lo que el precio debe solicitarse en el portal o a un distribuidor autorizado. ZoomText es comercial; su modo de demostración permite utilizarlo durante 40 minutos y puede volver a iniciarse tras reiniciar el equipo; no equivale a una licencia gratuita permanente. El precio de licencia se consulta con el proveedor o distribuidor. Los precios y condiciones pueden variar por país, impuestos, edición y canal de compra. No se necesita comprar ninguna de estas herramientas para el curso.
+- JAWS — ediciones, prueba y licencias: https://support.freedomscientific.com/Products/Blindness/Jaws/
+- JAWS — descargas y versiones vigentes: https://support.freedomscientific.com/Downloads/jaws
+- JAWS — novedades y correcciones de versión: https://support.freedomscientific.com/Downloads/JAWS/JAWSWhatsNew?version=2026
+- ZoomText — producto, demostración y licencias: https://www.freedomscientific.com/products/software/zoomtext/
+- ZoomText — preguntas frecuentes sobre el modo de demostración de 40 minutos: https://support.freedomscientific.com/Services/TrainingAndCertification/ZoomTextFAQs
 
 **Actividad:** probar navegación por teclado y lector de pantalla en entorno propio. Preguntar preferencias; ninguna herramienta sirve necesariamente para todas las personas.
 
@@ -773,9 +776,12 @@ Free resources support learning and practice; commercial editions may add admini
 
 **Free practice and built-in features:** W3C WAI: https://www.w3.org/WAI/ · NVDA (free, open-source screen reader for Windows 10 or later): https://www.nvaccess.org/download/ · Windows Narrator: https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator · macOS VoiceOver: https://support.apple.com/guide/voiceover/welcome/mac · Android TalkBack: https://support.google.com/accessibility/android/answer/6007100?hl=en · Ubuntu Orca (may not be installed in every configuration): https://help.ubuntu.com/stable/ubuntu-help/a11y-screen-reader.html.en · Windows 11 Live Captions: https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio · iPhone Live Captions (availability depends on model, language, and region): https://support.apple.com/guide/iphone/iphb210be03a/27/ios/27
 
-**Paid professional options (published prices checked December 5, 2026):** JAWS Professional: USD 926 per year on subscription or USD 2,267.50 for a perpetual license on the US page; JAWS Home has different terms and pricing. ZoomText is commercial; it offers a free 40-minute-per-session trial, but license pricing is provided by the vendor or an authorized dealer. Prices may vary by country, taxes, edition, and sales channel. Neither tool is required for this course.
-- JAWS — official editions and pricing: https://www.freedomscientific.com/products/software/jaws/
-- ZoomText — product, trial, and licensing: https://www.freedomscientific.com/products/software/zoomtext/
+**Paid professional options (terms checked December 5, 2026):** JAWS offers Professional licenses for organizations and a free trial; its current official page does not publish a universal Professional price, so request current pricing through the portal or an authorized dealer. ZoomText is commercial; its demonstration mode runs for 40 minutes and can be restarted after rebooting the computer. This is not a permanent free license. License pricing is provided by the vendor or an authorized dealer. Prices and terms may vary by country, taxes, edition, and sales channel. Neither tool is required for this course.
+- JAWS — editions, trial, and licensing: https://support.freedomscientific.com/Products/Blindness/Jaws/
+- JAWS — current downloads and releases: https://support.freedomscientific.com/Downloads/jaws
+- JAWS — release notes and fixes: https://support.freedomscientific.com/Downloads/JAWS/JAWSWhatsNew?version=2026
+- ZoomText — product, demo, and licensing: https://www.freedomscientific.com/products/software/zoomtext/
+- ZoomText — 40-minute demonstration mode FAQ: https://support.freedomscientific.com/Services/TrainingAndCertification/ZoomTextFAQs
 
 **Practice:** test keyboard navigation and a screen reader in your own environment. Ask each person about their preferences; no single tool works for everyone.
 
