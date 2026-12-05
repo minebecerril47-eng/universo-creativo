@@ -98,7 +98,7 @@ El permiso de edición permite modificar el contenido. Por eso debemos concederl
 
 También existe un rol de propietario o administrador, según la herramienta. Ese rol puede tener facultades adicionales para gestionar el archivo, sus permisos o su eliminación.
 
-Los nombres exactos y las capacidades cambian entre plataformas. En algunas herramientas, los permisos de una carpeta se heredan en sus archivos y subcarpetas; por eso hay que revisar también la carpeta principal. Antes de compartir, consulta qué permite cada opción en el servicio que utiliza tu organización.”
+Los nombres exactos cambian entre plataformas. Por ejemplo, Google Drive utiliza Lector, Comentarista y Editor. OneDrive puede mostrar Puede ver, Puede editar y Puede revisar; esta última opción solo aparece para tipos de archivo compatibles. En algunas herramientas, los permisos de una carpeta se heredan en sus archivos y subcarpetas; por eso hay que revisar también la carpeta principal. Antes de compartir, consulta qué permite cada opción en el servicio que utiliza tu organización.”
 
 ### Escena 6 · El principio de acceso mínimo (12:00–14:00)
 
@@ -328,6 +328,7 @@ Estas referencias son materiales de consulta. No se exige contratar un servicio 
 - [ ] Los ejemplos utilizan nombres y documentos ficticios.
 - [ ] La explicación diferencia lectura, comentario, edición y administración.
 - [ ] Se explica el principio de acceso mínimo.
+- [ ] Se revisan los permisos heredados desde la carpeta principal.
 - [ ] No se concede ni modifica ningún permiso real durante la demostración.
 - [ ] La matriz de permisos y las respuestas están verificadas.
 - [ ] La rúbrica interna de POLO está separada de la versión del estudiante.
@@ -444,7 +445,7 @@ Edit permission allows someone to modify the content. We should grant it only to
 
 Some tools also have an owner or administrator role. Depending on the platform, that role may have additional powers to manage the file, its permissions, or its deletion.
 
-Exact names and capabilities vary between platforms. In some tools, folder permissions are inherited by files and subfolders, so you must also review the parent folder. Before sharing, check what each option allows in the service your organization uses.”
+Exact names vary by platform. For example, Google Drive uses Viewer, Commenter, and Editor. OneDrive may show Can view, Can edit, and Can review; the last option is available only for supported file types. In some tools, folder permissions are inherited by files and subfolders, so you must also review the parent folder. Before sharing, check what each option allows in the service your organization uses.”
 
 ### Scene 6 · The principle of least privilege (12:00–14:00)
 
