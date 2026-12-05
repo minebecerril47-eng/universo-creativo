@@ -58,7 +58,7 @@ Si no sabes quién administra el equipo o qué cambios están permitidos, detent
 
 En Windows, la sección de Windows Update permite consultar el estado de actualización. En macOS, la revisión se encuentra en Configuración del Sistema, dentro de General y Actualización de software; los nombres pueden variar según la versión. En Linux, las actualizaciones se administran mediante las herramientas de la distribución y el procedimiento definido por quien administra el equipo.
 
-Observar el estado no es lo mismo que instalar una actualización. En un dispositivo personal, sigue las indicaciones oficiales y realiza una copia de seguridad cuando corresponda. En un dispositivo de trabajo, respeta la ventana de mantenimiento y la política de TI. No fuerces reinicios ni interrumpas una actualización en curso.”
+Observar el estado no es lo mismo que instalar una actualización. En un dispositivo personal, sigue las indicaciones oficiales y realiza una copia de seguridad cuando corresponda. En un dispositivo de trabajo, respeta la ventana de mantenimiento y la política de TI. En Windows 11 24H2 o posterior, algunas organizaciones pueden definir ventanas de mantenimiento mediante directivas o administración de dispositivos; estas ventanas usan la hora local del equipo. No supongas que están configuradas ni que puedes cambiarlas: consulta al administrador. No fuerces reinicios ni interrumpas una actualización en curso.”
 
 ### Escena 4 · Bloqueo de pantalla y sesión (07:00–09:30)
 **En pantalla:** secuencia gráfica: persona se aleja → pantalla bloqueada → regreso → autenticación.
@@ -281,7 +281,7 @@ If you do not know who manages the device or which changes are allowed, stop and
 
 In Windows, Windows Update shows the update status. On macOS, check System Settings, then General and Software Update; menu names may vary by version. On Linux, updates are handled through the distribution's tools and the procedure established by the device administrator.
 
-Checking the status is not the same as installing an update. On a personal device, follow the official guidance and make a backup when appropriate. On a work device, follow the IT maintenance window and policy. Do not force a restart or interrupt an update that is already in progress.”
+Checking the status is not the same as installing an update. On a personal device, follow the official guidance and make a backup when appropriate. On a work device, follow the IT maintenance window and policy. On Windows 11 version 24H2 or later, organizations can define maintenance windows through policy or device management; these windows use the device's local time. Do not assume they are configured or that you may change them: check with the administrator. Do not force a restart or interrupt an update that is already in progress.”
 
 ### Scene 4 · Screen lock and user sessions (07:00–09:30)
 **On screen:** simple sequence: user steps away → screen locks → user returns → authentication.
@@ -464,6 +464,8 @@ Consultar estas fuentes oficiales durante la revisión técnica y antes de graba
 - Microsoft Support — Mantente protegido con la aplicación Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/stay-protected-with-the-windows-security-app
 - Microsoft Support — Firewall y protección de red en Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app
 - Microsoft Support — Seguridad del dispositivo en Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/device-security-in-the-windows-security-app
+- Microsoft Learn — aplicar ventanas de mantenimiento a actualizaciones de Windows 11 (función para versiones 24H2 y posteriores, mediante directivas/administración): https://learn.microsoft.com/en-us/windows/deployment/update/enforce-update-compliance-maintenance-windows
+- Microsoft Support — preguntas frecuentes de Windows Update y programación de reinicios: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq
 - Apple — Guía de seguridad de la plataforma (PDF oficial en inglés): https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
 - Ubuntu — Documentación oficial de seguridad (en inglés): https://documentation.ubuntu.com/security/
 
@@ -471,6 +473,8 @@ Consultar estas fuentes oficiales durante la revisión técnica y antes de graba
 - Microsoft Support — Stay protected with the Windows Security app: https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app
 - Microsoft Support — Firewall and network protection in Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app
 - Microsoft Support — Device security in Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app
+- Microsoft Learn — enforce update compliance with Windows 11 maintenance windows (24H2 and later, through policy/device management): https://learn.microsoft.com/en-us/windows/deployment/update/enforce-update-compliance-maintenance-windows
+- Microsoft Support — Windows Update FAQ and restart scheduling: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq
 - Apple — Apple Platform Security Guide: https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
 - Ubuntu — Official security documentation: https://documentation.ubuntu.com/security/
 
@@ -499,9 +503,9 @@ Estas fuentes sirven para consultar conceptos y procedimientos oficiales. No aut
 
 Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
 
-**Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/ · Jamf Now Free: hasta 3 dispositivos sin costo y sin límite de tiempo; usar solo dispositivos de prueba con autorización porque la inscripción cambia su administración: https://www.jamf.com/products/jamf-now/
+**Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/ · Jamf Now: hasta 3 dispositivos sin costo y sin límite de tiempo; al añadir más de 3 dispositivos, comienza la facturación; usar solo dispositivos de prueba con autorización porque la inscripción cambia su administración: https://www.jamf.com/products/jamf-now/
 
-**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** Microsoft Intune Plan 1: desde USD 8 por usuario/mes, con compromiso anual; también puede venir incluido en determinadas licencias de Microsoft 365 y Enterprise Mobility + Security. Jamf for Mac: USD 12.50 por dispositivo macOS/mes, facturado anualmente, mínimo de 25 dispositivos. Jamf Now: desde USD 4 por dispositivo/mes. Jamf publica una prueba de 14 días; no es un plan gratuito permanente. Los importes, requisitos, impuestos y disponibilidad pueden cambiar por región y contrato. Ninguna de estas herramientas se necesita para la práctica básica.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** Microsoft Intune Plan 1: desde USD 8 por usuario/mes, con compromiso anual; también puede venir incluido en determinadas licencias de Microsoft 365 y Enterprise Mobility + Security. Jamf for Mac: USD 12.50 por dispositivo macOS/mes, facturado anualmente, mínimo de 25 dispositivos. Jamf Now: desde USD 4 por dispositivo/mes. Los importes, requisitos, impuestos y disponibilidad pueden cambiar por región y contrato. Ninguna de estas herramientas se necesita para la práctica básica.
 - Microsoft Intune — planes y precios: https://www.microsoft.com/security/business/microsoft-intune-pricing
 - Jamf — precios para empresas: https://www.jamf.com/pricing/
 
@@ -516,9 +520,9 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
 
-**Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/ · Jamf Now Free: up to 3 devices at no cost with no time limit; use only authorized test devices because enrollment changes device management: https://www.jamf.com/products/jamf-now/
+**Free practice:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (free training; Learn sandboxes are no longer available and some Azure exercises require a subscription; they are not required for this practice): https://learn.microsoft.com/training/ · Jamf Now: up to 3 devices at no cost with no time limit; billing begins when more than 3 devices are added; use only authorized test devices because enrollment changes device management: https://www.jamf.com/products/jamf-now/
 
-**Paid professional options (published prices checked December 5, 2026):** Microsoft Intune Plan 1: starting at USD 8 per user/month, billed yearly; it is also included in some Microsoft 365 and Enterprise Mobility + Security licenses. Jamf for Mac: USD 12.50 per macOS device/month, billed annually, with a 25-device minimum. Jamf Now: starting at USD 4 per device/month. Jamf lists a 14-day trial; this is not a permanent free plan. Prices, requirements, taxes, and regional availability may change. None of these tools is required for the basic practice.
+**Paid professional options (published prices checked December 5, 2026):** Microsoft Intune Plan 1: starting at USD 8 per user/month, billed yearly; it is also included in some Microsoft 365 and Enterprise Mobility + Security licenses. Jamf for Mac: USD 12.50 per macOS device/month, billed annually, with a 25-device minimum. Jamf Now: starting at USD 4 per device/month. Prices, requirements, taxes, and regional availability may change. None of these tools is required for the basic practice.
 - Microsoft Intune — plans and pricing: https://www.microsoft.com/security/business/microsoft-intune-pricing
 - Jamf — business pricing: https://www.jamf.com/pricing/
 
