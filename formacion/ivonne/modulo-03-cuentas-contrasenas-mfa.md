@@ -622,3 +622,18 @@ These references support lesson preparation. The academy must check that each re
 ---
 
 **Module status:** complete first-draft script in English (US). Pending pedagogical review, verification of official references, and POLO approval before recording or publication.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Cuentas, contraseñas y autenticación multifactor
+
+Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+
+**Práctica gratuita:** Microsoft Authenticator: https://www.microsoft.com/security/mobile-authenticator-app · Google Authenticator: https://support.google.com/accounts/answer/1066447 · Bitwarden (plan personal y límites): https://bitwarden.com/pricing/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+
+**Opciones profesionales de pago:** Microsoft Entra ID (capacidades avanzadas según licencia): https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Bitwarden Teams/Enterprise: https://bitwarden.com/business/
+
+**Actividad:** activar MFA solo en cuenta propia de prueba. Guardar códigos de recuperación de forma segura; nunca entregarlos ni incluirlos en ejercicios.
+
+**Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
