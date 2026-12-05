@@ -120,7 +120,7 @@ Cuatro tickets ficticios:
 - T-803: incidencia escalada y pendiente de actualización técnica.
 - T-804: acción completada y confirmación del usuario pendiente.
 
-Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato que falta y criterio de cierre. Para T-804, crea dos finales alternativos: confirmación positiva y problema persistente.
+Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato que falta, criterio de cierre, última actualización (fecha/hora/zona), canal preferido y próxima actualización (fecha/hora o evento confirmado). Para T-804, crea dos finales alternativos: confirmación positiva y problema persistente.
 
 **Entregable:** historial de cuatro tickets, seis plantillas de mensajes, dos registros de cierre y una fecha/hora o evento para la próxima actualización de cada caso.
 
@@ -151,6 +151,18 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 
 ## 5. Accesibilidad, privacidad y referencias
 
+- Entregar plantillas y registros en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Usar lenguaje claro, párrafos breves, títulos descriptivos y enlaces cuyo propósito se entienda fuera de contexto.
+- Preguntar qué canal y formato prefiere la persona; no asumir que todas usan el mismo medio.
+- No depender solo del color, iconos o posición para comunicar estado.
+- Para personas invidentes, describir verbalmente información visual relevante y ofrecer alternativas textuales; para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa.
+- No mostrar conversaciones internas, nombres, correos, datos de clientes ni capturas privadas.
+- No solicitar contraseñas, códigos MFA, tokens ni documentos personales.
+- Registrar solo la información necesaria y seguir la política de conservación.
+- No cerrar como resuelto sin verificación; el cierre por falta de respuesta depende de una política autorizada.
+
+**Referencias oficiales**
 - Microsoft Support — crear formularios con Microsoft Forms: https://support.microsoft.com/es-es/forms/create-a-form
 - Google Docs Editors Help — editar formularios de Google: https://support.google.com/docs/answer/2839737?hl=es-419
 - Freshdesk Support — responder y actualizar tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
@@ -280,7 +292,7 @@ Four fictional tickets:
 - T-803: escalated incident awaiting a technical update.
 - T-804: action completed; user confirmation pending.
 
-For each, record actual status, next step, owner, message, missing information, and closure criteria. For T-804, write two possible outcomes: positive confirmation and issue persists.
+For each, record actual status, next step, owner, message, missing information, closure criteria, last update (date/time/time zone), preferred channel, and next update (confirmed date/time or event). For T-804, write two possible outcomes: positive confirmation and issue persists.
 
 **Deliverable:** four ticket histories, six message templates, two closure records, and a date/time or event for the next update in each case.
 
@@ -311,6 +323,18 @@ For each, record actual status, next step, owner, message, missing information, 
 
 ## 5. Accessibility, privacy, and references
 
+- Provide templates and records in a screen-reader-friendly format, with structured headings, labeled fields, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Use clear language, short paragraphs, descriptive headings, and links whose purpose is clear out of context.
+- Ask which channel and format the person prefers; do not assume everyone uses the same medium.
+- Do not rely only on color, icons, or position to communicate status.
+- Verbally describe relevant visual information for blind people and provide text alternatives; provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Do not show internal conversations, names, email addresses, customer data, or private screenshots.
+- Do not request passwords, MFA codes, tokens, or personal documents.
+- Record only necessary information and follow the retention policy.
+- Do not mark an issue as solved without verification; closure for no response depends on an authorized policy.
+
+**Official references**
 - Microsoft Support — create a form with Microsoft Forms: https://support.microsoft.com/en-us/forms/create-a-form
 - Google Docs Editors Help — edit Google Forms: https://support.google.com/docs/answer/2839737?hl=en
 - Freshdesk Support — process and reply to tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
