@@ -546,3 +546,18 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 **Actividad:** resolver escenario simulado o red propia. Capturar tráfico solo en redes autorizadas; las capturas pueden contener información sensible.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
+
+
+---
+
+## 11. Practice platforms and professional tools · Basic connectivity and networking
+
+Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
+
+**Free practice:** Wireshark (open source): https://www.wireshark.org/ · Cloudflare Learning Center (DNS and networking): https://www.cloudflare.com/learning/ · Ubuntu Server Docs: https://documentation.ubuntu.com/server/ · Microsoft Learn: https://learn.microsoft.com/training/
+
+**Professional/commercial options:** Cisco Networking Academy (some programs or certifications may cost money): https://www.netacad.com/ · Cisco Networking: https://www.cisco.com/
+
+**Practice:** troubleshoot a simulated scenario or your own network. Capture traffic only on networks you are authorized to inspect; captures may contain sensitive information.
+
+**Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
