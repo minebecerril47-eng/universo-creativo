@@ -750,7 +750,7 @@ These sources are starting points for lesson preparation. They do not guarantee 
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Atención accesible y comunicación respetuosa
+## 9. Plataformas para practicar y herramientas profesionales · Atención accesible y comunicación respetuosa
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
@@ -767,7 +767,7 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 ---
 
-## 11. Practice platforms and professional tools · Accessible support and respectful communication
+## 10. Practice platforms and professional tools · Accessible support and respectful communication
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
