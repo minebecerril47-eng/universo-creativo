@@ -591,7 +591,7 @@ These are reference resources. Students do not need to create an account or purc
 
 Separamos los recursos gratuitos de práctica de las soluciones comerciales. Funciones, precios, licencias y disponibilidad regional cambian: comprueba siempre la página oficial antes de recomendar o contratar. No es necesario comprar herramientas para completar la práctica básica.
 
-**Práctica gratuita:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox para laboratorios locales: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (formación gratuita; laboratorios cloud pueden requerir suscripción): https://learn.microsoft.com/training/
+**Práctica gratuita:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox para laboratorios locales: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción): https://learn.microsoft.com/training/
 
 **Opciones profesionales/comerciales:** Red Hat Enterprise Linux y soporte empresarial: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
 
@@ -606,7 +606,7 @@ Separamos los recursos gratuitos de práctica de las soluciones comerciales. Fun
 
 Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
 
-**Free practice:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox for local labs: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (free training; some cloud labs may require a subscription): https://learn.microsoft.com/training/
+**Free practice:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox for local labs: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription): https://learn.microsoft.com/training/
 
 **Professional/commercial options:** Red Hat Enterprise Linux and enterprise support: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
 
