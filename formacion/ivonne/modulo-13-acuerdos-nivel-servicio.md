@@ -535,7 +535,9 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Confirmar qué funciones SLA incluye cada plan y región.
 - ServiceNow ITSM: plataforma empresarial con precio por cotización; el costo depende de productos, usuarios, módulos y contrato.
-No se necesita contratar una plataforma para resolver los cálculos del ejercicio. Los importes y límites pueden cambiar por región, impuestos y fecha.**Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
+No se necesita contratar una plataforma para resolver los cálculos del ejercicio. Los importes y límites pueden cambiar por región, impuestos y fecha.
+
+**Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
 
@@ -554,6 +556,8 @@ Free resources support practice; commercial products may add support, administra
 **Paid professional options (published prices checked December 5, 2026):**
 - Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Confirm which SLA features are included in each plan and region.
 - ServiceNow ITSM: enterprise platform with quote-based pricing; cost depends on products, users, modules, and contract.
-You do not need to purchase a platform to complete the exercise calculations. Prices and limits may change by region, taxes, and date.**Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
+You do not need to purchase a platform to complete the exercise calculations. Prices and limits may change by region, taxes, and date.
+
+**Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
 
 **Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
