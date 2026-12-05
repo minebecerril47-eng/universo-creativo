@@ -99,15 +99,20 @@ Recuerda: proteger, documentar y pedir apoyo. ¡Hasta el siguiente módulo!”
 ## 2. Práctica del estudiante
 
 Dispositivo ficticio DEV-204:
-- actualizaciones: pendiente;
-- bloqueo de pantalla: confirmado;
-- cifrado: no confirmado;
-- protección: alerta de revisión;
-- propietario por rol: equipo de dispositivos.
+- Actualizaciones: pendiente.
+- Bloqueo de pantalla: confirmado.
+- Cifrado: no confirmado.
+- Protección: alerta de revisión; no se ha confirmado una amenaza.
+- Propietario por rol: equipo de dispositivos.
 
-**Casos:** alerta de protección, dispositivo extraviado y solicitud de código de autenticación.
+**Casos**
+A. **Alerta de protección:** el panel de seguridad muestra “Revisión recomendada” para una aplicación de demostración. La persona no ha abierto ni instalado nada y no se conoce la causa. Registrar el mensaje no sensible y escalar; no descartar la alerta ni desactivar protección.
+B. **Dispositivo extraviado:** DEV-204 no aparece después de una entrega autorizada. No se ha confirmado robo ni ubicación. Notificar al equipo responsable por el canal oficial; no rastrear, bloquear ni borrar el dispositivo por cuenta propia.
+C. **Solicitud de código:** una persona recibe un mensaje inesperado que solicita su código de autenticación. No ha compartido el código. No responder ni compartirlo; reportar el mensaje al canal de seguridad y conservar únicamente los datos mínimos permitidos.
 
-**Entrega:** checklist, clasificación de señales, acciones permitidas/prohibidas, reporte inicial y canal de escalamiento.
+**Tareas:** clasificar cada señal, separar hechos de hipótesis, indicar acciones permitidas/prohibidas, redactar el reporte inicial y elegir el canal de escalamiento. No se ejecuta malware, no se desactiva protección y no se modifica un dispositivo real.
+
+**Entrega:** checklist DEV-204, tres decisiones justificadas y tres reportes iniciales breves.
 
 ## 3. Plantilla de reporte
 
@@ -136,11 +141,24 @@ Dispositivo ficticio DEV-204:
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Narrar alertas; subtítulos y transcripción; no usar color como única señal.
-- Datos ficticios; no exponer configuración real.
-- NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
-- Microsoft Security documentation: https://learn.microsoft.com/es-es/security/
-- Apple Platform Security: https://support.apple.com/guide/security/welcome/web
+- Entregar checklist y reportes en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente alertas, estados y pasos relevantes para personas invidentes; no depender solo de iconos o colores.
+- Para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
+- Usar únicamente datos, dispositivos y alertas ficticios.
+- No mostrar nombres, números de serie, direcciones IP, ubicación exacta, claves ni información de clientes.
+- No abrir enlaces sospechosos, borrar evidencia, desactivar defensas, ejecutar malware ni escanear dispositivos ajenos.
+- El aislamiento, bloqueo remoto, borrado o investigación forense corresponden al equipo autorizado y al procedimiento aprobado.
+
+**Referencias oficiales**
+- NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
+- Microsoft Defender for Business — funciones y protección de endpoints: https://www.microsoft.com/es-mx/security/business/endpoint-security/microsoft-defender-business
+- Microsoft — Seguridad de Windows: https://support.microsoft.com/es-es/windows/seguridad-de-windows
+- CISA — reconocer y reportar phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+- CISA — guía de respuesta y recuperación ante ransomware: https://www.cisa.gov/stopransomware/ransomware-guide
+- Apple — seguridad de la plataforma: https://support.apple.com/es-mx/guide/security/welcome/web
+- ClamAV — documentación oficial: https://docs.clamav.net/
+- Wazuh — documentación oficial: https://documentation.wazuh.com/current/
 
 ## 6. Control de producción
 - [x] Guion ES/EN-US, checklist, casos y rúbrica.
@@ -241,15 +259,20 @@ Remember: protect, document, and ask for help. See you in the next module!”
 ## 2. Learner practice
 
 Fictional device DEV-204:
-- updates: pending;
-- screen lock: confirmed;
-- encryption: not confirmed;
-- protection: review alert;
-- role-based owner: device team.
+- Updates: pending.
+- Screen lock: confirmed.
+- Encryption: not confirmed.
+- Protection: review alert; no threat has been confirmed.
+- Role-based owner: device team.
 
-**Cases:** protection alert, lost device, and authentication-code request.
+**Cases**
+A. **Protection alert:** the security dashboard displays “Review recommended” for a demo application. The person has not opened or installed anything, and the cause is unknown. Record the non-sensitive message and escalate; do not dismiss the alert or disable protection.
+B. **Missing device:** DEV-204 cannot be located after an authorized handoff. Theft and location have not been confirmed. Notify the responsible team through the official channel; do not track, lock, or wipe the device yourself.
+C. **Code request:** a person receives an unexpected message asking for an authentication code. They have not shared it. Do not reply or share the code; report the message through the security channel and preserve only the minimum permitted details.
 
-**Deliverable:** checklist, signal classification, permitted/prohibited actions, initial report, and escalation channel.
+**Tasks:** classify each signal, separate facts from hypotheses, state permitted/prohibited actions, write the initial report, and select the escalation channel. Do not run malware, disable protection, or change a real device.
+
+**Deliverable:** DEV-204 checklist, three justified decisions, and three short initial reports.
 
 ## 3. Report template
 
@@ -278,11 +301,24 @@ Fictional device DEV-204:
 
 ## 5. Accessibility, privacy, and references
 
-- Narrate alerts; captions and transcript; never use color as the only signal.
-- Fictional data; do not expose real configurations.
-- NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
-- Microsoft Security documentation: https://learn.microsoft.com/en-us/security/
-- Apple Platform Security: https://support.apple.com/guide/security/welcome/web
+- Provide checklists and reports in a screen-reader-friendly format, with structured headings, labeled fields, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Verbally describe alerts, statuses, and relevant steps for blind people; do not rely only on icons or color.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use fictional data, devices, and alerts only.
+- Do not show names, serial numbers, IP addresses, exact locations, keys, or customer information.
+- Do not open suspicious links, delete evidence, disable defenses, run malware, or scan devices you do not own or administer.
+- Isolation, remote lock, wiping, or forensic investigation belong to the authorized team and approved procedure.
+
+**Official references**
+- NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
+- Microsoft Defender for Business — endpoint protection features: https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business
+- Microsoft — Windows Security: https://support.microsoft.com/en-us/windows/security
+- CISA — recognize and report phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+- CISA — ransomware response and recovery guide: https://www.cisa.gov/stopransomware/ransomware-guide
+- Apple — Platform Security: https://support.apple.com/guide/security/welcome/web
+- ClamAV — official documentation: https://docs.clamav.net/
+- Wazuh — official documentation: https://documentation.wazuh.com/current/
 
 ## 6. Production control
 - [x] ES/EN-US script, checklist, cases, and rubric.
@@ -299,11 +335,16 @@ Fictional device DEV-204:
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
-**Práctica gratuita:** Microsoft Security y Windows Security: https://www.microsoft.com/security · ClamAV (antivirus de código abierto): https://www.clamav.net/ · Wazuh (seguridad y monitoreo de código abierto): https://wazuh.com/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+**Práctica gratuita y recursos abiertos (condiciones consultadas el 5 de diciembre de 2026):**
+- Windows Security: protección integrada en Windows; disponibilidad y controles dependen de la edición y administración del dispositivo: https://support.microsoft.com/es-es/windows/seguridad-de-windows
+- ClamAV: antivirus de código abierto y gratuito; requiere configuración y no sustituye por sí solo una solución empresarial administrada: https://www.clamav.net/
+- Wazuh: plataforma de código abierto para monitoreo y detección; requiere servidor, agentes, configuración, mantenimiento y personal técnico: https://wazuh.com/
+- CISA Secure Our World: recursos educativos gratuitos, no una herramienta de protección de endpoints: https://www.cisa.gov/secure-our-world
 
-**Opciones profesionales de pago:** Microsoft Defender for Business: https://www.microsoft.com/security/business/microsoft-defender-business · CrowdStrike Falcon: https://www.crowdstrike.com/products/falcon-platform/
-
-**Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Microsoft Defender for Business: USD 3 por usuario/mes con facturación anual; hasta 300 usuarios y hasta 5 dispositivos por usuario, antes de impuestos.
+- CrowdStrike Falcon Go: USD 7.99 por dispositivo/mes con facturación mensual o USD 59.99 por dispositivo/año; compras limitadas a 100 dispositivos. La prueba gratis no es una licencia permanente.
+Los precios pueden variar por región, impuestos y promociones. No se necesita instalar ni comprar herramientas para completar los casos ficticios.**Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
 
 **Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
 
@@ -314,10 +355,15 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
-**Free practice:** Microsoft Security and Windows Security: https://www.microsoft.com/security · ClamAV (open-source antivirus): https://www.clamav.net/ · Wazuh (open-source security monitoring): https://wazuh.com/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+**Free practice and open resources (terms checked December 5, 2026):**
+- Windows Security: built-in Windows protection; availability and controls depend on device edition and management: https://support.microsoft.com/en-us/windows/security
+- ClamAV: free, open-source antivirus; requires configuration and does not replace a managed enterprise solution by itself: https://www.clamav.net/
+- Wazuh: open-source monitoring and detection platform; requires a server, agents, configuration, maintenance, and technical staff: https://wazuh.com/
+- CISA Secure Our World: free educational resources, not an endpoint protection tool: https://www.cisa.gov/secure-our-world
 
-**Paid professional options:** Microsoft Defender for Business: https://www.microsoft.com/security/business/microsoft-defender-business · CrowdStrike Falcon: https://www.crowdstrike.com/products/falcon-platform/
-
-**Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
+**Paid professional options (published prices checked December 5, 2026):**
+- Microsoft Defender for Business: USD 3 per user/month billed annually; up to 300 users and up to 5 devices per user, before tax.
+- CrowdStrike Falcon Go: USD 7.99 per device/month billed monthly or USD 59.99 per device/year; purchases are limited to 100 devices. The free trial is not a permanent license.
+Prices may vary by region, taxes, and promotions. You do not need to install or buy tools to complete the fictional cases.**Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
 
 **Professional rule:** use fictional scenarios and data. Respect licenses, authorization, and security policies. Never publish internal information, personal data, or credentials.
