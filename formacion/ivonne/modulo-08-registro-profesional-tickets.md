@@ -751,3 +751,18 @@ These are vendor documentation pages, not certification that a specific feature 
 - [ ] Prueba de accesibilidad y control de calidad.
 
 **Estado del módulo:** primera versión completa del guion bilingüe, pendiente de revisión y aprobación antes de grabación o publicación.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Registro profesional de tickets
+
+Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
+
+**Práctica gratuita:** GLPI (gestión de servicios y activos, software libre): https://glpi-project.org/ · osTicket (sistema de tickets de código abierto): https://osticket.com/ · Jira Service Management (consultar alcance vigente de su edición gratuita): https://www.atlassian.com/software/jira/service-management
+
+**Opciones profesionales de pago:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · Zendesk: https://www.zendesk.com/pricing/
+
+**Actividad:** crear tickets ficticios con categoría, impacto, prioridad, responsable, estado y consentimiento. No cargar datos de clientes reales en cuentas de práctica.
+
+**Privacidad:** utiliza únicamente casos ficticios. No cargues datos personales, contraseñas, adjuntos de clientes ni información interna en servicios externos sin autorización y revisión de políticas.
