@@ -294,8 +294,10 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 - Incluir subtítulos sincronizados y transcripción íntegra en español.
 - Describir verbalmente diagramas, estados y elementos relevantes; no depender solo de colores o sonidos.
 - Utilizar texto grande, contraste suficiente y una instrucción principal por pantalla.
-- Ofrecer instrucciones compatibles con teclado y lector de pantalla.
-- Preparar alternativas equivalentes para personas invidentes o con discapacidad auditiva.
+- Entregar las tres fichas en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente los ejemplos, mensajes y estados para personas invidentes; no depender solo de iconos o colores.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no depender solo de instrucciones habladas.
 - Usar lenguaje neutral, respetuoso y libre de culpabilización.
 - Mostrar únicamente nombres, fechas y resultados sintéticos.
 - No pedir contraseñas, códigos, tokens, datos personales ni direcciones IP internas.
@@ -304,13 +306,23 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 
 ## 7. Referencias oficiales para preparar la clase
 
-Consultar documentación vigente antes de grabar. Las rutas y los procedimientos varían por plataforma y organización.
+Consultar documentación oficial vigente antes de grabar. Estas fuentes sirven para que la docente identifique rutas de soporte; no convierten la recuperación de cuentas ni los solucionadores automáticos en ejercicios obligatorios para el alumnado.
 
-- Microsoft Support — Solucionar problemas de conexión Wi-Fi en Windows: https://support.microsoft.com/es-es/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
-- Apple Support — Si la Mac no se conecta a internet mediante Wi-Fi: https://support.apple.com/en-us/101588 (recurso en inglés)
-- Ayuda de Android — Solucionar problemas de conexión a Internet: https://support.google.com/android/answer/2651367?hl=es
+**Español — fuentes para preparar la clase**
+- Microsoft Support — Solucionadores de problemas de Windows (Obtener ayuda): https://support.microsoft.com/es-es/support/get-help/windows-troubleshooters
+- Microsoft Support — No puedo iniciar sesión en mi cuenta Microsoft: https://support.microsoft.com/es-es/accounts-billing/manage/i-can-t-sign-in-to-my-microsoft-account
+- Ayuda de Cuenta de Google — Configurar opciones de recuperación (para cuentas personales; las cuentas de trabajo o escuela deben consultar a su administrador): https://support.google.com/accounts/answer/183723?hl=es-419
+- Soporte técnico de Apple — Si una app en tu Mac deja de responder, se cierra inesperadamente o no se abre: https://support.apple.com/es-mx/102152
+- Ubuntu — Ayuda y documentación: https://help.ubuntu.com/
 
-Estas referencias son recursos de consulta, no instrucciones para modificar redes de terceros. El estudiante solo debe ejecutar comprobaciones autorizadas y no invasivas.
+**English (US) — lesson preparation references**
+- Microsoft Support — Windows troubleshooters: https://support.microsoft.com/en-us/support/get-help/windows-troubleshooters
+- Microsoft Support — I can't sign in to my Microsoft account: https://support.microsoft.com/en-us/accounts-billing/manage/i-can-t-sign-in-to-my-microsoft-account
+- Google Account Help — Set up recovery options (personal accounts; work or school accounts should contact their administrator): https://support.google.com/accounts/answer/183723?hl=en
+- Apple Support — If an app on your Mac stops responding, closes unexpectedly, or won't open: https://support.apple.com/en-us/102152
+- Ubuntu — Help and documentation: https://help.ubuntu.com/
+
+Estas páginas pueden incluir acciones correctivas, recuperación de cuentas, reinicios o reinstalaciones. No deben ejecutarse en un equipo compartido ni en una cuenta administrada sin autorización, procedimiento y evaluación del impacto. Nunca se deben solicitar al estudiante contraseñas, códigos, datos de recuperación ni acceso a cuentas reales.
 
 ## 8. Lista de aprobación antes de grabar
 
@@ -614,8 +626,10 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 - Include synchronized captions and a complete English transcript.
 - Verbally describe diagrams, status changes, and relevant screen elements; do not rely only on colors or sounds.
 - Use large text, sufficient contrast, and one main instruction per screen.
-- Provide keyboard- and screen-reader-friendly instructions.
-- Provide equivalent alternatives for blind people or people with hearing disabilities.
+- Provide the three worksheets in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Verbally describe examples, messages, and states for blind people; do not rely on icons or color alone.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities; do not rely on spoken instructions alone.
 - Use neutral, respectful language that does not blame the user.
 - Show only synthetic names, dates, and results.
 - Never request passwords, codes, tokens, personal data, or internal IP addresses.
@@ -672,9 +686,12 @@ These references are for consultation, not permission to modify third-party netw
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
-**Práctica gratuita:** Microsoft Sysinternals: https://learn.microsoft.com/sysinternals/ · Windows Troubleshooting: https://support.microsoft.com/windows · Ubuntu Help: https://help.ubuntu.com/ · GLPI (software libre, requiere instalación y mantenimiento): https://glpi-project.org/
+**Práctica gratuita:** LibreOffice Writer y Calc para crear fichas y tablas sin subir datos: https://www.libreoffice.org/download/download-libreoffice/ · Microsoft Windows Get Help (solo con autorización; algunos solucionadores pueden cambiar ajustes): https://support.microsoft.com/es-es/support/get-help/windows-troubleshooters · Apple Support y Google Account Help como documentación de consulta, sin introducir datos reales del alumnado · Ubuntu Help: https://help.ubuntu.com/ · GLPI (software libre, pero requiere instalación, configuración y mantenimiento; opcional): https://glpi-project.org/ · Microsoft Sysinternals (herramientas avanzadas para demostración docente en laboratorio, no necesarias para principiantes): https://learn.microsoft.com/sysinternals/
 
-**Opciones profesionales de pago:** Atera: https://www.atera.com/pricing/ · NinjaOne: https://www.ninjaone.com/pricing/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):** Atera cobra por técnico, no por dispositivo; cada licencia de técnico cubre dispositivos y clientes ilimitados, y el precio exacto se consulta en su cotizador oficial. NinjaOne publica un rango orientativo de USD 1.50 por endpoint/mes en instalaciones de 10,000 dispositivos hasta USD 3.75 por endpoint/mes para 50 o menos; depende de región y productos contratados. NinjaOne ofrece prueba de 14 días, no un plan gratuito permanente. Ninguna de estas plataformas se necesita para las fichas del curso.
+- Atera — modelo de precios por técnico: https://support.atera.com/hc/es/articles/209358127--Cu%C3%A1l-es-su-modelo-de-precios
+- Atera — planes y precios: https://www.atera.com/pricing/
+- NinjaOne — precios y condiciones: https://www.ninjaone.com/es/precios/
 
 **Actividad:** documentar hipótesis, evidencias y próximos pasos en un caso ficticio. No recopilar registros personales ni ejecutar herramientas invasivas sin autorización.
 
@@ -687,9 +704,12 @@ Los recursos gratuitos sirven para practicar y aprender; las ediciones comercial
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
-**Free practice:** Microsoft Sysinternals: https://learn.microsoft.com/sysinternals/ · Windows troubleshooting: https://support.microsoft.com/windows · Ubuntu Help: https://help.ubuntu.com/ · GLPI (free software; installation and maintenance required): https://glpi-project.org/
+**Free practice:** LibreOffice Writer and Calc for creating records and tables without uploading data: https://www.libreoffice.org/download/download-libreoffice/ · Microsoft Windows Get Help (authorized use only; some troubleshooters may change settings): https://support.microsoft.com/en-us/support/get-help/windows-troubleshooters · Apple Support and Google Account Help as reference documentation only; do not enter real learner data · Ubuntu Help: https://help.ubuntu.com/ · GLPI (free software, but installation, configuration, and maintenance are required; optional): https://glpi-project.org/ · Microsoft Sysinternals (advanced tools for instructor-led demonstrations in a lab; not required for beginners): https://learn.microsoft.com/sysinternals/
 
-**Paid professional options:** Atera: https://www.atera.com/pricing/ · NinjaOne: https://www.ninjaone.com/pricing/
+**Paid professional options (published pricing checked December 5, 2026):** Atera charges per technician, not per device; each technician license covers unlimited devices and customers, and the exact price is provided through its official pricing process. NinjaOne publishes an indicative range of USD 1.50 per endpoint/month at 10,000 devices up to USD 3.75 per endpoint/month for 50 or fewer; pricing varies by region and products purchased. NinjaOne offers a 14-day trial, not a permanent free plan. Neither platform is required for the course worksheets.
+- Atera — per-technician pricing model: https://support.atera.com/hc/en-us/articles/209358127-What-is-your-pricing-model
+- Atera — plans and pricing: https://www.atera.com/pricing/
+- NinjaOne — pricing and terms: https://www.ninjaone.com/pricing/
 
 **Practice:** document hypotheses, evidence, and next steps in a fictional case. Do not collect personal logs or run invasive tools without authorization.
 
