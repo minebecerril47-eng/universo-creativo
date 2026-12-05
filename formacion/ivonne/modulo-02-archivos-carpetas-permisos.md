@@ -98,7 +98,7 @@ El permiso de edición permite modificar el contenido. Por eso debemos concederl
 
 También existe un rol de propietario o administrador, según la herramienta. Ese rol puede tener facultades adicionales para gestionar el archivo, sus permisos o su eliminación.
 
-Los nombres exactos y las capacidades cambian entre plataformas. Antes de compartir, revisa qué permite cada opción en el servicio que utiliza tu organización.”
+Los nombres exactos y las capacidades cambian entre plataformas. En algunas herramientas, los permisos de una carpeta se heredan en sus archivos y subcarpetas; por eso hay que revisar también la carpeta principal. Antes de compartir, consulta qué permite cada opción en el servicio que utiliza tu organización.”
 
 ### Escena 6 · El principio de acceso mínimo (12:00–14:00)
 
@@ -303,7 +303,10 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 - Leer en voz alta los nombres de carpetas y permisos que aparezcan en pantalla.
 - No depender exclusivamente de colores o iconos para distinguir niveles de acceso.
 - Utilizar tablas con encabezados claros y texto legible.
-- Explicar las acciones también en formato escrito para personas invidentes o con discapacidad auditiva.
+- Entregar la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Comprobar que la actividad puede recorrerse con teclado y que el foco es visible.
+- Describir verbalmente la estructura de carpetas, los permisos y los cambios relevantes de pantalla para personas invidentes; no depender de iconos o colores sin texto.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no comunicar instrucciones solo mediante voz o sonidos.
 - Mantener el ritmo de demostración pausado y permitir que se lea cada nombre.
 - Proporcionar una versión descargable de la plantilla.
 - No utilizar capturas que expongan correos, nombres, documentos o enlaces reales.
@@ -312,9 +315,9 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 Consultar la documentación vigente antes de grabar. Las funciones y nombres de permisos pueden cambiar según el producto, el tipo de cuenta y la configuración de una organización.
 
-- Microsoft Support — compartir archivos y carpetas en OneDrive: https://support.microsoft.com/onedrive
-- Google Drive Help — compartir archivos desde Google Drive: https://support.google.com/drive/
-- Apple Support — organizar archivos en Mac: https://support.apple.com/guide/mac-help/
+- Microsoft Support — compartir archivos y carpetas en OneDrive: https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive
+- Ayuda de Google Drive — compartir y administrar el acceso a archivos y carpetas: https://support.google.com/drive/answer/7166529?hl=es-MX
+- Apple — organizar archivos en carpetas en el Mac: https://support.apple.com/es-mx/guide/mac-help/mh26885/27/mac/27
 
 Estas referencias son materiales de consulta. No se exige contratar un servicio ni crear una cuenta para completar la actividad. La academia debe comprobar la página específica de permisos del producto que se muestre en el video antes de grabarlo.
 
@@ -441,7 +444,7 @@ Edit permission allows someone to modify the content. We should grant it only to
 
 Some tools also have an owner or administrator role. Depending on the platform, that role may have additional powers to manage the file, its permissions, or its deletion.
 
-Exact names and capabilities vary between platforms. Before sharing, check what each option allows in the service your organization uses.”
+Exact names and capabilities vary between platforms. In some tools, folder permissions are inherited by files and subfolders, so you must also review the parent folder. Before sharing, check what each option allows in the service your organization uses.”
 
 ### Scene 6 · The principle of least privilege (12:00–14:00)
 
@@ -690,7 +693,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 **Opciones profesionales de pago:** Microsoft 365 para empresas: https://www.microsoft.com/microsoft-365/business · Google Workspace y sus planes: https://workspace.google.com/pricing.html
 
-**Actividad:** crear estructura ficticia, practicar permisos localmente y documentar lectura, edición y uso compartido. No usar datos personales.
+**Actividad:** crear la estructura ficticia localmente y simular los permisos en la matriz. No hace falta crear cuentas, compartir enlaces ni cambiar permisos reales para completar la clase.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
 
@@ -705,6 +708,6 @@ Free resources are suitable for learning and practice; commercial products may a
 
 **Paid professional options:** Microsoft 365 for business: https://www.microsoft.com/microsoft-365/business · Google Workspace plans: https://workspace.google.com/pricing.html
 
-**Practice:** create a fictional folder structure, test permissions locally, and document read, edit, and sharing access. Do not use personal data.
+**Practice:** create the fictional folder structure locally and simulate the permissions in the matrix. You do not need to create accounts, share links, or change real permissions to complete the lesson.
 
 **Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
