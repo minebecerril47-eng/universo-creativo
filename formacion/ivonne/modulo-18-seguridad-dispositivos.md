@@ -291,3 +291,18 @@ Fictional device DEV-204:
 - [ ] Recording, captions, and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Seguridad de dispositivos y protección de endpoints
+
+Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
+
+**Práctica gratuita:** Microsoft Security y Windows Security: https://www.microsoft.com/security · ClamAV (antivirus de código abierto): https://www.clamav.net/ · Wazuh (seguridad y monitoreo de código abierto): https://wazuh.com/ · CISA Secure Our World: https://www.cisa.gov/secure-our-world
+
+**Opciones profesionales de pago:** Microsoft Defender for Business: https://www.microsoft.com/security/business/microsoft-defender-business · CrowdStrike Falcon: https://www.crowdstrike.com/products/falcon-platform/
+
+**Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
+
+**Regla profesional:** utiliza escenarios y datos ficticios. Respeta licencias, autorización y políticas de seguridad; no publiques información interna, datos personales ni credenciales.
