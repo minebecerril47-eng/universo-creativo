@@ -232,6 +232,9 @@ Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y A
 - Atlassian — gestión de incidentes y postmortems: https://www.atlassian.com/incident-management
 - GLPI — documentación de tickets y asistencia: https://help.glpi-project.org/documentation/modules/assistance
 - Freshservice — documentación de políticas y escalamiento: https://support.freshservice.com/support/solutions
+- Atlassian — precios y funciones actuales de Confluence: https://www.atlassian.com/es/software/confluence/pricing
+- Atlassian — cargos por uso, asignaciones y controles: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- Freshservice — planes y precios oficiales: https://www.freshworks.com/freshservice/pricing/
 - W3C WAI — estructura de páginas y encabezados: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
 ## 7. Control de producción
@@ -466,6 +469,9 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 - Atlassian — incident management and postmortems: https://www.atlassian.com/incident-management
 - GLPI — ticketing and assistance documentation: https://help.glpi-project.org/documentation/modules/assistance
 - Freshservice — policy and escalation documentation: https://support.freshservice.com/support/solutions
+- Atlassian — current Confluence pricing and features: https://www.atlassian.com/en/software/confluence/pricing
+- Atlassian — usage charges, allowances, and controls: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- Freshservice — official plans and pricing: https://www.freshworks.com/freshservice/pricing/
 - W3C WAI — page structure and headings: https://www.w3.org/WAI/tutorials/page-structure/headings/
 
 ## 7. Production control
@@ -491,8 +497,9 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - GitHub Pages: alojamiento estático gratuito para repositorios públicos en GitHub Free. El sitio publicado es público; no es para transacciones, e-commerce o SaaS. No publicar manuales internos, cuentas privadas ni material de pago: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Confluence Free: USD 0 hasta 10 usuarios y 2 GB; sin permisos personalizados por página/espacio. Standard es de pago, con permisos y almacenamiento ampliado; el precio depende del número de usuarios y la facturación.
-- Freshservice Starter: USD 19 por agente/mes anual; Growth: USD 49; Pro: USD 99; Enterprise: cotización.
+- Confluence Free: USD 0 hasta 10 usuarios y 2 GB; sin permisos personalizados por página/espacio. Incluye 50 pasos de automatización por suscripción/mes. Standard es de pago, desde USD 5.78 por usuario/mes visible, con permisos avanzados, 250 GB y 25 créditos Rovo por usuario/mes; Premium desde USD 11.16, con almacenamiento ilimitado y 70 créditos Rovo por usuario/mes. El precio final depende de usuarios y facturación.
+- Aviso Atlassian: desde el 3 de diciembre de 2026 algunas funciones medidas por uso, como automatización y créditos Rovo, pueden generar cargos sobre la asignación incluida si el pago por uso está habilitado. Revisar consumo y controles; no se necesitan estas funciones para el SOP.
+- Freshservice Starter: USD 19 por agente/mes anual; Growth: USD 49; Pro: USD 99; Enterprise: cotización. Freddy AI Copilot puede ser un complemento desde USD 29 por agente/mes en Pro y Enterprise.
 - ServiceNow ITSM: precio empresarial por cotización según módulos, usuarios y contrato.
 Los precios y límites pueden variar. No se necesita contratar una plataforma para completar el SOP ni el paquete de escalamiento.
 
@@ -514,8 +521,9 @@ Free resources allow learners to practice; commercial editions may add support, 
 - GitHub Pages: free static hosting for public repositories on GitHub Free. Published sites are public; it is not for transactions, e-commerce, or SaaS. Do not publish internal manuals, private accounts, or paid content: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Confluence Free: USD 0 for up to 10 users and 2 GB; no custom page/space permissions. Standard is paid, with permissions and expanded storage; pricing depends on user count and billing.
-- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: quote-based.
+- Confluence Free: USD 0 for up to 10 users and 2 GB; no custom page/space permissions. It includes 50 automation steps per subscription/month. Standard is paid, with a displayed starting rate of USD 5.78 per user/month, advanced permissions, 250 GB, and 25 Rovo credits per user/month; Premium starts at USD 11.16, with unlimited storage and 70 Rovo credits per user/month. Final pricing depends on user count and billing.
+- Atlassian notice: since December 3, 2026, some metered features, such as automation and Rovo credits, may incur charges beyond the included allowance when pay-as-you-go is enabled. Review usage and controls; these features are not needed for the SOP.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: quote-based. Freddy AI Copilot may be an add-on from USD 29 per agent/month on Pro and Enterprise.
 - ServiceNow ITSM: enterprise quote based on modules, users, and contract.
 Prices and limits may vary. You do not need to purchase a platform to complete the SOP or escalation package.
 
