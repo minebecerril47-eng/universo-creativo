@@ -226,7 +226,10 @@ A) Preguntar qué ajuste prefiere y proceder con consentimiento y política apli
 - Verificar los nombres actuales de los menús en cada sistema operativo antes de grabar.
 - Usar datos sintéticos y perfiles de demostración; nunca grabar cuentas personales.
 - No mostrar claves, tokens, códigos, números de serie ni datos de clientes.
-- Ofrecer instrucciones compatibles con teclado y lectores de pantalla, descripciones verbales y alternativas equivalentes para personas invidentes o con discapacidad auditiva.
+- Entregar la checklist y la ficha en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Describir verbalmente diagramas y cambios de pantalla para personas invidentes; no depender solo de iconos o colores.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no depender solo de instrucciones habladas.
 
 ---
 
@@ -446,7 +449,10 @@ A) Ask which setting they prefer and proceed with consent and applicable policy.
 - Verify current menu names in each operating system before recording.
 - Use synthetic data and demo profiles; never record personal accounts.
 - Never show passwords, tokens, codes, serial numbers, or customer data.
-- Provide keyboard- and screen-reader-friendly instructions, verbal descriptions, captions, and equivalent alternatives for blind people or people with hearing disabilities.
+- Provide the checklist and review sheet in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Verbally describe diagrams and screen changes for blind people; do not rely on icons or color alone.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities; do not rely on spoken instructions alone.
 
 ---
 
@@ -455,12 +461,16 @@ A) Ask which setting they prefer and proceed with consent and applicable policy.
 Consultar estas fuentes oficiales durante la revisión técnica y antes de grabar. Los nombres de menús, funciones y rutas pueden variar según la versión, el dispositivo y las políticas de administración.
 
 **Español — fuentes para preparar la clase**
-- Microsoft Support — Windows Security (recurso en inglés): https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app
-- Apple — Guía de seguridad de la plataforma (PDF en inglés): https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
-- Ubuntu — Documentación oficial de seguridad: https://documentation.ubuntu.com/security/
+- Microsoft Support — Mantente protegido con la aplicación Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/stay-protected-with-the-windows-security-app
+- Microsoft Support — Firewall y protección de red en Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app
+- Microsoft Support — Seguridad del dispositivo en Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/device-security-in-the-windows-security-app
+- Apple — Guía de seguridad de la plataforma (PDF oficial en inglés): https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
+- Ubuntu — Documentación oficial de seguridad (en inglés): https://documentation.ubuntu.com/security/
 
 **English (US) — lesson preparation references**
-- Microsoft Support — Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app
+- Microsoft Support — Stay protected with the Windows Security app: https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app
+- Microsoft Support — Firewall and network protection in Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app
+- Microsoft Support — Device security in Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app
 - Apple — Apple Platform Security Guide: https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf
 - Ubuntu — Official security documentation: https://documentation.ubuntu.com/security/
 
@@ -489,7 +499,7 @@ Estas fuentes sirven para consultar conceptos y procedimientos oficiales. No aut
 
 Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
 
-**Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn: https://learn.microsoft.com/training/
+**Práctica gratuita:** Windows Support: https://support.microsoft.com/windows · Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Microsoft Learn (formación gratuita; los sandboxes ya no están disponibles y algunos ejercicios de Azure requieren suscripción; no son necesarios para esta práctica): https://learn.microsoft.com/training/
 
 **Opciones profesionales de pago:** Microsoft Intune (licencia aplicable): https://www.microsoft.com/security/business/microsoft-intune-pricing · Jamf para administración de dispositivos Apple: https://www.jamf.com/pricing/
 
