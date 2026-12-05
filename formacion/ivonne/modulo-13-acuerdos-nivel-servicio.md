@@ -516,3 +516,18 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
+
+
+---
+
+## 11. Practice platforms and professional tools · Service-level agreements
+
+Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
+
+**Free practice:** create your own template in LibreOffice: https://www.libreoffice.org/ · Google Sheets for a practice spreadsheet: https://www.google.com/sheets/about/ · Jira Service Management: https://www.atlassian.com/software/jira/service-management
+
+**Paid professional options:** Freshservice: https://www.freshworks.com/freshservice/pricing/ · ServiceNow IT Service Management: https://www.servicenow.com/products/itsm.html
+
+**Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
+
+**Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
