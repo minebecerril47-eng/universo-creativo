@@ -293,3 +293,18 @@ Use a fictional inventory with eight rows, IDs AST-1001 through AST-1007, one du
 - [ ] Captions, transcript, and quality review.
 
 **Status:** complete bilingual written script; not approved for recording and no video recorded.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Gestión de activos tecnológicos
+
+Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
+
+**Práctica gratuita:** GLPI (inventario y gestión de servicios, software libre): https://glpi-project.org/ · Snipe-IT (gestión de activos de código abierto): https://snipeitapp.com/ · LibreOffice Calc: https://www.libreoffice.org/
+
+**Opciones profesionales/comerciales:** Lansweeper (planes y capacidades según edición): https://www.lansweeper.com/pricing/ · ServiceNow IT Asset Management: https://www.servicenow.com/products/it-asset-management.html
+
+**Actividad:** construir inventario ficticio con tipo, estado, responsable por rol y ciclo de vida. No registrar números de serie reales ni ubicaciones sensibles en repositorios públicos.
+
+**Regla profesional:** usa datos ficticios y equipos autorizados. No compartas credenciales, claves de recuperación, inventarios reales ni datos personales. El costo de una herramienta no garantiza por sí solo seguridad o cumplimiento.
