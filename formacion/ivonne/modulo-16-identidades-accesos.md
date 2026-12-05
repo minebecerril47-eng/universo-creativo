@@ -104,14 +104,30 @@ Recuerda: identidad individual, mínimo privilegio, aprobación y trazabilidad. 
 
 ## 2. Práctica del estudiante
 
-Crea una matriz ficticia con cuatro roles y seis recursos. Analiza:
-- alta de una persona nueva;
-- cambio de función;
-- acceso temporal de un proveedor ficticio.
+Empresa ficticia: Horizonte. Diseña una matriz de acceso para estos cuatro roles y seis recursos:
 
-Para cada solicitud documenta necesidad, permiso mínimo, aprobador por rol, ejecutor autorizado, fecha de revisión y condición de expiración.
+**Roles**
+- Analista: consulta y prepara informes de su equipo.
+- Coordinación: coordina proyectos y revisa entregables.
+- Administrador de identidad: administra cuentas y grupos; no debe acceder por defecto a datos de negocio.
+- Auditor: consulta evidencia autorizada; no modifica cuentas ni registros.
 
-**Entregable:** matriz de acceso, flujo de aprobación y tres decisiones justificadas.
+**Recursos**
+1. Informes de negocio.
+2. Carpeta de proyecto.
+3. Directorio básico de empleados.
+4. Grupos y roles de identidad.
+5. Consola de administración de dispositivos.
+6. Registros de auditoría.
+
+Usa niveles: Sin acceso, Lectura, Edición, Solicitud de aprobación y Administración. Justifica cada permiso y evita que una persona apruebe su propio acceso privilegiado.
+
+**Casos**
+A. Alta de una persona como Analista: asignar solo acceso a informes y carpeta del proyecto necesarios; no conceder consola administrativa.
+B. Cambio de Analista a Coordinación: retirar permisos que ya no correspondan, revisar conflictos y después conceder únicamente el nuevo alcance aprobado.
+C. Proveedor externo: necesita lectura de una sola carpeta de pruebas durante 72 horas. Requiere patrocinador interno, aprobación, alcance exacto, fecha de expiración, registro y retirada al terminar. No necesita directorio de empleados ni consola administrativa.
+
+**Entregable:** matriz de cuatro roles por seis recursos, flujo de aprobación, tres decisiones justificadas y lista de revisión periódica. No se crean cuentas ni se cambian permisos reales.
 
 ## 3. Plantilla
 
@@ -129,11 +145,24 @@ Para cada solicitud documenta necesidad, permiso mínimo, aprobador por rol, eje
 
 ## 5. Accesibilidad, privacidad y referencias
 
-- Explicar la matriz en voz alta y usar encabezados accesibles.
-- Identidades y recursos ficticios.
-- NIST CSF: https://www.nist.gov/cyberframework
-- Microsoft Entra documentation: https://learn.microsoft.com/es-es/entra/
-- Google Workspace Admin Help: https://support.google.com/a/?hl=es
+- Entregar la matriz en formato compatible con lectores de pantalla, con encabezados estructurados, filas y columnas identificadas y orden de lectura claro.
+- Comprobar navegación por teclado y foco visible.
+- Expresar cada nivel con texto; no depender solo del color, iconos o posición.
+- Describir verbalmente los permisos y las diferencias entre roles para personas invidentes.
+- Para personas con discapacidad auditiva, incluir subtítulos sincronizados y transcripción completa.
+- Usar roles, recursos y nombres ficticios.
+- No incluir contraseñas, códigos MFA, tokens, correos reales ni datos personales.
+- No crear cuentas, cambiar permisos ni probar acceso en sistemas reales.
+- Separar solicitud, aprobación, implementación y revisión; nadie debe aprobar su propio acceso privilegiado.
+- El acceso temporal debe tener patrocinador, alcance, fecha de expiración y retirada documentada.
+
+**Referencias oficiales**
+- NIST SP 800-53 Rev. 5 — Account Management (AC-2) y Least Privilege (AC-6): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- Microsoft Entra — referencia de roles integrados y permisos: https://learn.microsoft.com/es-es/entra/identity/role-based-access-control/permissions-reference
+- Google Workspace — roles de administrador: https://support.google.com/a/answer/2405986?hl=es-419
+- Keycloak — documentación oficial: https://www.keycloak.org/documentation
+- Authentik — documentación oficial: https://docs.goauthentik.io/
+- Okta — planes y precios: https://www.okta.com/pricing/
 
 ## 6. Control de producción
 - [x] Guion ES/EN-US, matriz, práctica y rúbrica.
@@ -239,14 +268,30 @@ Remember: individual identity, least privilege, approval, and traceability. See 
 
 ## 2. Learner practice
 
-Create a fictional matrix with four roles and six resources. Analyze:
-- a new person's access;
-- a role change;
-- temporary access for a fictional vendor.
+Fictional company: Horizon. Design an access matrix for these four roles and six resources:
 
-For each request, document the need, minimum permission, role-based approver, authorized executor, review date, and expiration condition.
+**Roles**
+- Analyst: views and prepares reports for their team.
+- Coordinator: coordinates projects and reviews deliverables.
+- Identity Administrator: manages accounts and groups; should not have business-data access by default.
+- Auditor: reviews authorized evidence; does not modify accounts or records.
 
-**Deliverable:** access matrix, approval workflow, and three justified decisions.
+**Resources**
+1. Business reports.
+2. Project folder.
+3. Basic employee directory.
+4. Identity groups and roles.
+5. Device administration console.
+6. Audit logs.
+
+Use levels: No access, Read, Edit, Approval request, and Administration. Justify each permission and prevent a person from approving their own privileged access.
+
+**Cases**
+A. Onboard a new Analyst: grant only the reports and project-folder access needed; do not grant the admin console.
+B. Move an Analyst to Coordinator: remove permissions that no longer apply, review conflicts, then grant only the newly approved scope.
+C. External vendor: needs read-only access to one test folder for 72 hours. Require an internal sponsor, approval, exact scope, expiration date, logging, and removal at the end. No employee directory or admin-console access is needed.
+
+**Deliverable:** four-role by six-resource matrix, approval workflow, three justified decisions, and periodic review checklist. Do not create accounts or change real permissions.
 
 ## 3. Template
 
@@ -264,11 +309,24 @@ For each request, document the need, minimum permission, role-based approver, au
 
 ## 5. Accessibility, privacy, and references
 
-- Explain the matrix aloud and use accessible headings.
-- Use fictional identities and resources.
-- NIST CSF: https://www.nist.gov/cyberframework
-- Microsoft Entra documentation: https://learn.microsoft.com/en-us/entra/
-- Google Workspace Admin Help: https://support.google.com/a/?hl=en
+- Provide the matrix in a screen-reader-friendly format, with structured headings, identified rows and columns, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Express each level in text; do not rely only on color, icons, or position.
+- Verbally describe permissions and role differences for blind people.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities.
+- Use fictional roles, resources, and names.
+- Do not include passwords, MFA codes, tokens, real email addresses, or personal data.
+- Do not create accounts, change permissions, or test access in real systems.
+- Separate request, approval, implementation, and review; no one should approve their own privileged access.
+- Temporary access must have a sponsor, scope, expiration date, and documented removal.
+
+**Official references**
+- NIST SP 800-53 Rev. 5 — Account Management (AC-2) and Least Privilege (AC-6): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- Microsoft Entra — built-in roles and permissions reference: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference
+- Google Workspace — administrator roles: https://support.google.com/a/answer/2405986?hl=en
+- Keycloak — official documentation: https://www.keycloak.org/documentation
+- Authentik — official documentation: https://docs.goauthentik.io/
+- Okta — plans and pricing: https://www.okta.com/pricing/
 
 ## 6. Production control
 - [x] ES/EN-US script, matrix, practice, and rubric.
@@ -285,9 +343,17 @@ For each request, document the need, minimum permission, role-based approver, au
 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
-**Práctica gratuita:** Keycloak (gestión de identidad de código abierto): https://www.keycloak.org/ · Authentik (edición comunitaria): https://goauthentik.io/ · Microsoft Entra ID Free y comparación de planes: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id
+**Práctica gratuita y de código abierto (condiciones consultadas el 5 de diciembre de 2026):**
+- Microsoft Entra ID Free: funciones básicas de identidad, usuarios/grupos, MFA y SSO; no incluye todas las funciones avanzadas de acceso condicional y gobierno.
+- Keycloak: código abierto y gratuito autohospedado; requiere servidor, configuración, actualizaciones, monitoreo y personal técnico.
+- Authentik Community: edición comunitaria de código abierto autohospedada; requiere infraestructura, mantenimiento y revisión de seguridad.
+Enlaces: https://www.microsoft.com/es-mx/security/business/identity-access/microsoft-entra-id · https://www.keycloak.org/ · https://goauthentik.io/
 
-**Opciones profesionales de pago:** Microsoft Entra ID P1/P2 según licencias: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Okta Workforce Identity: https://www.okta.com/pricing/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Microsoft Entra ID P1: USD 7 por usuario/mes con facturación anual; incluye acceso condicional, MFA y administración de identidades.
+- Microsoft Entra ID P2: USD 10 por usuario/mes anual; añade protección basada en riesgo y funciones de Privileged Identity Management y revisiones de acceso.
+- Okta Workforce Identity Starter: desde USD 6 por usuario/mes con facturación anual; Essentials: desde USD 17; Professional y Enterprise requieren cotización.
+Los importes son precios publicados en USD y pueden variar por región, impuestos, contrato o paquete. No se necesita comprar una plataforma ni crear cuentas reales para completar la matriz.
 
 **Actividad:** diseñar matriz ficticia de roles y mínimo privilegio. Nunca probar cambios de acceso en cuentas reales o sistemas ajenos.
 
@@ -300,9 +366,17 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
-**Free practice:** Keycloak (open-source identity management): https://www.keycloak.org/ · Authentik (community edition): https://goauthentik.io/ · Microsoft Entra ID Free and plan comparison: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id
+**Free practice and open-source options (terms checked December 5, 2026):**
+- Microsoft Entra ID Free: basic identity, user/group management, MFA, and SSO features; it does not include all advanced Conditional Access and governance capabilities.
+- Keycloak: free, open-source, self-hosted software; requires a server, configuration, updates, monitoring, and technical staff.
+- Authentik Community: self-hosted open-source community edition; requires infrastructure, maintenance, and security review.
+Links: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id · https://www.keycloak.org/ · https://goauthentik.io/
 
-**Paid professional options:** Microsoft Entra ID P1/P2 depending on licensing: https://www.microsoft.com/security/business/identity-access/microsoft-entra-id · Okta Workforce Identity: https://www.okta.com/pricing/
+**Paid professional options (published prices checked December 5, 2026):**
+- Microsoft Entra ID P1: USD 7 per user/month billed annually; includes Conditional Access, MFA, and identity administration.
+- Microsoft Entra ID P2: USD 10 per user/month billed annually; adds risk-based protection and Privileged Identity Management and access-review features.
+- Okta Workforce Identity Starter: starting at USD 6 per user/month billed annually; Essentials: starting at USD 17; Professional and Enterprise require a quote.
+Published USD prices may vary by region, taxes, contract, or bundle. You do not need to purchase a platform or create real accounts to complete the matrix.
 
 **Practice:** design a fictional role matrix using least privilege. Never test access changes on real accounts or systems you do not own or administer.
 
