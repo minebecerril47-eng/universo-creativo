@@ -685,10 +685,11 @@ After classifying Case B, you learn that two additional departments are also aff
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
-- Explain each matrix axis aloud; do not rely only on position or color.
-- Use text labels for every level.
-- Pair any color coding with words.
-- Include synchronized captions and a complete transcript.
+- Provide the matrix and worksheet in a screen-reader-friendly format, with structured headings, identified rows and columns, and a clear reading order.
+- Check keyboard navigation and visible focus; do not rely on cell position alone.
+- Explain each matrix axis and combination aloud; do not rely only on color.
+- Use text labels for every level and pair any color coding with words.
+- Include synchronized captions and a complete transcript in videos.
 - Use synthetic examples and fictional ticket IDs.
 - Do not show incidents, names, or data from real companies.
 - Do not include authentication codes, passwords, or personal data.
@@ -698,19 +699,15 @@ After classifying Case B, you learn that two additional departments are also aff
 
 ## 7. References for lesson preparation
 
-Consult the policy and documentation for the tool used in the demonstration environment. These sources provide service-management and security context; they do not establish a universal priority matrix.
+These sources help explain impact, urgency, priority, and escalation. Their matrices are examples for specific products, not universal rules. The instructor must compare them with the real procedure in the demonstration environment.
 
-**Español**
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Dynamics 365: https://learn.microsoft.com/es-es/dynamics365/
-- NIST — Computer Security Resource Center (reference material, primarily in English): https://csrc.nist.gov/
+**English (US) — official references**
+- Atlassian — How impact and urgency are used to calculate priority: https://support.atlassian.com/jira-service-management-cloud/docs/how-impact-and-urgency-are-used-to-calculate-priority/
+- Atlassian — Create an impact urgency priority matrix: https://support.atlassian.com/jira-service-management-cloud/docs/how-do-i-create-a-matrix-using-impact-and-urgency-values/
+- PagerDuty — Escalation Policy Basics: https://support.pagerduty.com/main/docs/escalation-policies
+- NIST — SP 800-61 Rev. 3, Incident Response Recommendations: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 
-**English (US)**
-- Atlassian Support — Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/
-- Microsoft Learn — Dynamics 365: https://learn.microsoft.com/en-us/dynamics365/
-- NIST — Computer Security Resource Center: https://csrc.nist.gov/
-
-Categories, priority levels, response times, and escalation paths must be validated against the organization's current procedure. Do not claim that general guidance replaces contractual or security obligations.
+Priority categories, levels, response times, and escalation paths must be validated against the organization's current procedure. General guidance does not replace contractual or security obligations.
 
 ## 8. Final approval checklist before recording
 
