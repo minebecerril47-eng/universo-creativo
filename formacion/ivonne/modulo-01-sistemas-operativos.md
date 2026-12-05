@@ -270,6 +270,8 @@ Consultar la documentación vigente antes de grabar, porque las pantallas y vers
 - Microsoft Windows — ayuda y aprendizaje: https://support.microsoft.com/windows
 - Microsoft Learn — versiones y ciclo de soporte de Windows 11: https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information
 - Apple — manual de uso de macOS: https://support.apple.com/guide/mac-help/welcome/mac
+- Apple — consultar almacenamiento en Mac: https://support.apple.com/guide/mac-help/change-storage-settings-mchl3d437fbc/mac
+- Ubuntu — comprobar espacio de disco: https://help.ubuntu.com/stable/ubuntu-help/disk-capacity.html.es
 - Ubuntu — documentación oficial: https://help.ubuntu.com/
 
 Los enlaces son recursos de consulta; no se exige al estudiante crear una cuenta ni contratar un servicio para completar esta clase.
@@ -570,6 +572,8 @@ Check current documentation before recording because screens and versions change
 - Microsoft Windows help and learning: https://support.microsoft.com/windows
 - Microsoft Learn — Windows 11 release information and servicing status: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
 - Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac
+- Apple — Change Storage settings on Mac: https://support.apple.com/guide/mac-help/change-storage-settings-mchl3d437fbc/mac
+- Ubuntu — Check how much disk space is left: https://help.ubuntu.com/stable/ubuntu-help/disk-capacity.html
 - Ubuntu official documentation: https://help.ubuntu.com/
 
 These are reference resources. Students do not need to create an account or purchase a service to complete this lesson.
