@@ -58,7 +58,7 @@ En nuestro ejercicio utilizaremos valores ficticios solo para practicar su inter
 
 También debe explicar dónde se guardan las copias, cómo se controla el acceso y qué ocurre si una tarea falla.
 
-La frecuencia y retención dependen de la política y del riesgo. No existe una única regla para todas las empresas.
+La frecuencia y retención dependen de la política y del riesgo. No existe una única regla para todas las empresas. Como referencia, algunas organizaciones aplican el patrón 3-2-1: tres copias, dos tipos de medio y una copia fuera del sitio o aislada. Es una guía de diseño, no una garantía ni sustituto de las pruebas de restauración.
 
 El estudiante no debe configurar una copia real. Debe aprender a leer el plan, identificar campos faltantes y escalar dudas.”
 
@@ -246,7 +246,7 @@ In our exercise, we will use fictional values only to practice interpreting them
 
 It should also explain where copies are stored, how access is controlled, and what happens if a job fails.
 
-Frequency and retention depend on policy and risk. There is no single rule for every company.
+Frequency and retention depend on policy and risk. There is no single rule for every company. As a design reference, some organizations use the 3-2-1 pattern: three copies, two types of media, and one copy off-site or isolated. It is a planning guideline, not a guarantee or a replacement for restore testing.
 
 Learners should not configure a real backup. They should learn to read the plan, identify missing fields, and escalate questions.”
 
