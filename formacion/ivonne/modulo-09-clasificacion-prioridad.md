@@ -747,7 +747,7 @@ Priority categories, levels, response times, and escalation paths must be valida
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Clasificación, impacto y prioridad
+## 9. Plataformas para practicar y herramientas profesionales · Clasificación, impacto y prioridad
 
 Los recursos gratuitos sirven para practicar y aprender; las ediciones comerciales pueden añadir administración, soporte, automatización o controles. Los planes y límites cambian: verifica las condiciones vigentes en el sitio oficial. La práctica del curso no exige comprar una licencia.
 
@@ -767,7 +767,7 @@ Los precios pueden variar por región, impuestos, complementos y condiciones de 
 
 ---
 
-## 11. Practice platforms and professional tools · Classification, impact, and priority
+## 10. Practice platforms and professional tools · Classification, impact, and priority
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
