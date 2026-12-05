@@ -537,7 +537,7 @@ Estas referencias incluyen procedimientos que pueden modificar conexiones o conf
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Conectividad y redes básicas
+## 9. Plataformas para practicar y herramientas profesionales · Conectividad y redes básicas
 
 Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
 
@@ -552,7 +552,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 ---
 
-## 11. Practice platforms and professional tools · Basic connectivity and networking
+## 10. Practice platforms and professional tools · Basic connectivity and networking
 
 Free resources support learning and practice; commercial editions may add administration, support, automation, or enterprise controls. Features, prices, limits, and availability can change. Check the official site before recommending or purchasing. No purchase is required for the basic module activity.
 
