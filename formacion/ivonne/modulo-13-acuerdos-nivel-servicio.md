@@ -239,6 +239,9 @@ A) Cuando el agente está ocupado. B) Solo si el acuerdo y el procedimiento perm
 - Freshservice — horas laborales y horas de calendario: https://support.freshservice.com/support/solutions/articles/156462-what-are-business-hours-and-calendar-hours-
 - Freshservice — cálculo de fechas objetivo y políticas SLA: https://support.freshservice.com/support/solutions/articles/156455-understanding-due-by-times-and-sla-policies
 - Atlassian Support — documentación de SLA en Jira Service Management: https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas/
+- Atlassian — planes y precios de Jira Service Management: https://www.atlassian.com/collections/service/pricing
+- Atlassian — cargos por uso, asignaciones y controles: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing
+- Freshservice — planes y precios oficiales: https://www.freshworks.com/freshservice/pricing/
 - ServiceNow — qué es un acuerdo de nivel de servicio: https://www.servicenow.com/products/itsm/what-is-sla.html
 
 Estas referencias muestran ejemplos de proveedores. El reloj puede usar horas laborales o calendario, incluir festivos, tener pausas y aplicar reglas por prioridad. No copiar una matriz sin confirmar el contrato, horario, zona, festivos y reglas de pausa de la organización.
@@ -530,19 +533,18 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 **Práctica gratuita:**
 - LibreOffice Calc para calcular horas de cobertura, fechas y objetivos: https://www.libreoffice.org/download/download-libreoffice/
 - Google Sheets con cuenta personal para practicar fórmulas y calendarios; no equivale a un sistema empresarial: https://www.google.com/intl/es-419/sheets/about/
-- Jira Service Management Free: USD 0 para hasta 3 agentes; revisar límites y disponibilidad de funciones SLA en el plan actual: https://www.atlassian.com/collections/service/pricing
+- Jira Service Management Free: USD 0 para hasta 3 agentes, 2 GB de almacenamiento y soporte comunitario. Incluye funciones básicas de gestión de SLA; revisa límites de automatización y permisos antes de utilizarlo: https://www.atlassian.com/collections/service/pricing
+
+**Aviso de Atlassian (desde el 3 de diciembre de 2026):** algunas funciones medidas por uso —como pasos de automatización, créditos Rovo y objetos Assets— pueden generar cargos al superar la asignación incluida cuando el pago por uso está habilitado. La persona administradora debe revisar consumo y previsión. No se necesitan estas funciones para calcular los SLA ficticios.
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Confirmar qué funciones SLA incluye cada plan y región.
+- Freshservice Starter: USD 19 por agente/mes con facturación anual; Growth: USD 49; Pro: USD 99; Enterprise: precio personalizado. Freddy AI Copilot puede ser un complemento desde USD 29 por agente/mes. Confirmar qué funciones SLA incluye cada plan y región.
 - ServiceNow ITSM: plataforma empresarial con precio por cotización; el costo depende de productos, usuarios, módulos y contrato.
 No se necesita contratar una plataforma para resolver los cálculos del ejercicio. Los importes y límites pueden cambiar por región, impuestos y fecha.
 
 **Actividad:** redactar un SLA ficticio con alcance, horario, prioridades, objetivos medibles, exclusiones, responsables y proceso de revisión. No prometer tiempos sin capacidad operativa ni aprobación contractual.
 
 **Privacidad y licencias:** trabaja con información ficticia y no publiques documentos internos, datos personales o material protegido sin permiso. El pago de una plataforma no concede automáticamente derechos de autor ni permisos sobre el contenido de terceros.
-
-
----
 
 ## 9. Practice platforms and professional tools · Service-level agreements
 
@@ -551,13 +553,16 @@ Free resources support practice; commercial products may add support, administra
 **Free practice:**
 - LibreOffice Calc for coverage-hour, date, and target calculations: https://www.libreoffice.org/download/download-libreoffice/
 - Google Sheets with a personal account for formula and calendar practice; it is not equivalent to an enterprise service desk: https://www.google.com/intl/en/sheets/about/
-- Jira Service Management Free: USD 0 for up to 3 agents; check current plan limits and SLA feature availability: https://www.atlassian.com/collections/service/pricing
+- Jira Service Management Free: USD 0 for up to 3 agents, 2 GB storage, and Community Support. It includes basic SLA management; check automation and permission limits before use: https://www.atlassian.com/collections/service/pricing
+
+**Atlassian notice (effective December 3, 2026):** some metered capabilities — such as automation steps, Rovo credits, and Assets objects — may incur charges when usage exceeds the included allowance and pay-as-you-go is enabled. An organization administrator should review consumption and forecasts. These features are not needed for the fictional SLA calculations.
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Confirm which SLA features are included in each plan and region.
+- Freshservice Starter: USD 19 per agent/month billed annually; Growth: USD 49; Pro: USD 99; Enterprise: custom pricing. Freddy AI Copilot may be an add-on from USD 29 per agent/month. Confirm which SLA features each plan and region includes.
 - ServiceNow ITSM: enterprise platform with quote-based pricing; cost depends on products, users, modules, and contract.
 You do not need to purchase a platform to complete the exercise calculations. Prices and limits may change by region, taxes, and date.
 
 **Practice:** draft a fictional SLA with scope, service hours, priorities, measurable objectives, exclusions, owners, and review process. Do not promise response times without operational capacity or contractual approval.
 
 **Professional rule:** use fictional data and authorized equipment. Do not share credentials, recovery keys, real inventories, or personal information. A tool's price alone does not guarantee security or compliance.
+
