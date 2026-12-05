@@ -612,9 +612,10 @@ Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funci
 Enlaces: https://support.microsoft.com/es-es · https://help.ubuntu.com/ · https://learn.microsoft.com/es-mx/sysinternals/downloads/sysinternals-suite · https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- TeamViewer Business: equivalente publicado de USD 50.90/mes, facturado anualmente; incluye 1 usuario, 1 conexión simultánea y hasta 200 dispositivos administrados, antes de impuestos.
-- Splashtop Remote Support SOS: desde USD 22/mes por licencia de técnico concurrente, con facturación anual; la opción y cantidad de dispositivos administrados cambian el precio.
-- RustDesk Server Pro autohospedado: Individual desde USD 11.88/mes y Basic desde USD 23.88/mes con facturación anual; el servidor e infraestructura propios generan costos adicionales.
+- TeamViewer Business: USD 50.90/mes, con suscripción anual y antes de impuestos; incluye 1 usuario, 1 conexión simultánea y hasta 200 dispositivos administrados. La persona técnica debe tener licencia; la persona que recibe soporte no necesita una licencia propia para esa sesión.
+- Splashtop Remote Support SOS: desde USD 22/mes por licencia de técnico concurrente, facturada anualmente a USD 259 o USD 399 por técnico; las opciones incluyen distintas cantidades de equipos administrados (10 o 300 por licencia, según el plan).
+- RustDesk Server Pro autohospedado: Individual USD 11.88/mes y Basic USD 23.88/mes, ambos facturados anualmente; Individual incluye 1 usuario y 20 dispositivos administrados, Basic 10 usuarios y 100 dispositivos. El servidor y la infraestructura propios generan costos adicionales. No es una suscripción SaaS.
+**Nota de versión:** al 5 de diciembre de 2026, la página oficial de versiones de RustDesk muestra 1.5.3 como versión estable más reciente (publicada el 9 de noviembre de 2026). Antes de grabar, revisar las notas y descargar desde el repositorio oficial; no utilizar versiones nightly o pre-release en la demostración.
 Los precios, impuestos, regiones y límites pueden cambiar. Ninguna herramienta de acceso remoto es necesaria para completar el módulo. Antes de una sesión real se requieren identidad verificada, consentimiento informado, autorización organizacional, alcance limitado, registro y cierre de la sesión.
 
 **Actividad:** resolver un caso simulado, documentar cada prueba y obtener consentimiento informado y autorización organizacional antes de cualquier acceso remoto; verificar identidad, propósito y alcance, registrar la sesión y cerrarla al terminar. No solicitar contraseñas ni códigos.
@@ -635,9 +636,10 @@ Free resources are suitable for learning and practice; commercial plans may add 
 Links: https://support.microsoft.com/en-us · https://help.ubuntu.com/ · https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite · https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
 
 **Paid professional options (published prices checked December 5, 2026):**
-- TeamViewer Business: published equivalent of USD 50.90/month, billed annually; includes 1 user, 1 concurrent connection, and up to 200 managed devices, before tax.
-- Splashtop Remote Support SOS: starting at USD 22/month per concurrent technician license, billed annually; plan and managed-device options affect the price.
-- RustDesk Server Pro self-hosted: Individual from USD 11.88/month and Basic from USD 23.88/month, billed annually; your own server and infrastructure create additional costs.
+- TeamViewer Business: USD 50.90/month on an annual subscription, before tax; includes 1 user, 1 concurrent connection, and up to 200 managed devices. The technician needs a license; the person receiving support does not need their own license for that session.
+- Splashtop Remote Support SOS: starting at USD 22/month per concurrent technician license, billed annually at USD 259 or USD 399 per technician; options include different numbers of managed computers (10 or 300 per license, depending on the plan).
+- RustDesk Server Pro self-hosted: Individual USD 11.88/month and Basic USD 23.88/month, both billed annually; Individual includes 1 user and 20 managed devices, Basic 10 users and 100 devices. Your own server and infrastructure create additional costs. This is not a SaaS subscription.
+**Release note:** as of December 5, 2026, the official RustDesk releases page lists 1.5.3 as the latest stable version (released November 9, 2026). Before recording, review the release notes and download from the official repository; do not use nightly or pre-release builds in the demonstration.
 Prices, taxes, regions, and limits may change. No remote access tool is required to complete this module. A real session requires verified identity, informed consent, organizational authorization, limited scope, session logging, and closure.
 
 **Practice:** resolve a simulated case, document each test, and obtain informed consent and organizational authorization before any remote access; verify identity, purpose, and scope, record the session, and end it when finished. Never request passwords or authentication codes.
