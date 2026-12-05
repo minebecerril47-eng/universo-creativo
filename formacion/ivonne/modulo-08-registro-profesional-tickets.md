@@ -339,6 +339,7 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 - Evitar presentar la matriz de ejemplo como estándar universal.
 - La clave y rúbrica interna de POLO no deben aparecer en el material del estudiante.
 
+- Describir verbalmente la estructura del ticket, los campos y los cambios de estado para personas invidentes; para personas con discapacidad auditiva, asegurar que las instrucciones habladas y alertas estén en subtítulos sincronizados y transcripción completa.
 ## 7. Referencias oficiales para preparar la clase
 
 **Español — documentación y condiciones oficiales**
@@ -710,6 +711,7 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 - Do not present the example matrix as a universal standard.
 - Do not show POLO's internal answer key or rubric in learner-facing material.
 
+- Verbally describe the ticket structure, fields, and status changes for blind people; for people with hearing disabilities, ensure spoken instructions and alerts are included in synchronized captions and the complete transcript.
 ## 7. Official references for lesson preparation
 
 Service-management tools may use different fields and workflows. These references support lesson preparation; before recording, verify the documentation for the selected platform and the demonstration environment's policy.
