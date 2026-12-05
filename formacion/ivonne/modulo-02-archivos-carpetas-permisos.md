@@ -678,3 +678,18 @@ These are reference materials. Students are not required to purchase a service o
 ---
 
 **Module status:** complete first-draft script in English (US). Pending pedagogical review, verification of the platform interface selected for demonstration, and POLO approval before recording or publication.
+
+
+---
+
+## 10. Plataformas para practicar y herramientas profesionales · Archivos, carpetas y permisos
+
+Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, precios, licencias y disponibilidad regional pueden cambiar; consulta siempre la página oficial antes de recomendar o contratar. No se requiere comprar herramientas para completar la práctica básica.
+
+**Práctica gratuita:** LibreOffice: https://www.libreoffice.org/ · 7-Zip: https://www.7-zip.org/ · Windows archivos y almacenamiento: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs
+
+**Opciones profesionales de pago:** Microsoft 365 para empresas: https://www.microsoft.com/microsoft-365/business · Google Workspace y sus planes: https://workspace.google.com/pricing.html
+
+**Actividad:** crear estructura ficticia, practicar permisos localmente y documentar lectura, edición y uso compartido. No usar datos personales.
+
+**Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
