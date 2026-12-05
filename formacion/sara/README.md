@@ -13,6 +13,7 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 - [M07 · Presentaciones profesionales y comunicación oral](modulo-07-presentaciones-comunicacion-oral.md)
 - [M08 · Atención profesional a clientes, escucha activa y seguimiento](modulo-08-atencion-clientes-escucha-seguimiento.md)
 - [M09 · Negociación, resolución de conflictos y acuerdos profesionales](modulo-09-negociacion-conflictos-acuerdos.md)
+- [M10 · Comunicación intercultural y trabajo con equipos internacionales](modulo-10-comunicacion-intercultural-equipos-internacionales.md)
 
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
@@ -26,4 +27,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01–M09: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01–M10: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
