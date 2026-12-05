@@ -268,7 +268,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 
 **Respuesta correcta:** B. La notificación oportuna permite contener y revisar el incidente.
 
-## 7. Accesibilidad y control de calidad audiovisual
+## 6. Accesibilidad y control de calidad audiovisual
 
 - Incluir subtítulos sincronizados y transcripción completa.
 - Describir verbalmente las señales de riesgo, no depender solo de recuadros o colores.
@@ -279,7 +279,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 - Ofrecer instrucciones equivalentes para personas invidentes o con discapacidad auditiva.
 - No mostrar códigos reales, QR de MFA, notificaciones privadas ni pantallas de recuperación.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Consultar la documentación vigente y adaptar el contenido a las políticas de la organización:
 
@@ -290,7 +290,7 @@ Consultar la documentación vigente y adaptar el contenido a las políticas de l
 
 Estas referencias sirven para preparar la clase. La academia debe comprobar que cada recomendación se mantiene vigente antes de grabar o publicar. No se requiere contratar una herramienta para completar la actividad.
 
-## 9. Lista final de aprobación antes de grabar
+## 8. Lista final de aprobación antes de grabar
 
 - [ ] El guion coincide con el objetivo del nivel principiante.
 - [ ] Ninguna escena solicita contraseñas, códigos ni secretos reales.
@@ -583,7 +583,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 
 **Correct answer: B.** Prompt reporting helps the organization contain and investigate the incident.
 
-## 7. Accessibility and audiovisual quality control
+## 6. Accessibility and audiovisual quality control
 
 - Include synchronized captions and a complete transcript.
 - Describe warning signs aloud; do not rely only on boxes or colors.
@@ -594,7 +594,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 - Provide equivalent instructions for blind people or people with hearing disabilities.
 - Do not show real codes, MFA QR codes, private notifications, or account-recovery screens.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Check current documentation and adapt the lesson to the organization's policies:
 
@@ -605,7 +605,7 @@ Check current documentation and adapt the lesson to the organization's policies:
 
 These references support lesson preparation. The academy must check that each recommendation is current before recording or publishing. No paid tool is required to complete the activity.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] The script matches the beginner-level objective.
 - [ ] No scene requests real passwords, codes, or secrets.
