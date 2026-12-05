@@ -347,7 +347,7 @@ Remember: evidence before assumption, improvement before blame. See you in the n
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Análisis de causas raíz
+## 7. Plataformas para practicar y herramientas profesionales · Análisis de causas raíz
 
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
@@ -369,7 +369,7 @@ Estas herramientas ayudan a registrar incidentes y coordinar acciones; no determ
 
 ---
 
-## 11. Practice platforms and professional tools · Root-cause analysis
+## 8. Practice platforms and professional tools · Root-cause analysis
 
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
