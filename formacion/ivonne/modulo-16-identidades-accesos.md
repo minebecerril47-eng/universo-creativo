@@ -159,6 +159,8 @@ C. Proveedor externo: necesita lectura de una sola carpeta de pruebas durante 72
 **Referencias oficiales**
 - NIST SP 800-53 Rev. 5 — Account Management (AC-2) y Least Privilege (AC-6): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - Microsoft Entra — referencia de roles integrados y permisos: https://learn.microsoft.com/es-es/entra/identity/role-based-access-control/permissions-reference
+- Microsoft Entra — licencias y comparación de funciones: https://learn.microsoft.com/es-es/entra/fundamentals/licensing
+- Microsoft Entra — planes y precios: https://www.microsoft.com/es-mx/security/business/microsoft-entra-pricing
 - Google Workspace — roles de administrador: https://support.google.com/a/answer/2405986?hl=es-419
 - Keycloak — documentación oficial: https://www.keycloak.org/documentation
 - Authentik — documentación oficial: https://docs.goauthentik.io/
@@ -323,6 +325,8 @@ C. External vendor: needs read-only access to one test folder for 72 hours. Requ
 **Official references**
 - NIST SP 800-53 Rev. 5 — Account Management (AC-2) and Least Privilege (AC-6): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - Microsoft Entra — built-in roles and permissions reference: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference
+- Microsoft Entra — licensing and feature comparison: https://learn.microsoft.com/en-us/entra/fundamentals/licensing
+- Microsoft Entra — plans and pricing: https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing
 - Google Workspace — administrator roles: https://support.google.com/a/answer/2405986?hl=en
 - Keycloak — official documentation: https://www.keycloak.org/documentation
 - Authentik — official documentation: https://docs.goauthentik.io/
@@ -344,15 +348,15 @@ C. External vendor: needs read-only access to one test folder for 72 hours. Requ
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
 **Práctica gratuita y de código abierto (condiciones consultadas el 5 de diciembre de 2026):**
-- Microsoft Entra ID Free: funciones básicas de identidad, usuarios/grupos, MFA y SSO; no incluye todas las funciones avanzadas de acceso condicional y gobierno.
+- Microsoft Entra ID Free: edición básica incluida con determinadas suscripciones Microsoft (por ejemplo, Azure o Microsoft 365); permite administrar usuarios/grupos y ofrece SSO, MFA básico e informes. No incluye todas las funciones avanzadas de acceso condicional y gobierno.
 - Keycloak: código abierto y gratuito autohospedado; requiere servidor, configuración, actualizaciones, monitoreo y personal técnico.
 - Authentik Community: edición comunitaria de código abierto autohospedada; requiere infraestructura, mantenimiento y revisión de seguridad.
 Enlaces: https://www.microsoft.com/es-mx/security/business/identity-access/microsoft-entra-id · https://www.keycloak.org/ · https://goauthentik.io/
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Microsoft Entra ID P1: USD 7 por usuario/mes con facturación anual; incluye acceso condicional, MFA y administración de identidades.
-- Microsoft Entra ID P2: USD 10 por usuario/mes anual; añade protección basada en riesgo y funciones de Privileged Identity Management y revisiones de acceso.
-- Okta Workforce Identity Starter: desde USD 6 por usuario/mes con facturación anual; Essentials: desde USD 17; Professional y Enterprise requieren cotización.
+- Microsoft Entra ID P1: USD 7 por usuario/mes con facturación anual; incluye acceso condicional, MFA y administración de identidades. Puede estar incluido en algunos paquetes Microsoft 365; comprobar antes de comprarlo por separado.
+- Microsoft Entra ID P2: USD 10 por usuario/mes anual; añade protección basada en riesgo y funciones de Privileged Identity Management y revisiones de acceso. Puede estar incluido en algunos paquetes empresariales; comprobar la licencia existente.
+- Okta Workforce Identity Starter: desde USD 6 por usuario/mes; Essentials: desde USD 17; todas las suites se facturan anualmente y existe un mínimo contractual anual de USD 1,500. Professional y Enterprise requieren cotización.
 Los importes son precios publicados en USD y pueden variar por región, impuestos, contrato o paquete. No se necesita comprar una plataforma ni crear cuentas reales para completar la matriz.
 
 **Actividad:** diseñar matriz ficticia de roles y mínimo privilegio. Nunca probar cambios de acceso en cuentas reales o sistemas ajenos.
@@ -367,15 +371,15 @@ Los importes son precios publicados en USD y pueden variar por región, impuesto
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
 **Free practice and open-source options (terms checked December 5, 2026):**
-- Microsoft Entra ID Free: basic identity, user/group management, MFA, and SSO features; it does not include all advanced Conditional Access and governance capabilities.
+- Microsoft Entra ID Free: basic edition included with certain Microsoft subscriptions (such as Azure or Microsoft 365); it supports user/group management, SSO, basic MFA, and reports. It does not include all advanced Conditional Access and governance capabilities.
 - Keycloak: free, open-source, self-hosted software; requires a server, configuration, updates, monitoring, and technical staff.
 - Authentik Community: self-hosted open-source community edition; requires infrastructure, maintenance, and security review.
 Links: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id · https://www.keycloak.org/ · https://goauthentik.io/
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Microsoft Entra ID P1: USD 7 per user/month billed annually; includes Conditional Access, MFA, and identity administration.
-- Microsoft Entra ID P2: USD 10 per user/month billed annually; adds risk-based protection and Privileged Identity Management and access-review features.
-- Okta Workforce Identity Starter: starting at USD 6 per user/month billed annually; Essentials: starting at USD 17; Professional and Enterprise require a quote.
+- Microsoft Entra ID P1: USD 7 per user/month billed annually; includes Conditional Access, MFA, and identity administration. It may be included in some Microsoft 365 bundles; check existing entitlements before buying separately.
+- Microsoft Entra ID P2: USD 10 per user/month billed annually; adds risk-based protection and Privileged Identity Management and access-review features. It may be included in some enterprise bundles; check existing licensing.
+- Okta Workforce Identity Starter: starting at USD 6 per user/month; Essentials: starting at USD 17; all suites are billed annually and require a USD 1,500 annual contract minimum. Professional and Enterprise require a quote.
 Published USD prices may vary by region, taxes, contract, or bundle. You do not need to purchase a platform or create real accounts to complete the matrix.
 
 **Practice:** design a fictional role matrix using least privilege. Never test access changes on real accounts or systems you do not own or administer.
