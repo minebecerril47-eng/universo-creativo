@@ -269,17 +269,16 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 
 ## 7. Referencias oficiales para preparar la clase
 
-Consultar la documentación vigente antes de grabar, porque las pantallas y versiones cambian:
+Consultar las versiones, fechas de soporte y problemas conocidos antes de orientar una instalación o actualización. No todos los equipos reciben una versión al mismo tiempo.
 
-- Microsoft Support — encontrar información del dispositivo y consultar RAM/almacenamiento: https://support.microsoft.com/es-es/windows/experience/find-information-about-your-windows-device
-- Microsoft Windows — ayuda y aprendizaje: https://support.microsoft.com/windows
-- Microsoft Learn — versiones y ciclo de soporte de Windows 11: https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information
-- Apple — manual de uso de macOS: https://support.apple.com/guide/mac-help/welcome/mac
-- Apple — consultar almacenamiento en Mac: https://support.apple.com/guide/mac-help/change-storage-settings-mchl3d437fbc/mac
-- Ubuntu — comprobar espacio de disco: https://help.ubuntu.com/stable/ubuntu-help/disk-capacity.html.es
-- Ubuntu — documentación oficial: https://help.ubuntu.com/
-
-Los enlaces son recursos de consulta; no se exige al estudiante crear una cuenta ni contratar un servicio para completar esta clase.
+- Microsoft — información de versiones de Windows 11 y compilaciones: https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information
+- Microsoft — problemas conocidos y disponibilidad de Windows 11 26H2: https://learn.microsoft.com/es-es/windows/release-health/status-windows-11-26h2
+- Ubuntu — documentación oficial de escritorio: https://help.ubuntu.com/
+- Apple — guía de seguridad de la plataforma: https://support.apple.com/es-mx/guide/security/welcome/web
+- Oracle — documentación de VirtualBox: https://www.virtualbox.org/wiki/Documentation
+- Oracle — preguntas frecuentes sobre licencias de VirtualBox y Extension Pack: https://github.com/VirtualBox/virtualbox-website/blob/main/wiki/Licensing_FAQ.md
+- Red Hat — preguntas frecuentes de la suscripción Developer individual sin costo: https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
+- Microsoft Learn — formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción: https://learn.microsoft.com/es-es/training/
 
 ## 8. Lista final de aprobación antes de grabar
 
@@ -576,17 +575,16 @@ Do not include real information about an employer, client, family member, or som
 
 ## 7. Official references for lesson preparation
 
-Check current documentation before recording because screens and versions change:
+Check versions, support dates, and known issues before recommending an installation or upgrade. Not every device receives a release at the same time.
 
-- Microsoft Support — Find information about your Windows device, including RAM and storage: https://support.microsoft.com/en-us/windows/experience/find-information-about-your-windows-device
-- Microsoft Windows help and learning: https://support.microsoft.com/windows
-- Microsoft Learn — Windows 11 release information and servicing status: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
-- Apple macOS User Guide: https://support.apple.com/guide/mac-help/welcome/mac
-- Apple — Change Storage settings on Mac: https://support.apple.com/guide/mac-help/change-storage-settings-mchl3d437fbc/mac
-- Ubuntu — Check how much disk space is left: https://help.ubuntu.com/stable/ubuntu-help/disk-capacity.html
-- Ubuntu official documentation: https://help.ubuntu.com/
-
-These are reference resources. Students do not need to create an account or purchase a service to complete this lesson.
+- Microsoft — Windows 11 release information and builds: https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
+- Microsoft — Windows 11 26H2 availability and known issues: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2/
+- Ubuntu — official desktop documentation: https://help.ubuntu.com/
+- Apple — Platform Security Guide: https://support.apple.com/guide/security/welcome/web
+- Oracle — VirtualBox documentation: https://www.virtualbox.org/wiki/Documentation
+- Oracle — VirtualBox and Extension Pack licensing FAQ: https://github.com/VirtualBox/virtualbox-website/blob/main/wiki/Licensing_FAQ.md
+- Red Hat — no-cost individual Developer Subscription FAQ: https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
+- Microsoft Learn — free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription: https://learn.microsoft.com/training/
 
 ## 8. Final approval checklist before recording
 
@@ -609,29 +607,45 @@ These are reference resources. Students do not need to create an account or purc
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Sistemas operativos y entornos
+## 9. Plataformas para practicar y herramientas profesionales · Sistemas operativos y entornos
 
-Separamos los recursos gratuitos de práctica de las soluciones comerciales. Funciones, precios, licencias y disponibilidad regional cambian: comprueba siempre la página oficial antes de recomendar o contratar. No es necesario comprar herramientas para completar la práctica básica.
+Separamos los recursos gratuitos de práctica de las soluciones comerciales. Funciones, precios, licencias y disponibilidad regional cambian; comprueba siempre la página oficial. No es necesario comprar herramientas para completar la práctica básica.
 
-**Práctica gratuita:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox para laboratorios locales: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción): https://learn.microsoft.com/training/
+**Práctica gratuita y opciones sin costo (condiciones consultadas el 5 de diciembre de 2026):**
+- Windows Help y Ubuntu Desktop Docs: documentación oficial gratuita.
+- Oracle VirtualBox Base Package: gratuito y de código abierto bajo GPLv3 para crear máquinas virtuales.
+- Red Hat Developer Subscription for Individuals: sin costo para una persona desarrolladora, hasta 16 nodos físicos o virtuales; es autogestionada y no es una suscripción de equipo/empresa.
+- Microsoft Learn: formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción.
+Enlaces: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://www.virtualbox.org/ · https://developers.redhat.com/ · https://learn.microsoft.com/es-es/training/
 
-**Opciones profesionales/comerciales:** Red Hat Enterprise Linux y soporte empresarial: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
+**Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
+- Red Hat Enterprise Linux Workstation, suscripción de 1 año: USD 196.90 en modalidad Self-Support; USD 328.90 en Standard.
+- Parallels Desktop Standard: precio de lista USD 99.99/año; Pro: USD 119.99/año. La página oficial puede mostrar promociones temporales. Se necesita una licencia válida de Windows para activar Windows dentro de la máquina virtual.
+- Oracle VirtualBox Extension Pack: la licencia PUEL permite uso personal/educativo dentro de sus condiciones; el uso comercial requiere licencia empresarial. Precio mediante Oracle.
+La práctica básica se puede completar con recursos gratuitos; no se necesita comprar ni instalar un sistema operativo adicional.
 
-**Actividad:** comparar sistemas en equipo propio o máquina virtual. No instalar ni modificar equipos ajenos.
+**Actividad:** compara Windows, macOS y Linux según compatibilidad, soporte, seguridad, recursos y necesidades del usuario. No cambies equipos ajenos.
 
-**Regla profesional:** no introducir datos de clientes, credenciales, capturas privadas ni información de una organización en cuentas personales o herramientas externas sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad ni licenciamiento.
+**Regla profesional:** usa datos ficticios y dispositivos autorizados. Nunca introduzcas datos de clientes, credenciales, capturas privadas ni información de una organización en cuentas personales o herramientas externas sin aprobación. Un plan de pago no sustituye las políticas de privacidad, seguridad ni licenciamiento.
 
+## 10. Practice platforms and professional tools · Operating systems and work environments
 
----
+We separate free practice resources from commercial solutions. Features, prices, licenses, and regional availability change; always check the official site. No purchase is required for the basic practice.
 
-## 11. Practice platforms and professional tools · Operating systems and work environments
+**Free practice and no-cost options (terms checked December 5, 2026):**
+- Windows Help and Ubuntu Desktop Docs: free official documentation.
+- Oracle VirtualBox Base Package: free, open-source GPLv3 software for creating virtual machines.
+- Red Hat Developer Subscription for Individuals: no cost for an individual developer, up to 16 physical or virtual nodes; self-supported and not a team/enterprise subscription.
+- Microsoft Learn: free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription.
+Links: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://www.virtualbox.org/ · https://developers.redhat.com/ · https://learn.microsoft.com/training/
 
-Free resources are suitable for learning and practice; commercial products may add support, administration, automation, or enterprise controls. Features, prices, license terms, and regional availability can change. Check the official site before recommending or purchasing. Buying a tool is not required to complete the basic module.
+**Paid professional options (published prices checked December 5, 2026):**
+- Red Hat Enterprise Linux Workstation, 1-year subscription: USD 196.90 Self-Support; USD 328.90 Standard.
+- Parallels Desktop Standard: USD 99.99/year list price; Pro: USD 119.99/year list price. The official page may show temporary promotions. A valid Windows license is required to activate Windows in the virtual machine.
+- Oracle VirtualBox Extension Pack: the PUEL license allows personal/educational use within its terms; commercial use requires an enterprise license. Pricing is provided by Oracle.
+The basic practice can be completed with free resources; no additional operating system purchase or installation is required.
 
-**Free practice:** Windows Help: https://support.microsoft.com/windows · Ubuntu Desktop Docs: https://ubuntu.com/desktop/docs · Oracle VirtualBox for local labs: https://www.virtualbox.org/wiki/Downloads · Microsoft Learn (free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription): https://learn.microsoft.com/training/
-
-**Professional/commercial options:** Red Hat Enterprise Linux and enterprise support: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux · Parallels Desktop: https://www.parallels.com/products/desktop/
-
-**Practice:** compare systems on your own device or in a virtual machine. Do not install or modify software on someone else's device.
+**Practice:** compare Windows, macOS, and Linux by compatibility, support, security, resources, and user needs. Do not modify someone else's device.
 
 **Professional rule:** use fictional data and authorized devices. Never put customer data, credentials, private screenshots, or organizational information into personal accounts or external services without approval. A paid plan does not replace privacy, security, or licensing policies.
+
