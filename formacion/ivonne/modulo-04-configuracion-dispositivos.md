@@ -216,7 +216,7 @@ A) Código ficticio del equipo. B) Descripción general del problema. C) Clave d
 A) Preguntar qué ajuste prefiere y proceder con consentimiento y política aplicable. B) Cambiar todo sin avisar. C) Negarte porque es una preferencia personal.  
 **Respuesta:** A. La accesibilidad se ofrece con respeto, consentimiento y atención a las necesidades de la persona.
 
-## 8. Notas de producción y accesibilidad
+## 7. Notas de producción y accesibilidad
 
 - Grabar una versión en español y una versión independiente en inglés; no mezclar idiomas dentro de una misma narración.
 - Añadir subtítulos revisados por una persona, transcripción íntegra y rótulos visuales con alto contraste.
@@ -436,7 +436,7 @@ A) A fictional device ID. B) A general issue description. C) A recovery key or p
 A) Ask which setting they prefer and proceed with consent and applicable policy. B) Change everything without telling them. C) Refuse because it is a personal preference.  
 **Answer:** A. Accessibility support should respect the person's preferences, consent, and needs.
 
-## 8. Production and accessibility notes
+## 7. Production and accessibility notes
 
 - Record one Spanish version and one separate English version; do not mix languages within a single narration.
 - Add reviewed captions, a complete transcript, and high-contrast on-screen labels.
@@ -450,7 +450,7 @@ A) Ask which setting they prefer and proceed with consent and applicable policy.
 
 ---
 
-## 9. Referencias oficiales / Official references
+## 8. Referencias oficiales / Official references
 
 Consultar estas fuentes oficiales durante la revisión técnica y antes de grabar. Los nombres de menús, funciones y rutas pueden variar según la versión, el dispositivo y las políticas de administración.
 
@@ -468,7 +468,7 @@ Estas fuentes sirven para consultar conceptos y procedimientos oficiales. No aut
 
 ---
 
-## 10. Estado de producción / Production status
+## Estado de producción / Production status
 
 - [x] Guion completo en español.
 - [x] Complete US English script.
