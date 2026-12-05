@@ -153,6 +153,8 @@ C. **Solicitud de código:** una persona recibe un mensaje inesperado que solici
 **Referencias oficiales**
 - NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
 - Microsoft Defender for Business — funciones y protección de endpoints: https://www.microsoft.com/es-mx/security/business/endpoint-security/microsoft-defender-business
+- Microsoft — Defender for Business, precios, límites e inclusión en Microsoft 365 Business Premium: https://www.microsoft.com/en-us/security/pricing/small-medium-business
+- CrowdStrike — Falcon Go, precios y prueba de 15 días: https://www.crowdstrike.com/es-latam/pricing/falcon-go/
 - Microsoft — Seguridad de Windows: https://support.microsoft.com/es-es/windows/seguridad-de-windows
 - CISA — reconocer y reportar phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
 - CISA — guía de respuesta y recuperación ante ransomware: https://www.cisa.gov/stopransomware/ransomware-guide
@@ -313,6 +315,8 @@ C. **Code request:** a person receives an unexpected message asking for an authe
 **Official references**
 - NIST — Cybersecurity Framework 2.0: https://www.nist.gov/cyberframework
 - Microsoft Defender for Business — endpoint protection features: https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business
+- Microsoft — Defender for Business pricing, limits, and inclusion in Microsoft 365 Business Premium: https://www.microsoft.com/en-us/security/pricing/small-medium-business
+- CrowdStrike — Falcon Go pricing and 15-day trial: https://www.crowdstrike.com/en-us/pricing/falcon-go/
 - Microsoft — Windows Security: https://support.microsoft.com/en-us/windows/security
 - CISA — recognize and report phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
 - CISA — ransomware response and recovery guide: https://www.cisa.gov/stopransomware/ransomware-guide
@@ -342,8 +346,8 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - CISA Secure Our World: recursos educativos gratuitos, no una herramienta de protección de endpoints: https://www.cisa.gov/secure-our-world
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Microsoft Defender for Business: USD 3 por usuario/mes con facturación anual; hasta 300 usuarios y hasta 5 dispositivos por usuario, antes de impuestos.
-- CrowdStrike Falcon Go: USD 7.99 por dispositivo/mes con facturación mensual o USD 59.99 por dispositivo/año; compras limitadas a 100 dispositivos. La prueba gratis no es una licencia permanente.
+- Microsoft Defender for Business: USD 3 por usuario/mes con facturación anual; hasta 300 usuarios y hasta 5 dispositivos por usuario, antes de impuestos. También está incluido en Microsoft 365 Business Premium; comprobar si ya forma parte de la licencia antes de comprarlo por separado.
+- CrowdStrike Falcon Go: precio de lista USD 7.99 por dispositivo/mes o USD 59.99 por dispositivo/año; máximo 100 dispositivos. Al 5 de diciembre de 2026, la página oficial muestra una promoción de USD 29.99 por dispositivo durante el primer año para nuevos clientes, válida hasta el 7 de diciembre de 2026; la renovación vuelve al precio estándar. Prueba gratuita de 15 días; no es una licencia permanente.
 Los precios pueden variar por región, impuestos y promociones. No se necesita instalar ni comprar herramientas para completar los casos ficticios.
 
 **Actividad:** analizar una política ficticia de protección y un caso simulado. No ejecutar malware, desactivar defensas ni escanear dispositivos ajenos.
@@ -364,8 +368,8 @@ Free resources allow learners to practice; commercial editions may add support, 
 - CISA Secure Our World: free educational resources, not an endpoint protection tool: https://www.cisa.gov/secure-our-world
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Microsoft Defender for Business: USD 3 per user/month billed annually; up to 300 users and up to 5 devices per user, before tax.
-- CrowdStrike Falcon Go: USD 7.99 per device/month billed monthly or USD 59.99 per device/year; purchases are limited to 100 devices. The free trial is not a permanent license.
+- Microsoft Defender for Business: USD 3 per user/month billed annually; up to 300 users and up to 5 devices per user, before tax. It is also included in Microsoft 365 Business Premium; check existing entitlements before purchasing it separately.
+- CrowdStrike Falcon Go: list price USD 7.99 per device/month or USD 59.99 per device/year; purchases are limited to 100 devices. As of December 5, 2026, the official page shows a USD 29.99 first-year promotion for new customers, valid through December 7, 2026; renewal returns to standard pricing. Free trial is 15 days; it is not a permanent license.
 Prices may vary by region, taxes, and promotions. You do not need to install or buy tools to complete the fictional cases.
 
 **Practice:** review a fictional protection policy and simulated case. Do not run malware, disable defenses, or scan devices that you do not own or administer.
