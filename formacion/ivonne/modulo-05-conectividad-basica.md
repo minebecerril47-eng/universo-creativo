@@ -510,11 +510,15 @@ Consultar la documentación vigente antes de grabar. Los pasos pueden cambiar se
 - Microsoft Support — Solucionar problemas de conexión Wi-Fi en Windows: https://support.microsoft.com/es-es/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
 - Apple Support — Si la Mac no se conecta a internet mediante Wi-Fi: https://support.apple.com/en-us/101588 (recurso en inglés)
 - Ayuda de Android — Conectarse a redes Wi-Fi en Android: https://support.google.com/android/answer/9075847?hl=es-419
+- Wireshark — preguntas frecuentes sobre uso, licencia GPLv2 y descarga gratuita: https://www.wireshark.org/faq
+- Cisco Networking Academy — curso gratuito Getting Started with Cisco Packet Tracer; requiere inscripción para descargar y usar el simulador: https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000
 
 **English (US) — lesson preparation references**
 - Microsoft Support — Fix Wi-Fi connection issues in Windows: https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows
 - Apple Support — If your Mac isn't connecting to the internet over Wi-Fi: https://support.apple.com/en-us/101588
 - Android Help — Connect to Wi-Fi networks on your Android device: https://support.google.com/android/answer/9075847?hl=en
+- Wireshark — official FAQ on use, GPLv2 license, and free download: https://www.wireshark.org/faq
+- Cisco Networking Academy — free Getting Started with Cisco Packet Tracer course; enrollment is required to download and use the simulator: https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000
 
 Estas referencias incluyen procedimientos que pueden modificar conexiones o configuraciones. En esta clase de nivel principiante solo se practican comprobaciones no invasivas en dispositivos y redes autorizados. Reiniciar equipos compartidos, olvidar redes, restablecer conexiones, ejecutar comandos, modificar routers o cambiar parámetros requiere comprobar primero la autorización y el impacto.
 
@@ -545,7 +549,7 @@ Separamos recursos gratuitos de práctica de soluciones comerciales. Funciones, 
 
 **Opciones profesionales de pago (por cotización):** Cisco Networking Academy ofrece cursos introductorios gratuitos; algunos programas o certificaciones pueden tener costo: https://www.netacad.com/ · Cisco Meraki (equipos de red y licencias de administración en la nube; precio según modelo, cantidad y plazo, mediante cotización): https://meraki.cisco.com/ · Cisco Networking (equipos, software y soporte empresarial; precio según producto y contrato): https://www.cisco.com/
 
-**Actividad:** resolver el escenario en Cisco Packet Tracer o con el diagrama ficticio. Para Wireshark, utilizar primero archivos de captura de muestra o un laboratorio aislado. No capturar tráfico de redes públicas, compartidas o de otras personas sin autorización explícita; las capturas pueden revelar información sensible.
+**Actividad:** resolver el escenario en Cisco Packet Tracer o con el diagrama ficticio. Para Wireshark, descargar únicamente la versión estable desde el sitio oficial y utilizar primero archivos de captura de muestra o un laboratorio aislado. No instalarlo ni capturar tráfico en una red de trabajo sin autorización explícita; las capturas pueden revelar información sensible.
 
 **Regla profesional:** no introducir datos de clientes, credenciales ni capturas privadas en cuentas personales o servicios externos sin autorización. Un plan de pago no sustituye las políticas de privacidad, seguridad y licenciamiento.
 
@@ -560,6 +564,6 @@ Free resources support learning and practice; commercial editions may add admini
 
 **Paid professional options (quote-based):** Cisco Networking Academy offers free introductory courses; some programs or certifications may cost money: https://www.netacad.com/ · Cisco Meraki (network equipment and cloud-management licenses; pricing depends on model, quantity, and term and is provided by quote): https://meraki.cisco.com/ · Cisco Networking (commercial equipment, software, and enterprise support; pricing depends on product and contract): https://www.cisco.com/
 
-**Practice:** complete the scenario in Cisco Packet Tracer or use the fictional network diagram. For Wireshark, start with sample capture files or an isolated lab. Do not capture traffic from public, shared, or other people's networks without explicit authorization; captures may reveal sensitive information.
+**Practice:** complete the scenario in Cisco Packet Tracer or use the fictional network diagram. For Wireshark, download only the stable release from the official site and start with sample capture files or an isolated lab. Do not install it or capture traffic on a work network without explicit authorization; captures may reveal sensitive information.
 
 **Privacy:** use fictional cases only. Do not upload personal information, passwords, customer attachments, or internal organizational data to external services without authorization.
