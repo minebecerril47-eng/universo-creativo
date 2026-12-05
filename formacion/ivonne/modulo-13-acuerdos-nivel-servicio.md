@@ -486,7 +486,7 @@ Verify documentation for the applicable product and edition before recording. Th
 
 ---
 
-## 9. Control de producción / Production status
+## Control de producción / Production status
 
 - [x] Guion hablado completo en español.
 - [x] Complete spoken script in English (US).
