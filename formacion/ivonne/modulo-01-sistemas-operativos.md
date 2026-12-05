@@ -258,7 +258,10 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 - Incluir subtítulos sincronizados y una transcripción descargable.
 - Narrar los pasos importantes; no transmitir información solo mediante color, iconos o sonidos.
 - Mantener texto grande, contraste alto y una sola instrucción principal por pantalla.
-- Describir los cambios de pantalla para personas invidentes o con discapacidad auditiva mediante alternativas apropiadas: descripción verbal y subtítulos.
+- Entregar la ficha en un formato legible por lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
+- Describir verbalmente los diagramas y los cambios importantes de pantalla para personas invidentes; no depender de imágenes sin texto alternativo.
+- Para personas con discapacidad auditiva, ofrecer subtítulos sincronizados y transcripción completa; no comunicar instrucciones solo mediante voz o sonidos.
+- Comprobar que el material puede recorrerse con teclado y que el foco es visible.
 - Evitar música de fondo que dificulte entender la voz.
 - No acelerar la demostración hasta hacer ilegibles los menús.
 - Proporcionar una versión textual de la actividad y de las preguntas.
@@ -562,7 +565,10 @@ Do not include real information about an employer, client, family member, or som
 - Include synchronized captions and a downloadable transcript.
 - Narrate important steps; do not communicate information through color, icons, or sound alone.
 - Use large text, strong contrast, and one main instruction per screen.
-- Provide suitable alternatives for blind people or people with hearing disabilities, including verbal descriptions and captions.
+- Provide the worksheet in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Verbally describe diagrams and important screen changes for blind people; do not rely on images without text alternatives.
+- Provide synchronized captions and a full transcript for people with hearing disabilities; never communicate instructions through speech or sound alone.
+- Check keyboard access and visible focus.
 - Avoid background music that makes speech difficult to understand.
 - Do not speed up the demonstration until menus become unreadable.
 - Provide a text version of the activity and questions.
