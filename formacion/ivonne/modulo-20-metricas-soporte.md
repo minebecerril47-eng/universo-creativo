@@ -371,7 +371,7 @@ Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales 
 - Tableau Public: herramienta gratuita, pero los libros publicados son públicos; usar solo datos sintéticos: https://public.tableau.com/
 - Google Sheets con cuenta personal: uso gratuito para tablas y fórmulas básicas: https://www.google.com/sheets/about/
 - Grafana OSS: visualización de código abierto autohospedada; requiere infraestructura y mantenimiento: https://grafana.com/oss/grafana/
-- Grafana Cloud Free: USD 0, con límites de uso y 14 días de retención para métricas, registros y trazas: https://grafana.com/pricing/
+- Grafana Cloud Free: USD 0, sin tarjeta, con límites de uso y 14 días de retención para métricas, registros y trazas; la oferta actual incluye acceso a Grafana AI Assistant sujeto a los límites del plan: https://grafana.com/pricing/
 - Zabbix: monitoreo de código abierto autohospedado: https://www.zabbix.com/
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
@@ -397,7 +397,7 @@ Free resources allow learners to practice; commercial editions may add support, 
 - Tableau Public: free tool, but published workbooks are public; use synthetic data only: https://public.tableau.com/
 - Google Sheets with a personal account: free use for basic tables and formulas: https://www.google.com/sheets/about/
 - Grafana OSS: open-source, self-hosted visualization; infrastructure and maintenance are required: https://grafana.com/oss/grafana/
-- Grafana Cloud Free: USD 0, with usage limits and 14-day retention for metrics, logs, and traces: https://grafana.com/pricing/
+- Grafana Cloud Free: USD 0, no credit card, with usage limits and 14-day retention for metrics, logs, and traces; the current offer includes access to Grafana AI Assistant subject to plan limits: https://grafana.com/pricing/
 - Zabbix: open-source, self-hosted monitoring: https://www.zabbix.com/
 
 **Paid professional options (published prices checked December 5, 2026):**
