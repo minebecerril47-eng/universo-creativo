@@ -297,7 +297,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 **Respuesta correcta:** B. No ampliamos permisos por nuestra cuenta.
 
-## 7. Accesibilidad y control de calidad audiovisual
+## 6. Accesibilidad y control de calidad audiovisual
 
 - Incluir subtítulos sincronizados y transcripción completa.
 - Leer en voz alta los nombres de carpetas y permisos que aparezcan en pantalla.
@@ -308,7 +308,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 - Proporcionar una versión descargable de la plantilla.
 - No utilizar capturas que expongan correos, nombres, documentos o enlaces reales.
 
-## 8. Referencias oficiales para preparar la clase
+## 7. Referencias oficiales para preparar la clase
 
 Consultar la documentación vigente antes de grabar. Las funciones y nombres de permisos pueden cambiar según el producto, el tipo de cuenta y la configuración de una organización.
 
@@ -318,7 +318,7 @@ Consultar la documentación vigente antes de grabar. Las funciones y nombres de 
 
 Estas referencias son materiales de consulta. No se exige contratar un servicio ni crear una cuenta para completar la actividad. La academia debe comprobar la página específica de permisos del producto que se muestre en el video antes de grabarlo.
 
-## 9. Lista final de aprobación antes de grabar
+## 8. Lista final de aprobación antes de grabar
 
 - [ ] El guion coincide con el objetivo del nivel principiante.
 - [ ] La estructura de carpetas se entiende y coincide con la plantilla.
@@ -640,7 +640,7 @@ Do not use real customer or employer names, email addresses, or documents.
 
 **Correct answer: B.** Do not expand permissions on your own.
 
-## 7. Accessibility and audiovisual quality control
+## 6. Accessibility and audiovisual quality control
 
 - Include synchronized captions and a complete transcript.
 - Read folder names and permissions aloud when they appear on screen.
@@ -651,7 +651,7 @@ Do not use real customer or employer names, email addresses, or documents.
 - Provide a downloadable worksheet.
 - Do not use screenshots that expose real email addresses, names, documents, or links.
 
-## 8. Official references for lesson preparation
+## 7. Official references for lesson preparation
 
 Check current documentation before recording. Features and permission names may vary by product, account type, and organization settings.
 
@@ -661,7 +661,7 @@ Check current documentation before recording. Features and permission names may 
 
 These are reference materials. Students are not required to purchase a service or create an account to complete the activity. The academy must check the specific permission documentation for any product shown in the video before recording.
 
-## 9. Final approval checklist before recording
+## 8. Final approval checklist before recording
 
 - [ ] The script matches the beginner-level objective.
 - [ ] The folder structure is clear and matches the worksheet.
