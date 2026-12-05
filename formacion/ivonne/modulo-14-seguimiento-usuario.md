@@ -122,7 +122,7 @@ Cuatro tickets ficticios:
 
 Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato que falta, criterio de cierre, última actualización (fecha/hora/zona), canal preferido y próxima actualización (fecha/hora o evento confirmado). Para T-804, crea dos finales alternativos: confirmación positiva y problema persistente.
 
-**Entregable:** historial de cuatro tickets, seis plantillas de mensajes, dos registros de cierre y una fecha/hora o evento para la próxima actualización de cada caso.
+**Entregable:** historial de cuatro tickets, siete plantillas de mensajes, dos registros de cierre y una fecha/hora o evento para la próxima actualización de cada caso.
 
 ## 3. Plantillas de comunicación
 
@@ -168,6 +168,7 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 - Freshdesk Support — responder y actualizar tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
 - Zendesk Help — actualizar y resolver tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
 - Zendesk Help — qué ocurre cuando se responde a un ticket cerrado: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- Freshdesk Support — programa gratuito de hasta 2 agentes por 6 meses (no permanente): https://support.freshdesk.com/support/solutions/articles/50000010099
 - HubSpot — funciones y límites del CRM gratuito: https://www.hubspot.com/products/crm
 - W3C WAI — escribir para la accesibilidad web: https://www.w3.org/WAI/tips/writing/
 
@@ -294,7 +295,7 @@ Four fictional tickets:
 
 For each, record actual status, next step, owner, message, missing information, closure criteria, last update (date/time/time zone), preferred channel, and next update (confirmed date/time or event). For T-804, write two possible outcomes: positive confirmation and issue persists.
 
-**Deliverable:** four ticket histories, six message templates, two closure records, and a date/time or event for the next update in each case.
+**Deliverable:** four ticket histories, seven message templates, two closure records, and a date/time or event for the next update in each case.
 
 ## 3. Communication templates
 
@@ -340,6 +341,7 @@ For each, record actual status, next step, owner, message, missing information, 
 - Freshdesk Support — process and reply to tickets: https://support.freshdesk.com/support/solutions/articles/231527-how-to-process-a-ticket
 - Zendesk Help — updating and solving tickets: https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets
 - Zendesk Help — what happens when someone replies to a closed ticket: https://support.zendesk.com/hc/en-us/articles/8421655952026-Understanding-follow-up-tickets
+- Freshdesk Support — free program for up to 2 agents for 6 months (not permanent): https://support.freshdesk.com/support/solutions/articles/50000010099
 - HubSpot — free CRM features and limits: https://www.hubspot.com/products/crm
 - W3C WAI — Writing for Web Accessibility: https://www.w3.org/WAI/tips/writing/
 
@@ -360,12 +362,13 @@ For each, record actual status, next step, owner, message, missing information, 
 Los recursos gratuitos permiten practicar; los productos comerciales pueden añadir soporte, administración, automatización o funciones empresariales. Revisa siempre las condiciones y licencias vigentes; no se requiere una compra para completar el ejercicio.
 
 **Práctica gratuita:**
+- Freshdesk Free Program: hasta 2 agentes durante 6 meses; no es gratuito para siempre. Freshdesk ofrece además una prueba de 14 días de planes superiores, que no equivale a una licencia permanente: https://support.freshdesk.com/support/solutions/articles/50000010099
 - Google Forms y Sheets con cuenta personal: USD 0 para practicar formularios, registros y seguimiento con datos ficticios: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
 - Microsoft Forms: funciones disponibles según el tipo de cuenta Microsoft o licencia educativa/laboral; consultar antes de exigir una función: https://forms.office.com/
 - HubSpot CRM gratuito: hasta 2 usuarios y 1,000 contactos, sin fecha de vencimiento; sirve para practicar seguimiento básico, pero no sustituye una mesa de ayuda ITSM: https://www.hubspot.com/products/crm
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
-- Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. La prueba gratuita no es un plan gratuito permanente.
+- Freshdesk Growth: USD 19 por agente/mes con facturación anual; Pro: USD 55; Enterprise: USD 89. El programa gratuito cubre hasta 2 agentes por 6 meses; los planes de pago son necesarios para continuar o ampliar el equipo.
 - Zendesk Support Team: USD 19 por agente/mes anual; Suite Team: USD 55; Suite Professional: USD 115. Facturación mensual publicada: USD 25, 69 y 149 respectivamente.
 Los precios pueden cambiar por región, impuestos, moneda, facturación y complementos. No se requiere contratar una plataforma para el ejercicio.
 
@@ -381,12 +384,13 @@ Los precios pueden cambiar por región, impuestos, moneda, facturación y comple
 Free resources support practice; commercial products may add support, administration, automation, or enterprise features. Always check current terms and licenses. No purchase is required for the module activity.
 
 **Free practice:**
+- Freshdesk Free Program: up to 2 agents for 6 months; it is not free forever. Freshdesk also offers a 14-day trial of higher plans, which is not a permanent license: https://support.freshdesk.com/support/solutions/articles/50000010099
 - Google Forms and Sheets with a personal account: USD 0 for practice forms, records, and follow-up using fictional data: https://www.google.com/forms/about/ · https://www.google.com/sheets/about/
 - Microsoft Forms: available features depend on the Microsoft account or work/school license; verify before requiring a feature: https://forms.office.com/
 - HubSpot Free CRM: up to 2 users and 1,000 contacts, with no expiration; useful for basic follow-up practice, but not a replacement for an ITSM service desk: https://www.hubspot.com/products/crm
 
 **Paid professional options (published prices checked December 5, 2026):**
-- Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. The free trial is not a permanent free plan.
+- Freshdesk Growth: USD 19 per agent/month billed annually; Pro: USD 55; Enterprise: USD 89. The Free Program covers up to 2 agents for 6 months; paid plans are required to continue or expand the team.
 - Zendesk Support Team: USD 19 per agent/month billed annually; Suite Team: USD 55; Suite Professional: USD 115. Published monthly billing: USD 25, 69, and 149 respectively.
 Prices may change by region, taxes, currency, billing term, and add-ons. No platform purchase is required for the exercise.
 
