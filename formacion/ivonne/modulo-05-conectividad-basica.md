@@ -495,9 +495,10 @@ A) A fictional incident ID. B) A symptom summary. C) A Wi-Fi password or sensiti
 - Show only synthetic network layouts and data; never record an organization's real network.
 - Do not show private network names, internal IP addresses, credentials, admin panels, or customer data.
 - Do not run scans or intrusive commands during the demonstration.
-- Provide written instructions compatible with keyboard navigation and screen readers.
-- For blind people or people with hearing disabilities, provide accessible alternatives: verbal or written descriptions of connection states, captions, transcripts, and instructions that do not rely only on spoken communication.
-- For people who are blind, describe state changes and the essential content of diagrams.
+- Provide the network map and worksheet in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
+- Check keyboard navigation and visible focus.
+- Verbally describe diagrams, connection states, and screen changes for blind people; do not rely on icons or color alone.
+- Provide synchronized captions and a complete transcript for people with hearing disabilities; do not rely on spoken instructions alone.
 
 ---
 
