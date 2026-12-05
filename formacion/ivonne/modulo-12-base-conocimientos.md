@@ -589,7 +589,7 @@ A) The author reads it once. B) Another person follows the steps and records que
 
 ---
 
-## 10. Plataformas para practicar y herramientas profesionales · Base de conocimientos y documentación
+## 8. Plataformas para practicar y herramientas profesionales · Base de conocimientos y documentación
 
 Distingue herramientas gratuitas de aprendizaje de planes comerciales. Las funciones, límites, precios y disponibilidad regional pueden cambiar; revisa siempre la información oficial vigente. No se necesita comprar una herramienta para realizar el ejercicio básico.
 
@@ -612,7 +612,7 @@ Los precios y límites pueden cambiar. Para practicar la clase basta con el art�
 
 ---
 
-## 11. Practice platforms and professional tools · Knowledge base and documentation
+## 9. Practice platforms and professional tools · Knowledge base and documentation
 
 Free resources are suitable for learning and practice; commercial plans may add administration, support, automation, or enterprise capabilities. Features, limits, prices, and regional availability can change. Check current official information. You do not need to buy a tool to complete the basic exercise.
 
