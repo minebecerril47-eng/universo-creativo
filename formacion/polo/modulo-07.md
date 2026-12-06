@@ -30,6 +30,17 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos primera revisión integral. Una revisión integra objetivos, requisitos, evidencia y retroalimentación. Revisa condiciones críticas antes de asignar una aprobación. Documenta límites y elementos no aplicables. La decisión debe ser proporcional a la evidencia, no a una impresión general. Analicemos el caso: Un proyecto ficticio presenta documentación clara y cálculos correctos, pero no demuestra una prueba obligatoria. Puede recibir comentarios positivos y quedar pendiente de aprobación hasta presentar evidencia. Pausa para hacer el taller: Elige una entrega ficticia de los módulos anteriores. Define objetivo, seis comprobaciones, cuatro criterios ponderados, dos casos de prueba y una conclusión justificada. Redacta una solicitud de corrección y un plan de nueva revisión. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+
+## Ampliación didáctica · Dictamen de revisión inicial
+Una revisión combina hallazgos y evidencias sin confundir el puntaje con aprobación. Documenta alcance, condiciones críticas, restricciones y siguiente revisión. Si falta una prueba obligatoria, no declares el proyecto aprobado.
+
+**Taller complementario:** Simula una entrega con 85 puntos de 100, un criterio crítico pendiente y dos mejoras menores. Redacta un dictamen bilingüe: pendiente de aprobación, evidencia faltante y acciones. Prepara una segunda versión y define cómo verificarías cada corrección.
+
+**Autoevaluación:** ¿85 puntos autorizan aprobación automática? No, cuando una condición crítica sigue pendiente.
+
+### Guion complementario de POLO
+[Mostrar la lámina y una tabla de revisión.] «Profundicemos en dictamen de revisión inicial. Una revisión combina hallazgos y evidencias sin confundir el puntaje con aprobación. Documenta alcance, condiciones críticas, restricciones y siguiente revisión. Si falta una prueba obligatoria, no declares el proyecto aprobado. Realiza el taller: Simula una entrega con 85 puntos de 100, un criterio crítico pendiente y dos mejoras menores. Redacta un dictamen bilingüe: pendiente de aprobación, evidencia faltante y acciones. Prepara una segunda versión y define cómo verificarías cada corrección. Explica tu decisión y qué comprobaciones siguen pendientes. La evaluación debe ser justa, reproducible y respetuosa».
+
 # American English
 ## Foundations and objective
 A review integrates objectives, requirements, evidence, and feedback. Check critical conditions before approval. Document limitations and not-applicable items. Decisions should reflect evidence rather than overall impressions.
@@ -56,4 +67,15 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn first comprehensive review. A review integrates objectives, requirements, evidence, and feedback. Check critical conditions before approval. Document limitations and not-applicable items. Decisions should reflect evidence rather than overall impressions. Consider the case: A fictional project has clear documentation and correct calculations but does not demonstrate a mandatory test. It may receive positive feedback while remaining pending approval until evidence is supplied. Pause to complete the workshop: Choose a fictional submission from preceding modules. Define objective, six checks, four weighted criteria, two test cases, and a justified conclusion. Write a revision request and re-review plan. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
 
-Material original inicial; ampliación didáctica, revisión académica, integración web y producción audiovisual pendientes. / Original initial material; expanded instruction, academic review, web integration, and video production pending.
+
+## Extended lesson · Initial review decision
+A review combines findings and evidence without confusing score with approval. Document scope, critical conditions, limitations, and next review. If a mandatory test is missing, do not declare approval.
+
+**Additional workshop:** Simulate a submission scoring 85 out of 100, one pending critical condition, and two minor improvements. Write a bilingual decision: approval pending, missing evidence, and actions. Prepare a second version and define how to verify each correction.
+
+**Self-assessment:** Do 85 points authorize automatic approval? No, when a critical condition remains pending.
+
+### Additional POLO teaching script
+[Show illustration and review table.] “Let's explore initial review decision. A review combines findings and evidence without confusing score with approval. Document scope, critical conditions, limitations, and next review. If a mandatory test is missing, do not declare approval. Complete the workshop: Simulate a submission scoring 85 out of 100, one pending critical condition, and two minor improvements. Write a bilingual decision: approval pending, missing evidence, and actions. Prepare a second version and define how to verify each correction. Explain your decision and which checks remain pending. Assessment must be fair, reproducible, and respectful.”
+
+Material original; revisión académica, integración web y producción audiovisual pendientes. / Original initial material; academic review, web integration, and video production pending.

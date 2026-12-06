@@ -1,7 +1,7 @@
 # POLO · Evaluación de proyectos y seguimiento académico
 MINERVA B. ESCORZA · UNIVERSO CREATIVO
 
-## Principiante — materiales iniciales guardados
+## Principiante — materiales ampliados guardados
 - [M01 · Objetivos y entregables verificables / Verifiable objectives and deliverables](modulo-01.md)
 - [M02 · Listas de verificación / Checklists](modulo-02.md)
 - [M03 · Rúbricas y niveles de desempeño / Rubrics and performance levels](modulo-03.md)
@@ -28,4 +28,4 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - [M20 · Revisión de portafolio / Portfolio review](modulo-20.md)
 - [M21 · Proyecto integrador de evaluación / Assessment capstone](modulo-21.md)
 
-21 módulos escritos bilingües con diseños, prácticas, rúbricas y guiones. Pendientes: ampliación del primer nivel, revisión integral, integración web y producción audiovisual. POLO es un profesor virtual; las rúbricas no constituyen revisión efectiva ni certificación.
+21 módulos escritos bilingües con diseños, prácticas, rúbricas y guiones. Pendientes: revisión integral, integración web y producción audiovisual. POLO es un profesor virtual; las rúbricas no constituyen revisión efectiva ni certificación.

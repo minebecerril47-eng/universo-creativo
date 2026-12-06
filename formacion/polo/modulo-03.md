@@ -30,6 +30,17 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos rúbricas y niveles de desempeño. Una rúbrica analítica separa criterios y define niveles observables. Los pesos deben sumar 100. Distingue calidad de evidencia y desempeño; evita penalizar dos veces la misma deficiencia sin justificación. Comunica la rúbrica antes de evaluar. Analicemos el caso: Rúbrica ficticia: funcionamiento 40, documentación 30, evidencia 20 y claridad 10. Si los niveles normalizados son 75%, 100%, 50% y 100%, la nota ponderada es 30+30+10+10=80 de 100. Pausa para hacer el taller: Diseña cuatro criterios con pesos 40, 30, 20 y 10 y cuatro niveles de logro con descriptores específicos. Aplica el ejemplo y explica por qué 80 puntos no garantizan aprobación si existe una comprobación crítica pendiente. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+
+## Ampliación didáctica · Descriptores y puntuación
+Define niveles mediante diferencias observables, no adjetivos vagos. Calcula cada aporte como peso multiplicado por fracción de logro. Conserva criterios críticos independientes de la nota.
+
+**Taller complementario:** Rúbrica ficticia: 40 puntos de funcionamiento, 30 de documentación, 20 de evidencia y 10 de claridad. Logros 50%, 75%, 100% y 100%: total 20+22.5+20+10=72.5. Diseña descriptores para 0%, 50%, 75% y 100% en funcionamiento.
+
+**Autoevaluación:** ¿Se debe redondear cada criterio sin regla anunciada? No; conserva precisión y aplica una regla consistente.
+
+### Guion complementario de POLO
+[Mostrar la lámina y una tabla de revisión.] «Profundicemos en descriptores y puntuación. Define niveles mediante diferencias observables, no adjetivos vagos. Calcula cada aporte como peso multiplicado por fracción de logro. Conserva criterios críticos independientes de la nota. Realiza el taller: Rúbrica ficticia: 40 puntos de funcionamiento, 30 de documentación, 20 de evidencia y 10 de claridad. Logros 50%, 75%, 100% y 100%: total 20+22.5+20+10=72.5. Diseña descriptores para 0%, 50%, 75% y 100% en funcionamiento. Explica tu decisión y qué comprobaciones siguen pendientes. La evaluación debe ser justa, reproducible y respetuosa».
+
 # American English
 ## Foundations and objective
 An analytic rubric separates criteria and defines observable levels. Weights must total 100. Distinguish evidence quality from performance; avoid unjustified double penalties. Share the rubric before assessment.
@@ -56,4 +67,15 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn rubrics and performance levels. An analytic rubric separates criteria and defines observable levels. Weights must total 100. Distinguish evidence quality from performance; avoid unjustified double penalties. Share the rubric before assessment. Consider the case: Fictional rubric: functionality 40, documentation 30, evidence 20, clarity 10. If normalized levels are 75%, 100%, 50%, and 100%, the weighted score is 30+30+10+10=80 out of 100. Pause to complete the workshop: Design four criteria weighted 40, 30, 20, and 10 and four achievement levels with specific descriptors. Apply the example and explain why 80 points do not guarantee approval if a critical check remains pending. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
 
-Material original inicial; ampliación didáctica, revisión académica, integración web y producción audiovisual pendientes. / Original initial material; expanded instruction, academic review, web integration, and video production pending.
+
+## Extended lesson · Descriptors and scoring
+Define levels using observable differences, not vague adjectives. Calculate each contribution as weight multiplied by achievement fraction. Keep critical conditions independent of score.
+
+**Additional workshop:** Fictional rubric: 40 points functionality, 30 documentation, 20 evidence, 10 clarity. Achievement of 50%, 75%, 100%, and 100% gives 20+22.5+20+10=72.5. Design functionality descriptors for 0%, 50%, 75%, and 100%.
+
+**Self-assessment:** Should each criterion be rounded without an announced rule? No; retain precision and apply a consistent rule.
+
+### Additional POLO teaching script
+[Show illustration and review table.] “Let's explore descriptors and scoring. Define levels using observable differences, not vague adjectives. Calculate each contribution as weight multiplied by achievement fraction. Keep critical conditions independent of score. Complete the workshop: Fictional rubric: 40 points functionality, 30 documentation, 20 evidence, 10 clarity. Achievement of 50%, 75%, 100%, and 100% gives 20+22.5+20+10=72.5. Design functionality descriptors for 0%, 50%, 75%, and 100%. Explain your decision and which checks remain pending. Assessment must be fair, reproducible, and respectful.”
+
+Material original; revisión académica, integración web y producción audiovisual pendientes. / Original initial material; academic review, web integration, and video production pending.
