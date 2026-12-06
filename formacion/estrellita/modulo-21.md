@@ -1,0 +1,51 @@
+# ESTRELLITA · Módulo 21 / Module 21
+## Proyecto integrador y portafolio / Capstone and portfolio
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
+
+![Diseñar / Design;Construir / Build;Probar / Test;Presentar / Present](disenos/modulo-21.svg)
+
+# Español
+## Fundamentos
+Integra reglas, niveles, controles, estado, recursos autorizados, pruebas y documentación. Una maqueta o simulación no equivale a un juego ejecutable.
+
+## Taller guiado: Jardín de luz
+Construye Jardín de luz en el motor elegido: menú, nivel, tres semillas únicas, salida condicionada y reinicio. Entrega archivo local si funciona, ocho pruebas, créditos, README bilingüe, lista de cambios y defensa de cinco minutos. POLO revisará evidencias mediante rúbrica; no inventes clientes ni aprobación.
+
+## Práctica complementaria
+Crea una segunda versión cambiando una condición relevante del taller. Escribe la predicción antes de probar. Compara resultados y conserva ambas versiones. Registra un caso normal, uno de límite y uno de regresión específico de la mecánica del módulo. Si no tienes acceso al motor, distingue simulación y ejecución pendiente.
+
+| Prueba | Esperado | Observado | Estado |
+|---|---|---|---|
+| Normal | Cumple contrato del taller | Sin ejecutar | Pendiente |
+| Límite | Comportamiento definido | Sin ejecutar | Pendiente |
+| Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
+
+## Evaluación POLO
+Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
+
+## Guion original de Estrellita
+[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos proyecto integrador y portafolio. Integra reglas, niveles, controles, estado, recursos autorizados, pruebas y documentación. Una maqueta o simulación no equivale a un juego ejecutable. Trabajemos con Jardín de luz. Construye Jardín de luz en el motor elegido: menú, nivel, tres semillas únicas, salida condicionada y reinicio. Entrega archivo local si funciona, ocho pruebas, créditos, README bilingüe, lista de cambios y defensa de cinco minutos. POLO revisará evidencias mediante rúbrica; no inventes clientes ni aprobación. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
+
+# American English
+## Foundations
+Integrate rules, levels, controls, state, authorized assets, tests, and documentation. A mockup or simulation is not an executable game.
+
+## Guided workshop: Garden of Light
+Build Garden of Light in your chosen engine: menu, level, three unique seeds, gated exit, and restart. Submit a local file if working, eight tests, credits, bilingual README, changelog, and five-minute defense. POLO's rubric assesses evidence; do not fabricate clients or approval.
+
+## Additional practice
+Create a second version by changing one relevant workshop condition. Write the prediction before testing. Compare results and retain both versions. Record one normal, one boundary, and one regression case specific to the module's mechanic. Without engine access, distinguish simulation from pending execution.
+
+| Test | Expected | Observed | Status |
+|---|---|---|---|
+| Normal | Meets workshop contract | Not run | Pending |
+| Boundary | Defined behavior | Not run | Pending |
+| Regression | Retains previous features | Not run | Pending |
+
+## POLO assessment
+Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
+
+## Original Estrellita teaching script
+[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore capstone and portfolio. Integrate rules, levels, controls, state, authorized assets, tests, and documentation. A mockup or simulation is not an executable game. Let's work with Garden of Light. Build Garden of Light in your chosen engine: menu, level, three unique seeds, gated exit, and restart. Submit a local file if working, eight tests, credits, bilingual README, changelog, and five-minute defense. POLO's rubric assesses evidence; do not fabricate clients or approval. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.
