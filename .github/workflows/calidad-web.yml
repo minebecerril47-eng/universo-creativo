@@ -7,6 +7,7 @@ on:
       - 'retratos/**'
       - 'formacion/**'
       - '.github/workflows/calidad-web.yml'
+      - 'scripts/auditar_recursos.py'
 permissions:
   contents: read
 jobs:
@@ -98,6 +99,15 @@ jobs:
               assert not issues, issues
               browser.close()
           PY
+      - name: Audit academic structure and external URLs
+        if: always()
+        run: python scripts/auditar_recursos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: academic-and-external-audit
+          path: auditoria-recursos.json
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         if: always()
         with:
