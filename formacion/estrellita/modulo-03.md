@@ -8,7 +8,7 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO — Game Lab
 ## Fundamentos
 Una variable representa estado mutable. Actualiza puntos únicamente cuando ocurre la recolección válida. Desactiva el objeto recolectado para evitar puntuación duplicada.
 
-## Caso original: Jardín de luz
+## Caso original: ESCORZALUZ
 Tres semillas valen 10 puntos cada una; el máximo esperado es 30.
 
 ## Taller guiado
@@ -27,13 +27,13 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
-[Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos variables y puntuación. Una variable representa estado mutable. Actualiza puntos únicamente cuando ocurre la recolección válida. Desactiva el objeto recolectado para evitar puntuación duplicada. Nuestro ejemplo es Jardín de luz: Tres semillas valen 10 puntos cada una; el máximo esperado es 30. Ahora realiza el taller: Construye una variable puntos en Scratch, inicialízala en cero y suma 10 al recolectar cada semilla una vez. Prueba contacto repetido, tres recolecciones y reinicio. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
+[Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos variables y puntuación. Una variable representa estado mutable. Actualiza puntos únicamente cuando ocurre la recolección válida. Desactiva el objeto recolectado para evitar puntuación duplicada. Nuestro ejemplo es ESCORZALUZ: Tres semillas valen 10 puntos cada una; el máximo esperado es 30. Ahora realiza el taller: Construye una variable puntos en Scratch, inicialízala en cero y suma 10 al recolectar cada semilla una vez. Prueba contacto repetido, tres recolecciones y reinicio. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
 
 # American English
 ## Foundations
 A variable represents mutable state. Update score only on valid collection. Disable a collected object to prevent duplicate scoring.
 
-## Original case: Garden of Light
+## Original case: ESCORZALUZ
 Three seeds are worth 10 points each; expected maximum is 30.
 
 ## Guided workshop
@@ -52,6 +52,6 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script
-[Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore variables and scoring. A variable represents mutable state. Update score only on valid collection. Disable a collected object to prevent duplicate scoring. Our example is Garden of Light: Three seeds are worth 10 points each; expected maximum is 30. Now complete the workshop: Build a score variable in Scratch, initialize it to zero, and add 10 for each seed collected once. Test repeated contact, three pickups, and reset. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+[Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore variables and scoring. A variable represents mutable state. Update score only on valid collection. Disable a collected object to prevent duplicate scoring. Our example is ESCORZALUZ: Three seeds are worth 10 points each; expected maximum is 30. Now complete the workshop: Build a score variable in Scratch, initialize it to zero, and add 10 for each seed collected once. Test repeated contact, three pickups, and reset. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.
