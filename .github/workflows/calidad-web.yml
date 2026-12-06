@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'index.html'
+      - 'game-lab/**'
       - 'retratos/**'
       - 'formacion/**'
       - '.github/workflows/calidad-web.yml'
@@ -139,6 +140,57 @@ jobs:
                   review.close()
               image_page.close()
               assert not issues, issues
+              # Play all three levels using the visible controls.
+              game = browser.new_page(viewport={'width': 1200, 'height': 900})
+              game_errors = []
+              game.on('pageerror', lambda e: game_errors.append(str(e)))
+              game.goto('http://127.0.0.1:8765/game-lab/index.html')
+              from collections import deque
+              for k in range(3):
+                  game.locator('#level').select_option(str(k))
+                  config = game.evaluate('(k) => levels[k]', k)
+                  size = config['n']
+                  blocked = {tuple(a) for a in config['walls']}
+                  current = (0, 0)
+                  def travel(target):
+                      global current
+                      target = tuple(target)
+                      queue = deque([(current, [])])
+                      seen = {current}
+                      while queue:
+                          at, route = queue.popleft()
+                          if at == target:
+                              for dx,dy in route:
+                                  game.locator('[data-d="' + str(dx) + ',' + str(dy) + '"]').click()
+                              current = target
+                              return
+                          for dx,dy in [(1,0),(-1,0),(0,1),(0,-1)]:
+                              nxt = (at[0]+dx, at[1]+dy)
+                              if 0 <= nxt[0] < size and 0 <= nxt[1] < size and nxt not in blocked and nxt not in seen:
+                                  seen.add(nxt)
+                                  queue.append((nxt, route+[(dx,dy)]))
+                      raise AssertionError('Unreachable target')
+                  travel((size-1,size-1))
+                  assert not game.evaluate('won')
+                  for gem in config['gems']:
+                      travel(gem)
+                  travel((size-1,size-1))
+                  assert game.evaluate('won')
+                  assert game.evaluate('gems.size') == 0
+                  expect(game.locator('#score')).to_contain_text(str(len(config['gems'])*10) + ' / ' + str(len(config['gems'])*10))
+                  game.screenshot(path=f'game-level-{k+1}.png', full_page=True)
+                  game.locator('#restart').click()
+                  assert not game.evaluate('won')
+                  assert game.evaluate('gems.size') == len(config['gems'])
+              game.locator('#lang').click()
+              expect(game.locator('html')).to_have_attribute('lang','en')
+              game.set_viewport_size({'width':390,'height':844})
+              game.screenshot(path='game-mobile.png', full_page=True)
+              game.locator('#tutorial').click()
+              expect(game.locator('h1')).to_contain_text('Garden of Light')
+              assert not game_errors, game_errors
+              game.close()
+              print('GAME: all three levels, early portal, score, reset, language and tutorial passed')
               browser.close()
           PY
       - name: Audit academic structure and external URLs
@@ -163,4 +215,10 @@ jobs:
         with:
           name: visual-contact-sheets
           path: revision-visual-*.png
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: game-playthrough
+          path: game-*.png
           if-no-files-found: ignore
