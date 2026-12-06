@@ -27,6 +27,8 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 
 - [M18 · Comunicación institucional y gestión responsable de crisis](modulo-18-comunicacion-institucional-crisis.md)
 
+- [M19 · Gestión de proyectos editoriales y control de versiones](modulo-19-gestion-proyectos-editoriales.md)
+
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
 
@@ -39,4 +41,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01–M18: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01–M19: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
