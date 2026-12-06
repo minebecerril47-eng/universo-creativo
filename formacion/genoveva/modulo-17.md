@@ -1,0 +1,65 @@
+# GENOVEVA · Módulo 17 / Module 17
+## Procedimientos y documentación / Procedures and documentation
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
+
+![Requisitos / Prerequisites;Pasos / Steps;Excepciones / Exceptions;Validación / Validation](disenos/modulo-17.svg)
+
+# Español
+## Fundamentos
+Un procedimiento reproducible define propósito, requisitos, pasos, excepciones, resultado y responsable. Incluye versión y fecha de revisión; no declares verificación sin realizarla.
+
+## Caso original
+Una guía ficticia pide actualizar un índice, pero omite el archivo que debe editarse. El procedimiento necesita una identificación inequívoca.
+
+## Taller guiado
+Redacta un procedimiento bilingüe de seis pasos para incorporar una fuente a un dossier. Incluye una excepción por enlace roto, criterio de aceptación y prueba de reproducción.
+
+## Actividad complementaria
+Repite el método sobre un segundo caso con condiciones distintas. Registra la condición que cambiaste, la evidencia disponible y qué conclusión debe modificarse. Conserva una versión inicial y otra revisada. Distingue resultados previstos de observados.
+
+| Campo | Registro |
+|---|---|
+| Objetivo | Pregunta y alcance |
+| Método | Procedimiento y criterios |
+| Evidencia | Fuente, fecha, ubicación y estado |
+| Hallazgos | Observaciones e interpretación separadas |
+| Límites | Incertidumbre y siguiente comprobación |
+
+## Autoevaluación
+¿Una instrucción redactada equivale a una instrucción probada? No. Justifica la respuesta con el caso.
+
+Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
+
+## Guion original de Genoveva
+[Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos procedimientos y documentación. Un procedimiento reproducible define propósito, requisitos, pasos, excepciones, resultado y responsable. Incluye versión y fecha de revisión; no declares verificación sin realizarla. Analicemos el caso: Una guía ficticia pide actualizar un índice, pero omite el archivo que debe editarse. El procedimiento necesita una identificación inequívoca. Pausa para realizar el taller: Redacta un procedimiento bilingüe de seis pasos para incorporar una fuente a un dossier. Incluye una excepción por enlace roto, criterio de aceptación y prueba de reproducción. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
+
+# American English
+## Foundations
+A reproducible procedure defines purpose, prerequisites, steps, exceptions, outcome, and owner. Include version and review date; do not claim verification without performing it.
+
+## Original case
+A fictional guide requests updating an index but omits the file to edit. The procedure needs an unambiguous identifier.
+
+## Guided workshop
+Write a bilingual six-step procedure for adding a source to a dossier. Include a broken-link exception, acceptance criterion, and reproducibility test.
+
+## Additional activity
+Repeat the method on a second case with different conditions. Record the changed condition, available evidence, and which conclusion must change. Retain initial and revised versions. Distinguish expected and observed results.
+
+| Field | Record |
+|---|---|
+| Objective | Question and scope |
+| Method | Procedure and criteria |
+| Evidence | Source, date, location, status |
+| Findings | Separate observation and interpretation |
+| Limits | Uncertainty and next verification |
+
+## Self-assessment
+Does writing an instruction equal testing it? No. Justify your answer using the case.
+
+POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
+
+## Original Genoveva teaching script
+[Show illustration, present case, and open research worksheet.] “Welcome. Today we will study procedures and documentation. A reproducible procedure defines purpose, prerequisites, steps, exceptions, outcome, and owner. Include version and review date; do not claim verification without performing it. Consider the case: A fictional guide requests updating an index but omits the file to edit. The procedure needs an unambiguous identifier. Pause to complete the workshop: Write a bilingual six-step procedure for adding a source to a dossier. Include a broken-link exception, acceptance criterion, and reproducibility test. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

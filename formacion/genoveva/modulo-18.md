@@ -1,0 +1,65 @@
+# GENOVEVA · Módulo 18 / Module 18
+## Investigación aplicada / Applied research
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
+
+![Pregunta / Question;Diseño / Design;Medir / Measure;Interpretar / Interpret](disenos/modulo-18.svg)
+
+# Español
+## Fundamentos
+La investigación aplicada vincula una pregunta con una decisión concreta. Selecciona un método proporcional, define variables y criterios antes de medir, y limita conclusiones al diseño utilizado.
+
+## Caso original
+Prueba ficticia: recuperar cinco archivos toma 60 segundos con método A y 45 con B. La diferencia es 15 segundos, 25% respecto a A. Una sola prueba no demuestra superioridad general.
+
+## Taller guiado
+Diseña un ensayo local con documentos ficticios, condiciones comparables y repeticiones. Registra tiempo solo si lo mediste, orden de pruebas y posibles efectos de aprendizaje.
+
+## Actividad complementaria
+Repite el método sobre un segundo caso con condiciones distintas. Registra la condición que cambiaste, la evidencia disponible y qué conclusión debe modificarse. Conserva una versión inicial y otra revisada. Distingue resultados previstos de observados.
+
+| Campo | Registro |
+|---|---|
+| Objetivo | Pregunta y alcance |
+| Método | Procedimiento y criterios |
+| Evidencia | Fuente, fecha, ubicación y estado |
+| Hallazgos | Observaciones e interpretación separadas |
+| Límites | Incertidumbre y siguiente comprobación |
+
+## Autoevaluación
+¿Una diferencia observada prueba causalidad general? No. Justifica la respuesta con el caso.
+
+Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
+
+## Guion original de Genoveva
+[Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos investigación aplicada. La investigación aplicada vincula una pregunta con una decisión concreta. Selecciona un método proporcional, define variables y criterios antes de medir, y limita conclusiones al diseño utilizado. Analicemos el caso: Prueba ficticia: recuperar cinco archivos toma 60 segundos con método A y 45 con B. La diferencia es 15 segundos, 25% respecto a A. Una sola prueba no demuestra superioridad general. Pausa para realizar el taller: Diseña un ensayo local con documentos ficticios, condiciones comparables y repeticiones. Registra tiempo solo si lo mediste, orden de pruebas y posibles efectos de aprendizaje. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
+
+# American English
+## Foundations
+Applied research links a question to a specific decision. Select a proportionate method, define variables and criteria before measurement, and limit conclusions to the design.
+
+## Original case
+Fictional test: retrieving five files takes 60 seconds with method A and 45 with B. Difference is 15 seconds, 25% relative to A. One trial does not establish general superiority.
+
+## Guided workshop
+Design a local trial with fictional documents, comparable conditions, and repetitions. Record time only if measured, trial order, and possible learning effects.
+
+## Additional activity
+Repeat the method on a second case with different conditions. Record the changed condition, available evidence, and which conclusion must change. Retain initial and revised versions. Distinguish expected and observed results.
+
+| Field | Record |
+|---|---|
+| Objective | Question and scope |
+| Method | Procedure and criteria |
+| Evidence | Source, date, location, status |
+| Findings | Separate observation and interpretation |
+| Limits | Uncertainty and next verification |
+
+## Self-assessment
+Does an observed difference establish general causation? No. Justify your answer using the case.
+
+POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
+
+## Original Genoveva teaching script
+[Show illustration, present case, and open research worksheet.] “Welcome. Today we will study applied research. Applied research links a question to a specific decision. Select a proportionate method, define variables and criteria before measurement, and limit conclusions to the design. Consider the case: Fictional test: retrieving five files takes 60 seconds with method A and 45 with B. Difference is 15 seconds, 25% relative to A. One trial does not establish general superiority. Pause to complete the workshop: Design a local trial with fictional documents, comparable conditions, and repetitions. Record time only if measured, trial order, and possible learning effects. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.
