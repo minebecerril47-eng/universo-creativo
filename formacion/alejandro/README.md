@@ -19,13 +19,13 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - [M13 · Integración continua / Continuous integration](modulo-13.md)
 - [M14 · Despliegue y monitoreo local / Local deployment and monitoring](modulo-14.md)
 
-## Ruta prevista — aún no escrita
-- M15 · Arquitectura de servicios / Service architecture
-- M16 · Infraestructura como código / Infrastructure as code
-- M17 · Entrega continua y reversión / Continuous delivery and rollback
-- M18 · Observabilidad / Observability
-- M19 · Seguridad y secretos / Security and secrets
-- M20 · Respaldo y recuperación / Backup and recovery
-- M21 · Proyecto integrador / Capstone
+## Avanzado — materiales iniciales guardados
+- [M15 · Arquitectura de servicios / Service architecture](modulo-15.md)
+- [M16 · Infraestructura como código / Infrastructure as code](modulo-16.md)
+- [M17 · Entrega continua y reversión / Continuous delivery and rollback](modulo-17.md)
+- [M18 · Observabilidad y respuesta a fallos / Observability and incident response](modulo-18.md)
+- [M19 · Seguridad y gestión de secretos / Security and secrets management](modulo-19.md)
+- [M20 · Respaldo y recuperación / Backup and recovery](modulo-20.md)
+- [M21 · Proyecto integrador de ingeniería / Engineering capstone](modulo-21.md)
 
-Pendientes: ampliación didáctica, ejecución de laboratorios, revisión, integración web y producción audiovisual.
+21 módulos iniciales bilingües, con diseños, laboratorios, evaluación y guiones. Pendientes: ampliación didáctica, ejecución de laboratorios, revisión integral, integración web y producción audiovisual.
