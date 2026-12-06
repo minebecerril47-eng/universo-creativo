@@ -33,6 +33,17 @@ Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproduc
 ## Guion docente original
 [Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de fundamentos de python. Python utiliza variables para referirse a valores; los tipos determinan operaciones compatibles. Las condiciones seleccionan ramas y los bucles repiten tareas. Separa entrada, transformación y salida; prueba casos normales y límites. Analicemos un caso: Un inventario ficticio tiene cantidades 3, 0 y 5. El programa suma 8 y cuenta dos productos con existencias positivas. El cero no es un error por sí mismo. Ahora realiza este laboratorio: Ejecuta el código en Python 3, cambia la lista a [0, 2, 4] y predice salida 6 y 2. Prueba una lista vacía: 0 y 0. Registra resultados realmente observados. Salida esperada: 8 y 2 en líneas separadas. No se afirma que el código se haya ejecutado en el entorno del alumno. Pausa para registrar los resultados. POLO revisará tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
 
+
+## Ampliación didáctica · Validación de cantidades
+Los datos pueden contener valores fuera del dominio. Para este ejercicio acepta solo enteros no negativos, excluyendo booleanos. No sustituyas datos inválidos por cero sin una regla explícita.
+
+**Laboratorio adicional:** Prueba [3, 0, 5], [], [2, -1] y [True, 4]. Predice totales 8 y 0 para los dos primeros y rechazo para los dos últimos. Diseña la comprobación con type(q) is int and q >= 0.
+
+**Autoevaluación:** ¿Un dato faltante equivale a cero? No; distingue ausencia de cantidad válida.
+
+### Guion complementario
+[Mostrar el entorno de práctica y la lámina. Pausar para registrar una predicción.] «Profundicemos en validación de cantidades. Los datos pueden contener valores fuera del dominio. Para este ejercicio acepta solo enteros no negativos, excluyendo booleanos. No sustituyas datos inválidos por cero sin una regla explícita. Realiza el siguiente laboratorio: Prueba [3, 0, 5], [], [2, -1] y [True, 4]. Predice totales 8 y 0 para los dos primeros y rechazo para los dos últimos. Diseña la comprobación con type(q) is int and q >= 0. Registra tu evidencia y explica las diferencias. No declares una prueba exitosa sin ejecutarla».
+
 # American English
 ## Objective and foundations
 Python uses variables to refer to values; types determine compatible operations. Conditions select branches and loops repeat tasks. Separate input, transformation, and output; test normal and boundary cases.
@@ -62,4 +73,15 @@ POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence
 ## Original teaching script
 [Show illustration. Open local practice environment.] “Welcome to our lesson on python fundamentals. Python uses variables to refer to values; types determine compatible operations. Conditions select branches and loops repeat tasks. Separate input, transformation, and output; test normal and boundary cases. Consider this case: A fictional inventory has quantities 3, 0, and 5. The program totals 8 and counts two products with positive stock. Zero is not inherently an error. Now complete the lab: Run the code in Python 3, change the list to [0, 2, 4], and predict output 6 and 2. Test an empty list: 0 and 0. Record actually observed results. Expected output: 8 and 2 on separate lines. No claim is made that code ran in the learner's environment. Pause to record your results. POLO will review your method, evidence, and safety. You do not need to purchase services for this exercise.”
 
-Material inicial original; ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material; example execution, expanded instruction, comprehensive review, and video production pending.
+
+## Extended lesson · Quantity validation
+Data may contain out-of-domain values. For this exercise accept only nonnegative integers, excluding booleans. Do not replace invalid data with zero without an explicit rule.
+
+**Additional lab:** Test [3, 0, 5], [], [2, -1], and [True, 4]. Predict totals 8 and 0 for the first two and rejection for the last two. Design the check using type(q) is int and q >= 0.
+
+**Self-assessment:** Does missing data equal zero? No; distinguish absence from a valid quantity.
+
+### Additional teaching script
+[Show the practice environment and illustration. Pause to record a prediction.] “Let's explore quantity validation. Data may contain out-of-domain values. For this exercise accept only nonnegative integers, excluding booleans. Do not replace invalid data with zero without an explicit rule. Complete the following lab: Test [3, 0, 5], [], [2, -1], and [True, 4]. Predict totals 8 and 0 for the first two and rejection for the last two. Design the check using type(q) is int and q >= 0. Record evidence and explain differences. Do not declare a test successful without running it.”
+
+Material original; ejecución de ejemplos, revisión integral y producción audiovisual pendientes. / Original initial material; example execution, comprehensive review, and video production pending.

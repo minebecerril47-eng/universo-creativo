@@ -27,6 +27,17 @@ Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproduc
 ## Guion docente original
 [Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de investigación y documentación técnica. Formula una pregunta reproducible. Registra versión, entorno, fuente primaria, fecha y resultado observado. Una respuesta generada por IA es una hipótesis hasta que se contrasta con documentación y pruebas. Analicemos un caso: Un programa falla al abrir un archivo. Antes de cambiar código, reproduce el error con un archivo ficticio, registra el mensaje y comprueba la ruta. Distingue archivo inexistente de permisos insuficientes. Ahora realiza este laboratorio: Escribe una ficha de incidencia con pregunta, entorno, pasos, resultado esperado, resultado observado y fuente. Si no ejecutaste una prueba, indica pendiente. El comando informa la versión instalada si Python está disponible; no garantiza una versión específica. Pausa para registrar los resultados. POLO revisará tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
 
+
+## Ampliación didáctica · Reproducibilidad
+Una incidencia reproducible incluye precondiciones, pasos mínimos, entorno y resultado. Reduce el ejemplo hasta conservar solo lo necesario. Registra el mensaje de error exacto, eliminando rutas privadas y secretos.
+
+**Laboratorio adicional:** Compara dos ejecuciones con el mismo archivo de prueba y distintas rutas relativas. Anota el directorio actual y explica por qué cambia el resultado.
+
+**Autoevaluación:** ¿Qué distingue un resultado esperado de uno observado? El primero es una predicción; el segundo exige ejecución.
+
+### Guion complementario
+[Mostrar el entorno de práctica y la lámina. Pausar para registrar una predicción.] «Profundicemos en reproducibilidad. Una incidencia reproducible incluye precondiciones, pasos mínimos, entorno y resultado. Reduce el ejemplo hasta conservar solo lo necesario. Registra el mensaje de error exacto, eliminando rutas privadas y secretos. Realiza el siguiente laboratorio: Compara dos ejecuciones con el mismo archivo de prueba y distintas rutas relativas. Anota el directorio actual y explica por qué cambia el resultado. Registra tu evidencia y explica las diferencias. No declares una prueba exitosa sin ejecutarla».
+
 # American English
 ## Objective and foundations
 Form a reproducible question. Record version, environment, primary source, date, and observed result. An AI-generated answer is a hypothesis until checked against documentation and tests.
@@ -50,4 +61,15 @@ POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence
 ## Original teaching script
 [Show illustration. Open local practice environment.] “Welcome to our lesson on technical research and documentation. Form a reproducible question. Record version, environment, primary source, date, and observed result. An AI-generated answer is a hypothesis until checked against documentation and tests. Consider this case: A program fails to open a file. Before changing code, reproduce the error with a fictional file, record the message, and check the path. Distinguish a missing file from insufficient permissions. Now complete the lab: Write an issue record with question, environment, steps, expected result, observed result, and source. If you did not run a test, mark it pending. The command reports the installed version if Python is available; it does not guarantee a specific version. Pause to record your results. POLO will review your method, evidence, and safety. You do not need to purchase services for this exercise.”
 
-Material inicial original; ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material; example execution, expanded instruction, comprehensive review, and video production pending.
+
+## Extended lesson · Reproducibility
+A reproducible issue includes preconditions, minimal steps, environment, and outcome. Reduce the example to the essentials. Record the exact error message after removing private paths and secrets.
+
+**Additional lab:** Compare two runs using the same practice file and different relative paths. Record the working directory and explain why the outcome changes.
+
+**Self-assessment:** What distinguishes expected from observed results? The former is a prediction; the latter requires execution.
+
+### Additional teaching script
+[Show the practice environment and illustration. Pause to record a prediction.] “Let's explore reproducibility. A reproducible issue includes preconditions, minimal steps, environment, and outcome. Reduce the example to the essentials. Record the exact error message after removing private paths and secrets. Complete the following lab: Compare two runs using the same practice file and different relative paths. Record the working directory and explain why the outcome changes. Record evidence and explain differences. Do not declare a test successful without running it.”
+
+Material original; ejecución de ejemplos, revisión integral y producción audiovisual pendientes. / Original initial material; example execution, comprehensive review, and video production pending.
