@@ -31,6 +31,8 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 
 - [M20 · Servicios editoriales, portafolio y clientes internacionales](modulo-20-servicios-editoriales-portafolio.md)
 
+- [M21 · Proyecto integrador: dossier profesional bilingüe](modulo-21-proyecto-integrador-dossier.md)
+
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
 
@@ -43,4 +45,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01–M20: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01–M21: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
