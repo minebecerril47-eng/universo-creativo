@@ -1,4 +1,7 @@
 # SARA · M01
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 01](disenos/modulo-01.svg)
+
 # El poder de la escritura y la comunicación
 **Nivel:** Principiante · **Idioma:** Español / English (US)  
 **MINERVA B. ESCORZA · UNIVERSO CREATIVO**

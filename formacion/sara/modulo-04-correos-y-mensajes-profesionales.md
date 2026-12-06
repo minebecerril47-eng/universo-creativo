@@ -1,4 +1,7 @@
 # SARA · M04 — Correos profesionales, mensajes laborales y comunicación con clientes
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 04](disenos/modulo-04.svg)
+
 **MINERVA B. ESCORZA · UNIVERSO CREATIVO**  
 **Nivel:** Principiante · **Área:** Escritura y comunicación profesional  
 **Idiomas:** Español / English (US)

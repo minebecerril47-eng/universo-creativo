@@ -1,4 +1,7 @@
 # SARA · Módulo 05
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 05](disenos/modulo-05.svg)
+
 # Informes, reportes y documentos profesionales
 ## MINERVA B. ESCORZA · UNIVERSO CREATIVO
 

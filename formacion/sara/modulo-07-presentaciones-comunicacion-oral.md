@@ -1,4 +1,7 @@
 # SARA · Módulo 07
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 07](disenos/modulo-07.svg)
+
 # Presentaciones profesionales y comunicación oral
 ## MINERVA B. ESCORZA · UNIVERSO CREATIVO
 

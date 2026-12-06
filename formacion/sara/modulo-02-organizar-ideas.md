@@ -1,4 +1,7 @@
 # SARA · M02
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 02](disenos/modulo-02.svg)
+
 # Cómo organizar ideas antes de escribir
 **Nivel:** Principiante · **Idioma:** Español / English (US)  
 **MINERVA B. ESCORZA · UNIVERSO CREATIVO**

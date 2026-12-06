@@ -1,4 +1,7 @@
 # SARA · Módulo 06
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 06](disenos/modulo-06.svg)
+
 # Propuestas profesionales, cotizaciones y presupuestos escritos
 ## MINERVA B. ESCORZA · UNIVERSO CREATIVO
 

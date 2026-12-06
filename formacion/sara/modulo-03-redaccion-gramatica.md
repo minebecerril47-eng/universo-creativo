@@ -1,4 +1,7 @@
 # SARA · M03 — Redacción clara, gramática, puntuación y párrafos profesionales
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 03](disenos/modulo-03.svg)
+
 **MINERVA B. ESCORZA · UNIVERSO CREATIVO**  
 **Nivel:** Principiante · **Área:** Escritura y comunicación profesional  
 **Idiomas:** Español / English (US)
