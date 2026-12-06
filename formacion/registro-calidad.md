@@ -35,3 +35,5 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 - Módulos 12 y 13: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
 
 - Módulos 14 y 16: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
+
+- Módulos 17 y 19: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
