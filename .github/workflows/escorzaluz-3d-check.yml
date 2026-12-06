@@ -1,0 +1,23 @@
+name: ESCORZALUZ 3D checks
+on:
+  push:
+    paths:
+      - 'escorzaluz-3d/**'
+      - '.github/workflows/escorzaluz-3d-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container:
+      image: barichello/godot-ci:4.4.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import and parse project
+        run: godot --headless --path escorzaluz-3d --editor --import
+      - name: Smoke test main scene
+        run: |
+          godot --headless --path escorzaluz-3d --quit-after 180 2>&1 | tee /tmp/escorzaluz.log
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/escorzaluz.log; then exit 1; fi
