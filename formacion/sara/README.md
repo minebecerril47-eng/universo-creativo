@@ -23,6 +23,8 @@ Aula bilingüe (español e inglés estadounidense). Los módulos de esta carpeta
 
 - [M16 · Investigación editorial y verificación de fuentes](modulo-16-investigacion-editorial-fuentes.md)
 
+- [M17 · Estrategia editorial y planificación de contenidos](modulo-17-estrategia-editorial.md)
+
 ## Ruta de SARA
 Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos de esta carpeta amplían el aula interactiva del sitio y se irán integrando en orden, con versiones completas en ambos idiomas.
 
@@ -35,4 +37,4 @@ Tres niveles de aprendizaje: Principiante, Intermedio y Avanzado. Los módulos d
 - Los materiales no son una certificación oficial ni garantizan empleo.
 
 ## Estado
-M01–M16: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
+M01–M17: escritos en español e inglés, con guion docente, práctica y evaluación. La grabación de videos y la revisión final de accesibilidad audiovisual son tareas separadas y no se consideran realizadas.
