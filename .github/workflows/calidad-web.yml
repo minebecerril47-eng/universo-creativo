@@ -83,7 +83,9 @@ jobs:
                           const v = root.viewBox.baseVal;
                           return [...root.querySelectorAll('text')].filter(t => {
                               const b = t.getBBox();
-                              return b.x < -1 || b.y < -1 || b.x+b.width > v.width+1 || b.y+b.height > v.height+1;
+                              const m = root.getScreenCTM().inverse().multiply(t.getScreenCTM());
+                              const points = [[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y]) => new DOMPoint(x,y).matrixTransform(m));
+                              return points.some(p => p.x < v.x-1 || p.y < v.y-1 || p.x > v.x+v.width+1 || p.y > v.y+v.height+1);
                           }).map(t => t.textContent);
                       }""")
                       if overflow:
