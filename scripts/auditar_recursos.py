@@ -12,7 +12,7 @@ for p in paths:
     for u in re.findall(r'https?://[^\s"\'<>\x60\\]+', content):
         u = urldefrag(html.unescape(u).rstrip(").,;]"))[0]
         h = urlsplit(u).hostname or ""
-        if h in {"127.0.0.1","localhost","www.w3.org"} or h.endswith(".example") or h in {"example.com","example.org","example.net"} or "${" in u or "minebecerril47-eng" in u:
+        if (h in {"fonts.googleapis.com","fonts.gstatic.com"} and urlsplit(u).path in {"","/"}) or h in {"127.0.0.1","localhost","www.w3.org"} or h.endswith(".example") or h in {"example.com","example.org","example.net"} or "${" in u or "minebecerril47-eng" in u:
             continue
         if h:
             urls[u].add(str(p))
@@ -35,6 +35,9 @@ report={"timestamp":datetime.datetime.now(datetime.timezone.utc).isoformat(),"ac
 Path("auditoria-recursos.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
 print("ACADEMIC DOCUMENTS:",len(academic))
 print("ACADEMIC STRUCTURE FLAGS:",sum(not all(v for k,v in a.items() if k!="file") for a in academic))
+for item in academic:
+    missing = [k for k,v in item.items() if k != "file" and not v]
+    if missing: print("ACADEMIC FLAG:", item["file"], missing)
 print("EXTERNAL URL COUNTS:",dict(collections.Counter(x["classification"] for x in links)))
 for x in links:
     if x["classification"]!="responds": print("REVIEW URL:", x["classification"], x.get("status",""), x["url"])

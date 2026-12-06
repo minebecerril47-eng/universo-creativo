@@ -291,7 +291,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 
 Consultar la documentación vigente y adaptar el contenido a las políticas de la organización:
 
-- CISA — consejos en español para reconocer y denunciar el phishing: https://www.cisa.gov/sites/default/files/2024-10/Secure-Our-World-Phishing-Tip-Sheet-Spanish.pdf
+- INCIBE — información en español sobre cómo reconocer y actuar ante el phishing: https://www.incibe.es/aprendeciberseguridad/phishing
 - CISA — Secure Our World: https://www.cisa.gov/secure-our-world
 - NIST — SP 800-63B-4, autenticación y gestión de autenticadores (recurso en inglés): https://csrc.nist.gov/pubs/sp/800/63/b/4/final
 - NIST — preguntas frecuentes oficiales sobre los cambios de SP 800-63B-4: https://pages.nist.gov/800-63-4-Implementation-Resources/faqs/
