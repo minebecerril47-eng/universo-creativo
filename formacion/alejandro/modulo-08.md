@@ -1,0 +1,85 @@
+# ALEJANDRO · Módulo 08 / Module 08
+## Funciones, módulos y errores / Functions, modules and errors
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — Intermedio / Intermediate
+
+![Parámetros / Parameters;Validación / Validation;Función / Function;Resultado o error / Result or error](disenos/modulo-08.svg)
+
+# Español
+## Fundamentos
+Una función agrupa una operación reutilizable con parámetros y resultado. Valida entradas, distingue errores esperados de fallos inesperados y captura excepciones específicas. Un módulo organiza funciones relacionadas; importar un módulo puede ejecutar instrucciones de nivel superior.
+
+## Caso original
+Una aplicación ficticia calcula el costo por unidad. La cantidad cero no admite división; cantidades negativas tampoco son válidas en este modelo. La función debe informar el error en lugar de inventar un resultado.
+
+## Laboratorio guiado
+Ejecuta el ejemplo con Python 3. Predice 20.0 y dos mensajes de error. Extrae la función a costs.py e impórtala desde otro archivo de práctica. Añade un caso con 120 y 4; resultado esperado 30.0. Comprueba que importar el módulo no produzca mensajes inesperados.
+
+```
+def unit_cost(total, quantity):
+    if quantity <= 0:
+        raise ValueError('Quantity must be positive')
+    return total / quantity
+
+for quantity in (5, 0, -2):
+    try:
+        print(unit_cost(100, quantity))
+    except ValueError as error:
+        print(error)
+```
+
+## Registro de pruebas
+| Campo | Evidencia que debe registrar el estudiante |
+|---|---|
+| Entorno | Sistema, versión, archivos de práctica |
+| Entrada | Caso normal, límite, error |
+| Resultado | Esperado y observado, por separado |
+| Revisión | Correcciones, pruebas pendientes y limitaciones |
+
+## Autoevaluación
+¿Por qué capturar ValueError en vez de ocultar todas las excepciones? Para manejar el error previsto sin esconder otros fallos.
+
+Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
+
+## Guion original de Alejandro
+[Mostrar lámina. Abrir entorno local. Mostrar código y pausar antes de ejecutar.] «Bienvenidos. Hoy estudiaremos funciones, módulos y errores. Una función agrupa una operación reutilizable con parámetros y resultado. Valida entradas, distingue errores esperados de fallos inesperados y captura excepciones específicas. Un módulo organiza funciones relacionadas; importar un módulo puede ejecutar instrucciones de nivel superior. Considera este caso: Una aplicación ficticia calcula el costo por unidad. La cantidad cero no admite división; cantidades negativas tampoco son válidas en este modelo. La función debe informar el error en lugar de inventar un resultado. Ahora realiza el laboratorio: Ejecuta el ejemplo con Python 3. Predice 20.0 y dos mensajes de error. Extrae la función a costs.py e impórtala desde otro archivo de práctica. Añade un caso con 120 y 4; resultado esperado 30.0. Comprueba que importar el módulo no produzca mensajes inesperados. Compara lo esperado con lo observado. Si aparece un error, documenta su mensaje y contexto sin compartir secretos. POLO revisará tus evidencias. No es necesario contratar servicios de pago para esta práctica».
+
+# American English
+## Foundations
+A function groups a reusable operation with parameters and a result. Validate inputs, distinguish expected errors from unexpected failures, and catch specific exceptions. A module organizes related functions; importing it may execute top-level statements.
+
+## Original case
+A fictional application calculates unit cost. Zero quantity cannot be used for division; negative quantities are also invalid in this model. The function should report an error rather than fabricate a result.
+
+## Guided lab
+Run the example using Python 3. Predict 20.0 and two error messages. Move the function to costs.py and import it from another practice file. Add a case with 120 and 4; expected result 30.0. Check that importing the module does not produce unexpected output.
+
+```
+def unit_cost(total, quantity):
+    if quantity <= 0:
+        raise ValueError('Quantity must be positive')
+    return total / quantity
+
+for quantity in (5, 0, -2):
+    try:
+        print(unit_cost(100, quantity))
+    except ValueError as error:
+        print(error)
+```
+
+## Test record
+| Field | Evidence the learner should record |
+|---|---|
+| Environment | System, version, practice files |
+| Input | Normal, boundary, error case |
+| Outcome | Expected and observed, separately |
+| Review | Corrections, pending tests and limitations |
+
+## Self-assessment
+Why catch ValueError instead of hiding every exception? To handle the expected error without concealing other failures.
+
+POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
+
+## Original Alejandro teaching script
+[Show diagram. Open local environment. Show code and pause before running.] “Welcome. Today we will study functions, modules and errors. A function groups a reusable operation with parameters and a result. Validate inputs, distinguish expected errors from unexpected failures, and catch specific exceptions. A module organizes related functions; importing it may execute top-level statements. Consider this case: A fictional application calculates unit cost. Zero quantity cannot be used for division; negative quantities are also invalid in this model. The function should report an error rather than fabricate a result. Now complete the lab: Run the example using Python 3. Predict 20.0 and two error messages. Move the function to costs.py and import it from another practice file. Add a case with 120 and 4; expected result 30.0. Check that importing the module does not produce unexpected output. Compare expected and observed outcomes. If an error occurs, record its message and context without sharing secrets. POLO will review your evidence. Paid services are not required for this exercise.”
+
+Material inicial original. Ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material. Example execution, expanded instruction, comprehensive review, and video production pending.
