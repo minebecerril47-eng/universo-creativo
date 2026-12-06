@@ -1,4 +1,7 @@
 # SARA · Módulo 13
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 13](disenos/modulo-13.svg)
+
 ## Edición, corrección profesional y control de calidad de textos
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés**

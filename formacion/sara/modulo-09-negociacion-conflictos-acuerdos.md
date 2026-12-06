@@ -1,4 +1,7 @@
 # SARA · Módulo 09
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 09](disenos/modulo-09.svg)
+
 ## Negociación, resolución de conflictos y acuerdos profesionales
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés estadounidense**

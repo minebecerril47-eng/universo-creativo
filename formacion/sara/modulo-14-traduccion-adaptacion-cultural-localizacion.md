@@ -1,4 +1,7 @@
 # SARA · Módulo 14
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 14](disenos/modulo-14.svg)
+
 ## Traducción, adaptación cultural y localización profesional
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés**

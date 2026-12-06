@@ -1,4 +1,7 @@
 # SARA · Módulo 08
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 08](disenos/modulo-08.svg)
+
 # Atención profesional a clientes, escucha activa y seguimiento
 ## MINERVA B. ESCORZA · UNIVERSO CREATIVO
 

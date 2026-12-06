@@ -1,4 +1,7 @@
 # SARA · Módulo 12
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 12](disenos/modulo-12.svg)
+
 ## Escritura comercial, marketing de contenidos y comunicación de marca
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés**

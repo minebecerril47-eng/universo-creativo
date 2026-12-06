@@ -1,4 +1,7 @@
 # SARA · Módulo 10
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 10](disenos/modulo-10.svg)
+
 ## Comunicación intercultural y trabajo con equipos internacionales
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés estadounidense**

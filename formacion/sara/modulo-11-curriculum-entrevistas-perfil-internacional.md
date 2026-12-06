@@ -1,4 +1,7 @@
 # SARA · Módulo 11
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 11](disenos/modulo-11.svg)
+
 ## Currículum, entrevistas y perfil profesional internacional
 ### MINERVA B. ESCORZA · UNIVERSO CREATIVO
 **Aula bilingüe: español e inglés estadounidense**
