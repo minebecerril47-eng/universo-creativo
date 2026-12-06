@@ -19,13 +19,13 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - [M13 · Registro de ingresos y gastos / Income and expense tracking](modulo-13.md)
 - [M14 · Indicadores de desempeño / Performance indicators](modulo-14.md)
 
-## Ruta prevista — módulos aún no escritos
-- M15 · Flujo de caja / Cash flow
-- M16 · Escenarios y riesgos / Scenarios and risks
-- M17 · Contratación y servicios internacionales / International services
-- M18 · Herramientas digitales y automatización / Digital tools and automation
-- M19 · Plan de lanzamiento / Launch plan
-- M20 · Sostenibilidad y crecimiento / Sustainability and growth
-- M21 · Proyecto integrador / Capstone
+## Nivel avanzado — materiales iniciales guardados
+- [M15 · Flujo de caja / Cash flow](modulo-15.md)
+- [M16 · Escenarios y riesgos / Scenarios and risks](modulo-16.md)
+- [M17 · Contratación y servicios internacionales / International contracting and services](modulo-17.md)
+- [M18 · Herramientas digitales y automatización / Digital tools and automation](modulo-18.md)
+- [M19 · Plan de lanzamiento / Launch plan](modulo-19.md)
+- [M20 · Sostenibilidad y crecimiento / Sustainability and growth](modulo-20.md)
+- [M21 · Proyecto integrador de negocio / Business capstone project](modulo-21.md)
 
-Los primeros catorce módulos son materiales introductorios bilingües con lámina, práctica y guion breve. Pendientes de ampliación, revisión, integración web y producción audiovisual.
+Los 21 módulos cuentan con materiales iniciales bilingües, láminas, prácticas, evaluación y guiones breves. Pendientes de ampliación didáctica, revisión integral, integración web y producción audiovisual.
