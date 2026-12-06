@@ -72,7 +72,7 @@ func _ready() -> void:
 	sun.shadow_enabled = true
 	var ground := StaticBody3D.new()
 	add_child(ground)
-	box(ground,Vector3(0,-0.6,0),Vector3(68,1,68),Color("#395b67"))
+	box(ground,Vector3(0,-0.6,0),Vector3(68,1,68),Color("#466f58"))
 	var collision := CollisionShape3D.new()
 	var ground_shape := BoxShape3D.new()
 	ground_shape.size = Vector3(68,1,68)
@@ -90,37 +90,44 @@ func _ready() -> void:
 		rock.height = h
 		var ridge := mesh_at(self,rock,Vector3(cos(angle)*radius,h/2-0.1,sin(angle)*radius),mat(Color("#354353") if i%2==0 else Color("#536575")))
 		ridge.rotation.y = angle
-	for i in range(24):
+	for i in range(18):
 		var x := rng.randf_range(-27,27)
 		var z := rng.randf_range(-27,27)
 		if abs(x)<7 or Vector2(x,z).length()<14: continue
-		var h := rng.randf_range(1.4,4.8)
-		var pillar := box(self,Vector3(x,h/2,z),Vector3(1.3,h,1.3),Color("#263443"))
-		pillar.rotation.y = rng.randf_range(0,TAU)
-		var stripe := box(pillar,Vector3(0,h*0.25,0.66),Vector3(0.75,0.12,0.06),Color("#42e6dc"))
-		stripe.material_override = mat(Color("#42e6dc"),1.5)
+		var h := rng.randf_range(2.5,5.0)
+		var trunk := CylinderMesh.new()
+		trunk.top_radius = 0.15
+		trunk.bottom_radius = 0.28
+		trunk.height = h
+		mesh_at(self,trunk,Vector3(x,h/2,z),mat(Color("#785a43")))
+		for j in range(3):
+			var pine := CylinderMesh.new()
+			pine.radial_segments = 7
+			pine.top_radius = 0.0
+			pine.bottom_radius = 1.6-j*0.35
+			pine.height = 2.5
+			mesh_at(self,pine,Vector3(x,h*0.55+j*0.9,z),mat(Color("#146a67").lightened(j*0.07)))
 	for i in range(19):
 		var z := 12.0-i*2.0
-		box(self,Vector3(0,0.02,z),Vector3(3.5,0.12,1.8),Color("#647788"))
-		for side in [-1,1]:
-			var lane := box(self,Vector3(side*1.7,0.13,z),Vector3(0.08,0.08,1.65),Color("#30d7e5"))
-			lane.material_override = mat(Color("#30d7e5"),1.1)
-	for i in range(12):
-		var angle := i*TAU/12.0
-		var x := cos(angle)*40.0
-		var z := sin(angle)*40.0
-		var island := CylinderMesh.new()
-		island.radial_segments = 6
-		island.top_radius = 5
-		island.bottom_radius = 0.5
-		island.height = 8
-		mesh_at(self,island,Vector3(x,6.0+float(i%3)*3.0,z),mat(Color("#435575")))
-		var tower := box(self,Vector3(x,13.0+float(i%3)*3.0,z),Vector3(1.8,6,1.8),Color("#35435e"))
-		box(tower,Vector3(0,2.4,0),Vector3(2.0,0.18,2.0),Color("#ff9e38"))
+		box(self,Vector3(0,0.02,z),Vector3(3.5,0.12,1.8),Color("#82908f"))
+	for i in range(3):
+		longhouse(Vector3(-13.0+i*9.0,0,18))
+	# Expedition harbor, outside the walkable terrain.
+	box(self,Vector3(0,-0.3,40),Vector3(68,0.25,12),Color("#167ba5"))
+	for i in range(8):
+		box(self,Vector3(0,0.1,29+i*0.7),Vector3(4,0.2,0.65),Color("#966744"))
+	var ship := Node3D.new()
+	add_child(ship)
+	ship.position = Vector3(7,0.4,39)
+	ball(ship,Vector3.ZERO,1.0,Color("#80512f"),Vector3(1.6,0.65,5.0))
+	box(ship,Vector3(0,2.3,0),Vector3(0.17,4.5,0.17),Color("#65462e"))
+	box(ship,Vector3(0,2.8,0),Vector3(3.2,2.6,0.12),Color("#e3c68e"))
+	for i in range(5):
+		box(ship,Vector3(0,1.8+i*0.45,-0.08),Vector3(3.22,0.13,0.13),Color("#a13d38"))
 	for i in range(12):
 		var angle := i*TAU/12
 		gems.append(crystal(Vector3(cos(angle)*11,0.9,sin(angle)*11)))
-	altar = box(self,Vector3(0,1,-20),Vector3(4,2,4),Color("#33495f"))
+	altar = box(self,Vector3(0,1,-20),Vector3(4,2,4),Color("#53636c"))
 	for i in range(4):
 		var x := -2.0 if i%2==0 else 2.0
 		var z := -22.0 if i<2 else -18.0
@@ -203,8 +210,8 @@ func _ready() -> void:
 	label.add_theme_constant_override("outline_size",6)
 	update_hud()
 func update_hud() -> void:
-	var heading := "ESCORZALUZ // SECTOR 01"
-	var status := "Energy cores: %d / 12 | Materials: %d" if english else "Núcleos: %d / 12 | Materiales: %d"
+	var heading := "ESCORZALUZ // NORDHAVN"
+	var status := "Runestones: %d / 12 | Materials: %d" if english else "Runas: %d / 12 | Materiales: %d"
 	var help := "WASD Move • Shift Sprint • Space Jump • B Build • L Language" if english else "WASD Mover • Shift Correr • Espacio Saltar • B Construir • L Idioma"
 	label.text = heading + "\n" + (status % [collected,materials]) + "\n" + help
 func _physics_process(delta: float) -> void:
@@ -246,7 +253,7 @@ func _physics_process(delta: float) -> void:
 	if not restored and collected == 12 and hero.position.distance_to(Vector3(0,0,-20))<4:
 		restored = true
 		altar.material_override = mat(Color("#ffe08a"),1.5)
-		label.text = "ESCORZALUZ — CORE ONLINE" if english else "ESCORZALUZ — ¡NÚCLEO ACTIVADO!"
+		label.text = "ESCORZALUZ — RUNESTONE PORTAL RESTORED" if english else "ESCORZALUZ — ¡PORTAL DE RUNAS RESTAURADO!"
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if not event is InputEventKey or not event.pressed or event.echo: return
@@ -263,3 +270,17 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		built.append(platform)
 		materials -= 2
 		update_hud()
+
+func longhouse(p: Vector3) -> void:
+	var house := Node3D.new()
+	add_child(house)
+	house.position = p
+	box(house,Vector3(0,1.3,0),Vector3(4.5,2.6,5.4),Color("#906342"))
+	for side in [-1,1]:
+		var roof := box(house,Vector3(side*1.17,3.1,0),Vector3(3.0,0.24,6),Color("#314f61"))
+		roof.rotation_degrees.z = side*-35
+		box(house,Vector3(side*1.8,1.4,-2.72),Vector3(0.24,2.8,0.24),Color("#533a2c"))
+	box(house,Vector3(0,0.9,-2.75),Vector3(0.95,1.8,0.12),Color("#40312b"))
+	for side in [-1,1]:
+		var window := box(house,Vector3(side*1.4,1.6,-2.77),Vector3(0.6,0.55,0.08),Color("#ffb855"))
+		window.material_override = mat(Color("#ffb855"),0.8)
