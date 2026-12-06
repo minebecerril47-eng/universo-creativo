@@ -139,18 +139,25 @@ func _ready() -> void:
 	cs.position.y = 0.8
 	rig = Node3D.new()
 	hero.add_child(rig)
-	var armor := Color("#ef8b29")
-	var dark := Color("#182c44")
+	var armor := Color("#a16b35")
+	var dark := Color("#293b51")
 	var cyan := Color("#36eced")
-	box(rig,Vector3(0,0.97,0),Vector3(0.78,0.65,0.48),armor)
-	box(rig,Vector3(0,0.78,0),Vector3(0.67,0.18,0.46),dark)
-	var chest := box(rig,Vector3(0,1.02,-0.25),Vector3(0.38,0.26,0.07),cyan)
-	chest.material_override = mat(cyan,2)
-	ball(rig,Vector3(0,1.49,0),0.36,dark,Vector3(1.15,0.9,1))
-	var visor := box(rig,Vector3(0,1.49,-0.29),Vector3(0.55,0.16,0.10),cyan)
-	visor.material_override = mat(cyan,2)
+	var steel := Color("#a4b9c8")
+	var skin := Color("#d9a47e")
+	box(rig,Vector3(0,0.97,0),Vector3(0.78,0.65,0.48),dark)
+	box(rig,Vector3(0,0.78,0),Vector3(0.79,0.16,0.5),armor)
+	box(rig,Vector3(0,0.78,-0.27),Vector3(0.18,0.16,0.08),steel)
+	var vest := box(rig,Vector3(0,1.04,-0.25),Vector3(0.56,0.42,0.1),armor)
+	var clasp := box(rig,Vector3(0,1.12,-0.32),Vector3(0.12,0.12,0.05),cyan)
+	clasp.material_override = mat(cyan,1.2)
+	ball(rig,Vector3(0,1.5,0),0.31,skin)
+	ball(rig,Vector3(0,1.65,0.025),0.34,steel,Vector3(1.1,0.68,1.05))
+	box(rig,Vector3(0,1.6,-0.30),Vector3(0.07,0.24,0.07),steel)
 	for side in [-1,1]:
-		box(rig,Vector3(side*0.32,1.6,0),Vector3(0.15,0.24,0.25),armor)
+		ball(rig,Vector3(side*0.12,1.51,-0.282),0.038,dark)
+		ball(rig,Vector3(side*0.26,1.36,-0.08),0.10,Color("#85512d"),Vector3(0.8,1.8,0.9))
+	ball(rig,Vector3(0,1.34,-0.22),0.17,Color("#85512d"),Vector3(1.1,0.8,0.8))
+	for side in [-1,1]:
 		var limb := Node3D.new()
 		rig.add_child(limb)
 		limb.position = Vector3(side*0.24,0.66,0)
@@ -161,10 +168,21 @@ func _ready() -> void:
 		rig.add_child(arm)
 		arm.position = Vector3(side*0.52,1.16,0)
 		arms.append(arm)
-		ball(arm,Vector3.ZERO,0.19,armor)
+		ball(arm,Vector3.ZERO,0.22,steel,Vector3(1.1,0.7,1.0))
 		box(arm,Vector3(0,-0.27,0),Vector3(0.23,0.42,0.25),dark)
-		box(arm,Vector3(0,-0.48,0),Vector3(0.26,0.19,0.27),armor)
-	box(rig,Vector3(0,1.03,0.31),Vector3(0.55,0.56,0.27),dark)
+		box(arm,Vector3(0,-0.48,0),Vector3(0.26,0.19,0.27),skin)
+	var shield := CylinderMesh.new()
+	shield.top_radius = 0.42
+	shield.bottom_radius = 0.42
+	shield.height = 0.09
+	var round_shield := mesh_at(rig,shield,Vector3(0,0.98,0.35),mat(armor))
+	round_shield.rotation_degrees.x = 90
+	var rim := TorusMesh.new()
+	rim.inner_radius = 0.38
+	rim.outer_radius = 0.43
+	var ring := mesh_at(rig,rim,Vector3(0,0.98,0.41),mat(steel))
+	ring.rotation_degrees.x = 90
+	ball(rig,Vector3(0,0.98,0.43),0.13,steel,Vector3(1,1,0.6))
 	drone = Node3D.new()
 	add_child(drone)
 	ball(drone,Vector3.ZERO,0.28,dark,Vector3(1.4,0.8,1))
