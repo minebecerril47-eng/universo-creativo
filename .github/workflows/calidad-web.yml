@@ -127,6 +127,16 @@ jobs:
               print('SVG OVERLAP FLAGS:',len(overlaps))
               for item in overlaps:
                   print('SVG OVERLAP:',item['file'],item['pairs'])
+              # Contact sheets for human visual inspection, with original SVGs.
+              for teacher in sorted({file.parts[1] for file in files}):
+                  teacher_files = [file for file in files if file.parts[1] == teacher]
+                  review = browser.new_page(viewport={'width': 1800, 'height': 1000}, device_scale_factor=1)
+                  review.goto('http://127.0.0.1:8765/')
+                  cards = ''.join(f'<figure><img src="/{file.as_posix()}" alt="{file.stem}"><figcaption>{file.stem}</figcaption></figure>' for file in teacher_files)
+                  review.set_content(f'''<!doctype html><html><head><style>body{{margin:24px;background:#101827;color:#fff;font:20px Arial}}main{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}}figure{{margin:0;background:#182333;border:1px solid #43516a;padding:8px}}img{{width:100%;display:block}}figcaption{{padding:6px;text-align:center}}</style></head><body><h1>{teacher} — 21 módulos / modules</h1><main>{cards}</main></body></html>''')
+                  review.locator('img').evaluate_all("(imgs) => Promise.all(imgs.map(i => i.decode()))")
+                  review.screenshot(path=f'revision-visual-{teacher}.png', full_page=True)
+                  review.close()
               image_page.close()
               assert not issues, issues
               browser.close()
@@ -147,4 +157,10 @@ jobs:
           path: |
             mobile.png
             revision-legibilidad.json
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-contact-sheets
+          path: revision-visual-*.png
           if-no-files-found: ignore
