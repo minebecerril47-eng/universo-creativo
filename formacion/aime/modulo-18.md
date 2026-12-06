@@ -28,6 +28,19 @@ Explica una limitación, una alternativa y cómo comprobarías su resultado. Rú
 ## Guion original de AIME
 «Bienvenidos. Hoy trabajaremos herramientas digitales y automatización. Automatiza tareas repetibles después de documentar el proceso y verificar entradas y salidas. Utiliza permisos mínimos, datos de prueba, registros de errores y revisión humana para acciones sensibles. Distingue ahorro estimado de ahorro medido. Analicemos el caso: Proceso ficticio de diez pedidos: 6 minutos manuales por pedido; 2 minutos automatizados más 15 de configuración. Total manual 60, automatizado 35, ahorro estimado 25 minutos. No incluye mantenimiento ni corrección de errores. Observa la lámina y relaciona sus etapas con el problema. Realiza el taller: Diseña una hoja de cálculo de pedidos con validación de datos y una regla para detectar campos vacíos. Prueba cinco registros ficticios, incluido uno erróneo. No conectes cuentas reales ni envíes mensajes automáticamente. Explica tus supuestos y qué harías si cambian. POLO revisará tu razonamiento y tus evidencias. Las cifras son ejercicios de aprendizaje y no cobros ni ingresos garantizados».
 
+
+## Ampliación didáctica · Control de automatizaciones y pruebas
+Documenta primero el procedimiento manual, identifica reglas y excepciones, diseña validaciones y prueba en una copia. Una automatización necesita registro, permisos limitados y plan de reversión. No automatices cobros, mensajes o cambios de cuentas reales durante la práctica.
+
+**Ejemplo guiado:** Caso ficticio: cinco pedidos tienen cantidades 2, 3, 0, 4 y un campo vacío. La regla acepta enteros positivos y marca cero y vacío para revisión; tres pasan y dos requieren corrección. No reemplaces entradas incorrectas sin autorización.
+
+**Actividad adicional:** Crea una tabla con datos de entrada, resultado esperado, resultado observado y estado. Prueba valores válidos, cero, vacío, texto y duplicados según las reglas elegidas. Documenta cómo desactivar la automatización.
+
+**Autoevaluación con respuestas:** ¿Cuántos registros cumplen la regla del caso? Tres. ¿Debe eliminarse un dato inválido automáticamente? No; aplica la política y revisión autorizadas.
+
+### Guion complementario de AIME
+[Mostrar la lámina y la tabla del caso. Pausar para el ejercicio.] «Profundicemos en control de automatizaciones y pruebas. Documenta primero el procedimiento manual, identifica reglas y excepciones, diseña validaciones y prueba en una copia. Una automatización necesita registro, permisos limitados y plan de reversión. No automatices cobros, mensajes o cambios de cuentas reales durante la práctica. Revisemos el caso: Caso ficticio: cinco pedidos tienen cantidades 2, 3, 0, 4 y un campo vacío. La regla acepta enteros positivos y marca cero y vacío para revisión; tres pasan y dos requieren corrección. No reemplaces entradas incorrectas sin autorización. Ahora realiza la actividad: Crea una tabla con datos de entrada, resultado esperado, resultado observado y estado. Prueba valores válidos, cero, vacío, texto y duplicados según las reglas elegidas. Documenta cómo desactivar la automatización. Explica tus decisiones y limita tus afirmaciones a la evidencia disponible. POLO revisará tu trabajo. Los ejemplos no son cobros ni garantías de ingresos».
+
 # American English
 ## Foundations and objective
 Automate repetitive tasks after documenting the process and validating inputs and outputs. Use least privilege, test data, error logs, and human review for sensitive actions. Distinguish estimated from measured savings.
@@ -52,4 +65,17 @@ Explain one limitation, one alternative, and how you would verify its outcome. R
 ## Original AIME teaching script
 “Welcome. Today we will cover digital tools and automation. Automate repetitive tasks after documenting the process and validating inputs and outputs. Use least privilege, test data, error logs, and human review for sensitive actions. Distinguish estimated from measured savings. Consider the case: Fictional ten-order process: 6 manual minutes per order; 2 automated minutes plus 15 setup minutes. Manual total 60, automated 35, estimated saving 25 minutes. Maintenance and error correction are excluded. Look at the illustration and connect its stages to the problem. Complete the workshop: Design an order spreadsheet with data validation and a rule detecting empty fields. Test five fictional records, including an erroneous one. Do not connect actual accounts or automatically send messages. Explain your assumptions and what you would do if they change. POLO will review your reasoning and evidence. All figures are learning exercises, not charges or guaranteed earnings.”
 
-Original academy material; fictional examples. No official certification, employment or income guarantee. Expanded instructional content, comprehensive review, public classroom integration and video production remain pending.
+
+## Extended lesson · Automation controls and testing
+First document the manual procedure, identify rules and exceptions, design validations, and test on a copy. Automation needs logs, limited permissions, and a rollback plan. Do not automate real charges, messages, or account changes during practice.
+
+**Guided example:** Fictional case: five orders have quantities 2, 3, 0, 4, and a blank field. The rule accepts positive integers and flags zero and blank; three pass and two require review. Do not replace incorrect entries without authorization.
+
+**Additional activity:** Create a table with input, expected outcome, observed outcome, and status. Test valid values, zero, blank, text, and duplicates under your selected rules. Document how to disable the automation.
+
+**Self-assessment with answers:** How many records meet the example rule? Three. Should invalid data automatically be deleted? No; follow authorized policy and review.
+
+### Additional AIME teaching script
+[Show the illustration and case worksheet. Pause for practice.] “Let's explore automation controls and testing. First document the manual procedure, identify rules and exceptions, design validations, and test on a copy. Automation needs logs, limited permissions, and a rollback plan. Do not automate real charges, messages, or account changes during practice. Review the case: Fictional case: five orders have quantities 2, 3, 0, 4, and a blank field. The rule accepts positive integers and flags zero and blank; three pass and two require review. Do not replace incorrect entries without authorization. Now complete the activity: Create a table with input, expected outcome, observed outcome, and status. Test valid values, zero, blank, text, and duplicates under your selected rules. Document how to disable the automation. Explain your decisions and limit claims to available evidence. POLO will review your work. Examples are not charges or income guarantees.”
+
+Original academy material; fictional examples. No official certification, employment or income guarantee. Comprehensive instructional review, public classroom integration and video production remain pending.

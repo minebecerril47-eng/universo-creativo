@@ -28,6 +28,19 @@ Explica una limitación, una alternativa y cómo comprobarías su resultado. Rú
 ## Guion original de AIME
 «Bienvenidos. Hoy trabajaremos plan de lanzamiento. Un lanzamiento organiza público, oferta, capacidad, calendario, canales, presupuesto y criterios de decisión. Comienza con un piloto reversible. Define condiciones de pausa, responsables y una revisión posterior. No prometas disponibilidad que no puedes sostener. Analicemos el caso: Un piloto ficticio tiene capacidad máxima de cuatro pedidos semanales. Si recibe siete consultas, no acepta siete entregas simultáneas: confirma requisitos, comunica disponibilidad y registra interesados con permiso. No inventa lista de espera ni ventas. Observa la lámina y relaciona sus etapas con el problema. Realiza el taller: Elabora un calendario de cuatro semanas con preparación, prueba, lanzamiento limitado y revisión. Define presupuesto máximo ficticio, cuatro indicadores, responsables y condiciones para continuar o detenerse. Explica tus supuestos y qué harías si cambian. POLO revisará tu razonamiento y tus evidencias. Las cifras son ejercicios de aprendizaje y no cobros ni ingresos garantizados».
 
+
+## Ampliación didáctica · Piloto y criterios de lanzamiento
+Un piloto debe establecer alcance, capacidad, presupuesto máximo, criterios de aceptación y condiciones para detenerse. Define qué medirás antes del piloto; no cambies criterios retrospectivamente para aparentar éxito. Comunica disponibilidad realista.
+
+**Ejemplo guiado:** Simulación: cuatro pedidos aceptados, tres entregados a tiempo y uno retrasado; tasa 75%. Si el criterio de práctica era al menos 90% y cero errores graves, el piloto no cumple el criterio de puntualidad. Investiga antes de ampliar capacidad.
+
+**Actividad adicional:** Diseña cuatro semanas con actividades, responsables, dependencias y evidencias. Define un presupuesto ficticio y una regla para continuar, ajustar o pausar. Redacta aviso de lanzamiento bilingüe que no prometa resultados no comprobados.
+
+**Autoevaluación con respuestas:** ¿Tasa de entregas a tiempo? 75%. ¿Se cumple el criterio de 90%? No.
+
+### Guion complementario de AIME
+[Mostrar la lámina y la tabla del caso. Pausar para el ejercicio.] «Profundicemos en piloto y criterios de lanzamiento. Un piloto debe establecer alcance, capacidad, presupuesto máximo, criterios de aceptación y condiciones para detenerse. Define qué medirás antes del piloto; no cambies criterios retrospectivamente para aparentar éxito. Comunica disponibilidad realista. Revisemos el caso: Simulación: cuatro pedidos aceptados, tres entregados a tiempo y uno retrasado; tasa 75%. Si el criterio de práctica era al menos 90% y cero errores graves, el piloto no cumple el criterio de puntualidad. Investiga antes de ampliar capacidad. Ahora realiza la actividad: Diseña cuatro semanas con actividades, responsables, dependencias y evidencias. Define un presupuesto ficticio y una regla para continuar, ajustar o pausar. Redacta aviso de lanzamiento bilingüe que no prometa resultados no comprobados. Explica tus decisiones y limita tus afirmaciones a la evidencia disponible. POLO revisará tu trabajo. Los ejemplos no son cobros ni garantías de ingresos».
+
 # American English
 ## Foundations and objective
 A launch coordinates audience, offer, capacity, schedule, channels, budget, and decision criteria. Start with a reversible pilot. Define pause conditions, owners, and post-launch review. Do not promise availability you cannot sustain.
@@ -52,4 +65,17 @@ Explain one limitation, one alternative, and how you would verify its outcome. R
 ## Original AIME teaching script
 “Welcome. Today we will cover launch plan. A launch coordinates audience, offer, capacity, schedule, channels, budget, and decision criteria. Start with a reversible pilot. Define pause conditions, owners, and post-launch review. Do not promise availability you cannot sustain. Consider the case: A fictional pilot has capacity for four weekly orders. If seven inquiries arrive, it does not accept seven simultaneous deliveries: confirm requirements, communicate availability, and record interest with consent. Do not fabricate a waiting list or sales. Look at the illustration and connect its stages to the problem. Complete the workshop: Build a four-week calendar for preparation, testing, limited launch, and review. Define a fictional maximum budget, four metrics, owners, and conditions to continue or stop. Explain your assumptions and what you would do if they change. POLO will review your reasoning and evidence. All figures are learning exercises, not charges or guaranteed earnings.”
 
-Original academy material; fictional examples. No official certification, employment or income guarantee. Expanded instructional content, comprehensive review, public classroom integration and video production remain pending.
+
+## Extended lesson · Pilot and launch criteria
+A pilot should set scope, capacity, maximum budget, acceptance criteria, and stop conditions. Define what to measure before the pilot; do not change criteria retrospectively to appear successful. Communicate realistic availability.
+
+**Guided example:** Simulation: four accepted orders, three on time and one late; rate 75%. If the practice criterion was at least 90% and no serious errors, the pilot misses the timeliness criterion. Investigate before expanding capacity.
+
+**Additional activity:** Design four weeks with activities, owners, dependencies, and evidence. Define a fictional budget and a continue, adjust, or pause rule. Draft a bilingual launch notice without unsupported promises.
+
+**Self-assessment with answers:** On-time delivery rate? 75%. Is the 90% criterion met? No.
+
+### Additional AIME teaching script
+[Show the illustration and case worksheet. Pause for practice.] “Let's explore pilot and launch criteria. A pilot should set scope, capacity, maximum budget, acceptance criteria, and stop conditions. Define what to measure before the pilot; do not change criteria retrospectively to appear successful. Communicate realistic availability. Review the case: Simulation: four accepted orders, three on time and one late; rate 75%. If the practice criterion was at least 90% and no serious errors, the pilot misses the timeliness criterion. Investigate before expanding capacity. Now complete the activity: Design four weeks with activities, owners, dependencies, and evidence. Define a fictional budget and a continue, adjust, or pause rule. Draft a bilingual launch notice without unsupported promises. Explain your decisions and limit claims to available evidence. POLO will review your work. Examples are not charges or income guarantees.”
+
+Original academy material; fictional examples. No official certification, employment or income guarantee. Comprehensive instructional review, public classroom integration and video production remain pending.
