@@ -10,20 +10,22 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - [M06 · Retroalimentación constructiva / Constructive feedback](modulo-06.md)
 - [M07 · Primera revisión integral / First comprehensive review](modulo-07.md)
 
-## Ruta prevista — aún no escrita
-- M08 · Revisión de documentación / Documentation review
-- M09 · Revisión de código / Code review
-- M10 · Revisión de prototipos / Prototype review
-- M11 · Accesibilidad y experiencia de usuario / Accessibility and user experience
-- M12 · Control de versiones y cambios / Version and change control
-- M13 · Clasificación de incidencias / Issue classification
-- M14 · Calibración de evaluaciones / Assessment calibration
-- M15 · Métricas de calidad / Quality metrics
-- M16 · Revisión de seguridad y privacidad / Security and privacy review
-- M17 · Trazabilidad de requisitos / Requirements traceability
-- M18 · Evaluación de proyectos interdisciplinarios / Cross-disciplinary project assessment
-- M19 · Defensa y presentación profesional / Professional project defense
-- M20 · Revisión de portafolio / Portfolio review
-- M21 · Proyecto integrador de evaluación / Assessment capstone
+## Intermedio — materiales guardados
+- [M08 · Revisión de documentación / Documentation review](modulo-08.md)
+- [M09 · Revisión de código / Code review](modulo-09.md)
+- [M10 · Revisión de prototipos / Prototype review](modulo-10.md)
+- [M11 · Accesibilidad y experiencia de usuario / Accessibility and user experience](modulo-11.md)
+- [M12 · Control de versiones y cambios / Version and change control](modulo-12.md)
+- [M13 · Clasificación de incidencias / Issue classification](modulo-13.md)
+- [M14 · Calibración de evaluaciones / Assessment calibration](modulo-14.md)
 
-Pendientes: ampliación didáctica, revisión integral, integración web y producción audiovisual. POLO es un profesor virtual; estas rúbricas no constituyen revisión efectiva ni certificación.
+## Avanzado — materiales guardados
+- [M15 · Métricas de calidad / Quality metrics](modulo-15.md)
+- [M16 · Revisión de seguridad y privacidad / Security and privacy review](modulo-16.md)
+- [M17 · Trazabilidad de requisitos / Requirements traceability](modulo-17.md)
+- [M18 · Evaluación de proyectos interdisciplinarios / Cross-disciplinary project assessment](modulo-18.md)
+- [M19 · Defensa y presentación profesional / Professional project defense](modulo-19.md)
+- [M20 · Revisión de portafolio / Portfolio review](modulo-20.md)
+- [M21 · Proyecto integrador de evaluación / Assessment capstone](modulo-21.md)
+
+21 módulos escritos bilingües con diseños, prácticas, rúbricas y guiones. Pendientes: ampliación del primer nivel, revisión integral, integración web y producción audiovisual. POLO es un profesor virtual; las rúbricas no constituyen revisión efectiva ni certificación.
