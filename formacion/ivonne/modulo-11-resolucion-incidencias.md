@@ -282,7 +282,7 @@ A) Utilizar la cuenta de otra persona. B) Solicitar autorización y seguir el pr
 - RustDesk — documentación del servidor OSS autohospedado: https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
 - Atlassian — gestión de incidentes: https://www.atlassian.com/itsm/incident-management
 - NIST — SP 800-61 Rev. 3, respuesta a incidentes (documento oficial en inglés): https://csrc.nist.gov/pubs/sp/800/61/r3/final
-- CISA — guía para reconocer y denunciar phishing: https://www.cisa.gov/sites/default/files/2024-10/Secure-Our-World-Phishing-Tip-Sheet-Spanish.pdf
+- INCIBE — información sobre cómo reconocer y actuar ante el phishing: https://www.incibe.es/aprendeciberseguridad/phishing
 
 Las referencias de soporte pueden incluir acciones que reinician, reinstalan, restablecen o modifican equipos y cuentas. No se ejecutan sin autorización, procedimiento, respaldo cuando corresponda y evaluación del impacto. Las herramientas de acceso remoto requieren consentimiento informado de la persona y autorización organizacional; nunca se solicitan contraseñas ni códigos.
 
