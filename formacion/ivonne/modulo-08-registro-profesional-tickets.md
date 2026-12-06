@@ -1,4 +1,7 @@
 # IVONNE · Módulo 08 — Registro profesional de tickets
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 08](disenos/modulo-08.svg)
+
 ## Guion audiovisual bilingüe (ES / EN-US) · demostración · práctica · respuestas · evaluación interna de POLO
 
 **Repositorio:** privado `minebecerril47-eng/alma-ai`  

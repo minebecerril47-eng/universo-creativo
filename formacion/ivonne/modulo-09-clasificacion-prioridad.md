@@ -1,4 +1,7 @@
 # IVONNE · Módulo 09 — Clasificación, impacto, urgencia y prioridad
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 09](disenos/modulo-09.svg)
+
 ## Guion audiovisual bilingüe (ES / EN-US) · casos · práctica · respuestas · evaluación interna de POLO
 
 **Repositorio:** privado `minebecerril47-eng/alma-ai`  

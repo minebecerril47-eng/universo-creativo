@@ -1,4 +1,7 @@
 # IVONNE · Módulo 12 — Base de conocimientos
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 12](disenos/modulo-12.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Intermedio · **Duración estimada:** 35 minutos más práctica.  

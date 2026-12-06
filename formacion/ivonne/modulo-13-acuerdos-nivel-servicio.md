@@ -1,4 +1,7 @@
 # IVONNE · Módulo 13 — Acuerdos de nivel de servicio (SLA)
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 13](disenos/modulo-13.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Intermedio · **Duración:** 35 minutos más práctica.  

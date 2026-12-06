@@ -1,4 +1,7 @@
 # IVONNE · Módulo 14 — Seguimiento al usuario y cierre de solicitudes
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 14](disenos/modulo-14.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Intermedio · **Duración:** 32–36 minutos. **Objetivo:** mantener una comunicación clara durante el ciclo del ticket, solicitar información mínima y no sensible, informar avances, confirmar resultados y cerrar o reabrir según el procedimiento.  

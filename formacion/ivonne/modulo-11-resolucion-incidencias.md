@@ -1,4 +1,7 @@
 # IVONNE · Módulo 11 — Resolución de incidencias
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 11](disenos/modulo-11.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Intermedio · **Duración:** 35–40 minutos más práctica.  

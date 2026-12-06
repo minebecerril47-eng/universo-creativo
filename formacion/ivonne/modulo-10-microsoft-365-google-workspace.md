@@ -1,4 +1,7 @@
 # IVONNE · Módulo 10 — Microsoft 365 y Google Workspace
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 10](disenos/modulo-10.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Intermedio · **Duración estimada:** 38 minutos más práctica.  
