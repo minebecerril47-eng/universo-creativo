@@ -1,0 +1,53 @@
+# ALEJANDRO · Módulo 04 / Module 04
+## Redes y servicios web / Networks and web services
+MINERVA B. ESCORZA · UNIVERSO CREATIVO
+
+![Cliente / Client;Nombre y puerto / Name and port;Solicitud / Request;Respuesta / Response](disenos/modulo-04.svg)
+
+# Español
+## Objetivo y fundamentos
+Una dirección IP identifica una interfaz dentro de un contexto de red; DNS traduce nombres mediante registros. HTTP intercambia solicitudes y respuestas; HTTPS protege la comunicación en tránsito mediante TLS cuando se valida correctamente. Un puerto identifica un extremo lógico de transporte.
+
+## Caso original
+En un laboratorio local, un servidor responde a una petición GET. Un estado 200 indica éxito de esa solicitud; 404 indica que el recurso solicitado no se encontró. Ninguno garantiza que todo el sistema funcione.
+
+## Laboratorio guiado
+Dibuja cliente, resolución de nombre, conexión y servidor. Usa una carpeta de práctica vacía con un index.html ficticio. Inicia el servidor solo en loopback y abre http://127.0.0.1:8000 en tu navegador. Detén con Ctrl+C al terminar.
+
+```
+python -m http.server 8000 --bind 127.0.0.1
+```
+Requiere Python 3. Usa exclusivamente archivos de práctica sin información privada; el servidor es didáctico, no de producción.
+
+## Evidencia y evaluación
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Un servidor de prueba local es apropiado para producción? No.
+
+Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
+
+## Guion docente original
+[Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de redes y servicios web. Una dirección IP identifica una interfaz dentro de un contexto de red; DNS traduce nombres mediante registros. HTTP intercambia solicitudes y respuestas; HTTPS protege la comunicación en tránsito mediante TLS cuando se valida correctamente. Un puerto identifica un extremo lógico de transporte. Analicemos un caso: En un laboratorio local, un servidor responde a una petición GET. Un estado 200 indica éxito de esa solicitud; 404 indica que el recurso solicitado no se encontró. Ninguno garantiza que todo el sistema funcione. Ahora realiza este laboratorio: Dibuja cliente, resolución de nombre, conexión y servidor. Usa una carpeta de práctica vacía con un index.html ficticio. Inicia el servidor solo en loopback y abre http://127.0.0.1:8000 en tu navegador. Detén con Ctrl+C al terminar. Requiere Python 3. Usa exclusivamente archivos de práctica sin información privada; el servidor es didáctico, no de producción. Pausa para registrar los resultados. POLO revisará tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
+
+# American English
+## Objective and foundations
+An IP address identifies an interface within a network context; DNS resolves names using records. HTTP exchanges requests and responses; HTTPS protects communication in transit using TLS when correctly validated. A port identifies a logical transport endpoint.
+
+## Original case
+In a local lab, a server responds to a GET request. Status 200 indicates success for that request; 404 indicates the requested resource was not found. Neither guarantees the entire system works.
+
+## Guided lab
+Draw client, name resolution, connection, and server. Use an empty practice folder with a fictional index.html. Start the server on loopback only and open http://127.0.0.1:8000 in your browser. Stop with Ctrl+C when finished.
+
+```
+python -m http.server 8000 --bind 127.0.0.1
+```
+Requires Python 3. Use only practice files without private information; this server is educational, not production-grade.
+
+## Evidence and assessment
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Is a local test server appropriate for production? No.
+
+POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
+
+## Original teaching script
+[Show illustration. Open local practice environment.] “Welcome to our lesson on networks and web services. An IP address identifies an interface within a network context; DNS resolves names using records. HTTP exchanges requests and responses; HTTPS protects communication in transit using TLS when correctly validated. A port identifies a logical transport endpoint. Consider this case: In a local lab, a server responds to a GET request. Status 200 indicates success for that request; 404 indicates the requested resource was not found. Neither guarantees the entire system works. Now complete the lab: Draw client, name resolution, connection, and server. Use an empty practice folder with a fictional index.html. Start the server on loopback only and open http://127.0.0.1:8000 in your browser. Stop with Ctrl+C when finished. Requires Python 3. Use only practice files without private information; this server is educational, not production-grade. Pause to record your results. POLO will review your method, evidence, and safety. You do not need to purchase services for this exercise.”
+
+Material inicial original; ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material; example execution, expanded instruction, comprehensive review, and video production pending.
