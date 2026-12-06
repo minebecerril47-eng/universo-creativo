@@ -1,0 +1,55 @@
+# AIME · Módulo 09 / Module 09
+## Canales de venta / Sales channels
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — Intermedio / Intermediate
+
+![Descubrimiento / Discovery;Consulta / Inquiry;Decisión / Decision;Entrega / Delivery](disenos/modulo-09.svg)
+
+# Español
+## Fundamentos y objetivo
+Un canal conecta una oferta con su comprador. Distingue descubrimiento, consulta, decisión, pago y entrega. Compara costos de adquisición, comisiones, control, privacidad y capacidad. Evita enviar publicidad no solicitada o prometer resultados sin respaldo.
+
+## Caso original
+Datos ficticios: canal A genera 20 consultas y 4 ventas con gasto de 200 MXN; canal B, 10 consultas y 3 ventas con gasto de 180 MXN. Conversión por consulta: 20% y 30%. Costo publicitario por venta: 50 y 60 MXN. No son cifras de mercado; no incluyen otros costos.
+
+## Taller profesional
+Crea una comparación de dos canales con fuentes oficiales consultadas por el alumno: requisitos, elegibilidad geográfica, costos, condiciones y formas de pago. Diseña una prueba pequeña sin obligación de gastar.
+
+| Evidencia | Contenido |
+|---|---|
+| Contexto | Problema, alcance y restricciones |
+| Método | Fórmula o procedimiento y supuestos |
+| Resultado | Cálculos, decisión y limitaciones |
+| Validación | Comprobaciones realizadas y pendientes |
+
+## Evaluación
+¿Mayor conversión implica menor costo por venta? No necesariamente; el caso muestra lo contrario.
+Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
+
+## Guion original de AIME
+«Bienvenidos. En esta clase estudiaremos canales de venta. Un canal conecta una oferta con su comprador. Distingue descubrimiento, consulta, decisión, pago y entrega. Compara costos de adquisición, comisiones, control, privacidad y capacidad. Evita enviar publicidad no solicitada o prometer resultados sin respaldo. Veamos nuestro caso de práctica: Datos ficticios: canal A genera 20 consultas y 4 ventas con gasto de 200 MXN; canal B, 10 consultas y 3 ventas con gasto de 180 MXN. Conversión por consulta: 20% y 30%. Costo publicitario por venta: 50 y 60 MXN. No son cifras de mercado; no incluyen otros costos. Observa la lámina y explica cada etapa con tus propias palabras. Ahora realiza el taller: Crea una comparación de dos canales con fuentes oficiales consultadas por el alumno: requisitos, elegibilidad geográfica, costos, condiciones y formas de pago. Diseña una prueba pequeña sin obligación de gastar. Registra lo que realmente comprobaste y los límites de tu ejercicio. POLO revisará tus decisiones. Recuerda que las cantidades son ejemplos ficticios: no son cobros a los alumnos ni ganancias garantizadas».
+
+# American English
+## Foundations and objective
+A channel connects an offer with its buyer. Distinguish discovery, inquiry, decision, payment, and delivery. Compare acquisition costs, fees, control, privacy, and capacity. Avoid unsolicited advertising and unsupported promises.
+
+## Original case
+Fictional data: channel A generates 20 inquiries and 4 sales with MXN 200 spent; channel B, 10 inquiries and 3 sales with MXN 180 spent. Inquiry conversion: 20% and 30%. Ad spend per sale: MXN 50 and 60. Not market data; other costs are excluded.
+
+## Professional workshop
+Compare two channels using official sources independently consulted by the learner: requirements, geographic eligibility, costs, terms, and payment options. Design a small test without spending requirements.
+
+| Evidence | Contents |
+|---|---|
+| Context | Problem, scope, constraints |
+| Method | Formula or procedure and assumptions |
+| Result | Calculations, decision, limitations |
+| Validation | Completed and pending checks |
+
+## Assessment
+Does higher conversion imply lower cost per sale? Not necessarily; the case shows otherwise.
+Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
+
+## Original AIME teaching script
+“Welcome. Today we will study sales channels. A channel connects an offer with its buyer. Distinguish discovery, inquiry, decision, payment, and delivery. Compare acquisition costs, fees, control, privacy, and capacity. Avoid unsolicited advertising and unsupported promises. Consider our practice case: Fictional data: channel A generates 20 inquiries and 4 sales with MXN 200 spent; channel B, 10 inquiries and 3 sales with MXN 180 spent. Inquiry conversion: 20% and 30%. Ad spend per sale: MXN 50 and 60. Not market data; other costs are excluded. Look at the illustration and explain each stage in your own words. Now complete the workshop: Compare two channels using official sources independently consulted by the learner: requirements, geographic eligibility, costs, terms, and payment options. Design a small test without spending requirements. Record what you actually verified and the limitations of your exercise. POLO will review your decisions. Remember that the figures are fictional examples, not student charges or guaranteed earnings.”
+
+Original academy material; fictional examples. No official certification, employment or income guarantee. Expanded instructional content, full review, public classroom integration, and video production remain pending.

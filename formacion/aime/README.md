@@ -10,14 +10,16 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - [M06 · Precios y punto de equilibrio / Pricing and break-even](modulo-06.md)
 - [M07 · Prototipo de servicio y validación inicial / Service prototype and initial validation](modulo-07.md)
 
+## Nivel intermedio — materiales iniciales guardados
+- [M08 · Modelo de negocio / Business model](modulo-08.md)
+- [M09 · Canales de venta / Sales channels](modulo-09.md)
+- [M10 · Experiencia del cliente / Customer experience](modulo-10.md)
+- [M11 · Operaciones y procedimientos / Operations and procedures](modulo-11.md)
+- [M12 · Proveedores e inventario / Suppliers and inventory](modulo-12.md)
+- [M13 · Registro de ingresos y gastos / Income and expense tracking](modulo-13.md)
+- [M14 · Indicadores de desempeño / Performance indicators](modulo-14.md)
+
 ## Ruta prevista — módulos aún no escritos
-- M08 · Modelo de negocio / Business model
-- M09 · Canales de venta / Sales channels
-- M10 · Experiencia del cliente / Customer experience
-- M11 · Operaciones y procedimientos / Operations and procedures
-- M12 · Proveedores e inventario / Suppliers and inventory
-- M13 · Registro de ingresos y gastos / Income and expense tracking
-- M14 · Indicadores de desempeño / Performance indicators
 - M15 · Flujo de caja / Cash flow
 - M16 · Escenarios y riesgos / Scenarios and risks
 - M17 · Contratación y servicios internacionales / International services
@@ -26,4 +28,4 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO
 - M20 · Sostenibilidad y crecimiento / Sustainability and growth
 - M21 · Proyecto integrador / Capstone
 
-Los primeros siete módulos son materiales introductorios bilingües con lámina, práctica y guion breve. Pendientes de ampliación, revisión, integración web y producción audiovisual.
+Los primeros catorce módulos son materiales introductorios bilingües con lámina, práctica y guion breve. Pendientes de ampliación, revisión, integración web y producción audiovisual.
