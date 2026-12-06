@@ -17,7 +17,7 @@ for p in paths:
         if h:
             urls[u].add(str(p))
     if p.suffix == ".md":
-        academic.append({"file":str(p),"spanish_marker":bool(re.search(r"español|spanish",content,re.I)),"english_marker":bool(re.search(r"english|inglés",content,re.I)),"practice_marker":bool(re.search(r"taller|práctica|laboratorio|exercise|workshop",content,re.I)),"assessment_marker":bool(re.search(r"evaluación|rúbrica|assessment|rubric",content,re.I)),"illustration_marker":bool(re.search(r"disenos/modulo-\d+\.svg",content))})
+        academic.append({"file":str(p),"spanish_marker":bool(re.search(r"español|spanish",content,re.I)),"english_marker":bool(re.search(r"english|inglés",content,re.I)),"practice_marker":bool(re.search(r"taller|práctica|laboratorio|actividad|practice|exercise|workshop",content,re.I)),"assessment_marker":bool(re.search(r"evaluación|rúbrica|assessment|rubric",content,re.I)),"illustration_marker":bool(re.search(r"disenos/modulo-\d+\.svg",content))})
 def check(item):
     u, sources = item
     result={"url":u,"sources":sorted(sources)}

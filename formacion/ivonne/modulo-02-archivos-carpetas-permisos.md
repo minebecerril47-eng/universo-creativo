@@ -2,7 +2,7 @@
 
 ![Lámina técnica bilingüe / Bilingual technical illustration · 02](disenos/modulo-02.svg)
 
-## 1. Ficha académica
+## Español · Ficha académica
 
 **Título de la clase:** Organiza tus archivos y comparte con el permiso correcto.
 

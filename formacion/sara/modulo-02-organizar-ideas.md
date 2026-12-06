@@ -60,7 +60,7 @@ Escribir sin organizar las ideas suele producir repeticiones, saltos y textos qu
 
 **Cierre:** “Tu esquema puede cambiar mientras investigas. Lo importante es que tenga propósito, lector, ideas ordenadas y fuentes identificables. Completa la plantilla con un caso ficticio y revisa si cada apartado aporta algo. En la siguiente lección convertiremos ese esquema en párrafos claros”.
 
-### 5. Actividad y entregable
+### 5. Actividad práctica y entregable
 Prepara el esquema de una propuesta profesional breve. Debe incluir:
 - tema, propósito y público;
 - problema o necesidad;
