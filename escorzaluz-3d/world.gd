@@ -64,11 +64,19 @@ func _ready() -> void:
 	rng.seed = 1707
 	var env := WorldEnvironment.new()
 	var e := Environment.new()
-	e.background_mode = Environment.BG_COLOR
+	e.background_mode = Environment.BG_SKY
+	var sky := Sky.new()
+	var sky_mat := ProceduralSkyMaterial.new()
+	sky_mat.sky_top_color = Color("#194987")
+	sky_mat.sky_horizon_color = Color("#a5d8ed")
+	sky_mat.ground_bottom_color = Color("#233a50")
+	sky_mat.ground_horizon_color = Color("#a5d8ed")
+	sky.sky_material = sky_mat
+	e.sky = sky
 	e.background_color = Color("#72afdf")
 	e.fog_enabled = true
 	e.fog_light_color = Color("#7494c7")
-	e.fog_density = 0.012
+	e.fog_density = 0.007
 	e.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	e.ambient_light_color = Color("#b8caff")
 	e.ambient_light_energy = 0.8
@@ -100,6 +108,13 @@ func _ready() -> void:
 		rock.height = h
 		var ridge := mesh_at(self,rock,Vector3(cos(angle)*radius,h/2-0.1,sin(angle)*radius),mat(Color("#354353") if i%2==0 else Color("#536575")))
 		ridge.rotation.y = angle
+		var snow := CylinderMesh.new()
+		snow.radial_segments = 5
+		snow.top_radius = rock.top_radius
+		snow.bottom_radius = lerpf(rock.bottom_radius,rock.top_radius,0.76)
+		snow.height = h*0.24
+		var peak := mesh_at(self,snow,ridge.position+Vector3(0,h*0.38,0),mat(Color("#e2edf7")))
+		peak.rotation.y = angle
 	for i in range(18):
 		var x := rng.randf_range(-27,27)
 		var z := rng.randf_range(-27,27)
@@ -188,6 +203,10 @@ func _ready() -> void:
 		ball(arm,Vector3.ZERO,0.22,steel,Vector3(1.1,0.7,1.0))
 		box(arm,Vector3(0,-0.27,0),Vector3(0.23,0.42,0.25),dark)
 		box(arm,Vector3(0,-0.48,0),Vector3(0.26,0.19,0.27),skin)
+	var cape := box(rig,Vector3(0,0.99,0.28),Vector3(0.67,0.85,0.06),Color("#9d294b"))
+	cape.rotation_degrees.x = -12
+	for side in [-1,1]:
+		box(rig,Vector3(side*0.29,1.02,-0.31),Vector3(0.08,0.48,0.06),steel)
 	var shield := CylinderMesh.new()
 	shield.top_radius = 0.42
 	shield.bottom_radius = 0.42
@@ -199,6 +218,12 @@ func _ready() -> void:
 	rim.outer_radius = 0.43
 	var ring := mesh_at(rig,rim,Vector3(0,0.98,0.41),mat(steel))
 	ring.rotation_degrees.x = 90
+	for i in range(8):
+		var a := i*TAU/8.0
+		ball(rig,Vector3(cos(a)*0.34,0.98+sin(a)*0.34,0.41),0.035,steel)
+	for side in [-1,1]:
+		var stripe := box(rig,Vector3(side*0.13,0.98,0.405),Vector3(0.07,0.43,0.03),Color("#1c777d"))
+		stripe.rotation_degrees.z = side*35
 	ball(rig,Vector3(0,0.98,0.43),0.13,steel,Vector3(1,1,0.6))
 	drone = Node3D.new()
 	add_child(drone)
