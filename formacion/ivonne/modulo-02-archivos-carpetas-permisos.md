@@ -322,7 +322,7 @@ Consultar la documentación vigente antes de grabar. Los nombres y niveles de pe
 - Microsoft Support — administrar el acceso a archivos y carpetas: https://support.microsoft.com/es-es/office/administrar-el-acceso-a-los-archivos-en-onedrive-o-sharepoint
 - Google Drive — compartir archivos y carpetas y administrar permisos: https://support.google.com/drive/answer/7166529?hl=es-MX
 - Apple — organizar archivos en carpetas en el Mac: https://support.apple.com/es-mx/guide/mac-help/mh26885/27/mac/27
-- Ubuntu — permisos de archivos: https://help.ubuntu.com/community/FilePermissions
+- Ubuntu — permisos de archivos: https://help.ubuntu.com/stable/ubuntu-help/nautilus-file-properties-permissions.html.en
 - 7-Zip — sitio y documentación oficial: https://www.7-zip.org/
 
 No se exige contratar un servicio ni crear una cuenta para completar la actividad. Antes de grabar, comprobar los permisos exactos en la versión de la plataforma que se muestre.
@@ -668,11 +668,11 @@ Do not use real customer or employer names, email addresses, or documents.
 
 Check current documentation before recording. Permission names and levels depend on the platform, account type, and organization settings.
 
-- Microsoft Support — share OneDrive files and folders: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-onedrive
-- Microsoft Support — manage access to files and folders: https://support.microsoft.com/en-us/office/manage-access-to-files-in-onedrive-or-sharepoint
+- Microsoft Support — share OneDrive files and folders: https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive
+- Microsoft Support — manage access to files and folders: https://support.microsoft.com/en-us/onedrive/sharepoint/manage-sharing-and-permissions-in-onedrive-and-sharepoint
 - Google Drive — share files and folders and manage permissions: https://support.google.com/drive/answer/7166529?hl=en
 - Apple — organize files in folders on Mac: https://support.apple.com/guide/mac-help/mh26885/27/mac/27
-- Ubuntu — file permissions: https://help.ubuntu.com/community/FilePermissions
+- Ubuntu — file permissions: https://help.ubuntu.com/stable/ubuntu-help/nautilus-file-properties-permissions.html.en
 - 7-Zip — official site and documentation: https://www.7-zip.org/
 
 No subscription or account creation is required to complete the activity. Before recording, verify the exact permissions in the platform version shown.
