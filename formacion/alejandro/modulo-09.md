@@ -43,6 +43,17 @@ Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; segurid
 ## Guion original de Alejandro
 [Mostrar lámina. Abrir entorno local. Mostrar código y pausar antes de ejecutar.] «Bienvenidos. Hoy estudiaremos archivos y datos estructurados. CSV representa tablas de texto; JSON representa estructuras como objetos y listas. Usa codificación explícita, valida campos y conserva originales. No evalúes texto de entrada como código. Maneja archivos ausentes y formatos inválidos sin borrar datos. Considera este caso: El inventario ficticio contiene dos registros de cantidades 3 y 5. Un archivo JSON conserva la estructura; una lectura posterior debe recuperar un total de 8. Usa una carpeta nueva para no sobrescribir trabajos. Ahora realiza el laboratorio: Usa un archivo nuevo; el modo x evita sobrescritura. Resultado esperado: 8. Crea una segunda copia de práctica con un campo ausente y diseña una validación que lo señale antes de sumar. Explica la diferencia entre dato inválido y dato faltante. Compara lo esperado con lo observado. Si aparece un error, documenta su mensaje y contexto sin compartir secretos. POLO revisará tus evidencias. No es necesario contratar servicios de pago para esta práctica».
 
+
+## Ampliación didáctica · Validación de esquemas
+Antes de calcular sobre JSON, comprueba que el objeto superior sea una lista, que cada elemento sea un diccionario y que qty sea un entero no negativo. Un booleano es subtipo de entero en Python, por lo que type(qty) is int permite excluirlo. Conserva los registros rechazados en un informe separado.
+
+**Laboratorio complementario:** Diseña cinco registros de práctica: cantidad 3, cantidad 0, cantidad -1, campo ausente y cantidad True. Espera dos válidos y tres rechazados. Suma solo los válidos: 3. Documenta las razones de rechazo sin modificar el archivo original.
+
+**Autoevaluación con respuesta:** ¿Un JSON sintácticamente correcto asegura cantidades válidas? No.
+
+### Guion complementario de Alejandro
+[Mostrar la lámina, abrir una copia local de práctica y presentar la tabla de predicciones.] «Profundicemos en validación de esquemas. Antes de calcular sobre JSON, comprueba que el objeto superior sea una lista, que cada elemento sea un diccionario y que qty sea un entero no negativo. Un booleano es subtipo de entero en Python, por lo que type(qty) is int permite excluirlo. Conserva los registros rechazados en un informe separado. Ahora realiza el laboratorio: Diseña cinco registros de práctica: cantidad 3, cantidad 0, cantidad -1, campo ausente y cantidad True. Espera dos válidos y tres rechazados. Suma solo los válidos: 3. Documenta las razones de rechazo sin modificar el archivo original. Compara la predicción y la observación. Si falta una herramienta, documenta el ejercicio como pendiente. POLO revisará el método y las evidencias, no una afirmación de éxito sin pruebas».
+
 # American English
 ## Foundations
 CSV represents text tables; JSON represents structures such as objects and lists. Specify encoding, validate fields, and preserve originals. Do not evaluate input text as code. Handle missing files and invalid formats without deleting data.
@@ -82,4 +93,15 @@ POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and cla
 ## Original Alejandro teaching script
 [Show diagram. Open local environment. Show code and pause before running.] “Welcome. Today we will study files and structured data. CSV represents text tables; JSON represents structures such as objects and lists. Specify encoding, validate fields, and preserve originals. Do not evaluate input text as code. Handle missing files and invalid formats without deleting data. Consider this case: A fictional inventory contains two records with quantities 3 and 5. A JSON file preserves the structure; reading it back should recover a total of 8. Use a new directory to avoid overwriting work. Now complete the lab: Use a new file; mode x prevents overwriting. Expected result: 8. Create a second practice copy with a missing field and design validation that flags it before summing. Explain the difference between invalid and missing data. Compare expected and observed outcomes. If an error occurs, record its message and context without sharing secrets. POLO will review your evidence. Paid services are not required for this exercise.”
 
-Material inicial original. Ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material. Example execution, expanded instruction, comprehensive review, and video production pending.
+
+## Extended lesson · Schema validation
+Before calculating from JSON, check that the top-level object is a list, each element is a dictionary, and qty is a nonnegative integer. A Boolean is an integer subtype in Python, so type(qty) is int excludes it. Keep rejected records in a separate report.
+
+**Additional lab:** Design five practice records: quantity 3, quantity 0, quantity -1, missing field, and quantity True. Expect two valid and three rejected. Sum only valid records: 3. Document rejection reasons without modifying the original file.
+
+**Self-assessment with answer:** Does syntactically valid JSON ensure valid quantities? No.
+
+### Additional Alejandro teaching script
+[Show the illustration, open a local practice copy, and present the prediction table.] “Let's explore schema validation. Before calculating from JSON, check that the top-level object is a list, each element is a dictionary, and qty is a nonnegative integer. A Boolean is an integer subtype in Python, so type(qty) is int excludes it. Keep rejected records in a separate report. Now complete the lab: Design five practice records: quantity 3, quantity 0, quantity -1, missing field, and quantity True. Expect two valid and three rejected. Sum only valid records: 3. Document rejection reasons without modifying the original file. Compare predictions and observations. If a tool is unavailable, record the exercise as pending. POLO will review the method and evidence, not an unsupported success claim.”
+
+Material original. Ejecución de ejemplos, revisión integral y producción audiovisual pendientes. / Original initial material. Example execution, comprehensive review, and video production pending.

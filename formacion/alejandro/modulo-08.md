@@ -43,6 +43,17 @@ Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; segurid
 ## Guion original de Alejandro
 [Mostrar lámina. Abrir entorno local. Mostrar código y pausar antes de ejecutar.] «Bienvenidos. Hoy estudiaremos funciones, módulos y errores. Una función agrupa una operación reutilizable con parámetros y resultado. Valida entradas, distingue errores esperados de fallos inesperados y captura excepciones específicas. Un módulo organiza funciones relacionadas; importar un módulo puede ejecutar instrucciones de nivel superior. Considera este caso: Una aplicación ficticia calcula el costo por unidad. La cantidad cero no admite división; cantidades negativas tampoco son válidas en este modelo. La función debe informar el error en lugar de inventar un resultado. Ahora realiza el laboratorio: Ejecuta el ejemplo con Python 3. Predice 20.0 y dos mensajes de error. Extrae la función a costs.py e impórtala desde otro archivo de práctica. Añade un caso con 120 y 4; resultado esperado 30.0. Comprueba que importar el módulo no produzca mensajes inesperados. Compara lo esperado con lo observado. Si aparece un error, documenta su mensaje y contexto sin compartir secretos. POLO revisará tus evidencias. No es necesario contratar servicios de pago para esta práctica».
 
+
+## Ampliación didáctica · Contratos de funciones
+Define el dominio de entrada, la salida y las excepciones esperadas. Para un costo unitario, especifica si aceptas decimales y cómo tratas cantidades inválidas. Separa la función de la presentación de resultados.
+
+**Laboratorio complementario:** Prueba unit_cost con (120,4), (0,5), (100,0). Los resultados esperados son 30.0, 0.0 y ValueError. Añade una prueba para texto y decide si debe rechazarse explícitamente. No confundas la política elegida con el comportamiento ya implementado.
+
+**Autoevaluación con respuesta:** ¿Por qué separar cálculo e impresión? Para reutilizar y probar el resultado sin depender de la interfaz.
+
+### Guion complementario de Alejandro
+[Mostrar la lámina, abrir una copia local de práctica y presentar la tabla de predicciones.] «Profundicemos en contratos de funciones. Define el dominio de entrada, la salida y las excepciones esperadas. Para un costo unitario, especifica si aceptas decimales y cómo tratas cantidades inválidas. Separa la función de la presentación de resultados. Ahora realiza el laboratorio: Prueba unit_cost con (120,4), (0,5), (100,0). Los resultados esperados son 30.0, 0.0 y ValueError. Añade una prueba para texto y decide si debe rechazarse explícitamente. No confundas la política elegida con el comportamiento ya implementado. Compara la predicción y la observación. Si falta una herramienta, documenta el ejercicio como pendiente. POLO revisará el método y las evidencias, no una afirmación de éxito sin pruebas».
+
 # American English
 ## Foundations
 A function groups a reusable operation with parameters and a result. Validate inputs, distinguish expected errors from unexpected failures, and catch specific exceptions. A module organizes related functions; importing it may execute top-level statements.
@@ -82,4 +93,15 @@ POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and cla
 ## Original Alejandro teaching script
 [Show diagram. Open local environment. Show code and pause before running.] “Welcome. Today we will study functions, modules and errors. A function groups a reusable operation with parameters and a result. Validate inputs, distinguish expected errors from unexpected failures, and catch specific exceptions. A module organizes related functions; importing it may execute top-level statements. Consider this case: A fictional application calculates unit cost. Zero quantity cannot be used for division; negative quantities are also invalid in this model. The function should report an error rather than fabricate a result. Now complete the lab: Run the example using Python 3. Predict 20.0 and two error messages. Move the function to costs.py and import it from another practice file. Add a case with 120 and 4; expected result 30.0. Check that importing the module does not produce unexpected output. Compare expected and observed outcomes. If an error occurs, record its message and context without sharing secrets. POLO will review your evidence. Paid services are not required for this exercise.”
 
-Material inicial original. Ejecución de ejemplos, ampliación didáctica, revisión integral y producción audiovisual pendientes. / Original initial material. Example execution, expanded instruction, comprehensive review, and video production pending.
+
+## Extended lesson · Function contracts
+Define the input domain, output, and expected exceptions. For unit cost, specify whether decimals are accepted and how invalid quantities are handled. Separate the function from result presentation.
+
+**Additional lab:** Test unit_cost with (120,4), (0,5), (100,0). Expected outcomes are 30.0, 0.0, and ValueError. Add a text-input test and decide whether to reject it explicitly. Do not confuse a selected policy with implemented behavior.
+
+**Self-assessment with answer:** Why separate calculation and printing? To reuse and test results independently of the interface.
+
+### Additional Alejandro teaching script
+[Show the illustration, open a local practice copy, and present the prediction table.] “Let's explore function contracts. Define the input domain, output, and expected exceptions. For unit cost, specify whether decimals are accepted and how invalid quantities are handled. Separate the function from result presentation. Now complete the lab: Test unit_cost with (120,4), (0,5), (100,0). Expected outcomes are 30.0, 0.0, and ValueError. Add a text-input test and decide whether to reject it explicitly. Do not confuse a selected policy with implemented behavior. Compare predictions and observations. If a tool is unavailable, record the exercise as pending. POLO will review the method and evidence, not an unsupported success claim.”
+
+Material original. Ejecución de ejemplos, revisión integral y producción audiovisual pendientes. / Original initial material. Example execution, comprehensive review, and video production pending.
