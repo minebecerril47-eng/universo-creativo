@@ -26,3 +26,6 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 - Módulos 05 y 18 de los siete docentes: 14/14 con marcadores de guion ES/EN, práctica y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
 
 - Módulos 02 y 03 de los siete docentes: 13/14 con marcadores de guion ES/EN, práctica y evaluación. Excepciones: formacion/sara/modulo-02-organizar-ideas.md. Revisión estructural, no ejecución de talleres.
+
+- Excepción Sara M02 resuelta mediante lectura directa: actividad y entregable, guiones en ambos idiomas, evaluación y rúbrica presentes. M02 y M03: 14/14 comprobados.
+- Módulos 06 y 07: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
