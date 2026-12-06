@@ -1,4 +1,7 @@
 # IVONNE · Módulo 03 — Cuentas, contraseñas seguras y autenticación multifactor
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 03](disenos/modulo-03.svg)
+
 ## 1. Ficha académica
 
 **Título de la clase:** Protege tus cuentas: contraseñas, autenticación y señales de engaño.

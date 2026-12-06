@@ -1,4 +1,7 @@
 # IVONNE · Módulo 05 — Conectividad básica
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 05](disenos/modulo-05.svg)
+
 ## Guion audiovisual bilingüe (ES / EN-US) · práctica · respuestas · evaluación interna de POLO
 
 **Repositorio:** privado `minebecerril47-eng/alma-ai`  

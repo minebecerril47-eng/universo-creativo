@@ -1,4 +1,7 @@
 # IVONNE · Módulo 07 — Atención accesible a personas invidentes o con discapacidad auditiva
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 07](disenos/modulo-07.svg)
+
 ## Guion audiovisual bilingüe (ES / EN-US) · práctica · respuestas · evaluación interna de POLO
 
 **Repositorio:** privado `minebecerril47-eng/alma-ai`  

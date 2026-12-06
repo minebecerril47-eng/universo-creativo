@@ -1,4 +1,7 @@
 # IVONNE · Módulo 04 — Configuración segura de dispositivos
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 04](disenos/modulo-04.svg)
+
 ## Guion audiovisual bilingüe (ES / EN) · práctica · respuestas · evaluación interna de POLO
 
 **Repositorio:** privado `minebecerril47-eng/alma-ai`  

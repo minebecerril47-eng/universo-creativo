@@ -1,4 +1,7 @@
 # IVONNE · Módulo 01 — Sistemas operativos y entorno de trabajo
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 01](disenos/modulo-01.svg)
+
 ## 1. Ficha académica
 
 **Título de la clase:** Conoce tu sistema operativo antes de solucionar un problema.
