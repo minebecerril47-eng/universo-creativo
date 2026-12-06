@@ -1,4 +1,7 @@
 # IVONNE · Módulo 19 — Análisis de causas raíz
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 19](disenos/modulo-19.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 36 minutos. **Objetivo:** analizar un incidente ficticio separando síntomas, causa inmediata, factores contribuyentes y causa raíz sustentada; utilizar línea de tiempo, cinco porqués y diagrama causa-efecto; proponer acciones correctivas y preventivas verificables.  

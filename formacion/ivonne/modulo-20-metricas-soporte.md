@@ -1,4 +1,7 @@
 # IVONNE · Módulo 20 — Métricas de soporte
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 20](disenos/modulo-20.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 36 minutos. **Objetivo:** calcular e interpretar indicadores básicos de soporte con datos sintéticos, identificar denominadores y periodos, explicar limitaciones y evitar conclusiones engañosas.  

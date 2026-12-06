@@ -1,4 +1,7 @@
 # IVONNE · Módulo 15 — Gestión de activos tecnológicos
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 15](disenos/modulo-15.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 35 minutos. **Objetivo:** mantener un inventario de activos tecnológicos ficticios, distinguir activo, asignación, estado y ciclo de vida, detectar registros duplicados o incompletos y documentar cambios con trazabilidad.  

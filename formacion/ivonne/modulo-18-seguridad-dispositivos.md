@@ -1,4 +1,7 @@
 # IVONNE · Módulo 18 — Seguridad de dispositivos
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 18](disenos/modulo-18.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 36 minutos. **Objetivo:** reconocer controles básicos de seguridad en dispositivos, interpretar alertas, aplicar límites de autorización, documentar señales de riesgo y escalar sin manipular evidencias.  

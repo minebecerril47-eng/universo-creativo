@@ -1,4 +1,7 @@
 # IVONNE · Módulo 21 — Procedimientos operativos y escalamiento
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 21](disenos/modulo-21.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 40 minutos más proyecto final.  

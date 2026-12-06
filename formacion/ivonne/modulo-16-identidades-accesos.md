@@ -1,4 +1,7 @@
 # IVONNE · Módulo 16 — Identidades y accesos
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 16](disenos/modulo-16.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 36 minutos. **Objetivo:** comprender el ciclo de vida de identidades, altas/cambios/bajas, mínimo privilegio, segregación de funciones, aprobaciones y revisiones de acceso.  

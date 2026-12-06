@@ -1,4 +1,7 @@
 # IVONNE · Módulo 17 — Respaldos y recuperación
+
+![Lámina técnica bilingüe / Bilingual technical illustration · 17](disenos/modulo-17.svg)
+
 ## Guion audiovisual bilingüe completo · Español / English (US)
 
 **Nivel:** Avanzado · **Duración:** 36 minutos. **Objetivo:** comprender el propósito de los respaldos, diferenciarlos de sincronización y almacenamiento, interpretar un plan ficticio, identificar RPO/RTO como objetivos definidos por la organización y documentar una prueba de restauración segura.  
