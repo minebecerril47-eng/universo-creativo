@@ -8,7 +8,7 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
 ## Fundamentos
 Valida estructura, versión y dominio de valores antes de restaurar. Define respuesta ante archivo ausente o mal formado. Trabaja en carpetas de práctica.
 
-## Taller guiado: Jardín de luz
+## Taller guiado: ESCORZALUZ
 Diseña cuatro casos para un guardado ficticio: válido con nivel=2 y semillas=3, ausente, formato incorrecto y semillas negativas. Conserva copias; prueba restauración y reinicio sin tocar otros proyectos.
 
 ## Práctica complementaria
@@ -24,13 +24,13 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
-[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos guardado y progreso. Valida estructura, versión y dominio de valores antes de restaurar. Define respuesta ante archivo ausente o mal formado. Trabaja en carpetas de práctica. Trabajemos con Jardín de luz. Diseña cuatro casos para un guardado ficticio: válido con nivel=2 y semillas=3, ausente, formato incorrecto y semillas negativas. Conserva copias; prueba restauración y reinicio sin tocar otros proyectos. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
+[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos guardado y progreso. Valida estructura, versión y dominio de valores antes de restaurar. Define respuesta ante archivo ausente o mal formado. Trabaja en carpetas de práctica. Trabajemos con ESCORZALUZ. Diseña cuatro casos para un guardado ficticio: válido con nivel=2 y semillas=3, ausente, formato incorrecto y semillas negativas. Conserva copias; prueba restauración y reinicio sin tocar otros proyectos. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
 # American English
 ## Foundations
 Validate structure, version, and value domain before restoring. Define handling of missing or malformed files. Work in practice directories.
 
-## Guided workshop: Garden of Light
+## Guided workshop: ESCORZALUZ
 Design four fictional save cases: valid with level=2 and seeds=3, missing, malformed, and negative seeds. Keep backups; test restoration and reset without touching other projects.
 
 ## Additional practice
@@ -46,6 +46,6 @@ Create a second version by changing one relevant workshop condition. Write the p
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script
-[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore saving and progress. Validate structure, version, and value domain before restoring. Define handling of missing or malformed files. Work in practice directories. Let's work with Garden of Light. Design four fictional save cases: valid with level=2 and seeds=3, missing, malformed, and negative seeds. Keep backups; test restoration and reset without touching other projects. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore saving and progress. Validate structure, version, and value domain before restoring. Define handling of missing or malformed files. Work in practice directories. Let's work with ESCORZALUZ. Design four fictional save cases: valid with level=2 and seeds=3, missing, malformed, and negative seeds. Keep backups; test restoration and reset without touching other projects. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

@@ -8,7 +8,7 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
 ## Fundamentos
 Una corrección requiere repetir las pruebas afectadas. Registra versión, entorno, pasos, resultado esperado y observado; no confundas predicción con ejecución.
 
-## Taller guiado: Jardín de luz
+## Taller guiado: ESCORZALUZ
 Prepara ocho casos: inicio, movimiento, pared, semilla repetida, semillas distintas, salida anticipada, victoria y reinicio. Ejecuta los disponibles en tu copia local y conserva los demás como pendientes.
 
 ## Práctica complementaria
@@ -24,13 +24,13 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
-[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos qa y regresión. Una corrección requiere repetir las pruebas afectadas. Registra versión, entorno, pasos, resultado esperado y observado; no confundas predicción con ejecución. Trabajemos con Jardín de luz. Prepara ocho casos: inicio, movimiento, pared, semilla repetida, semillas distintas, salida anticipada, victoria y reinicio. Ejecuta los disponibles en tu copia local y conserva los demás como pendientes. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
+[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos qa y regresión. Una corrección requiere repetir las pruebas afectadas. Registra versión, entorno, pasos, resultado esperado y observado; no confundas predicción con ejecución. Trabajemos con ESCORZALUZ. Prepara ocho casos: inicio, movimiento, pared, semilla repetida, semillas distintas, salida anticipada, victoria y reinicio. Ejecuta los disponibles en tu copia local y conserva los demás como pendientes. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
 # American English
 ## Foundations
 A fix requires repeating affected tests. Record version, environment, steps, expected and observed results; distinguish prediction from execution.
 
-## Guided workshop: Garden of Light
+## Guided workshop: ESCORZALUZ
 Prepare eight cases: start, movement, wall, repeated seed, distinct seeds, early exit, victory, and reset. Run available cases in your local copy and keep the rest pending.
 
 ## Additional practice
@@ -46,6 +46,6 @@ Create a second version by changing one relevant workshop condition. Write the p
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script
-[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore qa and regression. A fix requires repeating affected tests. Record version, environment, steps, expected and observed results; distinguish prediction from execution. Let's work with Garden of Light. Prepare eight cases: start, movement, wall, repeated seed, distinct seeds, early exit, victory, and reset. Run available cases in your local copy and keep the rest pending. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore qa and regression. A fix requires repeating affected tests. Record version, environment, steps, expected and observed results; distinguish prediction from execution. Let's work with ESCORZALUZ. Prepare eight cases: start, movement, wall, repeated seed, distinct seeds, early exit, victory, and reset. Run available cases in your local copy and keep the rest pending. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

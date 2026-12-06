@@ -8,7 +8,7 @@ MINERVA B. ESCORZA · UNIVERSO CREATIVO — AVANZADO / ADVANCED
 ## Fundamentos
 Ajusta una variable a la vez cuando sea viable. Distingue preferencias, desempeño observado y efectos de práctica.
 
-## Taller guiado: Jardín de luz
+## Taller guiado: ESCORZALUZ
 Compara dos variantes del mismo nivel con límites de 60 y 90 segundos. Define finalización, errores y tiempo; registra repeticiones. Incluye una opción sin límite como variante de accesibilidad, sin inventar resultados.
 
 ## Práctica complementaria
@@ -24,13 +24,13 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
-[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos equilibrio y dificultad. Ajusta una variable a la vez cuando sea viable. Distingue preferencias, desempeño observado y efectos de práctica. Trabajemos con Jardín de luz. Compara dos variantes del mismo nivel con límites de 60 y 90 segundos. Define finalización, errores y tiempo; registra repeticiones. Incluye una opción sin límite como variante de accesibilidad, sin inventar resultados. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
+[Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos equilibrio y dificultad. Ajusta una variable a la vez cuando sea viable. Distingue preferencias, desempeño observado y efectos de práctica. Trabajemos con ESCORZALUZ. Compara dos variantes del mismo nivel con límites de 60 y 90 segundos. Define finalización, errores y tiempo; registra repeticiones. Incluye una opción sin límite como variante de accesibilidad, sin inventar resultados. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
 # American English
 ## Foundations
 Adjust one variable at a time when feasible. Distinguish preferences, observed performance, and practice effects.
 
-## Guided workshop: Garden of Light
+## Guided workshop: ESCORZALUZ
 Compare two versions of the same level with 60- and 90-second limits. Define completion, errors, and time; record repeats. Include an untimed accessibility variant without fabricating outcomes.
 
 ## Additional practice
@@ -46,6 +46,6 @@ Create a second version by changing one relevant workshop condition. Write the p
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script
-[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore balance and difficulty. Adjust one variable at a time when feasible. Distinguish preferences, observed performance, and practice effects. Let's work with Garden of Light. Compare two versions of the same level with 60- and 90-second limits. Define completion, errors, and time; record repeats. Include an untimed accessibility variant without fabricating outcomes. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+[Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore balance and difficulty. Adjust one variable at a time when feasible. Distinguish preferences, observed performance, and practice effects. Let's work with ESCORZALUZ. Compare two versions of the same level with 60- and 90-second limits. Define completion, errors, and time; record repeats. Include an untimed accessibility variant without fabricating outcomes. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.
