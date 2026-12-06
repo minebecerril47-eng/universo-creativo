@@ -20,3 +20,5 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 - Módulos 08 y 15: 14/14 con marcadores textuales de guion ES/EN, práctica y evaluación.
 - Excepciones: ninguna en esta muestra.
 - La comprobación es estructural; no valida exhaustivamente precisión, traducción, originalidad ni ejecución de talleres. Pendientes pruebas restantes y producción audiovisual.
+
+- Módulos 04 y 11 de los siete docentes: 14/14 con marcadores de guion ES/EN, práctica y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
