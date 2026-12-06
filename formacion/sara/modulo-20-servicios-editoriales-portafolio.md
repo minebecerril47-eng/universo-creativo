@@ -1,4 +1,7 @@
 # SARA · Módulo 20 / Module 20
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 20](disenos/modulo-20.svg)
+
 ## Servicios editoriales, portafolio y clientes internacionales / Editorial services, portfolios, and international clients
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 

@@ -1,4 +1,7 @@
 # SARA · Módulo 16 / Module 16
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 16](disenos/modulo-16.svg)
+
 ## Investigación editorial y verificación de fuentes / Editorial research and source verification
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 

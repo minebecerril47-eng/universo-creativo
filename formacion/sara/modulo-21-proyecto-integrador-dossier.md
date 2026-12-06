@@ -1,4 +1,7 @@
 # SARA · Módulo 21 / Module 21
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 21](disenos/modulo-21.svg)
+
 ## Proyecto integrador: dossier profesional bilingüe / Capstone: bilingual professional dossier
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 

@@ -1,4 +1,7 @@
 # SARA · Módulo 18 / Module 18
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 18](disenos/modulo-18.svg)
+
 ## Comunicación institucional y gestión responsable de crisis / Institutional communication and responsible crisis management
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 

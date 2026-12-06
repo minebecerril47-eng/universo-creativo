@@ -1,4 +1,7 @@
 # SARA · Módulo 15 / Module 15
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 15](disenos/modulo-15.svg)
+
 ## Documentación técnica profesional / Professional technical documentation
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Nivel avanzado / Advanced level
 

@@ -1,4 +1,7 @@
 # SARA · Módulo 17 / Module 17
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 17](disenos/modulo-17.svg)
+
 ## Estrategia editorial y planificación de contenidos / Editorial strategy and content planning
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 

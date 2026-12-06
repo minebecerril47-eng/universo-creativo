@@ -1,4 +1,7 @@
 # SARA · Módulo 19 / Module 19
+
+![Lámina editorial bilingüe / Bilingual editorial illustration · 19](disenos/modulo-19.svg)
+
 ## Gestión de proyectos editoriales y control de versiones / Editorial project management and version control
 MINERVA B. ESCORZA · UNIVERSO CREATIVO — Avanzado / Advanced
 
