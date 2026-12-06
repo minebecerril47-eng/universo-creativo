@@ -23,3 +23,6 @@ Total: 12 módulos con ejemplos reproducidos, nueve pruebas unittest correctas. 
 
 ## American English
 Functionally equivalent reproductions were executed using Python 3.13.5, fictional data, and temporary directories. Twelve modules have reproduced examples; nine unittest cases passed. The table above records observed outputs. No external infrastructure was deployed. This does not establish comprehensive test coverage or academic approval. Remaining modules, additional labs, game engines, academic review, and public deployment checks remain pending.
+
+## Actualización comprobada · 5 de diciembre de 2026
+En una ejecución local real de Python 3.13.5 se reprodujeron los doce ejemplos anteriores y se agregó M14: servidor loopback en puerto efímero, respuesta 200 OK en /health y 404 Not found en /missing. Nueve pruebas unittest superadas. Se confirma la reproducción funcional, no ejecución de todos los laboratorios originales. El servidor fue detenido al terminar. / Actual local reproduction confirmed the twelve earlier examples and M14; nine unit tests passed. The loopback server was stopped. Full lab validation remains pending.
