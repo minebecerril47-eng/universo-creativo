@@ -13,3 +13,10 @@ Revisión académica y lingüística integral de 147 módulos, laboratorios rest
 
 ## English
 Structural checks confirmed 147 existing unique module targets and 147 existing image files. Alternate text translation is implemented in source; browser and assistive technology tests remain pending. Thirteen Alejandro module examples were reproduced locally, with nine passing unit tests and a local HTTP check. Full academic review, remaining labs, external destinations, deployment and audiovisual production are pending.
+
+## Revisión de guiones — 5 de diciembre de 2026
+- Guion UX/UI de Ivonne restaurado desde ebad196 (commit b7335c8).
+- Módulos 01 y 21 de cada docente: 14 archivos con guiones bilingües, prácticas y evaluaciones comprobados previamente.
+- Módulos 08 y 15: 14/14 con marcadores textuales de guion ES/EN, práctica y evaluación.
+- Excepciones: ninguna en esta muestra.
+- La comprobación es estructural; no valida exhaustivamente precisión, traducción, originalidad ni ejecución de talleres. Pendientes pruebas restantes y producción audiovisual.
