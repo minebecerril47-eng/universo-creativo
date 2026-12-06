@@ -28,6 +28,19 @@ Explica además una limitación del caso y propone una mejora que pueda comproba
 ## Guion original de AIME
 «Bienvenidos. En esta clase estudiaremos indicadores de desempeño. Un indicador requiere definición, fórmula, periodo, fuente y responsable. Selecciona métricas vinculadas a objetivos; distingue indicadores de actividad y resultado. Evita comparar periodos con poblaciones o criterios distintos. Veamos nuestro caso de práctica: Datos ficticios: 24 pedidos, 21 entregados a tiempo, 3 atrasados. Entregas puntuales: 21/24 = 87.5%. En otro periodo, 9/10 = 90%. Diferencia de 2.5 puntos porcentuales, sin prueba de causalidad ni comparabilidad automática. Observa la lámina y explica cada etapa con tus propias palabras. Ahora realiza el taller: Diseña un tablero de cuatro indicadores: entregas a tiempo, consultas convertidas, costo por pedido y devoluciones. Define numerador, denominador, periodo, fuente, tratamiento de denominador cero y acción asociada. Registra lo que realmente comprobaste y los límites de tu ejercicio. POLO revisará tus decisiones. Recuerda que las cantidades son ejemplos ficticios: no son cobros a los alumnos ni ganancias garantizadas».
 
+
+## Ampliación didáctica · Tablero de indicadores accionables
+Cada indicador debe tener una definición estable, unidad, fuente, frecuencia, responsable y acción asociada. Define tratamiento de datos faltantes, exclusiones y denominador cero. Un objetivo numérico debe justificarse según el contexto, no copiarse de otra empresa sin evidencia.
+
+**Ejemplo guiado:** Datos ficticios: 18 entregas puntuales de 20 comprometidas = 90%; 2 devoluciones de 20 entregas = 10%; 500 MXN de costo directo para 20 pedidos = 25 por pedido. Cada indicador mide algo diferente; no deben promediarse sin una metodología.
+
+**Actividad adicional:** Diseña un tablero de cuatro tarjetas y un gráfico de dos periodos. Etiqueta datos ficticios, unidades y denominadores. Incluye una acción por indicador, como revisar causas de retraso; evita inferencias causales sin pruebas.
+
+**Autoevaluación con respuestas:** ¿Qué tasa corresponde a 18 de 20? 90%. ¿Se puede comparar con otra tasa de definición distinta? No sin armonizar criterios.
+
+### Guion complementario de AIME
+[Mostrar lámina, después una ficha o tabla con el caso ficticio.] «Hoy profundizaremos en tablero de indicadores accionables. Cada indicador debe tener una definición estable, unidad, fuente, frecuencia, responsable y acción asociada. Define tratamiento de datos faltantes, exclusiones y denominador cero. Un objetivo numérico debe justificarse según el contexto, no copiarse de otra empresa sin evidencia. Observa el ejemplo: Datos ficticios: 18 entregas puntuales de 20 comprometidas = 90%; 2 devoluciones de 20 entregas = 10%; 500 MXN de costo directo para 20 pedidos = 25 por pedido. Cada indicador mide algo diferente; no deben promediarse sin una metodología. Detén la clase para realizar la actividad: Diseña un tablero de cuatro tarjetas y un gráfico de dos periodos. Etiqueta datos ficticios, unidades y denominadores. Incluye una acción por indicador, como revisar causas de retraso; evita inferencias causales sin pruebas. Compara tu resultado con la solución y explica las limitaciones. POLO revisará el procedimiento, no solo el resultado. Las cifras son exclusivamente educativas; no tienes que pagar nada para este ejercicio».
+
 # American English
 ## Foundations and objective
 A metric requires definition, formula, period, source, and owner. Select indicators tied to goals; distinguish activity and outcome metrics. Avoid comparing periods with different populations or definitions.
@@ -52,4 +65,17 @@ Also explain one limitation of the case and propose a verifiable improvement. Ru
 ## Original AIME teaching script
 “Welcome. Today we will study performance indicators. A metric requires definition, formula, period, source, and owner. Select indicators tied to goals; distinguish activity and outcome metrics. Avoid comparing periods with different populations or definitions. Consider our practice case: Fictional data: 24 orders, 21 on time, 3 late. On-time delivery: 21/24 = 87.5%. Another period: 9/10 = 90%. Difference: 2.5 percentage points, without proof of causation or automatic comparability. Look at the illustration and explain each stage in your own words. Now complete the workshop: Design a dashboard of four metrics: on-time delivery, inquiry conversion, cost per order, and returns. Define numerator, denominator, period, source, zero-denominator handling, and associated action. Record what you actually verified and the limitations of your exercise. POLO will review your decisions. Remember that the figures are fictional examples, not student charges or guaranteed earnings.”
 
-Original academy material; fictional examples. No official certification, employment or income guarantee. Expanded instructional content, full review, public classroom integration, and video production remain pending.
+
+## Extended lesson · Actionable metrics dashboard
+Each metric needs a stable definition, unit, source, frequency, owner, and associated action. Define missing data, exclusions, and zero-denominator handling. Numerical targets need contextual justification rather than copying another company without evidence.
+
+**Guided example:** Fictional data: 18 on-time deliveries out of 20 committed = 90%; 2 returns out of 20 deliveries = 10%; MXN 500 direct cost for 20 orders = 25 per order. Each measures something different; do not average them without a methodology.
+
+**Additional activity:** Design a four-card dashboard and two-period chart. Label fictional data, units, and denominators. Include one action per metric, such as reviewing delay causes; avoid causal inferences without testing.
+
+**Self-assessment with answers:** What rate is 18 out of 20? 90%. Can you compare with a differently defined rate? Not without harmonizing criteria.
+
+### Additional AIME teaching script
+[Show illustration, then a worksheet or table with the fictional case.] “Today we will explore actionable metrics dashboard. Each metric needs a stable definition, unit, source, frequency, owner, and associated action. Define missing data, exclusions, and zero-denominator handling. Numerical targets need contextual justification rather than copying another company without evidence. Consider the example: Fictional data: 18 on-time deliveries out of 20 committed = 90%; 2 returns out of 20 deliveries = 10%; MXN 500 direct cost for 20 orders = 25 per order. Each measures something different; do not average them without a methodology. Pause the lesson to complete the activity: Design a four-card dashboard and two-period chart. Label fictional data, units, and denominators. Include one action per metric, such as reviewing delay causes; avoid causal inferences without testing. Compare your result with the solution and explain limitations. POLO will review your method, not just the result. These figures are for learning only; you do not need to pay anything for this exercise.”
+
+Original academy material; fictional examples. No official certification, employment or income guarantee. Full instructional review, public classroom integration, and video production remain pending.
