@@ -37,3 +37,6 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 - Módulos 14 y 16: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
 
 - Módulos 17 y 19: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
+
+- Módulo 20: 7/7 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna.
+- Cierre de revisión estructural acumulada: 147/147 módulos. Esta revisión comprueba presencia de elementos textuales; no certifica calidad pedagógica, equivalencia de traducciones, originalidad, ejecución de ejercicios ni producción audiovisual. Estas verificaciones siguen pendientes.
