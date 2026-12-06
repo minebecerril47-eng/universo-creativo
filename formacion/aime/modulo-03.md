@@ -29,6 +29,19 @@ Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicació
 ## Guion original de AIME
 «Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos propuesta de valor y alternativas. La propuesta de valor explica qué resultado facilita un servicio, para quién y por qué resulta pertinente frente a alternativas. Evita promesas absolutas y ventajas sin demostrar. Observa nuestro caso: Una propuesta ficticia ofrece organizar veinte fichas de producto en una plantilla editable. No promete duplicar ventas; promete un entregable definido y verificable. Ahora realiza el taller: Compara hacerlo internamente, contratar un servicio o usar una plantilla. Redacta una propuesta con alcance, beneficio y limitaciones. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
 
+
+## Ampliación didáctica · Matriz de valor
+Define la tarea, el beneficio esperado, el entregable y las condiciones. Distingue beneficios comprobables de aspiraciones. Contrasta alternativas por costo total, calidad, facilidad y esfuerzo.
+
+**Ejemplo guiado:** Una plantilla editable puede ahorrar trabajo si se prueba con el proceso real. No declares ahorro cuantificado antes de medirlo.
+
+**Actividad adicional:** construye una ficha con situación, hipótesis, evidencia disponible, resultado esperado y decisión. Explica una limitación y una alternativa. Conserva una versión inicial y una revisada.
+
+**Autoevaluación con respuestas:** ¿Qué evidencia respalda un ahorro? Una comparación documentada. ¿Qué debe contener una oferta? Alcance, condiciones y entregable.
+
+### Guion complementario de AIME
+[Mostrar lámina y ficha de práctica.] «Vamos a profundizar en matriz de valor. Define la tarea, el beneficio esperado, el entregable y las condiciones. Distingue beneficios comprobables de aspiraciones. Contrasta alternativas por costo total, calidad, facilidad y esfuerzo. Una plantilla editable puede ahorrar trabajo si se prueba con el proceso real. No declares ahorro cuantificado antes de medirlo. Completa tu ficha antes de tomar una decisión. Explica a POLO qué comprobaste y qué sigue pendiente».
+
 # American English
 ## Objective and foundations
 A value proposition explains what outcome a service enables, for whom, and why it is relevant compared with alternatives. Avoid absolute promises and unsupported advantages.
@@ -54,4 +67,17 @@ Rubric: understanding 25; application 35; evidence and limitations 25; communica
 ## Original AIME teaching script
 “Welcome to our entrepreneurship classroom. Today we will cover value proposition and alternatives. A value proposition explains what outcome a service enables, for whom, and why it is relevant compared with alternatives. Avoid absolute promises and unsupported advantages. Consider our case: A fictional offer organizes twenty product descriptions in an editable template. It does not promise to double sales; it promises a defined, verifiable deliverable. Now complete the workshop: Compare doing the task internally, hiring a service, or using a template. Write a proposition with scope, benefit, and limitations. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
 
-Material introductorio original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.
+
+## Extended lesson · Value matrix
+Define the task, expected benefit, deliverable, and conditions. Separate verifiable benefits from aspirations. Compare alternatives by total cost, quality, ease, and effort.
+
+**Guided example:** An editable template may save work if tested with the actual process. Do not claim quantified savings before measuring.
+
+**Additional activity:** build a record with situation, hypothesis, available evidence, expected result, and decision. Explain one limitation and one alternative. Keep an initial and revised version.
+
+**Self-assessment with answers:** What supports a savings claim? A documented comparison. What should an offer include? Scope, conditions, and deliverable.
+
+### Additional AIME teaching script
+[Show illustration and practice record.] “Let's explore value matrix. Define the task, expected benefit, deliverable, and conditions. Separate verifiable benefits from aspirations. Compare alternatives by total cost, quality, ease, and effort. An editable template may save work if tested with the actual process. Do not claim quantified savings before measuring. Complete your record before making a decision. Explain to POLO what you verified and what remains pending.”
+
+Material original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.

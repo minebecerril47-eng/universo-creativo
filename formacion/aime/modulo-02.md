@@ -29,6 +29,19 @@ Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicació
 ## Guion original de AIME
 «Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos público objetivo y segmentación. Segmentar significa agrupar necesidades relevantes, no asignar estereotipos. Define contexto, tarea, restricciones, canales y criterios de compra. Distingue usuario de comprador. Observa nuestro caso: Un servicio ficticio de catálogos considera comercios con inventario cambiante y talleres con pocos productos. Sus necesidades de actualización pueden diferir; compruébalas mediante conversaciones. Ahora realiza el taller: Crea dos fichas de segmento y compara necesidad, frecuencia, acceso y capacidad de pago sin inventar entrevistas. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
 
+
+## Ampliación didáctica · Ficha de segmento
+Describe necesidades y restricciones observables. Evalúa accesibilidad, idioma, canal de contacto y quién aprueba el gasto. Evita inferir capacidad económica a partir de características personales.
+
+**Ejemplo guiado:** Compara una tienda con actualizaciones semanales y un taller con actualizaciones mensuales. Una frecuencia mayor podría exigir otro paquete, pero debe validarse.
+
+**Actividad adicional:** construye una ficha con situación, hipótesis, evidencia disponible, resultado esperado y decisión. Explica una limitación y una alternativa. Conserva una versión inicial y una revisada.
+
+**Autoevaluación con respuestas:** ¿Para qué sirve comparar segmentos? Para adaptar la oferta a necesidades diferentes. ¿Se puede inventar un perfil validado? No.
+
+### Guion complementario de AIME
+[Mostrar lámina y ficha de práctica.] «Vamos a profundizar en ficha de segmento. Describe necesidades y restricciones observables. Evalúa accesibilidad, idioma, canal de contacto y quién aprueba el gasto. Evita inferir capacidad económica a partir de características personales. Compara una tienda con actualizaciones semanales y un taller con actualizaciones mensuales. Una frecuencia mayor podría exigir otro paquete, pero debe validarse. Completa tu ficha antes de tomar una decisión. Explica a POLO qué comprobaste y qué sigue pendiente».
+
 # American English
 ## Objective and foundations
 Segmentation groups relevant needs rather than assigning stereotypes. Define context, task, constraints, channels, and buying criteria. Distinguish user from buyer.
@@ -54,4 +67,17 @@ Rubric: understanding 25; application 35; evidence and limitations 25; communica
 ## Original AIME teaching script
 “Welcome to our entrepreneurship classroom. Today we will cover target audience and segmentation. Segmentation groups relevant needs rather than assigning stereotypes. Define context, task, constraints, channels, and buying criteria. Distinguish user from buyer. Consider our case: A fictional catalog service considers shops with changing inventory and workshops with few products. Their update needs may differ; verify through conversations. Now complete the workshop: Create two segment profiles and compare need, frequency, access, and ability to pay without fabricating interviews. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
 
-Material introductorio original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.
+
+## Extended lesson · Segment profile
+Describe observable needs and constraints. Assess accessibility, language, contact channels, and who approves spending. Avoid inferring financial capacity from personal characteristics.
+
+**Guided example:** Compare a shop with weekly updates and a workshop with monthly updates. Higher frequency might require another package, but must be validated.
+
+**Additional activity:** build a record with situation, hypothesis, available evidence, expected result, and decision. Explain one limitation and one alternative. Keep an initial and revised version.
+
+**Self-assessment with answers:** Why compare segments? To adapt the offer to different needs. Can you invent a validated profile? No.
+
+### Additional AIME teaching script
+[Show illustration and practice record.] “Let's explore segment profile. Describe observable needs and constraints. Assess accessibility, language, contact channels, and who approves spending. Avoid inferring financial capacity from personal characteristics. Compare a shop with weekly updates and a workshop with monthly updates. Higher frequency might require another package, but must be validated. Complete your record before making a decision. Explain to POLO what you verified and what remains pending.”
+
+Material original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.

@@ -29,6 +29,19 @@ Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicació
 ## Guion original de AIME
 «Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos precios y punto de equilibrio. El margen de contribución unitario es precio menos costo variable unitario. En un modelo sencillo con costos fijos positivos, el punto de equilibrio en unidades es costos fijos divididos entre contribución unitaria, redondeado hacia arriba. Si la contribución no es positiva, el modelo no alcanza equilibrio mediante volumen. Observa nuestro caso: Ejemplo ficticio: precio 100 MXN, costo variable 40, costos fijos 300. Contribución 60; equilibrio 5 pedidos. Con 6 pedidos, resultado simplificado 60 MXN antes de impuestos y otros costos omitidos. Ahora realiza el taller: Calcula equilibrio si el precio baja a 90 y si el costo variable sube a 55 manteniendo precio 100. Respuestas: 6 y 7 pedidos respectivamente. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
 
+
+## Ampliación didáctica · Sensibilidad del precio
+Calcula contribución por unidad y comprueba que sea positiva. Incluye descuentos y comisiones variables cuando proceda. El equilibrio es una simplificación que supone precios y costos constantes dentro del rango considerado.
+
+**Ejemplo guiado:** Con precio 100, costo variable 40 y comisión ficticia de 10 por pedido, contribución 50; costos fijos 300 requieren 6 pedidos. Si la capacidad máxima es 4, el modelo no cubre costos bajo estos supuestos.
+
+**Actividad adicional:** construye una ficha con situación, hipótesis, evidencia disponible, resultado esperado y decisión. Explica una limitación y una alternativa. Conserva una versión inicial y una revisada.
+
+**Autoevaluación con respuestas:** ¿Equilibrio con contribución 50 y fijos 300? Seis unidades. ¿Qué ocurre si la contribución es cero? No se cubren costos fijos positivos mediante volumen.
+
+### Guion complementario de AIME
+[Mostrar lámina y ficha de práctica.] «Vamos a profundizar en sensibilidad del precio. Calcula contribución por unidad y comprueba que sea positiva. Incluye descuentos y comisiones variables cuando proceda. El equilibrio es una simplificación que supone precios y costos constantes dentro del rango considerado. Con precio 100, costo variable 40 y comisión ficticia de 10 por pedido, contribución 50; costos fijos 300 requieren 6 pedidos. Si la capacidad máxima es 4, el modelo no cubre costos bajo estos supuestos. Completa tu ficha antes de tomar una decisión. Explica a POLO qué comprobaste y qué sigue pendiente».
+
 # American English
 ## Objective and foundations
 Unit contribution is price minus unit variable cost. In a simple model with positive fixed costs, break-even units equal fixed costs divided by unit contribution, rounded up. If contribution is not positive, volume cannot produce break-even.
@@ -54,4 +67,17 @@ Rubric: understanding 25; application 35; evidence and limitations 25; communica
 ## Original AIME teaching script
 “Welcome to our entrepreneurship classroom. Today we will cover pricing and break-even. Unit contribution is price minus unit variable cost. In a simple model with positive fixed costs, break-even units equal fixed costs divided by unit contribution, rounded up. If contribution is not positive, volume cannot produce break-even. Consider our case: Fictional example: price MXN 100, variable cost 40, fixed costs 300. Contribution 60; break-even 5 orders. At 6 orders, simplified result is MXN 60 before taxes and omitted costs. Now complete the workshop: Calculate break-even if price falls to 90 and if variable cost rises to 55 while price remains 100. Answers: 6 and 7 orders respectively. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
 
-Material introductorio original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.
+
+## Extended lesson · Price sensitivity
+Calculate contribution per unit and check that it is positive. Include discounts and variable fees when appropriate. Break-even is a simplification assuming constant prices and costs within the relevant range.
+
+**Guided example:** At price 100, variable cost 40, and fictional fee 10 per order, contribution is 50; fixed costs of 300 require 6 orders. If capacity is 4, the model cannot cover costs under these assumptions.
+
+**Additional activity:** build a record with situation, hypothesis, available evidence, expected result, and decision. Explain one limitation and one alternative. Keep an initial and revised version.
+
+**Self-assessment with answers:** Break-even with contribution 50 and fixed costs 300? Six units. What if contribution is zero? Volume cannot cover positive fixed costs.
+
+### Additional AIME teaching script
+[Show illustration and practice record.] “Let's explore price sensitivity. Calculate contribution per unit and check that it is positive. Include discounts and variable fees when appropriate. Break-even is a simplification assuming constant prices and costs within the relevant range. At price 100, variable cost 40, and fictional fee 10 per order, contribution is 50; fixed costs of 300 require 6 orders. If capacity is 4, the model cannot cover costs under these assumptions. Complete your record before making a decision. Explain to POLO what you verified and what remains pending.”
+
+Material original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.

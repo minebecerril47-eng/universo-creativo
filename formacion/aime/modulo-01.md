@@ -29,6 +29,19 @@ Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicació
 ## Guion original de AIME
 «Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos identificar problemas y oportunidades. Distinguir una necesidad observada de una idea de negocio. Una oportunidad requiere evidencia de un problema, un público y una alternativa viable; una suposición no equivale a demanda. Observa nuestro caso: Una ilustradora ficticia observa que tres comercios tardan en preparar catálogos. Todavía no sabe si pagarían por ayuda. Debe preguntar por su proceso, frecuencia y costos actuales sin sugerir respuestas. Ahora realiza el taller: Registra tres problemas, quién los experimenta, evidencia disponible y una pregunta para comprobar cada supuesto. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
 
+
+## Ampliación didáctica · Mapa de problemas
+Registra observación, frecuencia, consecuencia y alternativa actual. Una frecuencia desconocida se marca pendiente; no se inventa. Prioriza por evidencia, gravedad y posibilidad de realizar una prueba pequeña.
+
+**Ejemplo guiado:** Ejemplo: tres comercios tardan en elaborar fichas. Pregunta cuánto tiempo y qué errores ocurren antes de ofrecer un servicio. Una respuesta negativa también aporta información.
+
+**Actividad adicional:** construye una ficha con situación, hipótesis, evidencia disponible, resultado esperado y decisión. Explica una limitación y una alternativa. Conserva una versión inicial y una revisada.
+
+**Autoevaluación con respuestas:** ¿Por qué registrar alternativas actuales? Para saber si el problema ya está resuelto. ¿Qué distingue evidencia de hipótesis? La primera está sustentada; la segunda requiere prueba.
+
+### Guion complementario de AIME
+[Mostrar lámina y ficha de práctica.] «Vamos a profundizar en mapa de problemas. Registra observación, frecuencia, consecuencia y alternativa actual. Una frecuencia desconocida se marca pendiente; no se inventa. Prioriza por evidencia, gravedad y posibilidad de realizar una prueba pequeña. Ejemplo: tres comercios tardan en elaborar fichas. Pregunta cuánto tiempo y qué errores ocurren antes de ofrecer un servicio. Una respuesta negativa también aporta información. Completa tu ficha antes de tomar una decisión. Explica a POLO qué comprobaste y qué sigue pendiente».
+
 # American English
 ## Objective and foundations
 Distinguish an observed need from a business idea. An opportunity requires evidence of a problem, an audience, and a feasible alternative; an assumption is not demand.
@@ -54,4 +67,17 @@ Rubric: understanding 25; application 35; evidence and limitations 25; communica
 ## Original AIME teaching script
 “Welcome to our entrepreneurship classroom. Today we will cover identifying problems and opportunities. Distinguish an observed need from a business idea. An opportunity requires evidence of a problem, an audience, and a feasible alternative; an assumption is not demand. Consider our case: A fictional illustrator observes that three shops take a long time to prepare catalogs. She does not yet know whether they would pay for help. She should ask about their process, frequency, and current costs without leading them. Now complete the workshop: Record three problems, who experiences them, available evidence, and a question to test each assumption. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
 
-Material introductorio original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.
+
+## Extended lesson · Problem map
+Record observation, frequency, consequence, and current workaround. Mark unknown frequency as pending; never invent it. Prioritize by evidence, severity, and feasibility of a small test.
+
+**Guided example:** Example: three shops take time to create listings. Ask about time and errors before offering a service. A negative response also provides information.
+
+**Additional activity:** build a record with situation, hypothesis, available evidence, expected result, and decision. Explain one limitation and one alternative. Keep an initial and revised version.
+
+**Self-assessment with answers:** Why record current alternatives? To know whether the problem is already solved. What distinguishes evidence from a hypothesis? Evidence is supported; a hypothesis needs testing.
+
+### Additional AIME teaching script
+[Show illustration and practice record.] “Let's explore problem map. Record observation, frequency, consequence, and current workaround. Mark unknown frequency as pending; never invent it. Prioritize by evidence, severity, and feasibility of a small test. Example: three shops take time to create listings. Ask about time and errors before offering a service. A negative response also provides information. Complete your record before making a decision. Explain to POLO what you verified and what remains pending.”
+
+Material original; ejemplos ficticios, sin garantía de ingresos ni certificación. Ampliación didáctica y revisión integral pendientes. / Original introductory material; fictional examples, no income or certification guarantee. Expanded lessons and comprehensive review pending.
