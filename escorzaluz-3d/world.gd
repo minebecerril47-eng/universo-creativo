@@ -7,6 +7,16 @@ var collected := 0
 var label: Label
 var altar: MeshInstance3D
 var yaw := 0.0
+var rig: Node3D
+var legs: Array[Node3D] = []
+var arms: Array[Node3D] = []
+var drone: Node3D
+var clock := 0.0
+var restored := false
+var english := false
+var built: Array[Node3D] = []
+var materials := 0
+var input_lock := false
 var rng := RandomNumberGenerator.new()
 func mat(c: Color, glow: float = 0.0) -> StandardMaterial3D:
 	var m := StandardMaterial3D.new()
@@ -38,16 +48,19 @@ func box(parent: Node3D,p: Vector3,size: Vector3,color: Color) -> MeshInstance3D
 func crystal(p: Vector3) -> MeshInstance3D:
 	var c := PrismMesh.new()
 	c.size = Vector3(0.65,1.2,0.65)
-	var n := mesh_at(self,c,p,mat(Color("#ce8bff"),1.4))
+	var n := mesh_at(self,c,p,mat(Color("#23e4ff"),1.4))
 	return n
 func _ready() -> void:
 	rng.seed = 1707
 	var env := WorldEnvironment.new()
 	var e := Environment.new()
 	e.background_mode = Environment.BG_COLOR
-	e.background_color = Color("#80cde9")
+	e.background_color = Color("#72afdf")
+	e.fog_enabled = true
+	e.fog_light_color = Color("#7494c7")
+	e.fog_density = 0.012
 	e.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	e.ambient_light_color = Color("#d5c5fa")
+	e.ambient_light_color = Color("#b8caff")
 	e.ambient_light_energy = 0.8
 	env.environment = e
 	add_child(env)
@@ -59,38 +72,59 @@ func _ready() -> void:
 	sun.shadow_enabled = true
 	var ground := StaticBody3D.new()
 	add_child(ground)
-	box(ground,Vector3(0,-0.6,0),Vector3(68,1,68),Color("#327f69"))
+	box(ground,Vector3(0,-0.6,0),Vector3(68,1,68),Color("#395b67"))
 	var collision := CollisionShape3D.new()
 	var ground_shape := BoxShape3D.new()
 	ground_shape.size = Vector3(68,1,68)
 	collision.shape = ground_shape
 	ground.add_child(collision)
 	collision.position.y = -0.6
-	for i in range(85):
-		var x := rng.randf_range(-30,30)
-		var z := rng.randf_range(-30,30)
-		if abs(x)<5 and abs(z)<5: continue
-		if abs(x)<5 and z < -10: continue
-		var h := rng.randf_range(2.5,5.5)
-		var trunk := CylinderMesh.new()
-		trunk.top_radius = 0.17
-		trunk.bottom_radius = 0.35
-		trunk.height = h
-		mesh_at(self,trunk,Vector3(x,h/2,z),mat(Color("#71536c")))
-		var color := Color("#956ad8") if i%3 == 0 else Color("#59c6a4")
-		ball(self,Vector3(x,h,z),1.6,color,Vector3(1,1.3,1))
-		ball(self,Vector3(x+0.8,h-0.6,z+0.5),1.1,color.lightened(0.15))
-	for i in range(100):
-		var p := Vector3(rng.randf_range(-30,30),0.12,rng.randf_range(-30,30))
-		ball(self,p,0.13,Color("#ffb5df") if i%2==0 else Color("#ffe38b"))
+	for i in range(30):
+		var angle := i * TAU / 30.0
+		var radius := rng.randf_range(29,34)
+		var h := rng.randf_range(5,15)
+		var rock := CylinderMesh.new()
+		rock.radial_segments = 5
+		rock.bottom_radius = rng.randf_range(2,5)
+		rock.top_radius = rng.randf_range(0.4,1.8)
+		rock.height = h
+		var ridge := mesh_at(self,rock,Vector3(cos(angle)*radius,h/2-0.1,sin(angle)*radius),mat(Color("#354353") if i%2==0 else Color("#536575")))
+		ridge.rotation.y = angle
+	for i in range(24):
+		var x := rng.randf_range(-27,27)
+		var z := rng.randf_range(-27,27)
+		if abs(x)<7 or Vector2(x,z).length()<14: continue
+		var h := rng.randf_range(1.4,4.8)
+		var pillar := box(self,Vector3(x,h/2,z),Vector3(1.3,h,1.3),Color("#263443"))
+		pillar.rotation.y = rng.randf_range(0,TAU)
+		var stripe := box(pillar,Vector3(0,h*0.25,0.66),Vector3(0.75,0.12,0.06),Color("#42e6dc"))
+		stripe.material_override = mat(Color("#42e6dc"),1.5)
+	for i in range(19):
+		var z := 12.0-i*2.0
+		box(self,Vector3(0,0.02,z),Vector3(3.5,0.12,1.8),Color("#647788"))
+		for side in [-1,1]:
+			var lane := box(self,Vector3(side*1.7,0.13,z),Vector3(0.08,0.08,1.65),Color("#30d7e5"))
+			lane.material_override = mat(Color("#30d7e5"),1.1)
+	for i in range(12):
+		var angle := i*TAU/12.0
+		var x := cos(angle)*40.0
+		var z := sin(angle)*40.0
+		var island := CylinderMesh.new()
+		island.radial_segments = 6
+		island.top_radius = 5
+		island.bottom_radius = 0.5
+		island.height = 8
+		mesh_at(self,island,Vector3(x,6.0+float(i%3)*3.0,z),mat(Color("#435575")))
+		var tower := box(self,Vector3(x,13.0+float(i%3)*3.0,z),Vector3(1.8,6,1.8),Color("#35435e"))
+		box(tower,Vector3(0,2.4,0),Vector3(2.0,0.18,2.0),Color("#ff9e38"))
 	for i in range(12):
 		var angle := i*TAU/12
 		gems.append(crystal(Vector3(cos(angle)*11,0.9,sin(angle)*11)))
-	altar = box(self,Vector3(0,1,-20),Vector3(4,2,4),Color("#d9ae66"))
+	altar = box(self,Vector3(0,1,-20),Vector3(4,2,4),Color("#33495f"))
 	for i in range(4):
 		var x := -2.0 if i%2==0 else 2.0
 		var z := -22.0 if i<2 else -18.0
-		box(self,Vector3(x,2.8,z),Vector3(0.45,5.6,0.45),Color("#fff0c9"))
+		box(self,Vector3(x,2.8,z),Vector3(0.45,5.6,0.45),Color("#71889d"))
 	var crown := crystal(Vector3(0,4.2,-20))
 	crown.scale = Vector3(2,2,2)
 	hero = CharacterBody3D.new()
@@ -103,13 +137,41 @@ func _ready() -> void:
 	cs.shape = cap
 	hero.add_child(cs)
 	cs.position.y = 0.8
-	var robe := CylinderMesh.new()
-	robe.top_radius = 0.3
-	robe.bottom_radius = 0.52
-	robe.height = 0.9
-	mesh_at(hero,robe,Vector3(0,0.65,0),mat(Color("#da629c")))
-	ball(hero,Vector3(0,1.4,0),0.3,Color("#f4c69e"))
-	ball(hero,Vector3(0,1.53,0.03),0.32,Color("#49345e"),Vector3(1,0.7,1))
+	rig = Node3D.new()
+	hero.add_child(rig)
+	var armor := Color("#ef8b29")
+	var dark := Color("#182c44")
+	var cyan := Color("#36eced")
+	box(rig,Vector3(0,0.97,0),Vector3(0.78,0.65,0.48),armor)
+	box(rig,Vector3(0,0.78,0),Vector3(0.67,0.18,0.46),dark)
+	var chest := box(rig,Vector3(0,1.02,-0.25),Vector3(0.38,0.26,0.07),cyan)
+	chest.material_override = mat(cyan,2)
+	ball(rig,Vector3(0,1.49,0),0.36,dark,Vector3(1.15,0.9,1))
+	var visor := box(rig,Vector3(0,1.49,-0.29),Vector3(0.55,0.16,0.10),cyan)
+	visor.material_override = mat(cyan,2)
+	for side in [-1,1]:
+		box(rig,Vector3(side*0.32,1.6,0),Vector3(0.15,0.24,0.25),armor)
+		var limb := Node3D.new()
+		rig.add_child(limb)
+		limb.position = Vector3(side*0.24,0.66,0)
+		legs.append(limb)
+		box(limb,Vector3(0,-0.22,0),Vector3(0.26,0.44,0.28),dark)
+		box(limb,Vector3(0,-0.51,-0.07),Vector3(0.32,0.22,0.48),armor)
+		var arm := Node3D.new()
+		rig.add_child(arm)
+		arm.position = Vector3(side*0.52,1.16,0)
+		arms.append(arm)
+		ball(arm,Vector3.ZERO,0.19,armor)
+		box(arm,Vector3(0,-0.27,0),Vector3(0.23,0.42,0.25),dark)
+		box(arm,Vector3(0,-0.48,0),Vector3(0.26,0.19,0.27),armor)
+	box(rig,Vector3(0,1.03,0.31),Vector3(0.55,0.56,0.27),dark)
+	drone = Node3D.new()
+	add_child(drone)
+	ball(drone,Vector3.ZERO,0.28,dark,Vector3(1.4,0.8,1))
+	var eye := box(drone,Vector3(0,0,-0.26),Vector3(0.3,0.12,0.1),cyan)
+	eye.material_override = mat(cyan,2)
+	for side in [-1,1]:
+		box(drone,Vector3(side*0.42,0,0),Vector3(0.38,0.07,0.19),armor)
 	camera = Camera3D.new()
 	add_child(camera)
 	camera.current = true
@@ -123,7 +185,10 @@ func _ready() -> void:
 	label.add_theme_constant_override("outline_size",6)
 	update_hud()
 func update_hud() -> void:
-	label.text = "ESCORZALUZ | Cristales / Crystals: %d / 12\nWASD · Flechas / Arrows · Q / E: cámara / camera" % collected
+	var heading := "ESCORZALUZ // SECTOR 01"
+	var status := "Energy cores: %d / 12 | Materials: %d" if english else "Núcleos: %d / 12 | Materiales: %d"
+	var help := "WASD Move • Shift Sprint • Space Jump • B Build • L Language" if english else "WASD Mover • Shift Correr • Espacio Saltar • B Construir • L Idioma"
+	label.text = heading + "\n" + (status % [collected,materials]) + "\n" + help
 func _physics_process(delta: float) -> void:
 	if Input.is_physical_key_pressed(KEY_Q): yaw += delta*1.7
 	if Input.is_physical_key_pressed(KEY_E): yaw -= delta*1.7
@@ -133,7 +198,19 @@ func _physics_process(delta: float) -> void:
 	if Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT): direction.x -= 1
 	if Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT): direction.x += 1
 	direction = direction.normalized().rotated(Vector3.UP,yaw)
-	hero.velocity = Vector3(direction.x*5.5,hero.velocity.y-delta*20,direction.z*5.5)
+	clock += delta
+	var speed := 8.5 if Input.is_physical_key_pressed(KEY_SHIFT) else 5.5
+	var vertical := hero.velocity.y - delta*20.0
+	if hero.is_on_floor() and Input.is_physical_key_pressed(KEY_SPACE): vertical = 7.0
+	hero.velocity = Vector3(direction.x*speed,vertical,direction.z*speed)
+	if direction.length()>0.1:
+		rig.rotation.y = lerp_angle(rig.rotation.y,atan2(-direction.x,-direction.z),delta*12.0)
+	for i in range(2):
+		var swing := sin(clock*speed*2.0+i*PI)*0.55 if direction.length()>0.1 else 0.0
+		legs[i].rotation.x = lerpf(legs[i].rotation.x,swing,delta*12)
+		arms[i].rotation.x = -legs[i].rotation.x
+	drone.position = drone.position.lerp(hero.position+Vector3(1.3,1.8+sin(clock*3)*0.15,1.2).rotated(Vector3.UP,yaw),delta*5)
+	drone.rotation.y = yaw
 	hero.move_and_slide()
 	hero.position.x = clampf(hero.position.x,-31,31)
 	hero.position.z = clampf(hero.position.z,-31,31)
@@ -146,7 +223,25 @@ func _physics_process(delta: float) -> void:
 			gems.erase(gem)
 			gem.queue_free()
 			collected += 1
+			materials += 2
 			update_hud()
-	if collected == 12 and hero.position.distance_to(Vector3(0,0,-20))<4:
+	if not restored and collected == 12 and hero.position.distance_to(Vector3(0,0,-20))<4:
+		restored = true
 		altar.material_override = mat(Color("#ffe08a"),1.5)
-		label.text = "ESCORZALUZ — ¡Santuario restaurado! / Sanctuary restored!"
+		label.text = "ESCORZALUZ — CORE ONLINE" if english else "ESCORZALUZ — ¡NÚCLEO ACTIVADO!"
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	if not event is InputEventKey or not event.pressed or event.echo: return
+	if event.physical_keycode == KEY_L:
+		english = not english
+		update_hud()
+	if event.physical_keycode == KEY_B and materials >= 2:
+		var target := hero.position + Vector3(0,0,-2).rotated(Vector3.UP,rig.rotation.y)
+		target.y = 0.5
+		if abs(target.x)>30 or abs(target.z)>30: return
+		var platform := box(self,target,Vector3(1.6,1,1.6),Color("#ef8b29"))
+		var panel := box(platform,Vector3(0,0.51,0),Vector3(1.4,0.05,1.4),Color("#36eced"))
+		panel.material_override = mat(Color("#36eced"),0.8)
+		built.append(platform)
+		materials -= 2
+		update_hud()
