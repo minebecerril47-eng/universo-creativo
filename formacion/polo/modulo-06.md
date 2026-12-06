@@ -1,0 +1,59 @@
+# POLO · Módulo 06 / Module 06
+## Retroalimentación constructiva / Constructive feedback
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — Principiante / Beginner
+
+![Observar / Observe;Explicar / Explain;Proponer / Suggest;Comprobar / Verify](disenos/modulo-06.svg)
+
+# Español
+## Fundamentos y objetivo
+La retroalimentación describe una evidencia concreta, explica su efecto y propone una acción comprobable. Separa el trabajo de la persona. Prioriza mejoras de mayor impacto y reconoce fortalezas verificadas, sin elogios automáticos.
+
+## Caso original
+En una guía de práctica, el paso 3 omite el nombre del archivo. En vez de decir «no entiendes», indica dónde falta el dato, cómo dificulta reproducir el procedimiento y qué información agregar.
+
+## Taller guiado
+Redacta una fortaleza basada en evidencia y dos mejoras específicas para una guía incompleta. Para cada mejora escribe ubicación, impacto, acción y prueba de aceptación. Traduce el mensaje al inglés americano manteniendo respeto y precisión.
+
+| Registro | Evidencia requerida |
+|---|---|
+| Objetivo | Resultado y alcance |
+| Criterio | Condición observable |
+| Evidencia | Fuente, versión, resultado observado |
+| Estado | Conforme, no conforme, pendiente o no aplicable justificado |
+| Acción | Corrección, responsable y nueva comprobación |
+
+## Autoevaluación con respuesta
+¿«Hazlo mejor» es suficiente? No; falta identificar una acción y criterio.
+
+Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
+
+## Guion original de POLO
+[Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos retroalimentación constructiva. La retroalimentación describe una evidencia concreta, explica su efecto y propone una acción comprobable. Separa el trabajo de la persona. Prioriza mejoras de mayor impacto y reconoce fortalezas verificadas, sin elogios automáticos. Analicemos el caso: En una guía de práctica, el paso 3 omite el nombre del archivo. En vez de decir «no entiendes», indica dónde falta el dato, cómo dificulta reproducir el procedimiento y qué información agregar. Pausa para hacer el taller: Redacta una fortaleza basada en evidencia y dos mejoras específicas para una guía incompleta. Para cada mejora escribe ubicación, impacto, acción y prueba de aceptación. Traduce el mensaje al inglés americano manteniendo respeto y precisión. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
+
+# American English
+## Foundations and objective
+Feedback identifies concrete evidence, explains its effect, and suggests a verifiable action. Separate the work from the person. Prioritize high-impact improvements and recognize verified strengths without automatic praise.
+
+## Original case
+In a practice guide, step 3 omits the filename. Instead of saying “you don't understand,” identify the missing detail, explain how it impairs reproduction, and specify what to add.
+
+## Guided workshop
+Write one evidence-based strength and two specific improvements for an incomplete guide. For each, provide location, impact, action, and acceptance test. Translate the message into American English, preserving respect and precision.
+
+| Record | Required evidence |
+|---|---|
+| Objective | Outcome and scope |
+| Criterion | Observable condition |
+| Evidence | Source, version, observed result |
+| Status | Pass, fail, pending, or justified not applicable |
+| Action | Correction, owner, and recheck |
+
+## Self-assessment with answer
+Is “do better” sufficient? No; it lacks an action and criterion.
+
+Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
+
+## Original POLO teaching script
+[Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn constructive feedback. Feedback identifies concrete evidence, explains its effect, and suggests a verifiable action. Separate the work from the person. Prioritize high-impact improvements and recognize verified strengths without automatic praise. Consider the case: In a practice guide, step 3 omits the filename. Instead of saying “you don't understand,” identify the missing detail, explain how it impairs reproduction, and specify what to add. Pause to complete the workshop: Write one evidence-based strength and two specific improvements for an incomplete guide. For each, provide location, impact, action, and acceptance test. Translate the message into American English, preserving respect and precision. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+Material original inicial; ampliación didáctica, revisión académica, integración web y producción audiovisual pendientes. / Original initial material; expanded instruction, academic review, web integration, and video production pending.

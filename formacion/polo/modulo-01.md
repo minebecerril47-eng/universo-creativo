@@ -1,0 +1,59 @@
+# POLO · Módulo 01 / Module 01
+## Objetivos y entregables verificables / Verifiable objectives and deliverables
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — Principiante / Beginner
+
+![Objetivo / Objective;Criterios / Criteria;Entrega / Deliverable;Evidencia / Evidence](disenos/modulo-01.svg)
+
+# Español
+## Fundamentos y objetivo
+Un objetivo describe el resultado de aprendizaje; un entregable es la evidencia que permite examinarlo. Define alcance, condiciones, formato y criterios de aceptación antes de comenzar. Evita evaluar preferencias personales no anunciadas.
+
+## Caso original
+Un alumno entrega una guía de cinco pasos para organizar archivos. El objetivo es reproducir el procedimiento, no decorar la guía. La evidencia debe incluir instrucciones, una prueba y el resultado observado.
+
+## Taller guiado
+Transforma «aprender programación» en un objetivo verificable: construir una función que sume tres enteros y demostrar dos casos, incluido cero. Redacta tres criterios de aceptación y distingue evidencia de afirmación.
+
+| Registro | Evidencia requerida |
+|---|---|
+| Objetivo | Resultado y alcance |
+| Criterio | Condición observable |
+| Evidencia | Fuente, versión, resultado observado |
+| Estado | Conforme, no conforme, pendiente o no aplicable justificado |
+| Acción | Corrección, responsable y nueva comprobación |
+
+## Autoevaluación con respuesta
+¿Una entrega bonita demuestra funcionamiento? No; requiere evidencia pertinente.
+
+Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
+
+## Guion original de POLO
+[Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos objetivos y entregables verificables. Un objetivo describe el resultado de aprendizaje; un entregable es la evidencia que permite examinarlo. Define alcance, condiciones, formato y criterios de aceptación antes de comenzar. Evita evaluar preferencias personales no anunciadas. Analicemos el caso: Un alumno entrega una guía de cinco pasos para organizar archivos. El objetivo es reproducir el procedimiento, no decorar la guía. La evidencia debe incluir instrucciones, una prueba y el resultado observado. Pausa para hacer el taller: Transforma «aprender programación» en un objetivo verificable: construir una función que sume tres enteros y demostrar dos casos, incluido cero. Redacta tres criterios de aceptación y distingue evidencia de afirmación. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
+
+# American English
+## Foundations and objective
+An objective describes the learning outcome; a deliverable is evidence used to examine it. Define scope, conditions, format, and acceptance criteria before starting. Avoid assessing undisclosed personal preferences.
+
+## Original case
+A learner submits a five-step guide to organizing files. The objective is to reproduce the procedure, not decorate the guide. Evidence must include instructions, a test, and the observed outcome.
+
+## Guided workshop
+Turn “learn programming” into a verifiable objective: build a function that sums three integers and demonstrate two cases, including zero. Write three acceptance criteria and distinguish evidence from assertion.
+
+| Record | Required evidence |
+|---|---|
+| Objective | Outcome and scope |
+| Criterion | Observable condition |
+| Evidence | Source, version, observed result |
+| Status | Pass, fail, pending, or justified not applicable |
+| Action | Correction, owner, and recheck |
+
+## Self-assessment with answer
+Does an attractive submission demonstrate functionality? No; relevant evidence is required.
+
+Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
+
+## Original POLO teaching script
+[Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn verifiable objectives and deliverables. An objective describes the learning outcome; a deliverable is evidence used to examine it. Define scope, conditions, format, and acceptance criteria before starting. Avoid assessing undisclosed personal preferences. Consider the case: A learner submits a five-step guide to organizing files. The objective is to reproduce the procedure, not decorate the guide. Evidence must include instructions, a test, and the observed outcome. Pause to complete the workshop: Turn “learn programming” into a verifiable objective: build a function that sums three integers and demonstrate two cases, including zero. Write three acceptance criteria and distinguish evidence from assertion. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+Material original inicial; ampliación didáctica, revisión académica, integración web y producción audiovisual pendientes. / Original initial material; expanded instruction, academic review, web integration, and video production pending.

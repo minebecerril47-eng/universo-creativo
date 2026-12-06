@@ -1,0 +1,59 @@
+# POLO · Módulo 07 / Module 07
+## Primera revisión integral / First comprehensive review
+MINERVA B. ESCORZA · UNIVERSO CREATIVO — Principiante / Beginner
+
+![Preparar / Prepare;Evaluar / Assess;Retroalimentar / Give feedback;Revisar de nuevo / Re-review](disenos/modulo-07.svg)
+
+# Español
+## Fundamentos y objetivo
+Una revisión integra objetivos, requisitos, evidencia y retroalimentación. Revisa condiciones críticas antes de asignar una aprobación. Documenta límites y elementos no aplicables. La decisión debe ser proporcional a la evidencia, no a una impresión general.
+
+## Caso original
+Un proyecto ficticio presenta documentación clara y cálculos correctos, pero no demuestra una prueba obligatoria. Puede recibir comentarios positivos y quedar pendiente de aprobación hasta presentar evidencia.
+
+## Taller guiado
+Elige una entrega ficticia de los módulos anteriores. Define objetivo, seis comprobaciones, cuatro criterios ponderados, dos casos de prueba y una conclusión justificada. Redacta una solicitud de corrección y un plan de nueva revisión.
+
+| Registro | Evidencia requerida |
+|---|---|
+| Objetivo | Resultado y alcance |
+| Criterio | Condición observable |
+| Evidencia | Fuente, versión, resultado observado |
+| Estado | Conforme, no conforme, pendiente o no aplicable justificado |
+| Acción | Corrección, responsable y nueva comprobación |
+
+## Autoevaluación con respuesta
+¿Puede aprobarse sin una condición crítica demostrada? No; permanece pendiente o requiere corrección.
+
+Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
+
+## Guion original de POLO
+[Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos primera revisión integral. Una revisión integra objetivos, requisitos, evidencia y retroalimentación. Revisa condiciones críticas antes de asignar una aprobación. Documenta límites y elementos no aplicables. La decisión debe ser proporcional a la evidencia, no a una impresión general. Analicemos el caso: Un proyecto ficticio presenta documentación clara y cálculos correctos, pero no demuestra una prueba obligatoria. Puede recibir comentarios positivos y quedar pendiente de aprobación hasta presentar evidencia. Pausa para hacer el taller: Elige una entrega ficticia de los módulos anteriores. Define objetivo, seis comprobaciones, cuatro criterios ponderados, dos casos de prueba y una conclusión justificada. Redacta una solicitud de corrección y un plan de nueva revisión. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
+
+# American English
+## Foundations and objective
+A review integrates objectives, requirements, evidence, and feedback. Check critical conditions before approval. Document limitations and not-applicable items. Decisions should reflect evidence rather than overall impressions.
+
+## Original case
+A fictional project has clear documentation and correct calculations but does not demonstrate a mandatory test. It may receive positive feedback while remaining pending approval until evidence is supplied.
+
+## Guided workshop
+Choose a fictional submission from preceding modules. Define objective, six checks, four weighted criteria, two test cases, and a justified conclusion. Write a revision request and re-review plan.
+
+| Record | Required evidence |
+|---|---|
+| Objective | Outcome and scope |
+| Criterion | Observable condition |
+| Evidence | Source, version, observed result |
+| Status | Pass, fail, pending, or justified not applicable |
+| Action | Correction, owner, and recheck |
+
+## Self-assessment with answer
+Can a submission pass without demonstrating a critical condition? No; it remains pending or requires revision.
+
+Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
+
+## Original POLO teaching script
+[Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn first comprehensive review. A review integrates objectives, requirements, evidence, and feedback. Check critical conditions before approval. Document limitations and not-applicable items. Decisions should reflect evidence rather than overall impressions. Consider the case: A fictional project has clear documentation and correct calculations but does not demonstrate a mandatory test. It may receive positive feedback while remaining pending approval until evidence is supplied. Pause to complete the workshop: Choose a fictional submission from preceding modules. Define objective, six checks, four weighted criteria, two test cases, and a justified conclusion. Write a revision request and re-review plan. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+Material original inicial; ampliación didáctica, revisión académica, integración web y producción audiovisual pendientes. / Original initial material; expanded instruction, academic review, web integration, and video production pending.
