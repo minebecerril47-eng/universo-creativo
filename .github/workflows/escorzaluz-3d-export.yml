@@ -1,0 +1,37 @@
+name: ESCORZALUZ 3D web export
+on:
+  push:
+    paths:
+      - 'escorzaluz-3d/**'
+      - '.github/workflows/escorzaluz-3d-export.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container:
+      image: barichello/godot-ci:4.4.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Locate export templates
+        run: |
+          mkdir -p "$HOME/.local/share/godot/export_templates"
+          if [ -d /root/.local/share/godot/export_templates/4.4.1.stable ]; then
+            if [ "$HOME" != /root ]; then cp -a /root/.local/share/godot/export_templates/4.4.1.stable "$HOME/.local/share/godot/export_templates/"; fi
+          fi
+      - name: Import
+        run: godot --headless --path escorzaluz-3d --editor --import
+      - name: Export Web
+        run: |
+          mkdir -p escorzaluz-web
+          godot --headless --path escorzaluz-3d --export-release Web ../escorzaluz-web/index.html
+          test -s escorzaluz-web/index.html
+          test -s escorzaluz-web/index.wasm
+          test -s escorzaluz-web/index.pck
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESCORZALUZ-Nordhavn-Web
+          path: escorzaluz-web/
+          if-no-files-found: error
