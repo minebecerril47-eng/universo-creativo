@@ -29,3 +29,5 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 
 - Excepción Sara M02 resuelta mediante lectura directa: actividad y entregable, guiones en ambos idiomas, evaluación y rúbrica presentes. M02 y M03: 14/14 comprobados.
 - Módulos 06 y 07: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
+
+- Módulos 09 y 10: 14/14 con marcadores de guion ES/EN, práctica/actividad y evaluación. Excepciones: ninguna. Revisión estructural, no ejecución de talleres.
