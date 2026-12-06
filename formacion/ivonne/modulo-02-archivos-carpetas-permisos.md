@@ -319,7 +319,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 Consultar la documentación vigente antes de grabar. Los nombres y niveles de permisos dependen de la plataforma, el tipo de cuenta y la configuración de la organización.
 
 - Microsoft Support — compartir archivos y carpetas en OneDrive: https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive
-- Microsoft Support — administrar el acceso a archivos y carpetas: https://support.microsoft.com/es-es/office/administrar-el-acceso-a-los-archivos-en-onedrive-o-sharepoint
+- Microsoft Support — administrar el acceso a archivos y carpetas: https://support.microsoft.com/es-es/onedrive/sharepoint/manage-sharing-and-permissions-in-onedrive-and-sharepoint
 - Google Drive — compartir archivos y carpetas y administrar permisos: https://support.google.com/drive/answer/7166529?hl=es-MX
 - Apple — organizar archivos en carpetas en el Mac: https://support.apple.com/es-mx/guide/mac-help/mh26885/27/mac/27
 - Ubuntu — permisos de archivos: https://help.ubuntu.com/stable/ubuntu-help/nautilus-file-properties-permissions.html.en

@@ -278,7 +278,7 @@ Consultar las versiones, fechas de soporte y problemas conocidos antes de orient
 - Microsoft — problemas conocidos y disponibilidad de Windows 11 26H2: https://learn.microsoft.com/es-es/windows/release-health/status-windows-11-26h2
 - Ubuntu — documentación oficial de escritorio: https://help.ubuntu.com/
 - Apple — guía de seguridad de la plataforma: https://support.apple.com/es-mx/guide/security/welcome/web
-- Oracle — documentación de VirtualBox: https://www.virtualbox.org/wiki/Documentation
+- Oracle — documentación de VirtualBox: https://docs.oracle.com/en/virtualization/virtualbox/
 - Oracle — preguntas frecuentes sobre licencias de VirtualBox y Extension Pack: https://github.com/VirtualBox/virtualbox-website/blob/main/wiki/Licensing_FAQ.md
 - Red Hat — preguntas frecuentes de la suscripción Developer individual sin costo: https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
 - Microsoft Learn — formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción: https://learn.microsoft.com/es-es/training/
@@ -584,7 +584,7 @@ Check versions, support dates, and known issues before recommending an installat
 - Microsoft — Windows 11 26H2 availability and known issues: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2/
 - Ubuntu — official desktop documentation: https://help.ubuntu.com/
 - Apple — Platform Security Guide: https://support.apple.com/guide/security/welcome/web
-- Oracle — VirtualBox documentation: https://www.virtualbox.org/wiki/Documentation
+- Oracle — VirtualBox documentation: https://docs.oracle.com/en/virtualization/virtualbox/
 - Oracle — VirtualBox and Extension Pack licensing FAQ: https://github.com/VirtualBox/virtualbox-website/blob/main/wiki/Licensing_FAQ.md
 - Red Hat — no-cost individual Developer Subscription FAQ: https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
 - Microsoft Learn — free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription: https://learn.microsoft.com/training/
@@ -619,7 +619,7 @@ Separamos los recursos gratuitos de práctica de las soluciones comerciales. Fun
 - Oracle VirtualBox Base Package: gratuito y de código abierto bajo GPLv3 para crear máquinas virtuales.
 - Red Hat Developer Subscription for Individuals: sin costo para una persona desarrolladora, hasta 16 nodos físicos o virtuales; es autogestionada y no es una suscripción de equipo/empresa.
 - Microsoft Learn: formación gratuita; los sandboxes de Learn ya no están disponibles y algunos ejercicios de Azure requieren suscripción.
-Enlaces: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://www.virtualbox.org/ · https://developers.redhat.com/ · https://learn.microsoft.com/es-es/training/
+Enlaces: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://docs.oracle.com/en/virtualization/virtualbox/ · https://developers.redhat.com/ · https://learn.microsoft.com/es-es/training/
 
 **Opciones profesionales de pago (precios publicados consultados el 5 de diciembre de 2026):**
 - Red Hat Enterprise Linux Workstation, suscripción de 1 año: USD 196.90 en modalidad Self-Support; USD 328.90 en Standard.
@@ -640,7 +640,7 @@ We separate free practice resources from commercial solutions. Features, prices,
 - Oracle VirtualBox Base Package: free, open-source GPLv3 software for creating virtual machines.
 - Red Hat Developer Subscription for Individuals: no cost for an individual developer, up to 16 physical or virtual nodes; self-supported and not a team/enterprise subscription.
 - Microsoft Learn: free training; Learn sandboxes are no longer available, and some Azure exercises require a subscription.
-Links: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://www.virtualbox.org/ · https://developers.redhat.com/ · https://learn.microsoft.com/training/
+Links: https://support.microsoft.com/windows · https://ubuntu.com/desktop/docs · https://docs.oracle.com/en/virtualization/virtualbox/ · https://developers.redhat.com/ · https://learn.microsoft.com/training/
 
 **Paid professional options (published prices checked December 5, 2026):**
 - Red Hat Enterprise Linux Workstation, 1-year subscription: USD 196.90 Self-Support; USD 328.90 Standard.

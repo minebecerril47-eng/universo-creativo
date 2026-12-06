@@ -189,7 +189,7 @@ Recuerda: una copia no es suficiente si nunca se comprueba que puede recuperarse
 - Restic — documentación oficial: https://restic.readthedocs.io/
 - BorgBackup — documentación oficial: https://borgbackup.readthedocs.io/
 - Clonezilla — documentación oficial: https://clonezilla.org/clonezilla-live-doc.php
-- Microsoft — copia de seguridad de Windows: https://support.microsoft.com/es-es/windows/backup-and-restore-in-windows
+- Microsoft — copia de seguridad de Windows: https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows
 
 ## 6. Control de producción
 - [x] Guion bilingüe, plan ficticio, plantilla y rúbrica.
@@ -378,7 +378,7 @@ Remember: a copy is not enough if nobody verifies that it can be recovered. See 
 - Restic — official documentation: https://restic.readthedocs.io/
 - BorgBackup — official documentation: https://borgbackup.readthedocs.io/
 - Clonezilla — official documentation: https://clonezilla.org/clonezilla-live-doc.php
-- Microsoft — Windows backup and restore: https://support.microsoft.com/en-us/windows/backup-and-restore-in-windows
+- Microsoft — Windows backup and restore: https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows
 
 ## 6. Production control
 - [x] Bilingual script, fictional plan, template, and rubric.
@@ -400,7 +400,7 @@ Los recursos gratuitos permiten practicar; los productos comerciales pueden aña
 - restic: software libre con cifrado; herramienta técnica para copias de archivos: https://restic.net/
 - BorgBackup: software libre de copias deduplicadas; requiere conocimientos de administración: https://www.borgbackup.org/
 - Clonezilla: software libre para imágenes de disco; solo laboratorio docente con máquina virtual o disco desechable, nunca el disco principal del estudiante: https://clonezilla.org/
-- Copia de seguridad de Windows: función integrada con alcance limitado; revisar qué elementos protege. No equivale automáticamente a un respaldo empresarial completo: https://support.microsoft.com/es-es/windows/backup-and-restore-in-windows
+- Copia de seguridad de Windows: función integrada con alcance limitado; revisar qué elementos protege. No equivale automáticamente a un respaldo empresarial completo: https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows
 
 **Opciones profesionales de pago:**
 - Acronis Cyber Protect Cloud: licenciamiento comercial por cargas de trabajo y servicios; precio mediante proveedor/partner y alcance contratado.
@@ -422,7 +422,7 @@ Free resources allow learners to practice; commercial editions may add support, 
 - restic: free, open-source software with encryption; a technical file-backup tool: https://restic.net/
 - BorgBackup: free, open-source deduplicating backup software; requires administration skills: https://www.borgbackup.org/
 - Clonezilla: free disk-imaging software; instructor-led lab with a virtual machine or disposable disk only, never the learner's primary drive: https://clonezilla.org/
-- Windows Backup: built-in feature with limited scope; verify exactly what it protects. It is not automatically a complete enterprise backup: https://support.microsoft.com/en-us/windows/backup-and-restore-in-windows
+- Windows Backup: built-in feature with limited scope; verify exactly what it protects. It is not automatically a complete enterprise backup: https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows
 
 **Paid professional options:**
 - Acronis Cyber Protect Cloud: commercial licensing by workload and service; pricing is provided by a reseller/partner based on the contracted scope.

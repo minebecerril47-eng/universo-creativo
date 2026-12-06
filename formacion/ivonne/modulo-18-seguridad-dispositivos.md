@@ -158,7 +158,7 @@ C. **Solicitud de código:** una persona recibe un mensaje inesperado que solici
 - Microsoft Defender for Business — funciones y protección de endpoints: https://www.microsoft.com/es-mx/security/business/endpoint-security/microsoft-defender-business
 - Microsoft — Defender for Business, precios, límites e inclusión en Microsoft 365 Business Premium: https://www.microsoft.com/en-us/security/pricing/small-medium-business
 - CrowdStrike — Falcon Go, precios y prueba de 15 días: https://www.crowdstrike.com/es-latam/pricing/falcon-go/
-- Microsoft — Seguridad de Windows: https://support.microsoft.com/es-es/windows/seguridad-de-windows
+- Microsoft — Seguridad de Windows: https://support.microsoft.com/es-es/windows/security/windows-security/windows-security-app-overview
 - CISA — reconocer y reportar phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
 - CISA — guía de respuesta y recuperación ante ransomware: https://www.cisa.gov/stopransomware/ransomware-guide
 - Apple — seguridad de la plataforma: https://support.apple.com/es-mx/guide/security/welcome/web
@@ -320,7 +320,7 @@ C. **Code request:** a person receives an unexpected message asking for an authe
 - Microsoft Defender for Business — endpoint protection features: https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business
 - Microsoft — Defender for Business pricing, limits, and inclusion in Microsoft 365 Business Premium: https://www.microsoft.com/en-us/security/pricing/small-medium-business
 - CrowdStrike — Falcon Go pricing and 15-day trial: https://www.crowdstrike.com/en-us/pricing/falcon-go/
-- Microsoft — Windows Security: https://support.microsoft.com/en-us/windows/security
+- Microsoft — Windows Security: https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview
 - CISA — recognize and report phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
 - CISA — ransomware response and recovery guide: https://www.cisa.gov/stopransomware/ransomware-guide
 - Apple — Platform Security: https://support.apple.com/guide/security/welcome/web
@@ -343,7 +343,7 @@ C. **Code request:** a person receives an unexpected message asking for an authe
 Los recursos gratuitos permiten aprender y practicar; las ediciones comerciales pueden ofrecer soporte, administración, automatización y capacidades empresariales. Funciones, precios, límites y licencias cambian; comprueba siempre la información oficial. La compra de una herramienta no es requisito para completar el módulo.
 
 **Práctica gratuita y recursos abiertos (condiciones consultadas el 5 de diciembre de 2026):**
-- Windows Security: protección integrada en Windows; disponibilidad y controles dependen de la edición y administración del dispositivo: https://support.microsoft.com/es-es/windows/seguridad-de-windows
+- Windows Security: protección integrada en Windows; disponibilidad y controles dependen de la edición y administración del dispositivo: https://support.microsoft.com/es-es/windows/security/windows-security/windows-security-app-overview
 - ClamAV: antivirus de código abierto y gratuito; requiere configuración y no sustituye por sí solo una solución empresarial administrada: https://www.clamav.net/
 - Wazuh: plataforma de código abierto para monitoreo y detección; requiere servidor, agentes, configuración, mantenimiento y personal técnico: https://wazuh.com/
 - CISA Secure Our World: recursos educativos gratuitos, no una herramienta de protección de endpoints: https://www.cisa.gov/secure-our-world
@@ -365,7 +365,7 @@ Los precios pueden variar por región, impuestos y promociones. No se necesita i
 Free resources allow learners to practice; commercial editions may add support, administration, automation, and enterprise capabilities. Features, prices, limits, and license terms change. Check official information before recommending or purchasing. Buying a tool is not required to complete this module.
 
 **Free practice and open resources (terms checked December 5, 2026):**
-- Windows Security: built-in Windows protection; availability and controls depend on device edition and management: https://support.microsoft.com/en-us/windows/security
+- Windows Security: built-in Windows protection; availability and controls depend on device edition and management: https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview
 - ClamAV: free, open-source antivirus; requires configuration and does not replace a managed enterprise solution by itself: https://www.clamav.net/
 - Wazuh: open-source monitoring and detection platform; requires a server, agents, configuration, maintenance, and technical staff: https://wazuh.com/
 - CISA Secure Our World: free educational resources, not an endpoint protection tool: https://www.cisa.gov/secure-our-world
