@@ -65,6 +65,35 @@ jobs:
               page.set_viewport_size({'width':390,'height':844})
               page.screenshot(path='mobile.png', full_page=True)
               assert not errors, errors
+              # Render every educational illustration, including collapsed library cards.
+              from xml.etree import ElementTree as ET
+              files = sorted(Path('formacion').glob('*/disenos/modulo-*.svg'))
+              image_page = browser.new_page(viewport={'width': 1100, 'height': 800})
+              issues = []
+              for file in files:
+                  try:
+                      root = ET.parse(file).getroot()
+                      assert root.find('{http://www.w3.org/2000/svg}title') is not None
+                      assert root.find('{http://www.w3.org/2000/svg}desc') is not None
+                      response = image_page.goto('http://127.0.0.1:8765/' + file.as_posix())
+                      assert response and response.ok
+                      assert image_page.locator('svg').count() == 1
+                      overflow = image_page.evaluate("""() => {
+                          const root = document.documentElement;
+                          const v = root.viewBox.baseVal;
+                          return [...root.querySelectorAll('text')].filter(t => {
+                              const b = t.getBBox();
+                              return b.x < -1 || b.y < -1 || b.x+b.width > v.width+1 || b.y+b.height > v.height+1;
+                          }).map(t => t.textContent);
+                      }""")
+                      if overflow:
+                          issues.append(str(file) + ': overflowing text ' + str(overflow))
+                  except Exception as exc:
+                      issues.append(str(file) + ': ' + str(exc))
+              print('SVG files inspected:', len(files))
+              print('SVG issues:', issues)
+              image_page.close()
+              assert not issues, issues
               browser.close()
           PY
       - uses: actions/upload-artifact@v4
