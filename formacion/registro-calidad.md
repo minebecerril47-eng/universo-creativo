@@ -46,3 +46,5 @@ Structural checks confirmed 147 existing unique module targets and 147 existing 
 - Sin identificadores duplicados ni destinos de anclas literales simples ausentes en la inspección textual.
 - Selector ES/EN-US y función setLanguage presentes. Prueba interactiva de navegador pendiente.
 - Validación de sintaxis JS mediante compilación: [{"i":0,"ok":true},{"i":1,"ok":true}]. No implica ejecución en navegador.
+
+- Controles HTML: 16 nombres de funciones detectados; sin definición textual: ninguno. Enlaces absolutos GitHub a módulos: 147; rutas ausentes: ninguna. Comprobación estática, no interacción real.
