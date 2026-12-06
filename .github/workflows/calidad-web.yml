@@ -1,0 +1,75 @@
+name: Calidad web
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'index.html'
+      - 'retratos/**'
+      - 'formacion/**'
+      - '.github/workflows/calidad-web.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Check browser functionality
+        shell: bash
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/uc-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          from pathlib import Path
+          import time
+          assert len(list(Path('formacion').glob('*/modulo-*.md'))) == 147
+          assert len(list(Path('formacion').glob('*/disenos/modulo-*.svg'))) == 147
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width': 1440, 'height': 900})
+              errors = []
+              page.on('pageerror', lambda e: errors.append(str(e)))
+              page.goto('http://127.0.0.1:8765/', wait_until='domcontentloaded')
+              page.locator('#language').select_option('en')
+              expect(page.locator('html')).to_have_attribute('lang','en')
+              page.locator('#language').select_option('es')
+              expect(page.locator('html')).to_have_attribute('lang','es')
+              for teacher in ['ivonne','sara','aime','alejandro','polo','genoveva','estre']:
+                  page.evaluate('(id) => openClass(id)', teacher)
+                  expect(page.locator('#classModal')).to_have_attribute('aria-hidden','false')
+                  for level in ['beginner','intermediate','advanced']:
+                      page.locator('#levelSelect').select_option(level)
+                      expect(page.locator('#modalTitle')).not_to_be_empty()
+                  page.keyboard.press('Escape')
+                  expect(page.locator('#classModal')).to_have_attribute('aria-hidden','true')
+              page.evaluate("openClass('polo')")
+              if page.locator('.polo-score').count() == 6:
+                  for score in page.locator('.polo-score').all():
+                      score.select_option('3')
+                  page.evaluate('calculatePoloAssessment()')
+                  expect(page.locator('#polo-rubric-result')).to_contain_text('18/18')
+              else:
+                  raise AssertionError('Missing Polo rubric criteria')
+              page.keyboard.press('Escape')
+              for img in page.locator('img.uc-ai-portrait').all():
+                  img.scroll_into_view_if_needed()
+                  expect(img).to_be_visible()
+                  img.evaluate("(el) => el.decode()")
+                  assert img.evaluate("(el) => el.naturalWidth > 0")
+              page.set_viewport_size({'width':390,'height':844})
+              page.screenshot(path='mobile.png', full_page=True)
+              assert not errors, errors
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-check
+          path: mobile.png
+          if-no-files-found: ignore
