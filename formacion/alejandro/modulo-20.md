@@ -49,6 +49,17 @@ Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; segurid
 ## Guion original de Alejandro
 [Mostrar lámina y explicar cada componente. Abrir entorno local de práctica. Mostrar código y pausar para predecir la salida.] «Bienvenidos. Hoy aprenderemos respaldo y recuperación. Un respaldo es una copia destinada a recuperación. Define qué datos incluye, frecuencia, acceso, retención y prueba de restauración. RPO expresa la pérdida temporal de datos tolerable; RTO, el tiempo objetivo de recuperación. Son objetivos, no garantías. Veamos nuestro caso: Un archivo ficticio de inventario se copia a una carpeta temporal y se restaura con otro nombre. Se compara la huella SHA-256 para verificar igualdad de bytes. Esto no valida por sí solo la consistencia de una base de datos real. Ahora realiza el laboratorio: Ejecuta únicamente en la carpeta temporal creada por el programa. Espera True. En una segunda versión altera restored antes de comparar y espera False. Registra tiempo observado y explica la diferencia entre verificar una copia y ensayar la recuperación del servicio completo. Compara lo esperado con lo observado. Explica qué modificarías y cómo comprobarías el cambio. POLO revisará tu procedimiento y tu evidencia. No necesitas contratar servicios ni utilizar información real para esta práctica».
 
+
+## Ampliación didáctica · Ensayo de restauración y objetivos
+Un ensayo de recuperación documenta copia, restauración, validación funcional y tiempo observado. RPO y RTO son objetivos que deben compararse con evidencia. Una huella coincidente verifica igualdad de bytes, pero no que todos los datos necesarios estuvieran incluidos.
+
+**Laboratorio complementario:** Ejecuta el ejemplo de carpeta temporal y registra True. En otra copia del programa, modifica el archivo restaurado antes de calcular su huella y espera False. Añade una comprobación de contenido que cuente dos registros. Define un objetivo de recuperación ficticio y documenta si realmente lo mediste.
+
+**Autoevaluación con respuesta:** ¿Una huella coincidente garantiza recuperación de todo el sistema? No; solo verifica los archivos comparados.
+
+### Guion complementario de Alejandro
+[Mostrar la lámina y la matriz de resultados. Pausar para realizar la práctica.] «Profundicemos en ensayo de restauración y objetivos. Un ensayo de recuperación documenta copia, restauración, validación funcional y tiempo observado. RPO y RTO son objetivos que deben compararse con evidencia. Una huella coincidente verifica igualdad de bytes, pero no que todos los datos necesarios estuvieran incluidos. Realiza el laboratorio: Ejecuta el ejemplo de carpeta temporal y registra True. En otra copia del programa, modifica el archivo restaurado antes de calcular su huella y espera False. Añade una comprobación de contenido que cuente dos registros. Define un objetivo de recuperación ficticio y documenta si realmente lo mediste. Compara resultados esperados y observados. Explica las limitaciones y qué evidencia falta. POLO revisará la trazabilidad de tu trabajo. No afirmes haber ejecutado pruebas que siguen pendientes».
+
 # American English
 ## Foundations
 A backup is a copy intended for recovery. Define included data, frequency, access, retention, and restoration testing. RPO expresses tolerable data loss in time; RTO, target recovery time. They are objectives, not guarantees.
@@ -94,4 +105,15 @@ POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and cla
 ## Original Alejandro teaching script
 [Show diagram and explain each component. Open local practice environment. Show code and pause to predict output.] “Welcome. Today we will study backup and recovery. A backup is a copy intended for recovery. Define included data, frequency, access, retention, and restoration testing. RPO expresses tolerable data loss in time; RTO, target recovery time. They are objectives, not guarantees. Consider our case: A fictional inventory file is copied into a temporary folder and restored under another name. SHA-256 digests are compared to verify byte equality. This alone does not validate a real database's consistency. Now complete the lab: Run only in the temporary directory created by the program. Expect True. In a second version alter restored before comparing and expect False. Record observed time and explain the difference between verifying a copy and rehearsing full-service recovery. Compare expected and observed outcomes. Explain what you would change and how you would verify it. POLO will review your procedure and evidence. You do not need to purchase services or use real data for this exercise.”
 
-Material original inicial; ampliación didáctica, ejecución técnica, revisión integral y producción audiovisual pendientes. / Original initial material; expanded instruction, technical execution, comprehensive review, and video production pending.
+
+## Extended lesson · Recovery rehearsal and objectives
+A recovery rehearsal documents backup, restoration, functional validation, and observed time. RPO and RTO are targets to compare against evidence. A matching digest verifies byte equality, not that all necessary data was included.
+
+**Additional lab:** Run the temporary-directory example and record True. In another copy, modify the restored file before computing its digest and expect False. Add a content check that counts two records. Define a fictional recovery target and document whether you actually measured it.
+
+**Self-assessment with answer:** Does a matching digest guarantee full-system recovery? No; it only verifies compared files.
+
+### Additional Alejandro teaching script
+[Show the illustration and results matrix. Pause for practice.] “Let's explore recovery rehearsal and objectives. A recovery rehearsal documents backup, restoration, functional validation, and observed time. RPO and RTO are targets to compare against evidence. A matching digest verifies byte equality, not that all necessary data was included. Complete the lab: Run the temporary-directory example and record True. In another copy, modify the restored file before computing its digest and expect False. Add a content check that counts two records. Define a fictional recovery target and document whether you actually measured it. Compare expected and observed outcomes. Explain limitations and missing evidence. POLO will review the traceability of your work. Do not claim to have run pending tests.”
+
+Material original; ejecución técnica, revisión integral y producción audiovisual pendientes. / Original initial material; technical execution, comprehensive review, and video production pending.
