@@ -17,6 +17,16 @@ var english := false
 var built: Array[Node3D] = []
 var materials := 0
 var input_lock := false
+var quest_label: Label
+var elapsed := 0.0
+var difficulty := 0
+var required := 8
+var build_type := 0
+var mission_complete := false
+var started := false
+var menu: PanelContainer
+var menu_title: Label
+var start_buttons: Array[Button] = []
 var rng := RandomNumberGenerator.new()
 func mat(c: Color, glow: float = 0.0) -> StandardMaterial3D:
 	var m := StandardMaterial3D.new()
@@ -208,13 +218,55 @@ func _ready() -> void:
 	label.add_theme_font_size_override("font_size",24)
 	label.add_theme_color_override("font_outline_color",Color("#172039"))
 	label.add_theme_constant_override("outline_size",6)
+	quest_label = Label.new()
+	ui.add_child(quest_label)
+	quest_label.position = Vector2(24,120)
+	quest_label.add_theme_font_size_override("font_size",20)
+	quest_label.add_theme_constant_override("outline_size",5)
+	menu = PanelContainer.new()
+	ui.add_child(menu)
+	menu.position = Vector2(24,195)
+	menu.custom_minimum_size = Vector2(420,210)
+	var layout := VBoxContainer.new()
+	menu.add_child(layout)
+	menu_title = Label.new()
+	layout.add_child(menu_title)
+	for i in range(3):
+		var button := Button.new()
+		layout.add_child(button)
+		button.pressed.connect(start_mission.bind(i))
+		start_buttons.append(button)
+	update_hud()
+func start_mission(level: int) -> void:
+	difficulty = level
+	required = [8,10,12][level]
+	started = true
+	menu.hide()
 	update_hud()
 func update_hud() -> void:
 	var heading := "ESCORZALUZ // NORDHAVN"
-	var status := "Runestones: %d / 12 | Materials: %d" if english else "Runas: %d / 12 | Materiales: %d"
-	var help := "WASD Move • Shift Sprint • Space Jump • B Build • L Language" if english else "WASD Mover • Shift Correr • Espacio Saltar • B Construir • L Idioma"
-	label.text = heading + "\n" + (status % [collected,materials]) + "\n" + help
+	var status := "Runestones: %d / %d | Materials: %d" if english else "Runas: %d / %d | Materiales: %d"
+	var help := "WASD Move • Shift Sprint • Space Jump • B Build • C Change • L Language" if english else "WASD Mover • Shift Correr • Espacio Saltar • B Construir • C Cambiar • L Idioma"
+	label.text = heading + "\n" + (status % [collected,required,materials]) + "\n" + help
+	if not started:
+		menu_title.text = "Choose your challenge" if english else "Elige tu desafío"
+		for i in range(3):
+			start_buttons[i].text = (["Explorer","Adventurer","Legend"] if english else ["Explorador","Aventurero","Leyenda"])[i]
+	var objective := "Gather runestones around the valley." if english else "Reúne las runas del valle."
+	if collected >= required:
+		objective = "Follow the stone path north to the portal." if english else "Sigue el camino de piedra al norte hasta el portal."
+	if restored:
+		objective = "Select Refuge with C and build with B to finish the expedition." if english else "Selecciona Refugio con C y construye con B para terminar la expedición."
+	if mission_complete:
+		objective = "EXPEDITION COMPLETE — keep exploring!" if english else "¡EXPEDICIÓN COMPLETADA! Sigue explorando."
+	var building: String = (["Platform","Wall","Refuge"] if english else ["Plataforma","Muro","Refugio"])[build_type]
+	quest_label.text = objective + "\n" + ("Build: " if english else "Construcción: ") + building + " (2)" 
 func _physics_process(delta: float) -> void:
+	if not started: 
+		camera.position = Vector3(0,6,9)
+		camera.look_at(Vector3(0,1,0))
+		return
+	elapsed += delta
 	if Input.is_physical_key_pressed(KEY_Q): yaw += delta*1.7
 	if Input.is_physical_key_pressed(KEY_E): yaw -= delta*1.7
 	var direction := Vector3.ZERO
@@ -250,24 +302,32 @@ func _physics_process(delta: float) -> void:
 			collected += 1
 			materials += 2
 			update_hud()
-	if not restored and collected == 12 and hero.position.distance_to(Vector3(0,0,-20))<4:
+	if not restored and collected >= required and hero.position.distance_to(Vector3(0,0,-20))<4:
 		restored = true
 		altar.material_override = mat(Color("#ffe08a"),1.5)
-		label.text = "ESCORZALUZ — RUNESTONE PORTAL RESTORED" if english else "ESCORZALUZ — ¡PORTAL DE RUNAS RESTAURADO!"
+		update_hud()
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if not event is InputEventKey or not event.pressed or event.echo: return
 	if event.physical_keycode == KEY_L:
 		english = not english
 		update_hud()
-	if event.physical_keycode == KEY_B and materials >= 2:
+	if event.physical_keycode == KEY_C:
+		build_type = (build_type+1)%3
+		update_hud()
+	if event.physical_keycode == KEY_B and materials >= 2 and started:
 		var target := hero.position + Vector3(0,0,-2).rotated(Vector3.UP,rig.rotation.y)
 		target.y = 0.5
 		if abs(target.x)>30 or abs(target.z)>30: return
-		var platform := box(self,target,Vector3(1.6,1,1.6),Color("#ef8b29"))
-		var panel := box(platform,Vector3(0,0.51,0),Vector3(1.4,0.05,1.4),Color("#36eced"))
-		panel.material_override = mat(Color("#36eced"),0.8)
-		built.append(platform)
+		if build_type == 2:
+			target.y = 0
+			longhouse(target)
+			if restored: mission_complete = true
+		else:
+			var size := Vector3(1.6,0.5,1.6) if build_type == 0 else Vector3(1.6,2.0,0.3)
+			target.y = size.y/2
+			var platform := box(self,target,size,Color("#906342"))
+			built.append(platform)
 		materials -= 2
 		update_hud()
 
