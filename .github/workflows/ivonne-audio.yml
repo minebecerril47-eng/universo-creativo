@@ -1,0 +1,50 @@
+name: IVONNE lesson audio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ivonne-audio.yml'
+permissions:
+  contents: write
+  pages: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install speech tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y espeak-ng ffmpeg
+      - name: Generate bilingual narration
+        run: |
+          python3 - <<'PY'
+          import json, re, subprocess, pathlib
+          src=pathlib.Path('videoclases/ivonne-01.html').read_text()
+          out=pathlib.Path('videoclases/audio')
+          out.mkdir(exist_ok=True)
+          for lang,voice in [('es','es-419+f3'),('en','en-us+f3')]:
+              block=src.split('scenes:[',1 if lang=='es' else 2)[-1].split(']]}',1)[0]+']]'
+              scenes=json.loads('['+block)
+              assert len(scenes)==6
+              for i,scene in enumerate(scenes):
+                  wav='/tmp/ivonne.wav'
+                  subprocess.run(['espeak-ng','-v',voice,'-s','155','-w',wav,scene[1]],check=True)
+                  mp3=out/f'ivonne-01-{lang}-{i+1}.mp3'
+                  subprocess.run(['ffmpeg','-y','-loglevel','error','-i',wav,'-af','loudnorm','-codec:a','libmp3lame','-q:a','4',str(mp3)],check=True)
+                  assert mp3.stat().st_size>1000
+          PY
+      - name: Publish audio files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videoclases/audio/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add bilingual IVONNE lesson audio files"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Rebuild Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
