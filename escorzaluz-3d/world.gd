@@ -10,7 +10,12 @@ var yaw := 0.0
 var rig: Node3D
 var legs: Array[Node3D] = []
 var arms: Array[Node3D] = []
-var drone: Node3D
+var lion: Node3D
+var lion_legs: Array[Node3D] = []
+var bonded := false
+var bond_energy := 0.0
+var pulse: MeshInstance3D
+var pulse_time := 0.0
 var clock := 0.0
 var restored := false
 var english := false
@@ -225,13 +230,40 @@ func _ready() -> void:
 		var stripe := box(rig,Vector3(side*0.13,0.98,0.405),Vector3(0.07,0.43,0.03),Color("#1c777d"))
 		stripe.rotation_degrees.z = side*35
 	ball(rig,Vector3(0,0.98,0.43),0.13,steel,Vector3(1,1,0.6))
-	drone = Node3D.new()
-	add_child(drone)
-	ball(drone,Vector3.ZERO,0.28,dark,Vector3(1.4,0.8,1))
-	var eye := box(drone,Vector3(0,0,-0.26),Vector3(0.3,0.12,0.1),cyan)
-	eye.material_override = mat(cyan,2)
+	lion = Node3D.new()
+	add_child(lion)
+	lion.position = Vector3(3,0,0)
+	var gold := Color("#dca344")
+	var mane := Color("#9c5926")
+	ball(lion,Vector3(0,0.82,0.1),0.48,gold,Vector3(0.88,0.9,1.95))
+	ball(lion,Vector3(0,1.02,-0.64),0.57,mane,Vector3(1.0,1.18,0.85))
+	for i in range(12):
+		var angle := i*TAU/12.0
+		ball(lion,Vector3(cos(angle)*0.45,1.04+sin(angle)*0.49,-0.61),0.2,mane.lightened(i%3*0.08),Vector3(0.9,1.45,0.9))
+	ball(lion,Vector3(0,1.13,-0.91),0.38,gold)
+	ball(lion,Vector3(0,0.99,-1.23),0.22,Color("#f2cf88"),Vector3(1.35,0.7,0.65))
+	ball(lion,Vector3(0,1.05,-1.37),0.085,dark,Vector3(1.3,0.7,0.65))
 	for side in [-1,1]:
-		box(drone,Vector3(side*0.42,0,0),Vector3(0.38,0.07,0.19),armor)
+		ball(lion,Vector3(side*0.28,1.45,-0.84),0.13,gold)
+		ball(lion,Vector3(side*0.17,1.19,-1.2),0.048,cyan).material_override = mat(cyan,1.2)
+		var mark := box(lion,Vector3(side*0.26,1.1,-1.14),Vector3(0.045,0.18,0.045),cyan)
+		mark.rotation_degrees.z = side*25
+		mark.material_override = mat(cyan,1.0)
+		for front in [-1,1]:
+			var paw := Node3D.new()
+			lion.add_child(paw)
+			paw.position = Vector3(side*0.28,0.68,front*0.52)
+			lion_legs.append(paw)
+			ball(paw,Vector3(0,-0.26,0),0.15,gold,Vector3(0.9,2.1,0.9))
+			ball(paw,Vector3(0,-0.59,-0.06),0.15,gold,Vector3(1.2,0.55,1.4))
+	var tail := box(lion,Vector3(0,0.92,1.16),Vector3(0.11,0.12,0.75),gold)
+	tail.rotation_degrees.x = -30
+	ball(lion,Vector3(0,1.08,1.53),0.16,mane)
+	var pulse_mesh := TorusMesh.new()
+	pulse_mesh.inner_radius = 0.85
+	pulse_mesh.outer_radius = 1.0
+	pulse = mesh_at(self,pulse_mesh,Vector3.ZERO,mat(cyan,2.0))
+	pulse.hide()
 	camera = Camera3D.new()
 	add_child(camera)
 	camera.current = true
@@ -269,16 +301,18 @@ func start_mission(level: int) -> void:
 	menu.hide()
 	update_hud()
 func update_hud() -> void:
-	var heading := "ESCORZALUZ // NORDHAVN"
+	var heading := "ESCORZALUZ // RISE OF THE RUNELION"
 	var status := "Runestones: %d / %d | Materials: %d" if english else "Runas: %d / %d | Materiales: %d"
 	var help := "WASD Move • Shift Sprint • Space Jump • B Build • C Change • L Language" if english else "WASD Mover • Shift Correr • Espacio Saltar • B Construir • C Cambiar • L Idioma"
 	label.text = heading + "\n" + (status % [collected,required,materials]) + "\n" + help
 	if not started:
 		menu_title.text = "Choose your challenge" if english else "Elige tu desafío"
 		for i in range(3):
-			start_buttons[i].text = (["Explorer","Adventurer","Legend"] if english else ["Explorador","Aventurero","Leyenda"])[i]
-	var objective := "Gather runestones around the valley." if english else "Reúne las runas del valle."
-	if collected >= required:
+			start_buttons[i].text = (["Beginner","Intermediate","Legendary"] if english else ["Principiante","Intermedio","Legendario"])[i]
+	var objective := "Gather runestones with your lion. R: Rune Pulse." if english else "Reúne runas con tu león. R: Pulso rúnico."
+	if not bonded:
+		objective = "Approach the golden lion to form your bond." if english else "Acércate al león dorado para formar el vínculo."
+	if bonded and collected >= required:
 		objective = "Follow the stone path north to the portal." if english else "Sigue el camino de piedra al norte hasta el portal."
 	if restored:
 		objective = "Select Refuge with C and build with B to finish the expedition." if english else "Selecciona Refugio con C y construye con B para terminar la expedición."
@@ -311,8 +345,23 @@ func _physics_process(delta: float) -> void:
 		var swing := sin(clock*speed*2.0+i*PI)*0.55 if direction.length()>0.1 else 0.0
 		legs[i].rotation.x = lerpf(legs[i].rotation.x,swing,delta*12)
 		arms[i].rotation.x = -legs[i].rotation.x
-	drone.position = drone.position.lerp(hero.position+Vector3(1.3,1.8+sin(clock*3)*0.15,1.2).rotated(Vector3.UP,yaw),delta*5)
-	drone.rotation.y = yaw
+	if not bonded and hero.position.distance_to(lion.position)<2.3:
+		bonded = true
+		update_hud()
+	if bonded:
+		var goal := hero.position + Vector3(2.1,0,1.5).rotated(Vector3.UP,rig.rotation.y)
+		goal.y = 0.0
+		var step := goal-lion.position
+		if step.length()>0.15:
+			lion.rotation.y = lerp_angle(lion.rotation.y,atan2(-step.x,-step.z),minf(delta*8,1.0))
+			lion.position = lion.position.move_toward(goal,delta*9)
+		for i in range(4):
+			lion_legs[i].rotation.x = sin(clock*10+(i%2)*PI)*0.4 if step.length()>0.25 else 0.0
+		bond_energy = minf(100.0,bond_energy+delta*18.0)
+	if pulse_time>0:
+		pulse_time = maxf(0.0,pulse_time-delta)
+		pulse.scale = Vector3.ONE*(1.0+(1.0-pulse_time)*5.0)
+		if pulse_time<=0: pulse.hide()
 	hero.move_and_slide()
 	hero.position.x = clampf(hero.position.x,-31,31)
 	hero.position.z = clampf(hero.position.z,-31,31)
@@ -327,7 +376,7 @@ func _physics_process(delta: float) -> void:
 			collected += 1
 			materials += 2
 			update_hud()
-	if not restored and collected >= required and hero.position.distance_to(Vector3(0,0,-20))<4:
+	if bonded and not restored and collected >= required and hero.position.distance_to(Vector3(0,0,-20))<4:
 		restored = true
 		altar.material_override = mat(Color("#ffe08a"),1.5)
 		update_hud()
@@ -336,6 +385,19 @@ func _unhandled_key_input(event: InputEvent) -> void:
 	if not event is InputEventKey or not event.pressed or event.echo: return
 	if event.physical_keycode == KEY_L:
 		english = not english
+		update_hud()
+	if event.physical_keycode == KEY_R and bonded and bond_energy >= 100.0:
+		bond_energy = 0.0
+		pulse.position = Vector3(hero.position.x,0.12,hero.position.z)
+		pulse.scale = Vector3.ONE
+		pulse_time = 1.0
+		pulse.show()
+		for gem in gems.duplicate():
+			if hero.position.distance_to(gem.position)<5.0:
+				gems.erase(gem)
+				gem.queue_free()
+				collected += 1
+				materials += 2
 		update_hud()
 	if event.physical_keycode == KEY_C:
 		build_type = (build_type+1)%3
