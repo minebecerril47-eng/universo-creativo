@@ -10,6 +10,9 @@ var yaw := 0.0
 var rig: Node3D
 var legs: Array[Node3D] = []
 var arms: Array[Node3D] = []
+var colossi: Array[Node3D] = []
+var colossus_arms: Array[Node3D] = []
+var awakened := false
 var lion: Node3D
 var lion_legs: Array[Node3D] = []
 var bonded := false
@@ -162,6 +165,8 @@ func _ready() -> void:
 		var x := -2.0 if i%2==0 else 2.0
 		var z := -22.0 if i<2 else -18.0
 		box(self,Vector3(x,2.8,z),Vector3(0.45,5.6,0.45),Color("#71889d"))
+	create_colossus(Vector3(-9,0,-23),0.35)
+	create_colossus(Vector3(9,0,-23),-0.35)
 	var crown := crystal(Vector3(0,4.2,-20))
 	crown.scale = Vector3(2,2,2)
 	hero = CharacterBody3D.new()
@@ -317,7 +322,7 @@ func update_hud() -> void:
 	if restored:
 		objective = "Select Refuge with C and build with B to finish the expedition." if english else "Selecciona Refugio con C y construye con B para terminar la expedición."
 	if mission_complete:
-		objective = "EXPEDITION COMPLETE — keep exploring!" if english else "¡EXPEDICIÓN COMPLETADA! Sigue explorando."
+		objective = "EXPEDITION COMPLETE — the rune colossi have awakened!" if english else "¡EXPEDICIÓN COMPLETADA! Los colosos rúnicos han despertado."
 	var building: String = (["Platform","Wall","Refuge"] if english else ["Plataforma","Muro","Refugio"])[build_type]
 	quest_label.text = objective + "\n" + ("Build: " if english else "Construcción: ") + building + " (2)" 
 func _physics_process(delta: float) -> void:
@@ -326,6 +331,16 @@ func _physics_process(delta: float) -> void:
 		camera.look_at(Vector3(0,1,0))
 		return
 	elapsed += delta
+	if restored and not awakened:
+		awakened = true
+	for i in range(colossi.size()):
+		var titan := colossi[i]
+		if awakened:
+			var heading_to_hero := hero.position-titan.position
+			titan.rotation.y = lerp_angle(titan.rotation.y,atan2(-heading_to_hero.x,-heading_to_hero.z),minf(delta*1.5,1.0))
+			colossus_arms[i*2].rotation.x = sin(elapsed*1.6)*0.24
+			colossus_arms[i*2+1].rotation.x = -sin(elapsed*1.6)*0.24
+
 	if Input.is_physical_key_pressed(KEY_Q): yaw += delta*1.7
 	if Input.is_physical_key_pressed(KEY_E): yaw -= delta*1.7
 	var direction := Vector3.ZERO
@@ -431,3 +446,39 @@ func longhouse(p: Vector3) -> void:
 	for side in [-1,1]:
 		var window := box(house,Vector3(side*1.4,1.6,-2.77),Vector3(0.6,0.55,0.08),Color("#ffb855"))
 		window.material_override = mat(Color("#ffb855"),0.8)
+
+# Original rune-powered sentinels: preview of the Eternal Ruins.
+func create_colossus(p: Vector3, facing: float) -> void:
+	var titan := Node3D.new()
+	add_child(titan)
+	titan.position = p
+	titan.rotation.y = facing
+	colossi.append(titan)
+	var metal := Color("#455b79")
+	var trim := Color("#d5a454")
+	var dark_metal := Color("#202e43")
+	var rune := Color("#25ceff")
+	for side in [-1,1]:
+		box(titan,Vector3(side*1.05,0.42,-0.28),Vector3(1.5,0.85,2.15),dark_metal)
+		box(titan,Vector3(side*1.05,1.9,0),Vector3(1.25,2.5,1.3),metal)
+		box(titan,Vector3(side*1.05,2.8,-0.71),Vector3(0.85,0.7,0.18),trim)
+		ball(titan,Vector3(side*1.05,3.2,0),0.68,dark_metal)
+	box(titan,Vector3(0,3.7,0),Vector3(3.5,1.4,1.9),dark_metal)
+	box(titan,Vector3(0,5.15,0),Vector3(4.3,2.0,2.2),metal)
+	box(titan,Vector3(0,5.2,-1.15),Vector3(2.6,1.5,0.16),trim)
+	var core := PrismMesh.new()
+	core.size = Vector3(0.95,1.25,0.28)
+	mesh_at(titan,core,Vector3(0,5.25,-1.3),mat(rune,2.0))
+	box(titan,Vector3(0,6.85,0),Vector3(1.55,1.35,1.45),metal)
+	box(titan,Vector3(0,6.8,-0.77),Vector3(1.2,0.45,0.13),dark_metal)
+	for side in [-1,1]:
+		box(titan,Vector3(side*0.32,6.85,-0.85),Vector3(0.36,0.13,0.12),rune).material_override = mat(rune,2.0)
+		var arm := Node3D.new()
+		titan.add_child(arm)
+		arm.position = Vector3(side*2.6,5.75,0)
+		colossus_arms.append(arm)
+		ball(arm,Vector3.ZERO,0.96,metal,Vector3(1.1,0.8,1.15))
+		box(arm,Vector3(0,-1.15,0),Vector3(1.05,1.6,1.1),dark_metal)
+		box(arm,Vector3(0,-2.2,0),Vector3(1.45,1.5,1.5),metal)
+		box(arm,Vector3(0,-2.2,-0.78),Vector3(0.25,0.9,0.08),rune).material_override = mat(rune,1.5)
+		ball(arm,Vector3(0,-3.05,0),0.64,trim,Vector3(1.0,1.0,0.8))
