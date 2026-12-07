@@ -1,0 +1,42 @@
+name: IVONNE avatar preview
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ivonne-avatar-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.8'
+      - name: Prepare input
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y ffmpeg libgl1 libglib2.0-0
+          ffmpeg -y -i videoclases/audio/ivonne-01-es-1.mp3 -t 6 -ar 16000 -ac 1 /tmp/ivonne.wav
+          test -s retratos/ivonne.jpg
+      - name: Install SadTalker
+        run: |
+          git clone --depth 1 https://github.com/OpenTalker/SadTalker.git /tmp/SadTalker
+          cd /tmp/SadTalker
+          python -m pip install 'pip<25' 'setuptools<70' wheel
+          pip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install 'numpy<1.24'
+          bash scripts/download_models.sh
+      - name: Render six-second talking portrait
+        run: |
+          cd /tmp/SadTalker
+          python inference.py --cpu --source_image "$GITHUB_WORKSPACE/retratos/ivonne.jpg" --driven_audio /tmp/ivonne.wav --result_dir "$GITHUB_WORKSPACE/avatar-preview" --size 256 --preprocess full --still
+          find "$GITHUB_WORKSPACE/avatar-preview" -name '*.mp4' -size +10k -print | grep .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IVONNE-avatar-preview
+          path: avatar-preview/**/*.mp4
+          if-no-files-found: error
