@@ -1,0 +1,29 @@
+name: Tutor public deployment check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/tutor-pages-check.yml'
+permissions:
+  contents: read
+  pages: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Request Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
+      - name: Check published tutor
+        run: |
+          url='https://minebecerril47-eng.github.io/universo-creativo/videoclases/tutor.html'
+          for i in $(seq 1 24); do
+            if curl -fsSL --max-time 15 "$url?check=$GITHUB_RUN_ID-$i" -o /tmp/tutor.html && grep -q 'Tutor académico' /tmp/tutor.html; then
+              echo 'Tutor public HTML verified'
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
