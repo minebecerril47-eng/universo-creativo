@@ -13,6 +13,8 @@ var arms: Array[Node3D] = []
 var colossi: Array[Node3D] = []
 var colossus_arms: Array[Node3D] = []
 var awakened := false
+var hero_anim: AnimationPlayer
+var lion_anim: AnimationPlayer
 var lion: Node3D
 var lion_legs: Array[Node3D] = []
 var bonded := false
@@ -264,6 +266,9 @@ func _ready() -> void:
 	var tail := box(lion,Vector3(0,0.92,1.16),Vector3(0.11,0.12,0.75),gold)
 	tail.rotation_degrees.x = -30
 	ball(lion,Vector3(0,1.08,1.53),0.16,mane)
+	# Preserve gameplay nodes; swap only the visual meshes when authored assets exist.
+	hero_anim = install_character(rig,"res://assets/viking.glb")
+	lion_anim = install_character(lion,"res://assets/runelion.glb")
 	var pulse_mesh := TorusMesh.new()
 	pulse_mesh.inner_radius = 0.85
 	pulse_mesh.outer_radius = 1.0
@@ -356,6 +361,7 @@ func _physics_process(delta: float) -> void:
 	hero.velocity = Vector3(direction.x*speed,vertical,direction.z*speed)
 	if direction.length()>0.1:
 		rig.rotation.y = lerp_angle(rig.rotation.y,atan2(-direction.x,-direction.z),delta*12.0)
+	play_motion(hero_anim, direction.length()>0.1)
 	for i in range(2):
 		var swing := sin(clock*speed*2.0+i*PI)*0.55 if direction.length()>0.1 else 0.0
 		legs[i].rotation.x = lerpf(legs[i].rotation.x,swing,delta*12)
@@ -370,6 +376,7 @@ func _physics_process(delta: float) -> void:
 		if step.length()>0.15:
 			lion.rotation.y = lerp_angle(lion.rotation.y,atan2(-step.x,-step.z),minf(delta*8,1.0))
 			lion.position = lion.position.move_toward(goal,delta*9)
+		play_motion(lion_anim,step.length()>0.25)
 		for i in range(4):
 			lion_legs[i].rotation.x = sin(clock*10+(i%2)*PI)*0.4 if step.length()>0.25 else 0.0
 		bond_energy = minf(100.0,bond_energy+delta*18.0)
@@ -482,3 +489,36 @@ func create_colossus(p: Vector3, facing: float) -> void:
 		box(arm,Vector3(0,-2.2,0),Vector3(1.45,1.5,1.5),metal)
 		box(arm,Vector3(0,-2.2,-0.78),Vector3(0.25,0.9,0.08),rune).material_override = mat(rune,1.5)
 		ball(arm,Vector3(0,-3.05,0),0.64,trim,Vector3(1.0,1.0,0.8))
+
+# GLB visual assets: origin at feet, forward -Z, meters, embedded textures.
+# Keep fallback geometry until a validated imported asset is available.
+func install_character(parent: Node3D, path: String) -> AnimationPlayer:
+	if not ResourceLoader.exists(path):
+		return null
+	var scene := load(path) as PackedScene
+	if scene == null:
+		return null
+	var model := scene.instantiate() as Node3D
+	if model == null:
+		return null
+	for child in parent.get_children():
+		if child is Node3D:
+			child.hide()
+	parent.add_child(model)
+	return locate_animation_player(model)
+
+func locate_animation_player(node: Node) -> AnimationPlayer:
+	if node is AnimationPlayer:
+		return node as AnimationPlayer
+	for child in node.get_children():
+		var found := locate_animation_player(child)
+		if found != null:
+			return found
+	return null
+
+func play_motion(player: AnimationPlayer, moving: bool) -> void:
+	if player == null:
+		return
+	var clip := "Walk" if moving else "Idle"
+	if player.has_animation(clip) and player.current_animation != clip:
+		player.play(clip,0.2)
