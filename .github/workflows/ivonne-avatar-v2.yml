@@ -1,0 +1,53 @@
+name: IVONNE natural voice and portrait V2
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ivonne-avatar-v2.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate natural voice samples
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y ffmpeg libgl1 libglib2.0-0
+          python -m pip install edge-tts
+          mkdir -p voice-preview
+          edge-tts --voice es-MX-DaliaNeural --rate=-5% --text 'Hola, soy Ivonne. Hoy vamos a descubrir cómo diseñar pensando en las personas.' --write-media voice-preview/ivonne-es.mp3
+          edge-tts --voice en-US-JennyNeural --rate=-5% --text 'Hello, I am Ivonne. Today we will discover how to design with people in mind.' --write-media voice-preview/ivonne-en.mp3
+          ffmpeg -y -i voice-preview/ivonne-es.mp3 -ar 16000 -ac 1 /tmp/ivonne.wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IVONNE-neural-voice-samples
+          path: voice-preview/*.mp3
+          if-no-files-found: error
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.8'
+      - name: Install SadTalker
+        run: |
+          git clone --depth 1 https://github.com/OpenTalker/SadTalker.git /tmp/SadTalker
+          cd /tmp/SadTalker
+          python -m pip install 'pip<25' 'setuptools<70' wheel
+          pip install torch==1.13.1+cpu torchvision==0.14.1+cpu torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install 'numpy<1.24'
+          bash scripts/download_models.sh
+      - name: Render improved portrait
+        run: |
+          cd /tmp/SadTalker
+          python inference.py --cpu --source_image "$GITHUB_WORKSPACE/retratos/ivonne.jpg" --driven_audio /tmp/ivonne.wav --result_dir "$GITHUB_WORKSPACE/avatar-v2" --size 512 --preprocess full --expression_scale 0.8 --pose_style 0
+          find "$GITHUB_WORKSPACE/avatar-v2" -name '*.mp4' -size +10k -print | grep .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IVONNE-avatar-preview-v2
+          path: avatar-v2/**/*.mp4
+          if-no-files-found: error
