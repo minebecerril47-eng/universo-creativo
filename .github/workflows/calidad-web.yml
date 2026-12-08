@@ -40,9 +40,203 @@ jobs:
               page.on('pageerror', lambda e: errors.append(str(e)))
               page.goto('http://127.0.0.1:8765/', wait_until='domcontentloaded')
               page.locator('#language').select_option('en')
-              expect(page.locator('html')).to_have_attribute('lang','en')
+              expect(page.locator('html')).to_have_attribute('lang','en-US')
               page.locator('#language').select_option('es')
-              expect(page.locator('html')).to_have_attribute('lang','es')
+              expect(page.locator('html')).to_have_attribute('lang', __import__('re').compile(r'^es(?:-MX)?
+              for teacher in ['ivonne','sara','aime','alejandro','polo','genoveva','estre']:
+                  page.evaluate('(id) => openClass(id)', teacher)
+                  expect(page.locator('#classModal')).to_have_attribute('aria-hidden','false')
+                  for level in ['beginner','intermediate','advanced']:
+                      page.locator('#levelSelect').select_option(level)
+                      expect(page.locator('#modalTitle')).not_to_be_empty()
+                  page.keyboard.press('Escape')
+                  expect(page.locator('#classModal')).to_have_attribute('aria-hidden','true')
+              page.evaluate("openClass('polo')")
+              if page.locator('.polo-score').count() == 6:
+                  for score in page.locator('.polo-score').all():
+                      score.select_option('3')
+                  page.evaluate('calculatePoloAssessment()')
+                  expect(page.locator('#polo-rubric-result')).to_contain_text('18/18')
+              else:
+                  raise AssertionError('Missing Polo rubric criteria')
+              page.keyboard.press('Escape')
+              for img in page.locator('img.uc-ai-portrait').all():
+                  img.scroll_into_view_if_needed()
+                  expect(img).to_be_visible()
+                  img.evaluate("(el) => el.decode()")
+                  assert img.evaluate("(el) => el.naturalWidth > 0")
+              page.set_viewport_size({'width':390,'height':844})
+              page.screenshot(path='mobile.png', full_page=True)
+              assert not errors, errors
+              tutor = browser.new_page(viewport={'width': 1280, 'height': 800})
+              tutor_errors = []
+              tutor.on('pageerror', lambda e: tutor_errors.append(str(e)))
+              response = tutor.goto('http://127.0.0.1:8765/videoclases/tutor.html?teacher=uxui')
+              assert response and response.ok
+              expect(tutor.locator('#name')).to_contain_text('IVONNE')
+              expect(tutor.locator('#teacher option')).to_have_count(9)
+              tutor.locator('#language').select_option('en')
+              expect(tutor.locator('#title')).to_have_text('Ask your instructors')
+              tutor.locator('#teacher').select_option('estre')
+              expect(tutor.locator('#name')).to_contain_text('ESTRELLITA', ignore_case=True)
+              assert not tutor_errors, tutor_errors
+              tutor.close()
+              # Render every educational illustration, including collapsed library cards.
+              from xml.etree import ElementTree as ET
+              files = sorted(Path('formacion').glob('*/disenos/modulo-*.svg'))
+              image_page = browser.new_page(viewport={'width': 1100, 'height': 800})
+              issues = []
+              for file in files:
+                  try:
+                      root = ET.parse(file).getroot()
+                      assert root.find('{http://www.w3.org/2000/svg}title') is not None
+                      assert root.find('{http://www.w3.org/2000/svg}desc') is not None
+                      response = image_page.goto('http://127.0.0.1:8765/' + file.as_posix())
+                      assert response and response.ok
+                      assert image_page.locator('svg').count() == 1
+                      overflow = image_page.evaluate("""() => {
+                          const root = document.documentElement;
+                          const v = root.viewBox.baseVal;
+                          return [...root.querySelectorAll('text')].filter(t => {
+                              const b = t.getBBox();
+                              const m = root.getScreenCTM().inverse().multiply(t.getScreenCTM());
+                              const points = [[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y]) => new DOMPoint(x,y).matrixTransform(m));
+                              return points.some(p => p.x < v.x-1 || p.y < v.y-1 || p.x > v.x+v.width+1 || p.y > v.y+v.height+1);
+                          }).map(t => t.textContent);
+                      }""")
+                      if overflow:
+                          issues.append(str(file) + ': overflowing text ' + str(overflow))
+                  except Exception as exc:
+                      issues.append(str(file) + ': ' + str(exc))
+              print('SVG files inspected:', len(files))
+              print('SVG issues:', issues)
+              # Detect substantial overlaps between visible text labels in SVG coordinates.
+              overlaps = []
+              for file in files:
+                  image_page.goto('http://127.0.0.1:8765/' + file.as_posix())
+                  pairs = image_page.evaluate("""() => {
+                      const root = document.documentElement;
+                      const inv = root.getScreenCTM().inverse();
+                      const boxes = [...root.querySelectorAll('text')].filter(t => {
+                          const style = getComputedStyle(t);
+                          return t.textContent.trim() && style.display !== 'none' && style.visibility !== 'hidden' && Number(style.opacity) > 0;
+                      }).map(t => {
+                          const b = t.getBBox(), m = inv.multiply(t.getScreenCTM());
+                          const pts = [[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y]) => new DOMPoint(x,y).matrixTransform(m));
+                          const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+                          return {text:t.textContent,x:Math.min(...xs),y:Math.min(...ys),r:Math.max(...xs),b:Math.max(...ys)};
+                      });
+                      const hits = [];
+                      for(let i=0;i<boxes.length;i++) for(let j=i+1;j<boxes.length;j++){
+                          const a=boxes[i], b=boxes[j];
+                          const w=Math.min(a.r,b.r)-Math.max(a.x,b.x), h=Math.min(a.b,b.b)-Math.max(a.y,b.y);
+                          const area=Math.min((a.r-a.x)*(a.b-a.y),(b.r-b.x)*(b.b-b.y));
+                          if(w>3 && h>3 && area>0 && w*h/area>0.20) hits.push([a.text,b.text]);
+                      }
+                      return hits;
+                  }""")
+                  if pairs:
+                      overlaps.append({'file':str(file),'pairs':pairs})
+              import json
+              Path('revision-legibilidad.json').write_text(json.dumps(overlaps,ensure_ascii=False,indent=2),encoding='utf-8')
+              print('SVG OVERLAP FLAGS:',len(overlaps))
+              for item in overlaps:
+                  print('SVG OVERLAP:',item['file'],item['pairs'])
+              # Contact sheets for human visual inspection, with original SVGs.
+              for teacher in sorted({file.parts[1] for file in files}):
+                  teacher_files = [file for file in files if file.parts[1] == teacher]
+                  review = browser.new_page(viewport={'width': 1800, 'height': 1000}, device_scale_factor=1)
+                  review.goto('http://127.0.0.1:8765/')
+                  cards = ''.join(f'<figure><img src="/{file.as_posix()}" alt="{file.stem}"><figcaption>{file.stem}</figcaption></figure>' for file in teacher_files)
+                  review.set_content(f'''<!doctype html><html><head><style>body{{margin:24px;background:#101827;color:#fff;font:20px Arial}}main{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}}figure{{margin:0;background:#182333;border:1px solid #43516a;padding:8px}}img{{width:100%;display:block}}figcaption{{padding:6px;text-align:center}}</style></head><body><h1>{teacher} — 21 módulos / modules</h1><main>{cards}</main></body></html>''')
+                  review.locator('img').evaluate_all("(imgs) => Promise.all(imgs.map(i => i.decode()))")
+                  review.screenshot(path=f'revision-visual-{teacher}.png', full_page=True)
+                  review.close()
+              image_page.close()
+              assert not issues, issues
+              # Play all three levels using the visible controls.
+              game = browser.new_page(viewport={'width': 1200, 'height': 900})
+              game_errors = []
+              game.on('pageerror', lambda e: game_errors.append(str(e)))
+              game.goto('http://127.0.0.1:8765/game-lab/index.html')
+              from collections import deque
+              for k in range(3):
+                  game.locator('#level').select_option(str(k))
+                  config = game.evaluate('(k) => levels[k]', k)
+                  size = config['n']
+                  blocked = {tuple(a) for a in config['walls']}
+                  current = (0, 0)
+                  def travel(target):
+                      global current
+                      target = tuple(target)
+                      queue = deque([(current, [])])
+                      seen = {current}
+                      while queue:
+                          at, route = queue.popleft()
+                          if at == target:
+                              for dx,dy in route:
+                                  game.locator('[data-d="' + str(dx) + ',' + str(dy) + '"]').click()
+                              current = target
+                              return
+                          for dx,dy in [(1,0),(-1,0),(0,1),(0,-1)]:
+                              nxt = (at[0]+dx, at[1]+dy)
+                              if 0 <= nxt[0] < size and 0 <= nxt[1] < size and nxt not in blocked and nxt not in seen:
+                                  seen.add(nxt)
+                                  queue.append((nxt, route+[(dx,dy)]))
+                      raise AssertionError('Unreachable target')
+                  travel((size-1,size-1))
+                  assert not game.evaluate('won')
+                  for gem in config['gems']:
+                      travel(gem)
+                  travel((size-1,size-1))
+                  assert game.evaluate('won')
+                  assert game.evaluate('gems.size') == 0
+                  expect(game.locator('#score')).to_contain_text(str(len(config['gems'])*10) + ' / ' + str(len(config['gems'])*10))
+                  game.screenshot(path=f'game-level-{k+1}.png', full_page=True)
+                  game.locator('#restart').click()
+                  assert not game.evaluate('won')
+                  assert game.evaluate('gems.size') == len(config['gems'])
+              game.locator('#lang').click()
+              expect(game.locator('html')).to_have_attribute('lang','en')
+              game.set_viewport_size({'width':390,'height':844})
+              game.screenshot(path='game-mobile.png', full_page=True)
+              game.locator('#tutorial').click()
+              expect(game.locator('h1')).to_contain_text('ESCORZALUZ')
+              assert not game_errors, game_errors
+              game.close()
+              print('GAME: all three levels, early portal, score, reset, language and tutorial passed')
+              browser.close()
+          PY
+      - name: Audit academic structure and external URLs
+        if: always()
+        run: python scripts/auditar_recursos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: academic-and-external-audit
+          path: auditoria-recursos.json
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-check
+          path: |
+            mobile.png
+            revision-legibilidad.json
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-contact-sheets
+          path: revision-visual-*.png
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: game-playthrough
+          path: game-*.png
+          if-no-files-found: ignore
+))
               for teacher in ['ivonne','sara','aime','alejandro','polo','genoveva','estre']:
                   page.evaluate('(id) => openClass(id)', teacher)
                   expect(page.locator('#classModal')).to_have_attribute('aria-hidden','false')
