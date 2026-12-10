@@ -78,11 +78,56 @@ Elabora un protocolo bilingüe de respuesta para un evento ficticio de bajo ries
 **Práctica de corrección:** si un aviso previo indicó erróneamente que todas las reservas se habían cancelado, pero se confirma que no fue así, redacta una rectificación explícita con el dato correcto, fecha y acción para las personas afectadas. No borres evidencia necesaria para la investigación; las políticas de conservación deben respetar privacidad y requisitos aplicables.
 
 ## 8. Evaluación
-1. ¿Debe esperarse a aprobar un comunicado para ejecutar una medida urgente de seguridad? No.
-2. ¿Se puede afirmar una causa no verificada? No; identifica lo desconocido.
-3. ¿Una hora de actualización equivale a una promesa de resolución? No.
-4. ¿Un aviso solo en imagen es suficiente para todas las personas? No; incluye texto accesible.
-5. ¿Cómo corregir un dato falso publicado? Rectificar con el hecho confirmado, fecha y orientación pertinente.
+**1. ¿Debe esperarse a aprobar un comunicado para ejecutar una medida urgente de seguridad?**
+
+- A) No.
+- B) Sí, siempre se espera al comunicado.
+- C) Sí, si todavía no hay una publicación.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 18, apartado 2. Fundamentos.
+
+**2. ¿Se puede afirmar una causa no verificada?**
+
+- A) Sí, si parece probable.
+- B) No; identifica lo desconocido.
+- C) Sí, si circula un rumor.
+
+**Correcta: B.** No; identifica lo desconocido.
+
+**Repasa:** módulo 18, apartado 5. Caso original: Centro Cultural Lumbre.
+
+**3. ¿Una hora de actualización equivale a una promesa de resolución?**
+
+- A) Sí, siempre.
+- B) Sí, si la hora aparece en el aviso.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 18, apartado 5. Caso original: Centro Cultural Lumbre.
+
+**4. ¿Un aviso solo en imagen es suficiente para todas las personas?**
+
+- A) No; incluye texto accesible.
+- B) Sí, si usa colores brillantes.
+- C) Sí, si tiene un logotipo.
+
+**Correcta: A.** No; incluye texto accesible.
+
+**Repasa:** módulo 18, apartado 6. Plantillas profesionales.
+
+**5. ¿Cómo corregir un dato falso publicado?**
+
+- A) Ocultar el error sin informar.
+- B) Rectificar con el hecho confirmado, fecha y orientación pertinente.
+- C) Repetir el dato no comprobado.
+
+**Correcta: B.** Rectificar con el hecho confirmado, fecha y orientación pertinente.
+
+**Repasa:** módulo 18, apartado 7. Taller y proyecto.
+
 
 Rúbrica: hechos y límites 25; públicos y responsables 15; claridad de mensajes 20; acciones y actualizaciones 15; accesibilidad y privacidad 15; coherencia bilingüe 10. Total: 100.
 POLO comprueba cada afirmación contra el expediente ficticio, señala una fortaleza y dos mejoras, verifica que no haya datos sensibles y solicita una rectificación si corresponde. No marca aprobada una entrega sin revisarla.
@@ -165,11 +210,56 @@ Create a bilingual response protocol for a fictional, low-risk event. Simulate a
 **Correction exercise:** if an earlier notice incorrectly stated that all bookings were canceled, but this is later confirmed false, write an explicit correction with the accurate fact, date, and action for affected people. Do not erase evidence needed for investigation; retention policies must respect privacy and applicable requirements.
 
 ## 8. Assessment
-1. Should urgent safety measures wait for a statement to be approved? No.
-2. May you assert an unverified cause? No; identify what is unknown.
-3. Is an update time a promise of resolution? No.
-4. Is an image-only notice sufficient for everyone? No; provide accessible text.
-5. How should a published false statement be corrected? Issue a correction with confirmed facts, date, and relevant guidance.
+**1. Should urgent safety measures wait for a statement to be approved?**
+
+- A) No.
+- B) Yes, always wait for the statement.
+- C) Yes, if nothing has been published yet.
+
+**Correct: A.** No.
+
+**Review:** module 18, section 2. Fundamentals.
+
+**2. May you assert an unverified cause?**
+
+- A) Yes, if it seems likely.
+- B) No; identify what is unknown.
+- C) Yes, if a rumor is circulating.
+
+**Correct: B.** No; identify what is unknown.
+
+**Review:** module 18, section 5. Original case: Lumbre Cultural Center.
+
+**3. Is an update time a promise of resolution?**
+
+- A) Yes, always.
+- B) Yes, if the time appears in the notice.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 18, section 5. Original case: Lumbre Cultural Center.
+
+**4. Is an image-only notice sufficient for everyone?**
+
+- A) No; provide accessible text.
+- B) Yes, if it uses bright colors.
+- C) Yes, if it has a logo.
+
+**Correct: A.** No; provide accessible text.
+
+**Review:** module 18, section 6. Professional templates.
+
+**5. How should a published false statement be corrected?**
+
+- A) Hide the error without informing anyone.
+- B) Issue a correction with confirmed facts, date, and relevant guidance.
+- C) Repeat the unverified claim.
+
+**Correct: B.** Issue a correction with confirmed facts, date, and relevant guidance.
+
+**Review:** module 18, section 7. Workshop and project.
+
 
 Rubric: facts and limitations 25; audiences and responsibilities 15; message clarity 20; actions and updates 15; accessibility and privacy 15; bilingual consistency 10. Total: 100.
 POLO checks claims against the fictional case file, identifies one strength and two improvements, checks for sensitive data, and requests a correction when needed. Never mark a submission approved without review.
