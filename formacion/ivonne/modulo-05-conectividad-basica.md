@@ -223,25 +223,37 @@ Datos simulados:
 A) Que internet funciona necesariamente. B) Que hay conexión inalámbrica, pero aún debe comprobarse el acceso a otros destinos. C) Que el router está dañado.  
 **Respuesta:** B. La conexión Wi-Fi y el acceso a internet son conceptos relacionados, pero no idénticos.
 
+**Repasa:** módulo 05, escena 2 · Qué significa estar conectado.
+
 **2. Dos aplicaciones funcionan, pero una plataforma específica no abre. ¿Qué debes investigar?**  
 A) Si el problema está limitado a ese servicio. B) Desconectar todos los equipos. C) Cambiar la contraseña del router.  
 **Respuesta:** A. Compara el alcance y consulta el canal oficial del servicio.
+
+**Repasa:** módulo 05, escena 7 · Cuándo el problema puede ser del servicio.
 
 **3. ¿Qué describe DNS?**  
 A) Un sistema que resuelve nombres de dominio. B) Un cable de red. C) Un antivirus.  
 **Respuesta:** A. DNS permite localizar servicios mediante nombres de dominio.
 
+**Repasa:** módulo 05, escena 5 · Dirección IP, DNS y puerta de enlace: conceptos básicos.
+
 **4. Una prueba de conectividad no recibe respuesta. ¿Qué demuestra por sí sola?**  
 A) Que toda la red está caída. B) Que el equipo está infectado. C) Que esa prueba no recibió respuesta; se necesita más contexto.  
 **Respuesta:** C. Algunos destinos o redes bloquean ciertos tipos de prueba.
+
+**Repasa:** módulo 05, escena 6 · Pruebas básicas permitidas y sus límites.
 
 **5. ¿Qué debes hacer si no tienes autorización para cambiar el router?**  
 A) Probar contraseñas comunes. B) No modificarlo y escalar al responsable. C) Restablecerlo a valores de fábrica.  
 **Respuesta:** B. Los cambios de infraestructura requieren autorización y procedimiento.
 
+**Repasa:** módulo 05, escena 3 · Wi-Fi, cable y señal.
+
 **6. ¿Qué dato debe excluirse de un ticket compartido?**  
 A) Código ficticio de incidencia. B) Resumen del síntoma. C) Contraseña de Wi-Fi o dirección interna sensible.  
 **Respuesta:** C. No se deben publicar credenciales ni detalles sensibles de infraestructura.
+
+**Repasa:** módulo 05, escena 6 · Pruebas básicas permitidas y sus límites.
 
 ## 7. Notas de producción y accesibilidad
 
@@ -469,25 +481,37 @@ Simulated information:
 A) Internet access must be working. B) Wireless connectivity is present, but access to other destinations still needs to be checked. C) The router is broken.  
 **Answer:** B. Wi-Fi connectivity and internet access are related but not identical.
 
+**Review:** module 05, scene 2 · What does being connected mean?.
+
 **2. Two applications work, but one specific platform will not open. What should you investigate?**  
 A) Whether the issue is limited to that service. B) Disconnect every device. C) Change the router password.  
 **Answer:** A. Compare the scope and check the service's official status channel.
+
+**Review:** module 05, scene 7 · When the issue may be with the service.
 
 **3. What does DNS do?**  
 A) Resolves domain names. B) Acts as a network cable. C) Works as antivirus software.  
 **Answer:** A. DNS helps locate services using domain names.
 
+**Review:** module 05, scene 5 · IP address, DNS, and default gateway: basic concepts.
+
 **4. A connectivity test receives no response. What does that prove by itself?**  
 A) The entire network is down. B) The device is infected. C) That particular test received no response; more context is needed.  
 **Answer:** C. Some destinations or networks block certain types of tests.
+
+**Review:** module 05, scene 6 · Basic checks and their limitations.
 
 **5. You are not authorized to change the router. What should you do?**  
 A) Try common passwords. B) Leave it unchanged and escalate to the responsible person. C) Factory-reset it.  
 **Answer:** B. Infrastructure changes require authorization and an approved procedure.
 
+**Review:** module 05, scene 3 · Wi-Fi, Ethernet, and signal quality.
+
 **6. What should be excluded from a shared ticket?**  
 A) A fictional incident ID. B) A symptom summary. C) A Wi-Fi password or sensitive internal address.  
 **Answer:** C. Credentials and sensitive infrastructure details must not be published.
+
+**Review:** module 05, scene 6 · Basic checks and their limitations.
 
 ## 7. Production and accessibility notes
 
