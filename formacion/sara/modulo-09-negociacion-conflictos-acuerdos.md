@@ -262,25 +262,85 @@ Prepara un resumen de una página para un proyecto ficticio. Incluye alcance, en
 
 ## 8. Evaluación
 
-Responde con tus palabras:
-1. ¿Cuál es la diferencia entre una posición y un interés?
-2. ¿Por qué conviene preparar un límite antes de negociar?
-3. Escribe dos preguntas de escucha activa.
-4. ¿Qué harías si te solicitan un cambio fuera del alcance?
-5. Menciona tres elementos que deben quedar por escrito.
-6. ¿Cómo responderías a una persona molesta sin aceptar hechos no comprobados?
-7. ¿Cuándo conviene pausar o escalar un conflicto?
-8. ¿Por qué no debe interpretarse el silencio como aprobación de un cambio importante?
+**1. ¿Cuál es la diferencia entre una posición y un interés?**
 
-### Clave orientativa
-1. La posición es la petición; el interés es la necesidad que la motiva.
-2. Para evitar compromisos imposibles o perjudiciales.
-3. Por ejemplo: “¿Qué resultado es prioritario?” y “¿Qué fecha es fija?”.
-4. Describir el cambio, estimar costo y tiempo y pedir aprobación antes de ejecutarlo.
-5. Alcance, entregables, fechas, precio, revisiones o responsabilidades.
-6. Reconocer la preocupación, verificar hechos y proponer un siguiente paso.
-7. Ante amenazas, acoso, riesgo, falta de autoridad o conflicto no resoluble.
-8. Porque los cambios requieren aceptación clara y documentada.
+- A) La posición es la petición; el interés es la necesidad que la motiva.
+- B) Son términos idénticos.
+- C) La posición es siempre el presupuesto.
+
+**Correcta: A.** La posición es la petición; el interés es la necesidad que la motiva.
+
+**Repasa:** módulo 09, apartado 3.1 Posiciones e intereses.
+
+**2. ¿Por qué conviene preparar un límite antes de negociar?**
+
+- A) Para aceptar cualquier condición.
+- B) Para evitar compromisos imposibles o perjudiciales.
+- C) Para ocultar costos.
+
+**Correcta: B.** Para evitar compromisos imposibles o perjudiciales.
+
+**Repasa:** módulo 09, apartado 3.2 Hoja de preparación.
+
+**3. Escribe dos preguntas de escucha activa.**
+
+- A) ¿Por qué siempre te equivocas? ¿Ya terminamos?
+- B) ¿Aceptas todo? ¿Puedo decidir por ti?
+- C) Por ejemplo: “¿Qué resultado es prioritario?” y “¿Qué fecha es fija?”.
+
+**Correcta: C.** Por ejemplo: “¿Qué resultado es prioritario?” y “¿Qué fecha es fija?”.
+
+**Repasa:** módulo 09, apartado 3.4 Escucha activa.
+
+**4. ¿Qué harías si te solicitan un cambio fuera del alcance?**
+
+- A) Describir el cambio, estimar costo y tiempo y pedir aprobación antes de ejecutarlo.
+- B) Ejecutarlo sin aprobación.
+- C) Ignorar el efecto en el calendario.
+
+**Correcta: A.** Describir el cambio, estimar costo y tiempo y pedir aprobación antes de ejecutarlo.
+
+**Repasa:** módulo 09, apartado 5.2 Alcance y cambios.
+
+**5. Menciona tres elementos que deben quedar por escrito.**
+
+- A) Contraseñas, rumores y opiniones personales.
+- B) Alcance, entregables, fechas, precio, revisiones o responsabilidades.
+- C) Solo el nombre del cliente.
+
+**Correcta: B.** Alcance, entregables, fechas, precio, revisiones o responsabilidades.
+
+**Repasa:** módulo 09, apartado 5.1 Elementos de un acuerdo profesional.
+
+**6. ¿Cómo responderías a una persona molesta sin aceptar hechos no comprobados?**
+
+- A) Aceptar cualquier acusación como hecho.
+- B) Discutir hasta ganar.
+- C) Reconocer la preocupación, verificar hechos y proponer un siguiente paso.
+
+**Correcta: C.** Reconocer la preocupación, verificar hechos y proponer un siguiente paso.
+
+**Repasa:** módulo 09, apartado 4.4 Conflictos y desescalada.
+
+**7. ¿Cuándo conviene pausar o escalar un conflicto?**
+
+- A) Ante amenazas, acoso, riesgo, falta de autoridad o conflicto no resoluble.
+- B) Solo si el cliente cambia de opinión.
+- C) Nunca, aunque exista una amenaza.
+
+**Correcta: A.** Ante amenazas, acoso, riesgo, falta de autoridad o conflicto no resoluble.
+
+**Repasa:** módulo 09, apartado 4.5 Cuándo escalar.
+
+**8. ¿Por qué no debe interpretarse el silencio como aprobación de un cambio importante?**
+
+- A) Porque el silencio confirma cualquier precio.
+- B) Porque los cambios requieren aceptación clara y documentada.
+- C) Porque no hace falta registrar cambios.
+
+**Correcta: B.** Porque los cambios requieren aceptación clara y documentada.
+
+**Repasa:** módulo 09, apartado 5.2 Alcance y cambios.
 
 ## 9. Rúbrica de POLO · 100 puntos
 
@@ -578,25 +638,85 @@ Prepare a one-page summary for a fictional project. Include scope, deliverables,
 
 ## 8. Assessment
 
-Answer in your own words:
-1. What is the difference between a position and an interest?
-2. Why should you prepare a boundary before negotiating?
-3. Write two active-listening questions.
-4. What would you do if a client requested work outside the agreed scope?
-5. Name three elements that should be documented.
-6. How would you respond to an upset person without accepting unverified claims?
-7. When should a conflict be paused or escalated?
-8. Why should silence not be treated as approval of an important change?
+**1. What is the difference between a position and an interest?**
 
-### Suggested answer key
-1. A position is the request; an interest is the need behind it.
-2. To avoid impossible or harmful commitments.
-3. For example: “Which outcome is the priority?” and “Which date is fixed?”.
-4. Describe the change, estimate cost and time, and request approval before starting.
-5. Scope, deliverables, dates, price, revisions, or responsibilities.
-6. Acknowledge the concern, verify facts, and propose a next step.
-7. When there are threats, harassment, risk, lack of authority, or an unresolved conflict.
-8. Because changes require clear, documented acceptance.
+- A) A position is the request; an interest is the need behind it.
+- B) They are identical terms.
+- C) A position is always the budget.
+
+**Correct: A.** A position is the request; an interest is the need behind it.
+
+**Review:** module 09, section 3.1 Positions and interests.
+
+**2. Why should you prepare a boundary before negotiating?**
+
+- A) To accept every condition.
+- B) To avoid impossible or harmful commitments.
+- C) To hide costs.
+
+**Correct: B.** To avoid impossible or harmful commitments.
+
+**Review:** module 09, section 3.2 Preparation worksheet.
+
+**3. Write two active-listening questions.**
+
+- A) Why are you always wrong? Are we done?
+- B) Do you accept everything? Can I decide for you?
+- C) For example: “Which outcome is the priority?” and “Which date is fixed?”.
+
+**Correct: C.** For example: “Which outcome is the priority?” and “Which date is fixed?”.
+
+**Review:** module 09, section 3.4 Active listening.
+
+**4. What would you do if a client requested work outside the agreed scope?**
+
+- A) Describe the change, estimate cost and time, and request approval before starting.
+- B) Start without approval.
+- C) Ignore the effect on the schedule.
+
+**Correct: A.** Describe the change, estimate cost and time, and request approval before starting.
+
+**Review:** module 09, section 5.2 Scope and change requests.
+
+**5. Name three elements that should be documented.**
+
+- A) Passwords, rumors, and personal opinions.
+- B) Scope, deliverables, dates, price, revisions, or responsibilities.
+- C) Only the client's name.
+
+**Correct: B.** Scope, deliverables, dates, price, revisions, or responsibilities.
+
+**Review:** module 09, section 5.1 Elements of a professional agreement.
+
+**6. How would you respond to an upset person without accepting unverified claims?**
+
+- A) Accept every accusation as fact.
+- B) Argue until you win.
+- C) Acknowledge the concern, verify facts, and propose a next step.
+
+**Correct: C.** Acknowledge the concern, verify facts, and propose a next step.
+
+**Review:** module 09, section 4.4 Conflict and de-escalation.
+
+**7. When should a conflict be paused or escalated?**
+
+- A) When there are threats, harassment, risk, lack of authority, or an unresolved conflict.
+- B) Only when the client changes their mind.
+- C) Never, even when there is a threat.
+
+**Correct: A.** When there are threats, harassment, risk, lack of authority, or an unresolved conflict.
+
+**Review:** module 09, section 4.5 When to escalate.
+
+**8. Why should silence not be treated as approval of an important change?**
+
+- A) Because silence confirms any price.
+- B) Because changes require clear, documented acceptance.
+- C) Because changes need no record.
+
+**Correct: B.** Because changes require clear, documented acceptance.
+
+**Review:** module 09, section 5.2 Scope and change requests.
 
 ## 9. POLO assessment rubric · 100 points
 
