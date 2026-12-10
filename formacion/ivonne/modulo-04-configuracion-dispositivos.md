@@ -203,21 +203,31 @@ Una persona informa que su laptop se siente lenta y que una aplicación de traba
 A) Reiniciar inmediatamente. B) Consultar el procedimiento y la ventana autorizada. C) Desactivar las actualizaciones.  
 **Respuesta:** B. La instalación debe respetar las políticas y el mantenimiento aprobado.
 
+**Repasa:** módulo 04, escena 3 · Actualizaciones del sistema.
+
 **2. Una aplicación no abre y el firewall la bloquea. ¿Cuál es la respuesta correcta?**  
 A) Desactivar el firewall. B) Crear una excepción por cuenta propia. C) Registrar el mensaje y escalar para validación.  
 **Respuesta:** C. No se deben debilitar controles sin autorización.
+
+**Repasa:** módulo 04, escena 5 · Protección integrada y firewall.
 
 **3. ¿El cifrado sustituye a las copias de seguridad?**  
 A) Sí. B) No, son controles distintos.  
 **Respuesta:** B. El cifrado protege datos frente a ciertos accesos; las copias permiten recuperar información.
 
+**Repasa:** módulo 04, escena 6 · Cifrado y protección de datos.
+
 **4. ¿Qué dato no debe incluirse en un ticket compartido?**  
 A) Código ficticio del equipo. B) Descripción general del problema. C) Clave de recuperación o contraseña.  
 **Respuesta:** C. Los secretos de autenticación nunca deben copiarse en tickets.
 
+**Repasa:** módulo 04, escena 6 · Cifrado y protección de datos.
+
 **5. Una persona solicita aumentar el tamaño del texto. ¿Qué haces?**  
 A) Preguntar qué ajuste prefiere y proceder con consentimiento y política aplicable. B) Cambiar todo sin avisar. C) Negarte porque es una preferencia personal.  
 **Respuesta:** A. La accesibilidad se ofrece con respeto, consentimiento y atención a las necesidades de la persona.
+
+**Repasa:** módulo 04, escena 8 · Accesibilidad y preferencias de uso.
 
 ## 7. Notas de producción y accesibilidad
 
@@ -426,21 +436,31 @@ A user reports that their laptop is slow and a work application will not open. T
 A) Restart immediately. B) Check the approved procedure and maintenance window. C) Disable updates.  
 **Answer:** B. Installation must follow policy and approved maintenance procedures.
 
+**Review:** module 04, scene 3 · Operating system updates.
+
 **2. An application will not open because the firewall blocks it. What is the correct response?**  
 A) Turn off the firewall. B) Create an exception on your own. C) Record the message and escalate it for review.  
 **Answer:** C. Security controls must not be weakened without authorization.
+
+**Review:** module 04, scene 5 · Built-in protection and firewall.
 
 **3. Does encryption replace backups?**  
 A) Yes. B) No; they are different safeguards.  
 **Answer:** B. Encryption protects data against certain types of access; backups help restore information.
 
+**Review:** module 04, scene 6 · Encryption and data protection.
+
 **4. Which item must never be placed in a shared support ticket?**  
 A) A fictional device ID. B) A general issue description. C) A recovery key or password.  
 **Answer:** C. Authentication secrets must never be copied into tickets.
 
+**Review:** module 04, scene 6 · Encryption and data protection.
+
 **5. A user asks to increase text size. What should you do?**  
 A) Ask which setting they prefer and proceed with consent and applicable policy. B) Change everything without telling them. C) Refuse because it is a personal preference.  
 **Answer:** A. Accessibility support should respect the person's preferences, consent, and needs.
+
+**Review:** module 04, scene 8 · Accessibility and user preferences.
 
 ## 7. Production and accessibility notes
 
