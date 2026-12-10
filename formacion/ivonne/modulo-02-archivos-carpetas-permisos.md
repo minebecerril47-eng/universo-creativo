@@ -291,6 +291,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 **Pregunta 4.** ¿Es recomendable compartir un enlace abierto para evitar solicitudes de acceso?
 - A) Sí, siempre.
 - B) No; hay que comprobar el alcance del enlace y seguir la política de acceso.
+- C) Sí, si el enlace tiene un nombre fácil de recordar.
 
 **Respuesta correcta:** B. La comodidad no justifica ampliar el acceso sin autorización.
 
@@ -299,6 +300,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 **Pregunta 5.** ¿Qué hacemos antes de borrar una versión antigua de un documento de trabajo?
 - A) La borramos inmediatamente.
 - B) Revisamos las reglas de conservación y pedimos autorización si corresponde.
+- C) La eliminamos si el nombre contiene una fecha antigua.
 
 **Respuesta correcta:** B. Las versiones pueden ser necesarias para auditoría, recuperación o trazabilidad.
 
@@ -307,6 +309,7 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 **Pregunta 6.** Si la plataforma no ofrece permiso de comentario, ¿qué hacemos?
 - A) Damos edición automáticamente.
 - B) Consultamos al responsable y acordamos un método alternativo autorizado, como enviar observaciones por un canal aprobado.
+- C) Convertimos el enlace en público.
 
 **Respuesta correcta:** B. No ampliamos permisos por nuestra cuenta.
 
@@ -653,6 +656,7 @@ Do not use real customer or employer names, email addresses, or documents.
 **Question 4.** Is it a good idea to share an open link to avoid access requests?
 - A) Yes, always.
 - B) No; check the link's scope and follow the access policy.
+- C) Yes, if the link has a memorable name.
 
 **Correct answer: B.** Convenience does not justify expanding access without authorization.
 
@@ -661,6 +665,7 @@ Do not use real customer or employer names, email addresses, or documents.
 **Question 5.** What should you do before deleting an old version of a work document?
 - A) Delete it immediately.
 - B) Check retention rules and request authorization when required.
+- C) Delete it if its filename contains an old date.
 
 **Correct answer: B.** Earlier versions may be needed for audits, recovery, or traceability.
 
@@ -669,6 +674,7 @@ Do not use real customer or employer names, email addresses, or documents.
 **Question 6.** What if the platform does not offer comment permission?
 - A) Automatically grant edit access.
 - B) Ask the responsible person and agree on an authorized alternative, such as sending feedback through an approved channel.
+- C) Make the link public.
 
 **Correct answer: B.** Do not expand permissions on your own.
 
