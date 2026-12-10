@@ -65,11 +65,56 @@ Usa encabezados jerárquicos, nombres de enlaces descriptivos, texto alternativo
 Entrega un manual bilingüe de 2–4 páginas para una tarea digital de bajo riesgo, con un diagrama, un caso de error, un registro de cambios y una prueba con una persona que consienta participar o una autoevaluación identificada como tal. Incluye el resultado esperado y el real, sin inventar evidencia. Para portafolio, elimina datos de clientes y materiales sin permiso.
 
 ## 7. Evaluación
-1. ¿Qué documento ayuda a consultar parámetros? Referencia.
-2. ¿Dónde va una advertencia de pérdida de datos? Antes de la acción peligrosa.
-3. ¿Qué hacer si una captura es imprescindible? Añadir explicación textual equivalente y ocultar datos sensibles.
-4. ¿Una autoevaluación equivale a una prueba con usuario independiente? No; debe identificarse.
-5. ¿Qué activa una revisión documental? Un cambio del producto, errores detectados o necesidades nuevas.
+**1. ¿Qué documento ayuda a consultar parámetros?**
+
+- A) Referencia.
+- B) Tutorial.
+- C) Explicación.
+
+**Correcta: A.** Referencia.
+
+**Repasa:** módulo 15, apartado 1. Fundamentos.
+
+**2. ¿Dónde va una advertencia de pérdida de datos?**
+
+- A) Después de perder los datos.
+- B) Antes de la acción peligrosa.
+- C) Solo en el índice.
+
+**Correcta: B.** Antes de la acción peligrosa.
+
+**Repasa:** módulo 15, apartado 2. Diseño de un procedimiento.
+
+**3. ¿Qué hacer si una captura es imprescindible?**
+
+- A) Publicarla sin descripción.
+- B) Mostrar datos personales para dar contexto.
+- C) Añadir explicación textual equivalente y ocultar datos sensibles.
+
+**Correcta: C.** Añadir explicación textual equivalente y ocultar datos sensibles.
+
+**Repasa:** módulo 15, apartado 5. Accesibilidad y mantenimiento.
+
+**4. ¿Una autoevaluación equivale a una prueba con usuario independiente?**
+
+- A) No; debe identificarse.
+- B) Sí, siempre.
+- C) Sí, si quien redacta también revisa.
+
+**Correcta: A.** No; debe identificarse.
+
+**Repasa:** módulo 15, apartado 6. Proyecto profesional.
+
+**5. ¿Qué activa una revisión documental?**
+
+- A) Solo un cambio de logotipo.
+- B) Un cambio del producto, errores detectados o necesidades nuevas.
+- C) Únicamente el fin de año.
+
+**Correcta: B.** Un cambio del producto, errores detectados o necesidades nuevas.
+
+**Repasa:** módulo 15, apartado 5. Accesibilidad y mantenimiento.
+
 
 Rúbrica: audiencia y alcance 15; claridad y secuencia 25; exactitud y validación 25; accesibilidad 15; versiones 10; presentación bilingüe 10. Total 100. POLO: identifica una fortaleza, dos mejoras concretas y solicita una nueva prueba de los pasos corregidos.
 
@@ -137,11 +182,56 @@ Use hierarchical headings, descriptive links, alternative text, and table header
 Deliver a bilingual two-to-four-page manual for a low-risk digital task, with a diagram, an error case, a change log, and either a consenting participant's test or a clearly labeled self-test. Include expected and actual results without fabricating evidence. Remove client data and unlicensed materials from portfolio samples.
 
 ## 7. Assessment
-1. Which document supports parameter lookup? Reference.
-2. Where should a data-loss warning appear? Before the risky action.
-3. What if a screenshot is essential? Add equivalent text and hide sensitive information.
-4. Is self-testing equivalent to independent user testing? No; label it accurately.
-5. What triggers a documentation review? Product changes, detected errors, or new needs.
+**1. Which document supports parameter lookup?**
+
+- A) Reference.
+- B) Tutorial.
+- C) Explanation.
+
+**Correct: A.** Reference.
+
+**Review:** module 15, section 1. Fundamentals.
+
+**2. Where should a data-loss warning appear?**
+
+- A) After data has been lost.
+- B) Before the risky action.
+- C) Only in the table of contents.
+
+**Correct: B.** Before the risky action.
+
+**Review:** module 15, section 2. Designing a procedure.
+
+**3. What if a screenshot is essential?**
+
+- A) Publish it without a description.
+- B) Show personal data for context.
+- C) Add equivalent text and hide sensitive information.
+
+**Correct: C.** Add equivalent text and hide sensitive information.
+
+**Review:** module 15, section 5. Accessibility and maintenance.
+
+**4. Is self-testing equivalent to independent user testing?**
+
+- A) No; label it accurately.
+- B) Yes, always.
+- C) Yes, if the author also reviews it.
+
+**Correct: A.** No; label it accurately.
+
+**Review:** module 15, section 6. Professional project.
+
+**5. What triggers a documentation review?**
+
+- A) Only a logo change.
+- B) Product changes, detected errors, or new needs.
+- C) Only the end of the year.
+
+**Correct: B.** Product changes, detected errors, or new needs.
+
+**Review:** module 15, section 5. Accessibility and maintenance.
+
 
 Rubric: audience and scope 15; clarity and sequence 25; accuracy and validation 25; accessibility 15; versioning 10; bilingual presentation 10. Total 100. POLO: identify one strength and two actionable improvements; request a retest of corrected steps.
 
