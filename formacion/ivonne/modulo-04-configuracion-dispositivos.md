@@ -212,7 +212,7 @@ A) Desactivar el firewall. B) Crear una excepción por cuenta propia. C) Registr
 **Repasa:** módulo 04, escena 5 · Protección integrada y firewall.
 
 **3. ¿El cifrado sustituye a las copias de seguridad?**  
-A) Sí. B) No, son controles distintos.  
+A) Sí. B) No, son controles distintos. C) Solo cuando se cifra todo el disco.
 **Respuesta:** B. El cifrado protege datos frente a ciertos accesos; las copias permiten recuperar información.
 
 **Repasa:** módulo 04, escena 6 · Cifrado y protección de datos.
@@ -445,7 +445,7 @@ A) Turn off the firewall. B) Create an exception on your own. C) Record the mess
 **Review:** module 04, scene 5 · Built-in protection and firewall.
 
 **3. Does encryption replace backups?**  
-A) Yes. B) No; they are different safeguards.  
+A) Yes. B) No; they are different safeguards. C) Only when the entire disk is encrypted.
 **Answer:** B. Encryption protects data against certain types of access; backups help restore information.
 
 **Review:** module 04, scene 6 · Encryption and data protection.
