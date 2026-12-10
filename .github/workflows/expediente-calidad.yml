@@ -1,0 +1,96 @@
+name: Pruebas de expediente y autoevaluacion
+on:
+  push:
+    paths:
+      - 'formacion/**'
+      - '.github/workflows/expediente-calidad.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  student-record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Check learning record, accessibility and saved results
+        run: |
+          python -m http.server 8766 --bind 127.0.0.1 >/tmp/uc-record-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          from urllib.request import urlopen
+          import time
+          base = 'http://127.0.0.1:8766/formacion/'
+          for _ in range(30):
+              try:
+                  with urlopen(base+'expediente.html', timeout=2) as response:
+                      assert response.status == 200
+                  break
+              except OSError:
+                  time.sleep(0.5)
+          else:
+              raise RuntimeError('Local test server unavailable')
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width': 390,'height': 844}, accept_downloads=True)
+              errors = []
+              page.on('pageerror', lambda e: errors.append(str(e)))
+              page.route('**/*', lambda route: route.continue_() if route.request.url.startswith(base.rsplit('formacion/',1)[0]) else route.abort())
+              page.goto(base+'practicas.html?teacher=polo&level=1&lang=es', wait_until='domcontentloaded')
+              expect(page.locator('#lesson h2').first).to_contain_text('POLO')
+              expect(page.locator('#mark-reviewed')).to_be_enabled()
+              page.locator('#mark-reviewed').click()
+              for i, answer in enumerate(['A','B']):
+                  field = page.locator('#practice fieldset').nth(i)
+                  field.locator('input[value="'+answer+'"]').check()
+                  field.get_by_role('button', name='Comprobar respuesta', exact=True).click()
+              save = page.get_by_role('button', name='Guardar resultado de autoevaluación', exact=True)
+              expect(save).to_be_enabled()
+              save.click()
+              expect(save).to_be_disabled()
+              with page.expect_download() as event:
+                  page.locator('#assessment-export').click()
+              download = event.value
+              csv = open(download.path(), encoding='utf-8-sig').read()
+              assert '"POLO","1","es","2","2","2","1"' in csv, csv
+              page.reload(wait_until='domcontentloaded')
+              expect(page.locator('#assessment-summary')).to_contain_text('1 / 21')
+              page.locator('#personal-record').click()
+              expect(page.locator('#report-title')).to_have_text('Informe personal de aprendizaje')
+              expect(page.locator('#rows tr').filter(has_text='POLO')).to_contain_text('1 / 21')
+              expect(page.locator('#summary')).to_contain_text('1 / 147')
+              expect(page.locator('#specimen')).to_have_text('MUESTRA · SIN VALIDEZ')
+              page.locator('#name').fill('Estudiante de prueba')
+              expect(page.locator('#recipient')).to_have_text('Estudiante de prueba')
+              page.locator('#large-text').click()
+              expect(page.locator('#large-text')).to_have_attribute('aria-pressed','true')
+              page.locator('#high-contrast').click()
+              expect(page.locator('body')).to_have_class('large-text high-contrast')
+              page.reload(wait_until='domcontentloaded')
+              expect(page.locator('#high-contrast')).to_have_attribute('aria-pressed','true')
+              expect(page.locator('#name')).to_have_value('')
+              page.locator('#lang').select_option('en')
+              expect(page.locator('html')).to_have_attribute('lang','en-US')
+              expect(page.locator('#specimen')).to_have_text('SAMPLE · NOT VALID')
+              page.locator('#reset-view').click()
+              expect(page.locator('#high-contrast')).to_have_attribute('aria-pressed','false')
+              expect(page.locator('#large-text')).to_have_attribute('aria-pressed','false')
+              page.locator('#skip').focus()
+              page.keyboard.press('Enter')
+              expect(page.locator('#report-title')).to_be_focused()
+              page.emulate_media(media='print')
+              page.evaluate("document.body.dataset.print='report'")
+              expect(page.locator('#diploma')).to_be_hidden()
+              expect(page.locator('#report')).to_be_visible()
+              page.evaluate("document.body.dataset.print='diploma'")
+              expect(page.locator('#report')).to_be_hidden()
+              expect(page.locator('#diploma')).to_be_visible()
+              assert not errors, errors
+              browser.close()
+          print('PASS: self-assessment, CSV, persistence, bilingual record, accessibility controls, print layouts.')
+          PY
