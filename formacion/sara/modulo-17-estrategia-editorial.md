@@ -57,11 +57,56 @@ Estados: idea, redactado, revisión, aprobado, publicado, archivado. Una pieza r
 Entrega un documento bilingüe con brief, calendario, dos muestras originales, revisión de accesibilidad, registro de cambios y propuesta de medición. Explica qué ajustarías si los lectores no completaran la tarea. En proyectos reales acuerda alcance, revisiones, derechos y autorización antes de publicar. No garantiza contratación.
 
 ## 7. Evaluación y POLO
-1. ¿Un calendario sustituye la estrategia? No.
-2. ¿Qué tasa corresponde a 24 entregas de 40 inicios? 60 %.
-3. ¿De 60 % a 70 % hay 10 puntos porcentuales? Sí.
-4. ¿Una pieza redactada se marca publicada? No.
-5. ¿La mejora de métricas prueba causalidad? No sin evidencia adicional.
+**1. ¿Un calendario sustituye la estrategia?**
+
+- A) Sí, basta con fijar fechas.
+- B) Sí, si tiene ocho publicaciones.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 17, apartado 1. Estrategia y calendario.
+
+**2. ¿Qué tasa corresponde a 24 entregas de 40 inicios?**
+
+- A) 60 %.
+- B) 40 %.
+- C) 24 %.
+
+**Correcta: A.** 60 %.
+
+**Repasa:** módulo 17, apartado 4. Medición responsable.
+
+**3. ¿De 60 % a 70 % hay 10 puntos porcentuales?**
+
+- A) No, son 70 puntos porcentuales.
+- B) Sí.
+- C) No, son 60 puntos porcentuales.
+
+**Correcta: B.** Sí.
+
+**Repasa:** módulo 17, apartado 4. Medición responsable.
+
+**4. ¿Una pieza redactada se marca publicada?**
+
+- A) Sí, al guardar el borrador.
+- B) Sí, al asignar responsable.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 17, apartado 5. Taller profesional.
+
+**5. ¿La mejora de métricas prueba causalidad?**
+
+- A) No sin evidencia adicional.
+- B) Sí, en todos los casos.
+- C) Sí, si se comparan dos semanas.
+
+**Correcta: A.** No sin evidencia adicional.
+
+**Repasa:** módulo 17, apartado 4. Medición responsable.
+
 Rúbrica: audiencia y objetivo 20; pilares y calendario 20; muestras 20; revisión y accesibilidad 15; medición 15; presentación bilingüe 10. Total 100.
 POLO revisa objetivos e indicadores, identifica una fortaleza y dos riesgos, solicita una corrección y comprueba la versión entregada.
 
@@ -122,11 +167,56 @@ Statuses: idea, drafted, review, approved, published, archived. Drafted content 
 Deliver a bilingual brief, calendar, two original samples, accessibility review, change log, and measurement proposal. Explain what you would adjust if readers failed to complete the task. For real clients, agree on scope, revisions, rights, and authorization before publishing. Employment is not guaranteed.
 
 ## 7. Assessment and POLO
-1. Does a calendar replace strategy? No.
-2. What is the rate for 24 submissions out of 40 starts? 60%.
-3. Is 60% to 70% a 10-percentage-point increase? Yes.
-4. Should a drafted piece be marked published? No.
-5. Does metric improvement prove causation? Not without additional evidence.
+**1. Does a calendar replace strategy?**
+
+- A) Yes, scheduling dates is enough.
+- B) Yes, if it contains eight posts.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 17, section 1. Strategy and calendar.
+
+**2. What is the rate for 24 submissions out of 40 starts?**
+
+- A) 60%.
+- B) 40%.
+- C) 24%.
+
+**Correct: A.** 60%.
+
+**Review:** module 17, section 4. Responsible measurement.
+
+**3. Is 60% to 70% a 10-percentage-point increase?**
+
+- A) No, it is 70 percentage points.
+- B) Yes.
+- C) No, it is 60 percentage points.
+
+**Correct: B.** Yes.
+
+**Review:** module 17, section 4. Responsible measurement.
+
+**4. Should a drafted piece be marked published?**
+
+- A) Yes, when saving a draft.
+- B) Yes, when assigning an owner.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 17, section 5. Professional workshop.
+
+**5. Does metric improvement prove causation?**
+
+- A) Not without additional evidence.
+- B) Yes, in every case.
+- C) Yes, if two weeks are compared.
+
+**Correct: A.** Not without additional evidence.
+
+**Review:** module 17, section 4. Responsible measurement.
+
 Rubric: audience and goal 20; pillars and calendar 20; samples 20; review and accessibility 15; measurement 15; bilingual presentation 10. Total 100.
 POLO reviews goals and indicators, identifies one strength and two risks, requests a correction, and checks the submitted version.
 
