@@ -162,13 +162,59 @@ Recuerda: una copia no es suficiente si nunca se comprueba que puede recuperarse
 
 ## 4. Autoevaluación
 
-1. ¿Sincronización y respaldo son iguales? **No.**
-2. ¿Una copia completada demuestra restauración exitosa? **No; hay que probarla.**
-3. ¿Quién define RPO/RTO? **La organización según riesgo y necesidad.**
-4. ¿Se restaura sobre producción en esta práctica? **No.**
-5. ¿Qué debe registrar una prueba? **Copia, autorización, entorno, resultado y responsable.**
-6. ¿Se oculta una copia fallida? **No; se documenta y escala.**
+**1. ¿Sincronización y respaldo son iguales?**
+A) Sí, siempre.  
+B) Sí, si los archivos tienen el mismo nombre.  
+C) No.
 
+**Correcta: C.** No.
+
+**Repasa:** módulo 17, escena 2 · Respaldo, sincronización y archivo.
+
+**2. ¿Una copia completada demuestra restauración exitosa?**
+A) No; hay que probarla.  
+B) Sí, basta el estado completado.  
+C) Sí, sin verificar el contenido.
+
+**Correcta: A.** No; hay que probarla.
+
+**Repasa:** módulo 17, escena 7 · Pruebas, fallos y responsabilidades.
+
+**3. ¿Quién define RPO/RTO?**
+A) Cada agente por su cuenta.  
+B) La organización según riesgo y necesidad.  
+C) El estudiante sin consultar el riesgo.
+
+**Correcta: B.** La organización según riesgo y necesidad.
+
+**Repasa:** módulo 17, escena 3 · RPO y RTO.
+
+**4. ¿Se restaura sobre producción en esta práctica?**
+A) Sí, sobre archivos reales.  
+B) Sí, sin autorización.  
+C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 17, escena 5 · Restauración segura.
+
+**5. ¿Qué debe registrar una prueba?**
+A) Copia, autorización, entorno, resultado y responsable.  
+B) Solo el nombre del archivo.  
+C) Solo la duración.
+
+**Correcta: A.** Copia, autorización, entorno, resultado y responsable.
+
+**Repasa:** módulo 17, escena 7 · Pruebas, fallos y responsabilidades.
+
+**6. ¿Se oculta una copia fallida?**
+A) Sí, para mejorar las estadísticas.  
+B) No; se documenta y escala.  
+C) Sí, si ocurre una sola vez.
+
+**Correcta: B.** No; se documenta y escala.
+
+**Repasa:** módulo 17, escena 7 · Pruebas, fallos y responsabilidades.
 ## 5. Accesibilidad, privacidad y referencias
 
 - Entregar el plan y la plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados y tablas con encabezados.
@@ -351,13 +397,59 @@ Remember: a copy is not enough if nobody verifies that it can be recovered. See 
 
 ## 4. Knowledge check
 
-1. Are synchronization and backup the same? **No.**
-2. Does a completed backup prove successful restoration? **No; it must be tested.**
-3. Who defines RPO/RTO? **The organization based on risk and need.**
-4. Do we restore to production in this exercise? **No.**
-5. What should a test record include? **Backup, authorization, environment, result, and owner.**
-6. Should a failed backup be hidden? **No; document and escalate it.**
+**1. Are synchronization and backup the same?**
+A) Yes, always.  
+B) Yes, if file names match.  
+C) No.
 
+**Correct: C.** No.
+
+**Review:** module 17, scene 2 · Backup, synchronization, and archive.
+
+**2. Does a completed backup prove successful restoration?**
+A) No; it must be tested.  
+B) Yes, completed status is enough.  
+C) Yes, without checking content.
+
+**Correct: A.** No; it must be tested.
+
+**Review:** module 17, scene 7 · Testing, failures, and responsibilities.
+
+**3. Who defines RPO/RTO?**
+A) Each agent independently.  
+B) The organization based on risk and need.  
+C) The learner without reviewing risk.
+
+**Correct: B.** The organization based on risk and need.
+
+**Review:** module 17, scene 3 · RPO and RTO.
+
+**4. Do we restore to production in this exercise?**
+A) Yes, over real files.  
+B) Yes, without authorization.  
+C) No.
+
+**Correct: C.** No.
+
+**Review:** module 17, scene 5 · Safe restoration.
+
+**5. What should a test record include?**
+A) Backup, authorization, environment, result, and owner.  
+B) Only the file name.  
+C) Only the duration.
+
+**Correct: A.** Backup, authorization, environment, result, and owner.
+
+**Review:** module 17, scene 7 · Testing, failures, and responsibilities.
+
+**6. Should a failed backup be hidden?**
+A) Yes, to improve statistics.  
+B) No; document and escalate it.  
+C) Yes, if it happens only once.
+
+**Correct: B.** No; document and escalate it.
+
+**Review:** module 17, scene 7 · Testing, failures, and responsibilities.
 ## 5. Accessibility, privacy, and references
 
 - Provide the plan and worksheet in a screen-reader-friendly format, with structured headings, labeled fields, and properly identified table headers.
