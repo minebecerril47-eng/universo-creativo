@@ -286,18 +286,105 @@ Puedes comenzar con herramientas gratuitas o versiones básicas. Algunas funcion
 **Entregables:** ficha de audiencia, propuesta de valor, guía de voz, paquete de textos ES/EN, calendario y plan de medición.
 
 ## 9. Evaluación
-1. ¿Qué cinco preguntas conviene responder antes de escribir?
-2. ¿Qué diferencia hay entre voz y tono?
-3. ¿Qué información debe contener una descripción comercial responsable?
-4. ¿Por qué una CTA debe ser transparente?
-5. ¿Qué debe incluir un calendario editorial?
-6. ¿Qué significa CTR y qué precaución requiere?
-7. ¿Cómo se comunica una colaboración patrocinada?
-8. ¿Qué debe hacer una persona antes de publicar texto generado por IA?
-9. Menciona tres prácticas de accesibilidad.
-10. ¿Por qué una herramienta de publicación no garantiza derechos sobre contenido de terceros?
+**1. ¿Qué cinco preguntas conviene responder antes de escribir?**
 
-**Clave orientativa:** 1) audiencia, necesidad, oferta, evidencia y acción. 2) voz constante; tono contextual. 3) qué es, para quién, incluye, límites, precio/condiciones y siguiente paso. 4) evita confusión y presión engañosa. 5) fecha, canal, audiencia, objetivo, tema, responsable, permisos, estado, CTA y aprendizaje. 6) clics/impresiones; comprobar definiciones y comparabilidad. 7) identificar claramente relación y beneficio. 8) verificar hechos, derechos, privacidad, contexto y tono. 9) contraste, texto alternativo, subtítulos, encabezados y lenguaje claro. 10) la licencia de la plataforma no sustituye los permisos de titulares.
+- A) audiencia, necesidad, oferta, evidencia y acción.
+- B) Color, fuente, tamaño, fondo y logo.
+- C) Precio, descuento, urgencia, seguidores y ventas.
+
+**Correcta: A.** audiencia, necesidad, oferta, evidencia y acción.
+
+**Repasa:** módulo 12, apartado 3.1 Antes de escribir: cinco preguntas.
+
+**2. ¿Qué diferencia hay entre voz y tono?**
+
+- A) La voz cambia siempre y el tono nunca.
+- B) voz constante; tono contextual.
+- C) Son exactamente lo mismo.
+
+**Correcta: B.** voz constante; tono contextual.
+
+**Repasa:** módulo 12, apartado 3.3 Voz y tono de marca.
+
+**3. ¿Qué información debe contener una descripción comercial responsable?**
+
+- A) Solo adjetivos y promesas.
+- B) Solo un precio sin condiciones.
+- C) qué es, para quién, incluye, límites, precio/condiciones y siguiente paso.
+
+**Correcta: C.** qué es, para quién, incluye, límites, precio/condiciones y siguiente paso.
+
+**Repasa:** módulo 12, apartado 3.5 Descripciones comerciales.
+
+**4. ¿Por qué una CTA debe ser transparente?**
+
+- A) evita confusión y presión engañosa.
+- B) Para ocultar el compromiso solicitado.
+- C) Para generar urgencia ficticia.
+
+**Correcta: A.** evita confusión y presión engañosa.
+
+**Repasa:** módulo 12, apartado 3.6 Llamadas a la acción (CTA).
+
+**5. ¿Qué debe incluir un calendario editorial?**
+
+- A) Solo fechas sin responsables.
+- B) fecha, canal, audiencia, objetivo, tema, responsable, permisos, estado, CTA y aprendizaje.
+- C) Solo el número de publicaciones.
+
+**Correcta: B.** fecha, canal, audiencia, objetivo, tema, responsable, permisos, estado, CTA y aprendizaje.
+
+**Repasa:** módulo 12, apartado 4.4 Calendario editorial.
+
+**6. ¿Qué significa CTR y qué precaución requiere?**
+
+- A) Ventas divididas entre costos.
+- B) Seguidores divididos entre publicaciones.
+- C) clics/impresiones; comprobar definiciones y comparabilidad.
+
+**Correcta: C.** clics/impresiones; comprobar definiciones y comparabilidad.
+
+**Repasa:** módulo 12, apartado 5.2 Indicadores útiles.
+
+**7. ¿Cómo se comunica una colaboración patrocinada?**
+
+- A) identificar claramente relación y beneficio.
+- B) Ocultar que hubo compensación.
+- C) Presentarla como recomendación independiente.
+
+**Correcta: A.** identificar claramente relación y beneficio.
+
+**Repasa:** módulo 12, apartado 5.4 Publicidad y transparencia.
+
+**8. ¿Qué debe hacer una persona antes de publicar texto generado por IA?**
+
+- A) Publicarlo sin leer.
+- B) verificar hechos, derechos, privacidad, contexto y tono.
+- C) Inventar las fuentes que falten.
+
+**Correcta: B.** verificar hechos, derechos, privacidad, contexto y tono.
+
+**Repasa:** módulo 12, apartado 5.6 Uso responsable de IA en marketing.
+
+**9. Menciona tres prácticas de accesibilidad.**
+
+- A) Solo color, sonido y animación.
+- B) Texto diminuto y enlaces sin descripción.
+- C) contraste, texto alternativo, subtítulos, encabezados y lenguaje claro.
+
+**Correcta: C.** contraste, texto alternativo, subtítulos, encabezados y lenguaje claro.
+
+**Repasa:** módulo 12, apartado 6. Accesibilidad, inclusión y derechos.
+
+**10. ¿Por qué una herramienta de publicación no garantiza derechos sobre contenido de terceros?**
+
+- A) la licencia de la plataforma no sustituye los permisos de titulares.
+- B) Porque la plataforma transfiere todos los derechos automáticamente.
+- C) Porque todo lo publicado en internet es libre.
+
+**Correcta: A.** la licencia de la plataforma no sustituye los permisos de titulares.
+
+**Repasa:** módulo 12, apartado 6. Accesibilidad, inclusión y derechos.
 
 ## 10. Rúbrica de POLO · 100 puntos
 
@@ -549,18 +636,105 @@ F. **Measurement:** suggest two metrics for the selected goal and explain what t
 **Deliverables:** audience brief, value proposition, voice guide, Spanish/English copy package, calendar, and measurement plan.
 
 ## 9. Assessment
-1. Which five questions should be answered before writing?
-2. What is the difference between voice and tone?
-3. What should a responsible commercial description include?
-4. Why must a CTA be transparent?
-5. What belongs in an editorial calendar?
-6. What does CTR mean, and what caution does it require?
-7. How should a sponsored collaboration be disclosed?
-8. What should a person do before publishing AI-generated copy?
-9. Name three accessibility practices.
-10. Why does a publishing tool not guarantee rights to third-party content?
+**1. Which five questions should be answered before writing?**
 
-**Suggested answers:** audience, need, offer, evidence, and action; voice is consistent while tone is contextual; explain what it is, who it serves, inclusions, limitations, price/terms, and next step; transparency avoids confusion and deceptive pressure; calendar includes date, channel, audience, goal, topic, owner, permissions, status, CTA, and learning; CTR is clicks divided by impressions and requires comparable definitions; disclose the relationship and benefit; verify facts, rights, privacy, context, and tone; use contrast, alt text, captions, ordered headings, and plain language; platform access does not replace rights-holder permission.
+- A) Audience, need, offer, evidence, and action.
+- B) Color, font, size, background, and logo.
+- C) Price, discount, urgency, followers, and sales.
+
+**Correct: A.** Audience, need, offer, evidence, and action.
+
+**Review:** module 12, section 3.1 Five questions before writing.
+
+**2. What is the difference between voice and tone?**
+
+- A) Voice always changes and tone never changes.
+- B) Voice is consistent while tone is contextual.
+- C) They are exactly the same.
+
+**Correct: B.** Voice is consistent while tone is contextual.
+
+**Review:** module 12, section 3.3 Brand voice and tone.
+
+**3. What should a responsible commercial description include?**
+
+- A) Only adjectives and promises.
+- B) Only a price without terms.
+- C) Explain what it is, who it serves, inclusions, limitations, price/terms, and next step.
+
+**Correct: C.** Explain what it is, who it serves, inclusions, limitations, price/terms, and next step.
+
+**Review:** module 12, section 3.5 Commercial descriptions.
+
+**4. Why must a CTA be transparent?**
+
+- A) Transparency avoids confusion and deceptive pressure.
+- B) To conceal the requested commitment.
+- C) To create false urgency.
+
+**Correct: A.** Transparency avoids confusion and deceptive pressure.
+
+**Review:** module 12, section 3.6 Calls to action (CTAs).
+
+**5. What belongs in an editorial calendar?**
+
+- A) Only dates without owners.
+- B) Date, channel, audience, goal, topic, owner, permissions, status, CTA, and learning.
+- C) Only the number of posts.
+
+**Correct: B.** Date, channel, audience, goal, topic, owner, permissions, status, CTA, and learning.
+
+**Review:** module 12, section 4.4 Editorial calendar.
+
+**6. What does CTR mean, and what caution does it require?**
+
+- A) Sales divided by costs.
+- B) Followers divided by posts.
+- C) CTR is clicks divided by impressions; check comparable definitions.
+
+**Correct: C.** CTR is clicks divided by impressions; check comparable definitions.
+
+**Review:** module 12, section 5.2 Useful metrics.
+
+**7. How should a sponsored collaboration be disclosed?**
+
+- A) Clearly disclose the relationship and benefit.
+- B) Hide the compensation.
+- C) Present it as an independent recommendation.
+
+**Correct: A.** Clearly disclose the relationship and benefit.
+
+**Review:** module 12, section 5.4 Advertising and transparency.
+
+**8. What should a person do before publishing AI-generated copy?**
+
+- A) Publish without reading.
+- B) Verify facts, rights, privacy, context, and tone.
+- C) Invent missing sources.
+
+**Correct: B.** Verify facts, rights, privacy, context, and tone.
+
+**Review:** module 12, section 5.6 Responsible use of AI in marketing.
+
+**9. Name three accessibility practices.**
+
+- A) Only color, sound, and animation.
+- B) Tiny text and undescribed links.
+- C) Contrast, alt text, captions, ordered headings, and plain language.
+
+**Correct: C.** Contrast, alt text, captions, ordered headings, and plain language.
+
+**Review:** module 12, section 6. Accessibility, inclusion, and rights.
+
+**10. Why does a publishing tool not guarantee rights to third-party content?**
+
+- A) Platform access does not replace rights-holder permission.
+- B) Because the platform transfers all rights automatically.
+- C) Because everything online is free to use.
+
+**Correct: A.** Platform access does not replace rights-holder permission.
+
+**Review:** module 12, section 6. Accessibility, inclusion, and rights.
 
 ## 10. POLO assessment rubric · 100 points
 
