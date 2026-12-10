@@ -145,13 +145,59 @@ Utiliza estas ocho filas completamente ficticias. El identificador AST-1003 apar
 
 ## 4. Autoevaluación
 
-1. ¿Se elimina un posible duplicado sin confirmar? **No.**
-2. ¿Se registra todo dato personal disponible? **No; solo lo necesario y autorizado.**
-3. ¿Quién autoriza una reasignación? **La función definida por la organización.**
-4. ¿Se borra el activo al retirarlo? **No; se conserva trazabilidad según política.**
-5. ¿Qué hacer con un campo sin confirmar? **Marcarlo pendiente.**
-6. ¿Debe el inventario ser público? **No; acceso por función y mínimo privilegio.**
+**1. ¿Se elimina un posible duplicado sin confirmar?**
+A) No.  
+B) Sí, se elimina la primera fila.  
+C) Sí, se fusionan por el nombre.
 
+**Correcta: A.** No.
+
+**Repasa:** módulo 15, escena 4 · Calidad de datos y duplicados.
+
+**2. ¿Se registra todo dato personal disponible?**
+A) Sí, toda la información disponible.  
+B) No; solo lo necesario y autorizado.  
+C) Solo si se publica después.
+
+**Correcta: B.** No; solo lo necesario y autorizado.
+
+**Repasa:** módulo 15, escena 6 · Inventario, seguridad y privacidad.
+
+**3. ¿Quién autoriza una reasignación?**
+A) Cualquier persona que consulte la tabla.  
+B) La persona que encuentre el equipo.  
+C) La función definida por la organización.
+
+**Correcta: C.** La función definida por la organización.
+
+**Repasa:** módulo 15, escena 3 · Ciclo de vida del activo.
+
+**4. ¿Se borra el activo al retirarlo?**
+A) No; se conserva trazabilidad según política.  
+B) Sí, se elimina todo el historial.  
+C) Sí, sin registrar el retiro.
+
+**Correcta: A.** No; se conserva trazabilidad según política.
+
+**Repasa:** módulo 15, escena 3 · Ciclo de vida del activo.
+
+**5. ¿Qué hacer con un campo sin confirmar?**
+A) Inventar un valor.  
+B) Marcarlo pendiente.  
+C) Marcarlo como confirmado.
+
+**Correcta: B.** Marcarlo pendiente.
+
+**Repasa:** módulo 15, escena 5 · Demostración con datos sintéticos.
+
+**6. ¿Debe el inventario ser público?**
+A) Sí, por enlace abierto.  
+B) Sí, con permiso de edición general.  
+C) No; acceso por función y mínimo privilegio.
+
+**Correcta: C.** No; acceso por función y mínimo privilegio.
+
+**Repasa:** módulo 15, escena 6 · Inventario, seguridad y privacidad.
 ## 5. Accesibilidad, privacidad y referencias
 
 - Entregar inventarios y bitácoras en formato compatible con lectores de pantalla, con encabezados estructurados, columnas identificadas y orden de lectura claro.
@@ -318,13 +364,59 @@ Use these eight fully fictional rows. The identifier AST-1003 appears with two d
 
 ## 4. Knowledge check
 
-1. Should a possible duplicate be deleted without confirmation? **No.**
-2. Should every available personal detail be recorded? **No; only what is necessary and authorized.**
-3. Who approves reassignment? **The role defined by the organization.**
-4. Is the asset record deleted when retired? **No; traceability is retained according to policy.**
-5. What do you do with an unconfirmed field? **Mark it pending.**
-6. Should the inventory be public? **No; access is role-based and follows least privilege.**
+**1. Should a possible duplicate be deleted without confirmation?**
+A) No.  
+B) Yes, delete the first row.  
+C) Yes, merge records by name.
 
+**Correct: A.** No.
+
+**Review:** module 15, scene 4 · Data quality and duplicates.
+
+**2. Should every available personal detail be recorded?**
+A) Yes, every available detail.  
+B) No; only what is necessary and authorized.  
+C) Only if published afterward.
+
+**Correct: B.** No; only what is necessary and authorized.
+
+**Review:** module 15, scene 6 · Inventory, security, and privacy.
+
+**3. Who approves reassignment?**
+A) Anyone viewing the table.  
+B) Whoever finds the device.  
+C) The role defined by the organization.
+
+**Correct: C.** The role defined by the organization.
+
+**Review:** module 15, scene 3 · Asset lifecycle.
+
+**4. Is the asset record deleted when retired?**
+A) No; traceability is retained according to policy.  
+B) Yes, delete all history.  
+C) Yes, without recording retirement.
+
+**Correct: A.** No; traceability is retained according to policy.
+
+**Review:** module 15, scene 3 · Asset lifecycle.
+
+**5. What do you do with an unconfirmed field?**
+A) Invent a value.  
+B) Mark it pending.  
+C) Mark it confirmed.
+
+**Correct: B.** Mark it pending.
+
+**Review:** module 15, scene 5 · Demonstration with synthetic data.
+
+**6. Should the inventory be public?**
+A) Yes, through an open link.  
+B) Yes, with universal editing permission.  
+C) No; access is role-based and follows least privilege.
+
+**Correct: C.** No; access is role-based and follows least privilege.
+
+**Review:** module 15, scene 6 · Inventory, security, and privacy.
 ## 5. Accessibility, privacy, and references
 
 - Provide inventories and change logs in a screen-reader-friendly format, with structured headings, identified columns, and a clear reading order.
