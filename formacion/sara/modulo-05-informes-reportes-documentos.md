@@ -198,6 +198,26 @@ Selecciona la respuesta más adecuada.
 
 **Clave de respuestas:** 1-A, 2-B, 3-B, 4-C, 5-A.
 
+**1. Correcta: A.** El informe presenta y analiza información; la propuesta plantea un plan o solución.
+
+**Repasa:** módulo 05, apartado Diferencias principales.
+
+**2. Correcta: B.** Identificarla como explicación posible pendiente de comprobación.
+
+**Repasa:** módulo 05, apartado 2.2 La diferencia entre evidencia y opinión.
+
+**3. Correcta: B.** Título, unidades, etiquetas y fuente o nota sobre el origen de los datos.
+
+**Repasa:** módulo 05, apartado 2.3 Cómo presentar datos y visualizaciones.
+
+**4. Correcta: C.** Identificarlos claramente como simulados.
+
+**Repasa:** módulo 05, apartado 2.3 Cómo presentar datos y visualizaciones.
+
+**5. Correcta: A.** Verificar el resumen contra el material original.
+
+**Repasa:** módulo 05, apartado 2.4 Fuentes y trazabilidad.
+
 ## 6. Rúbrica de evaluación de POLO · 100 puntos
 
 | Criterio | Puntos |
@@ -468,6 +488,26 @@ Choose the best answer.
    - C) Invent any missing reference.
 
 **Answer key:** 1-A, 2-B, 3-B, 4-C, 5-A.
+
+**1. Correct: A.** A report presents and analyzes information; a proposal presents a plan or solution.
+
+**Review:** module 05, section Main document types.
+
+**2. Correct: B.** As a possible explanation that still needs testing.
+
+**Review:** module 05, section 2.2 Evidence versus opinion.
+
+**3. Correct: B.** A title, units, labels, and a source or note about the data origin.
+
+**Review:** module 05, section 2.3 Presenting data and visualizations.
+
+**4. Correct: C.** Clearly label them as simulated.
+
+**Review:** module 05, section 2.3 Presenting data and visualizations.
+
+**5. Correct: A.** Verify the summary against the original material.
+
+**Review:** module 05, section 2.4 Sources and traceability.
 
 ## 6. POLO assessment rubric · 100 points
 
