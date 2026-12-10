@@ -145,17 +145,59 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 
 ## 4. Autoevaluación
 
-1. ¿Qué debe contener una actualización? **Estado confirmado y siguiente paso.**
+**1. ¿Qué debe contener una actualización?**
+
+- A) Una promesa sin comprobar.
+- B) Estado confirmado y siguiente paso.
+- C) Solo la fecha del mensaje.
+
+**Correcta: B.** Estado confirmado y siguiente paso.
+
    **Repasa:** módulo 14, escena 4 · Mensajes de actualización.
-2. ¿Se debe pedir una contraseña para diagnosticar? **No.**
+**2. ¿Se debe pedir una contraseña para diagnosticar?**
+
+- A) Sí, para probar el acceso.
+- B) No.
+- C) Sí, si se borra después.
+
+**Correcta: B.** No.
+
    **Repasa:** módulo 14, escena 3 · Solicitar información de forma segura.
-3. ¿Se cierra como resuelto sin verificar? **No.**
+**3. ¿Se cierra como resuelto sin verificar?**
+
+- A) Sí, cuando el ticket es antiguo.
+- B) No.
+- C) Sí, si la primera solución parece correcta.
+
+**Correcta: B.** No.
+
    **Repasa:** módulo 14, escena 5 · Confirmar la solución.
-4. ¿Qué hacer si el problema continúa? **Seguir el proceso de reapertura o continuidad.**
+**4. ¿Qué hacer si el problema continúa?**
+
+- A) Cerrar el ticket sin informar.
+- B) Seguir el proceso de reapertura o continuidad.
+- C) Descartar el reporte.
+
+**Correcta: B.** Seguir el proceso de reapertura o continuidad.
+
    **Repasa:** módulo 14, escena 7 · Cierre y reapertura.
-5. ¿Se debe prometer una hora no confirmada? **No.**
+**5. ¿Se debe prometer una hora no confirmada?**
+
+- A) Sí, para tranquilizar al usuario.
+- B) No.
+- C) Sí, si es una estimación inventada.
+
+**Correcta: B.** No.
+
    **Repasa:** módulo 14, escena 4 · Mensajes de actualización.
-6. ¿Cómo se mantiene la accesibilidad? **Lenguaje claro, estructura y alternativas de comunicación.**
+**6. ¿Cómo se mantiene la accesibilidad?**
+
+- A) Usar solo colores para comunicar estados.
+- B) Lenguaje claro, estructura y alternativas de comunicación.
+- C) Emplear términos técnicos sin explicar.
+
+**Correcta: B.** Lenguaje claro, estructura y alternativas de comunicación.
+
    **Repasa:** módulo 14, escena 8 · Accesibilidad y tono.
 
 ## 5. Accesibilidad, privacidad y referencias
@@ -327,17 +369,59 @@ For each, record actual status, next step, owner, message, missing information, 
 
 ## 4. Knowledge check
 
-1. What should an update contain? **Confirmed status and next step.**
+**1. What should an update contain?**
+
+- A) An unverified promise.
+- B) Confirmed status and next step.
+- C) Only the date of the message.
+
+**Correct: B.** Confirmed status and next step.
+
    **Review:** module 14, scene 4 · Status updates.
-2. Should you request a password for diagnosis? **No.**
+**2. Should you request a password for diagnosis?**
+
+- A) Yes, to test access.
+- B) No.
+- C) Yes, if deleted afterward.
+
+**Correct: B.** No.
+
    **Review:** module 14, scene 3 · Request information safely.
-3. Should a ticket be closed as resolved without verification? **No.**
+**3. Should a ticket be closed as resolved without verification?**
+
+- A) Yes, when the ticket is old.
+- B) No.
+- C) Yes, if the first fix seems correct.
+
+**Correct: B.** No.
+
    **Review:** module 14, scene 5 · Confirm the solution.
-4. What if the issue continues? **Follow the reopening or continuation process.**
+**4. What if the issue continues?**
+
+- A) Close the ticket without notice.
+- B) Follow the reopening or continuation process.
+- C) Dismiss the report.
+
+**Correct: B.** Follow the reopening or continuation process.
+
    **Review:** module 14, scene 7 · Closure and reopening.
-5. Should you promise an unconfirmed time? **No.**
+**5. Should you promise an unconfirmed time?**
+
+- A) Yes, to reassure the user.
+- B) No.
+- C) Yes, if it is a made-up estimate.
+
+**Correct: B.** No.
+
    **Review:** module 14, scene 4 · Status updates.
-6. How do you support accessibility? **Plain language, structure, and communication alternatives.**
+**6. How do you support accessibility?**
+
+- A) Use only colors to communicate statuses.
+- B) Plain language, structure, and communication alternatives.
+- C) Use unexplained technical terminology.
+
+**Correct: B.** Plain language, structure, and communication alternatives.
+
    **Review:** module 14, scene 8 · Accessibility and tone.
 
 ## 5. Accessibility, privacy, and references
