@@ -139,13 +139,59 @@ C. Proveedor externo: necesita lectura de una sola carpeta de pruebas durante 72
 
 ## 4. Autoevaluación
 
-1. ¿Quién decide la necesidad de negocio? **El responsable autorizado.**
-2. ¿Qué significa mínimo privilegio? **Solo el acceso necesario.**
-3. ¿Una persona debe aprobar su propia solicitud? **No, cuando la política exige separación.**
-4. ¿Se acumulan permisos tras un cambio de función? **No; se revisan y ajustan.**
-5. ¿Qué requiere un acceso temporal? **Alcance, aprobación, duración y expiración/revisión.**
-6. ¿Se ejecuta una solicitud incompleta? **No; queda pendiente.**
+**1. ¿Quién decide la necesidad de negocio?**
+A) Cualquier solicitante sin aprobación.  
+B) El responsable autorizado.  
+C) El soporte por intuición.
 
+**Correcta: B.** El responsable autorizado.
+
+**Repasa:** módulo 16, escena 7 · Casos de práctica.
+
+**2. ¿Qué significa mínimo privilegio?**
+A) Todos los permisos disponibles.  
+B) Permisos elevados permanentes.  
+C) Solo el acceso necesario.
+
+**Correcta: C.** Solo el acceso necesario.
+
+**Repasa:** módulo 16, escena 3 · Mínimo privilegio y segregación.
+
+**3. ¿Una persona debe aprobar su propia solicitud?**
+A) No, cuando la política exige separación.  
+B) Sí, siempre.  
+C) Sí, si tiene prisa.
+
+**Correcta: A.** No, cuando la política exige separación.
+
+**Repasa:** módulo 16, escena 4 · Solicitud y aprobación.
+
+**4. ¿Se acumulan permisos tras un cambio de función?**
+A) Sí, se conservan todos automáticamente.  
+B) No; se revisan y ajustan.  
+C) Sí, se copian los permisos de todo el equipo.
+
+**Correcta: B.** No; se revisan y ajustan.
+
+**Repasa:** módulo 16, escena 2 · Alta, cambio y baja.
+
+**5. ¿Qué requiere un acceso temporal?**
+A) Solo un nombre de usuario.  
+B) Acceso permanente sin revisión.  
+C) Alcance, aprobación, duración y expiración/revisión.
+
+**Correcta: C.** Alcance, aprobación, duración y expiración/revisión.
+
+**Repasa:** módulo 16, escena 7 · Casos de práctica.
+
+**6. ¿Se ejecuta una solicitud incompleta?**
+A) No; queda pendiente.  
+B) Sí, se inventan los datos.  
+C) Sí, se omite la aprobación.
+
+**Correcta: A.** No; queda pendiente.
+
+**Repasa:** módulo 16, escena 4 · Solicitud y aprobación.
 ## 5. Accesibilidad, privacidad y referencias
 
 - Entregar la matriz en formato compatible con lectores de pantalla, con encabezados estructurados, filas y columnas identificadas y orden de lectura claro.
@@ -305,13 +351,59 @@ C. External vendor: needs read-only access to one test folder for 72 hours. Requ
 
 ## 4. Knowledge check
 
-1. Who determines the business need? **The authorized owner.**
-2. What does least privilege mean? **Only the access needed.**
-3. Should a person approve their own request? **No, when policy requires separation.**
-4. Are permissions simply accumulated after a role change? **No; review and adjust them.**
-5. What does temporary access require? **Scope, approval, duration, and expiration/review.**
-6. Should an incomplete request be executed? **No; it remains pending.**
+**1. Who determines the business need?**
+A) Any requester without approval.  
+B) The authorized owner.  
+C) The support agent by intuition.
 
+**Correct: B.** The authorized owner.
+
+**Review:** module 16, scene 7 · Practice cases.
+
+**2. What does least privilege mean?**
+A) All available permissions.  
+B) Permanent elevated permissions.  
+C) Only the access needed.
+
+**Correct: C.** Only the access needed.
+
+**Review:** module 16, scene 3 · Least privilege and separation of duties.
+
+**3. Should a person approve their own request?**
+A) No, when policy requires separation.  
+B) Yes, always.  
+C) Yes, if in a hurry.
+
+**Correct: A.** No, when policy requires separation.
+
+**Review:** module 16, scene 4 · Request and approval.
+
+**4. Are permissions simply accumulated after a role change?**
+A) Yes, keep all automatically.  
+B) No; review and adjust them.  
+C) Yes, copy the whole team's permissions.
+
+**Correct: B.** No; review and adjust them.
+
+**Review:** module 16, scene 2 · Joiner, mover, and leaver processes.
+
+**5. What does temporary access require?**
+A) Only a username.  
+B) Permanent access without review.  
+C) Scope, approval, duration, and expiration/review.
+
+**Correct: C.** Scope, approval, duration, and expiration/review.
+
+**Review:** module 16, scene 7 · Practice cases.
+
+**6. Should an incomplete request be executed?**
+A) No; it remains pending.  
+B) Yes, invent missing details.  
+C) Yes, skip approval.
+
+**Correct: A.** No; it remains pending.
+
+**Review:** module 16, scene 4 · Request and approval.
 ## 5. Accessibility, privacy, and references
 
 - Provide the matrix in a screen-reader-friendly format, with structured headings, identified rows and columns, and a clear reading order.
