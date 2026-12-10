@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Severidad y prioridad siempre coinciden? No.
+**1. ¿Qué distingue severidad de prioridad?**
+
+- A) Impacto frente a urgencia y contexto.
+- B) Precio frente a idioma.
+- C) Ambos son siempre idénticos.
+
+**Correcta: A.** Impacto frente a urgencia y contexto.
+
+**Repasa:** módulo 13, apartado Caso original.
+
+**2. ¿Severidad y prioridad siempre coinciden?**
+
+- A) Sí, siempre.
+- B) No.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 13, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Do severity and priority always match? No.
+**1. What distinguishes severity from priority?**
+
+- A) Impact versus urgency and context.
+- B) Price versus language.
+- C) They are always identical.
+
+**Correct: A.** Impact versus urgency and context.
+
+**Review:** module 13, section Original case.
+
+**2. Do severity and priority always match?**
+
+- A) Yes, always.
+- B) No.
+- C) Yes, without checking the evidence.
+
+**Correct: B.** No.
+
+**Review:** module 13, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una herramienta automática detecta todas las barreras? No; se necesita evaluación complementaria.
+**1. ¿Qué mejora requiere el formulario que solo señala errores mediante color?**
+
+- A) Más colores sin texto.
+- B) Etiquetas y mensajes textuales de error.
+- C) Eliminar los mensajes.
+
+**Correcta: B.** Etiquetas y mensajes textuales de error.
+
+**Repasa:** módulo 11, apartado Caso original.
+
+**2. ¿Una herramienta automática detecta todas las barreras?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No; se necesita evaluación complementaria.
+
+**Correcta: C.** No; se necesita evaluación complementaria.
+
+**Repasa:** módulo 11, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does an automated tool detect every barrier? No; complementary evaluation is needed.
+**1. What improvement does a form that signals errors only by color require?**
+
+- A) More colors without text.
+- B) Labels and textual error messages.
+- C) Remove error messages.
+
+**Correct: B.** Labels and textual error messages.
+
+**Review:** module 11, section Original case.
+
+**2. Does an automated tool detect every barrier?**
+
+- A) Yes, always.
+- B) Yes, without checking the evidence.
+- C) No; complementary evaluation is needed.
+
+**Correct: C.** No; complementary evaluation is needed.
+
+**Review:** module 11, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Un botón dibujado demuestra una función implementada? No.
+**1. ¿Qué puede comprobarse en un botón dibujado sin interacción?**
+
+- A) La etiqueta, no la ejecución del pedido.
+- B) La finalización del pedido.
+- C) La transacción de pago.
+
+**Correcta: A.** La etiqueta, no la ejecución del pedido.
+
+**Repasa:** módulo 10, apartado Caso original.
+
+**2. ¿Un botón dibujado demuestra una función implementada?**
+
+- A) Sí, siempre.
+- B) No.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 10, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a drawn button prove a feature is implemented? No.
+**1. What can be checked in a drawn, noninteractive button?**
+
+- A) The label, not order execution.
+- B) Order completion.
+- C) The payment transaction.
+
+**Correct: A.** The label, not order execution.
+
+**Review:** module 10, section Original case.
+
+**2. Does a drawn button prove a feature is implemented?**
+
+- A) Yes, always.
+- B) No.
+- C) Yes, without checking the evidence.
+
+**Correct: B.** No.
+
+**Review:** module 10, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

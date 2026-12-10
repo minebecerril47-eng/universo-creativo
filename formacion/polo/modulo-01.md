@@ -23,7 +23,26 @@ Transforma «aprender programación» en un objetivo verificable: construir una 
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una entrega bonita demuestra funcionamiento? No; requiere evidencia pertinente.
+**1. ¿Qué evidencia debe incluir la guía de cinco pasos?**
+
+- A) Instrucciones, prueba y resultado observado.
+- B) Solo una portada.
+- C) Únicamente la afirmación del estudiante.
+
+**Correcta: A.** Instrucciones, prueba y resultado observado.
+
+**Repasa:** módulo 01, apartado Caso original.
+
+**2. ¿Una entrega bonita demuestra funcionamiento?**
+
+- A) Sí, siempre.
+- B) No; requiere evidencia pertinente.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No; requiere evidencia pertinente.
+
+**Repasa:** módulo 01, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +79,26 @@ Turn “learn programming” into a verifiable objective: build a function that 
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does an attractive submission demonstrate functionality? No; relevant evidence is required.
+**1. What evidence must the five-step guide include?**
+
+- A) Instructions, a test, and the observed outcome.
+- B) Only a cover.
+- C) Only the learner's assertion.
+
+**Correct: A.** Instructions, a test, and the observed outcome.
+
+**Review:** module 01, section Original case.
+
+**2. Does an attractive submission demonstrate functionality?**
+
+- A) Yes, always.
+- B) No; relevant evidence is required.
+- C) Yes, without checking the evidence.
+
+**Correct: B.** No; relevant evidence is required.
+
+**Review:** module 01, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

@@ -23,7 +23,26 @@ Crea una lista de seis comprobaciones para una propuesta bilingüe: alcance, ent
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Pendiente significa conforme? No; aún falta evidencia.
+**1. ¿Qué falta en la propuesta ficticia?**
+
+- A) El precio.
+- B) El plazo.
+- C) El alcance.
+
+**Correcta: B.** El plazo.
+
+**Repasa:** módulo 02, apartado Caso original.
+
+**2. ¿Pendiente significa conforme?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No; aún falta evidencia.
+
+**Correcta: C.** No; aún falta evidencia.
+
+**Repasa:** módulo 02, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +79,26 @@ Create six checks for a bilingual proposal: scope, deliverables, deadline, curre
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does pending mean pass? No; evidence is still missing.
+**1. What is missing from the fictional proposal?**
+
+- A) The price.
+- B) The deadline.
+- C) The scope.
+
+**Correct: B.** The deadline.
+
+**Review:** module 02, section Original case.
+
+**2. Does pending mean pass?**
+
+- A) Yes, always.
+- B) Yes, without checking the evidence.
+- C) No; evidence is still missing.
+
+**Correct: C.** No; evidence is still missing.
+
+**Review:** module 02, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

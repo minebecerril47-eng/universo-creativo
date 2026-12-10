@@ -23,7 +23,26 @@ Construye un tablero con ocho tareas, fechas simuladas, estado y bloqueo. Calcul
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Cuatro aprobadas de ocho equivalen a 75%? No, 50%.
+**1. ¿Qué porcentaje de tareas está aprobado si cuatro de ocho lo están?**
+
+- A) 75 %.
+- B) 50 %.
+- C) 100 %.
+
+**Correcta: B.** 50 %.
+
+**Repasa:** módulo 05, apartado Caso original.
+
+**2. ¿Cuatro aprobadas de ocho equivalen a 75%?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No, 50%.
+
+**Correcta: C.** No, 50%.
+
+**Repasa:** módulo 05, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +79,26 @@ Build a board with eight tasks, simulated dates, status, and blockers. Calculate
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Do four approved out of eight equal 75%? No, 50%.
+**1. What percentage of tasks is approved if four of eight are approved?**
+
+- A) 75%.
+- B) 50%.
+- C) 100%.
+
+**Correct: B.** 50%.
+
+**Review:** module 05, section Original case.
+
+**2. Do four approved out of eight equal 75%?**
+
+- A) Yes, always.
+- B) Yes, without checking the evidence.
+- C) No, 50%.
+
+**Correct: C.** No, 50%.
+
+**Review:** module 05, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

@@ -23,7 +23,26 @@ Redacta una fortaleza basada en evidencia y dos mejoras específicas para una gu
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿«Hazlo mejor» es suficiente? No; falta identificar una acción y criterio.
+**1. ¿Qué debe señalar la retroalimentación del paso 3?**
+
+- A) Una crítica a la persona.
+- B) Un elogio sin revisar el contenido.
+- C) El archivo que falta identificar, su impacto y la corrección necesaria.
+
+**Correcta: C.** El archivo que falta identificar, su impacto y la corrección necesaria.
+
+**Repasa:** módulo 06, apartado Caso original.
+
+**2. ¿«Hazlo mejor» es suficiente?**
+
+- A) No; falta identificar una acción y criterio.
+- B) Sí, siempre.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: A.** No; falta identificar una acción y criterio.
+
+**Repasa:** módulo 06, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +79,26 @@ Write one evidence-based strength and two specific improvements for an incomplet
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Is “do better” sufficient? No; it lacks an action and criterion.
+**1. What should feedback on step 3 identify?**
+
+- A) A personal criticism.
+- B) Praise without reviewing content.
+- C) The missing filename, its impact, and the required correction.
+
+**Correct: C.** The missing filename, its impact, and the required correction.
+
+**Review:** module 06, section Original case.
+
+**2. Is “do better” sufficient?**
+
+- A) No; it lacks an action and criterion.
+- B) Yes, always.
+- C) Yes, without checking the evidence.
+
+**Correct: A.** No; it lacks an action and criterion.
+
+**Review:** module 06, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

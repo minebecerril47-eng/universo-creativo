@@ -23,7 +23,26 @@ Elige una entrega ficticia de los módulos anteriores. Define objetivo, seis com
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Puede aprobarse sin una condición crítica demostrada? No; permanece pendiente o requiere corrección.
+**1. ¿Qué ocurre si falta una prueba obligatoria?**
+
+- A) La aprobación queda pendiente hasta contar con evidencia.
+- B) Se aprueba por la apariencia.
+- C) Se elimina el requisito sin justificación.
+
+**Correcta: A.** La aprobación queda pendiente hasta contar con evidencia.
+
+**Repasa:** módulo 07, apartado Caso original.
+
+**2. ¿Puede aprobarse sin una condición crítica demostrada?**
+
+- A) Sí, siempre.
+- B) No; permanece pendiente o requiere corrección.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No; permanece pendiente o requiere corrección.
+
+**Repasa:** módulo 07, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +79,26 @@ Choose a fictional submission from preceding modules. Define objective, six chec
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Can a submission pass without demonstrating a critical condition? No; it remains pending or requires revision.
+**1. What happens if a mandatory test is missing?**
+
+- A) Approval remains pending until evidence is available.
+- B) Approve based on appearance.
+- C) Remove the requirement without justification.
+
+**Correct: A.** Approval remains pending until evidence is available.
+
+**Review:** module 07, section Original case.
+
+**2. Can a submission pass without demonstrating a critical condition?**
+
+- A) Yes, always.
+- B) No; it remains pending or requires revision.
+- C) Yes, without checking the evidence.
+
+**Correct: B.** No; it remains pending or requires revision.
+
+**Review:** module 07, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

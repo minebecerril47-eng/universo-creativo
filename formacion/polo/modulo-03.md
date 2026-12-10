@@ -23,7 +23,36 @@ Diseña cuatro criterios con pesos 40, 30, 20 y 10 y cuatro niveles de logro con
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Qué suma deben tener los pesos? 100. ¿La nota sustituye una condición crítica? No.
+**1. ¿Qué nota ponderada obtiene el caso?**
+
+- A) 75 de 100.
+- B) 100 de 100.
+- C) 80 de 100.
+
+**Correcta: C.** 80 de 100.
+
+**Repasa:** módulo 03, apartado Caso original.
+
+**2. ¿Cuánto deben sumar los pesos de una rúbrica?**
+
+- A) 100.
+- B) 80.
+- C) 90.
+
+**Correcta: A.** 100.
+
+**Repasa:** módulo 03, apartado Fundamentos y objetivo.
+
+**3. ¿La nota sustituye una condición crítica?**
+
+- A) Sí, siempre.
+- B) No; debe cumplirse la condición crítica.
+- C) Sí, con cualquier puntuación superior a 75.
+
+**Correcta: B.** No; debe cumplirse la condición crítica.
+
+**Repasa:** módulo 03, apartado Taller guiado.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -60,7 +89,36 @@ Design four criteria weighted 40, 30, 20, and 10 and four achievement levels wit
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-What must weights total? 100. Does a score override a critical condition? No.
+**1. What weighted score does the case receive?**
+
+- A) 75 out of 100.
+- B) 100 out of 100.
+- C) 80 out of 100.
+
+**Correct: C.** 80 out of 100.
+
+**Review:** module 03, section Original case.
+
+**2. What must rubric weights sum to?**
+
+- A) 100.
+- B) 80.
+- C) 90.
+
+**Correct: A.** 100.
+
+**Review:** module 03, section Foundations and objective.
+
+**3. Does the score replace a critical condition?**
+
+- A) Yes, always.
+- B) No; the critical condition must be met.
+- C) Yes, with any score above 75.
+
+**Correct: B.** No; the critical condition must be met.
+
+**Review:** module 03, section Guided workshop.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

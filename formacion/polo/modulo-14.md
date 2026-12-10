@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Promediar elimina el desacuerdo de criterios? No; primero analiza su causa.
+**1. ¿Cuál es la diferencia entre notas de 70 y 85?**
+
+- A) 10 puntos.
+- B) 15 puntos.
+- C) 85 puntos.
+
+**Correcta: B.** 15 puntos.
+
+**Repasa:** módulo 14, apartado Caso original.
+
+**2. ¿Promediar elimina el desacuerdo de criterios?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No; primero analiza su causa.
+
+**Correcta: C.** No; primero analiza su causa.
+
+**Repasa:** módulo 14, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does averaging eliminate disagreement about criteria? No; first analyze the cause.
+**1. What is the difference between scores of 70 and 85?**
+
+- A) 10 points.
+- B) 15 points.
+- C) 85 points.
+
+**Correct: B.** 15 points.
+
+**Review:** module 14, section Original case.
+
+**2. Does averaging eliminate disagreement about criteria?**
+
+- A) Yes, always.
+- B) Yes, without checking the evidence.
+- C) No; first analyze the cause.
+
+**Correct: C.** No; first analyze the cause.
+
+**Review:** module 14, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

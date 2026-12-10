@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una guía sin faltas garantiza que funciona? No; requiere verificar sus pasos.
+**1. ¿Qué falta en el paso que indica abrir un archivo?**
+
+- A) Un color de fondo.
+- B) Nombre y ubicación del archivo.
+- C) El precio del documento.
+
+**Correcta: B.** Nombre y ubicación del archivo.
+
+**Repasa:** módulo 08, apartado Caso original.
+
+**2. ¿Una guía sin faltas garantiza que funciona?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No; requiere verificar sus pasos.
+
+**Correcta: C.** No; requiere verificar sus pasos.
+
+**Repasa:** módulo 08, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does an error-free spelling check guarantee the guide works? No; its steps need verification.
+**1. What is missing in the step that says to open a file?**
+
+- A) A background color.
+- B) The file name and location.
+- C) The document price.
+
+**Correct: B.** The file name and location.
+
+**Review:** module 08, section Original case.
+
+**2. Does an error-free spelling check guarantee the guide works?**
+
+- A) Yes, always.
+- B) Yes, without checking the evidence.
+- C) No; its steps need verification.
+
+**Correct: C.** No; its steps need verification.
+
+**Review:** module 08, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 
