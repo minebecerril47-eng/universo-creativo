@@ -78,11 +78,56 @@ Acordar por escrito: alcance, formato, idioma, fechas, revisiones, precio y mone
 Prepara tres muestras originales; una ficha de servicio con alcance y exclusiones; una propuesta bilingüe para un cliente ficticio; un presupuesto calculado; y una matriz de investigación de tres oportunidades reales consultadas por el estudiante. No es necesario contratar, pagar ni enviar solicitudes para realizar el ejercicio. Si una oportunidad no está disponible en tu país, registra esa limitación. Entrega también una lista de revisión de privacidad, derechos y accesibilidad.
 
 ## 8. Evaluación y POLO
-1. ¿Un proyecto ficticio puede presentarse como experiencia de un cliente real? No.
-2. ¿Remote garantiza contratación desde cualquier país? No.
-3. ¿Cuánto suman nueve horas a 20 USD/h? 180 USD.
-4. ¿Qué queda después de descontar hipotéticamente el 10 % de 180 USD? 162 USD antes de otros gastos.
-5. ¿Se puede compartir una muestra confidencial sin autorización? No.
+**1. ¿Un proyecto ficticio puede presentarse como experiencia de un cliente real?**
+
+- A) Sí, si el cliente ficticio parece real.
+- B) Sí, si no se incluye el nombre.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 20, apartado 3. Portafolio original.
+
+**2. ¿Remote garantiza contratación desde cualquier país?**
+
+- A) No.
+- B) Sí, sin restricciones geográficas.
+- C) Sí, si el anuncio está en inglés.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 20, apartado 5. Investigación de oportunidades internacionales.
+
+**3. ¿Cuánto suman nueve horas a 20 USD/h?**
+
+- A) 160 USD.
+- B) 180 USD.
+- C) 200 USD.
+
+**Correcta: B.** 180 USD.
+
+**Repasa:** módulo 20, apartado 6. Presupuesto y acuerdos.
+
+**4. ¿Qué queda después de descontar hipotéticamente el 10 % de 180 USD?**
+
+- A) 18 USD.
+- B) 198 USD.
+- C) 162 USD antes de otros gastos.
+
+**Correcta: C.** 162 USD antes de otros gastos.
+
+**Repasa:** módulo 20, apartado 6. Presupuesto y acuerdos.
+
+**5. ¿Se puede compartir una muestra confidencial sin autorización?**
+
+- A) No.
+- B) Sí, si sirve para conseguir empleo.
+- C) Sí, si se comparte por enlace público.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 20, apartado 3. Portafolio original.
+
 
 Rúbrica: definición del servicio 15; portafolio y evidencias 25; investigación de oportunidades 20; propuesta y presupuesto 20; ética, privacidad y accesibilidad 10; presentación bilingüe 10. Total 100.
 POLO comprueba cálculos, verifica la trazabilidad de los anuncios, distingue muestras de experiencia real, identifica una fortaleza y dos mejoras, y solicita una revisión antes de aprobar la entrega.
@@ -165,11 +210,56 @@ Agree in writing on scope, format, language, dates, revisions, price and currenc
 Prepare three original samples; a service description with scope and exclusions; a bilingual proposal for a fictional client; a calculated quote; and a research matrix of three real opportunities independently checked by the learner. No purchase, application, or payment is required to complete the exercise. If an opportunity is unavailable in your country, document that limitation. Submit a privacy, rights, and accessibility checklist.
 
 ## 8. Assessment and POLO
-1. Can a fictional project be presented as actual client experience? No.
-2. Does remote guarantee hiring from any country? No.
-3. What is nine hours at USD 20/hour? USD 180.
-4. What remains after a hypothetical 10% deduction from USD 180? USD 162 before other expenses.
-5. Can confidential samples be shared without authorization? No.
+**1. Can a fictional project be presented as actual client experience?**
+
+- A) Yes, if the fictional client looks real.
+- B) Yes, if the name is omitted.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 20, section 3. Original portfolio.
+
+**2. Does remote guarantee hiring from any country?**
+
+- A) No.
+- B) Yes, without geographic restrictions.
+- C) Yes, if the listing is in English.
+
+**Correct: A.** No.
+
+**Review:** module 20, section 5. Researching international opportunities.
+
+**3. What is nine hours at USD 20/hour?**
+
+- A) USD 160.
+- B) USD 180.
+- C) USD 200.
+
+**Correct: B.** USD 180.
+
+**Review:** module 20, section 6. Quotes and agreements.
+
+**4. What remains after a hypothetical 10% deduction from USD 180?**
+
+- A) USD 18.
+- B) USD 198.
+- C) USD 162 before other expenses.
+
+**Correct: C.** USD 162 before other expenses.
+
+**Review:** module 20, section 6. Quotes and agreements.
+
+**5. Can confidential samples be shared without authorization?**
+
+- A) No.
+- B) Yes, if it helps find work.
+- C) Yes, if shared through a public link.
+
+**Correct: A.** No.
+
+**Review:** module 20, section 3. Original portfolio.
+
 
 Rubric: service definition 15; portfolio and evidence 25; opportunity research 20; proposal and quote 20; ethics, privacy, and accessibility 10; bilingual presentation 10. Total 100.
 POLO checks calculations and listing traceability, distinguishes samples from actual experience, identifies one strength and two improvements, and requests revision before approving the submission.
