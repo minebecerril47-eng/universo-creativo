@@ -240,6 +240,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 1.** ¿Debes reutilizar la misma contraseña en varios servicios?
 - A) Sí, para recordarla mejor.
 - B) No; cada servicio debe tener una contraseña única.
+- C) Sí, si todas las cuentas usan nombres distintos.
 
 **Respuesta correcta:** B. Reutilizar una contraseña permite que la exposición de un servicio ponga en riesgo otros.
 
@@ -248,6 +249,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 2.** ¿Qué haces si recibes una solicitud MFA que no iniciaste?
 - A) La apruebas para que desaparezca.
 - B) La rechazas y sigues el procedimiento de seguridad.
+- C) Pedimos que alguien más la apruebe.
 
 **Respuesta correcta:** B. Una aprobación inesperada puede ser señal de intento de acceso.
 
@@ -256,6 +258,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 3.** Una persona que dice ser soporte te pide un código temporal. ¿Qué haces?
 - A) Se lo compartes.
 - B) No lo compartes y verificas por un canal oficial.
+- C) Lo escribes en un documento compartido.
 
 **Respuesta correcta:** B. Los códigos son secretos de autenticación.
 
@@ -264,6 +267,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 4.** ¿Un mensaje bien escrito siempre es legítimo?
 - A) Sí.
 - B) No; también puede ser un intento de phishing.
+- C) Sí, si incluye un logotipo conocido.
 
 **Respuesta correcta:** B. La ortografía no demuestra la autenticidad.
 
@@ -272,6 +276,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 5.** ¿Cómo verificas una alerta inesperada?
 - A) Abres el enlace del mensaje.
 - B) Entras directamente a la aplicación o dirección oficial conocida.
+- C) Confías en la alerta si tiene un diseño profesional.
 
 **Respuesta correcta:** B. Se evita depender del enlace recibido.
 
@@ -280,6 +285,7 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 **Pregunta 6.** Si crees que una cuenta laboral fue comprometida, ¿qué haces?
 - A) Lo ocultas y borras los mensajes.
 - B) Informas por el canal autorizado y sigues el proceso oficial de respuesta.
+- C) Esperas sin comunicarlo hasta tener certeza absoluta.
 
 **Respuesta correcta:** B. La notificación oportuna permite contener y revisar el incidente.
 
@@ -576,6 +582,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 1.** Should you reuse the same password across several services?
 - A) Yes, because it is easier to remember.
 - B) No; each service should have a unique password.
+- C) Yes, if all accounts have different usernames.
 
 **Correct answer: B.** Reusing a password can allow a breach at one service to put other accounts at risk.
 
@@ -584,6 +591,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 2.** What should you do if you receive an MFA request that you did not initiate?
 - A) Approve it so the notification goes away.
 - B) Deny it and follow the security procedure.
+- C) Ask someone else to approve it.
 
 **Correct answer: B.** An unexpected approval request may indicate an attempted sign-in.
 
@@ -592,6 +600,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 3.** Someone claiming to be support asks for a temporary code. What should you do?
 - A) Share it.
 - B) Do not share it; verify through an official channel.
+- C) Write it in a shared document.
 
 **Correct answer: B.** Codes are authentication secrets.
 
@@ -600,6 +609,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 4.** Is a well-written message always legitimate?
 - A) Yes.
 - B) No; it may still be a phishing attempt.
+- C) Yes, if it includes a familiar logo.
 
 **Correct answer: B.** Good spelling does not prove authenticity.
 
@@ -608,6 +618,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 5.** How should you verify an unexpected alert?
 - A) Open the link in the message.
 - B) Go directly to the known official app or website.
+- C) Trust the alert if it looks professional.
 
 **Correct answer: B.** This avoids relying on a link in the received message.
 
@@ -616,6 +627,7 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 **Question 6.** What should you do if you believe a work account has been compromised?
 - A) Hide it and delete the messages.
 - B) Report it through the authorized channel and follow the official response process.
+- C) Wait without reporting until you are completely certain.
 
 **Correct answer: B.** Prompt reporting helps the organization contain and investigate the incident.
 
