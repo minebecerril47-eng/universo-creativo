@@ -71,12 +71,20 @@ No inventes títulos, experiencia, clientes ni resultados. Si todavía estás ap
 1. ¿Qué debe lograr un texto profesional?  
    A) Utilizar palabras difíciles. B) Ayudar al lector a comprender y actuar. C) Ser lo más largo posible.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 01, apartado 2. Lección para el estudiante.
+
 2. Si una cifra no está confirmada, ¿qué haces?  
    A) La presentas como cierta. B) La eliminas o aclaras que falta verificar. C) Pides a la IA que la invente.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 01, apartado 2. Lección para el estudiante.
+
 3. ¿Quién responde por la versión final cuando se utiliza IA?  
    A) La herramienta. B) La persona que revisa y publica el texto. C) Nadie.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 01, apartado 4. IA y responsabilidad.
 
 ### 8. Rúbrica de POLO
 - Propósito y adecuación al público: 20 puntos.
@@ -166,12 +174,20 @@ Do not invent degrees, experience, clients or results. If you are still learning
 1. What should professional writing achieve?  
    A) Use difficult words. B) Help readers understand and act. C) Be as long as possible.  
    **Answer:** B.
+
+   **Review:** module 01, section 2. Student lesson.
+
 2. What should you do with an unverified figure?  
    A) Present it as true. B) Remove it or state that it needs verification. C) Ask AI to make one up.  
    **Answer:** B.
+
+   **Review:** module 01, section 2. Student lesson.
+
 3. Who is responsible for the final version when AI is used?  
    A) The tool. B) The person who reviews and publishes the text. C) Nobody.  
    **Answer:** B.
+
+   **Review:** module 01, section 4. AI and responsibility.
 
 ### 8. POLO assessment rubric
 - Purpose and audience fit: 20 points.
