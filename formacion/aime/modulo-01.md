@@ -22,7 +22,26 @@ Registra tres problemas, quién los experimenta, evidencia disponible y una preg
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Una idea atractiva prueba demanda? No; se necesita evidencia.
+**1. ¿Qué falta comprobar en el caso de los tres comercios?**
+
+- A) Si pagarían por ayuda con sus catálogos.
+- B) Que todos comprarán el servicio.
+- C) El número de ventas futuras garantizadas.
+
+**Correcta: A.** Si pagarían por ayuda con sus catálogos.
+
+**Repasa:** módulo 01, apartado Caso original de práctica.
+
+**2. ¿Una idea atractiva prueba demanda?**
+
+- A) Sí, en todos los casos.
+- B) No; se necesita evidencia.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No; se necesita evidencia.
+
+**Repasa:** módulo 01, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Record three problems, who experiences them, available evidence, and a question 
 | Result | Justified decision and limitations |
 
 ## Assessment
-Does an appealing idea prove demand? No; evidence is needed.
+**1. What remains to be verified in the three-shop case?**
+
+- A) Whether they would pay for help with catalogs.
+- B) That all will buy the service.
+- C) The number of guaranteed future sales.
+
+**Correct: A.** Whether they would pay for help with catalogs.
+
+**Review:** module 01, section Original practice case.
+
+**2. Does an appealing idea prove demand?**
+
+- A) Yes, in every case.
+- B) No; evidence is needed.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No; evidence is needed.
+
+**Review:** module 01, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

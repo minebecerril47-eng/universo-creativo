@@ -22,7 +22,26 @@ Calcula equilibrio si el precio baja a 90 y si el costo variable sube a 55 mante
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Cinco pedidos garantizan liquidez? No; el modelo no incorpora fechas de cobro.
+**1. ¿Cuál es el punto de equilibrio con precio 100, variable 40 y fijo 300?**
+
+- A) Tres pedidos.
+- B) Diez pedidos.
+- C) Cinco pedidos.
+
+**Correcta: C.** Cinco pedidos.
+
+**Repasa:** módulo 06, apartado Caso original de práctica.
+
+**2. ¿Cinco pedidos garantizan liquidez?**
+
+- A) No; el modelo no incorpora fechas de cobro.
+- B) Sí, en todos los casos.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: A.** No; el modelo no incorpora fechas de cobro.
+
+**Repasa:** módulo 06, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Calculate break-even if price falls to 90 and if variable cost rises to 55 while
 | Result | Justified decision and limitations |
 
 ## Assessment
-Do five orders guarantee liquidity? No; the model excludes payment timing.
+**1. What is the break-even point with price 100, variable cost 40, and fixed cost 300?**
+
+- A) Three orders.
+- B) Ten orders.
+- C) Five orders.
+
+**Correct: C.** Five orders.
+
+**Review:** module 06, section Original practice case.
+
+**2. Do five orders guarantee liquidity?**
+
+- A) No; the model excludes payment timing.
+- B) Yes, in every case.
+- C) Yes, without checking evidence.
+
+**Correct: A.** No; the model excludes payment timing.
+
+**Review:** module 06, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

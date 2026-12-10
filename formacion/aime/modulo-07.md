@@ -22,7 +22,26 @@ Diseña una muestra de bajo costo, tres tareas de prueba y una tabla de resultad
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Debes afirmar que una prueba fue realizada si no ocurrió? No.
+**1. ¿Qué comprueba el catálogo ficticio de tres productos?**
+
+- A) Si las personas encuentran precio y descripción.
+- B) Que el negocio tendrá ventas seguras.
+- C) Que todos los clientes pagarán.
+
+**Correcta: A.** Si las personas encuentran precio y descripción.
+
+**Repasa:** módulo 07, apartado Caso original de práctica.
+
+**2. ¿Debes afirmar que una prueba fue realizada si no ocurrió?**
+
+- A) Sí, en todos los casos.
+- B) No.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 07, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Design a low-cost sample, three test tasks, and an expected-versus-observed resu
 | Result | Justified decision and limitations |
 
 ## Assessment
-Should you claim a test occurred if it did not? No.
+**1. What does the fictional three-product catalog test?**
+
+- A) Whether people find prices and descriptions.
+- B) That sales are guaranteed.
+- C) That all customers will pay.
+
+**Correct: A.** Whether people find prices and descriptions.
+
+**Review:** module 07, section Original practice case.
+
+**2. Should you claim a test occurred if it did not?**
+
+- A) Yes, in every case.
+- B) No.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No.
+
+**Review:** module 07, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

@@ -22,7 +22,26 @@ Elabora tres escenarios de 5, 10 y 20 pedidos con los mismos supuestos. Calcula 
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Costo total de diez pedidos? 700 MXN ficticios.
+**1. ¿Cuál es el costo promedio por pedido con veinte pedidos?**
+
+- A) 70 MXN ficticios.
+- B) 55 MXN ficticios.
+- C) 100 MXN ficticios.
+
+**Correcta: B.** 55 MXN ficticios.
+
+**Repasa:** módulo 05, apartado Caso original de práctica.
+
+**2. ¿Costo total de diez pedidos?**
+
+- A) 300 MXN ficticios.
+- B) 400 MXN ficticios.
+- C) 700 MXN ficticios.
+
+**Correcta: C.** 700 MXN ficticios.
+
+**Repasa:** módulo 05, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Build scenarios of 5, 10, and 20 orders using the same assumptions. Calculate to
 | Result | Justified decision and limitations |
 
 ## Assessment
-Total cost for ten orders? Fictional MXN 700.
+**1. What is the average cost per order at twenty orders?**
+
+- A) A fictional MXN 70.
+- B) A fictional MXN 55.
+- C) A fictional MXN 100.
+
+**Correct: B.** A fictional MXN 55.
+
+**Review:** module 05, section Original practice case.
+
+**2. Total cost for ten orders?**
+
+- A) A fictional MXN 300.
+- B) A fictional MXN 400.
+- C) Fictional MXN 700.
+
+**Correct: C.** Fictional MXN 700.
+
+**Review:** module 05, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

@@ -22,7 +22,26 @@ Prepara cinco preguntas neutrales y una matriz de tres alternativas con fuentes.
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Interés declarado equivale a compra? No.
+**1. ¿Qué demuestra la respuesta de cuatro de cinco personas?**
+
+- A) Interés declarado en el ejercicio, no compras.
+- B) Conversión comercial real del 80%.
+- C) Ventas garantizadas a cuatro clientes.
+
+**Correcta: A.** Interés declarado en el ejercicio, no compras.
+
+**Repasa:** módulo 04, apartado Caso original de práctica.
+
+**2. ¿Interés declarado equivale a compra?**
+
+- A) Sí, en todos los casos.
+- B) No.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 04, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Prepare five neutral questions and a three-alternative matrix with sources. Iden
 | Result | Justified decision and limitations |
 
 ## Assessment
-Does stated interest equal a purchase? No.
+**1. What does the response of four out of five people demonstrate?**
+
+- A) Stated interest in the exercise, not purchases.
+- B) An actual 80% sales conversion.
+- C) Guaranteed sales to four customers.
+
+**Correct: A.** Stated interest in the exercise, not purchases.
+
+**Review:** module 04, section Original practice case.
+
+**2. Does stated interest equal a purchase?**
+
+- A) Yes, in every case.
+- B) No.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No.
+
+**Review:** module 04, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

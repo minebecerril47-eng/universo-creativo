@@ -22,7 +22,26 @@ Crea dos fichas de segmento y compara necesidad, frecuencia, acceso y capacidad 
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿El usuario siempre paga? No; comprador y usuario pueden ser distintos.
+**1. ¿Por qué comparar comercios y talleres?**
+
+- A) Todos necesitan idéntico servicio.
+- B) Sus necesidades de actualización pueden diferir.
+- C) El usuario siempre es el comprador.
+
+**Correcta: B.** Sus necesidades de actualización pueden diferir.
+
+**Repasa:** módulo 02, apartado Caso original de práctica.
+
+**2. ¿El usuario siempre paga?**
+
+- A) Sí, en todos los casos.
+- B) Sí, sin comprobar la evidencia.
+- C) No; comprador y usuario pueden ser distintos.
+
+**Correcta: C.** No; comprador y usuario pueden ser distintos.
+
+**Repasa:** módulo 02, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Create two segment profiles and compare need, frequency, access, and ability to 
 | Result | Justified decision and limitations |
 
 ## Assessment
-Does the user always pay? No; buyers and users can differ.
+**1. Why compare shops and workshops?**
+
+- A) All need an identical service.
+- B) Their update needs may differ.
+- C) The user is always the buyer.
+
+**Correct: B.** Their update needs may differ.
+
+**Review:** module 02, section Original practice case.
+
+**2. Does the user always pay?**
+
+- A) Yes, in every case.
+- B) Yes, without checking evidence.
+- C) No; buyers and users can differ.
+
+**Correct: C.** No; buyers and users can differ.
+
+**Review:** module 02, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 

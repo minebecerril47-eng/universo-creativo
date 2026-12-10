@@ -22,7 +22,26 @@ Compara hacerlo internamente, contratar un servicio o usar una plantilla. Redact
 | Resultado | Decisión justificada y límites |
 
 ## Evaluación
-¿Una promesa de ventas sin datos es aceptable? No.
+**1. ¿Qué ofrece la propuesta ficticia?**
+
+- A) Duplicar ventas garantizadas.
+- B) Obtener veinte clientes nuevos.
+- C) Organizar veinte fichas en una plantilla editable.
+
+**Correcta: C.** Organizar veinte fichas en una plantilla editable.
+
+**Repasa:** módulo 03, apartado Caso original de práctica.
+
+**2. ¿Una promesa de ventas sin datos es aceptable?**
+
+- A) No.
+- B) Sí, en todos los casos.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 03, apartado Objetivo y fundamentos / Caso original de práctica.
+
 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
@@ -60,7 +79,26 @@ Compare doing the task internally, hiring a service, or using a template. Write 
 | Result | Justified decision and limitations |
 
 ## Assessment
-Is a sales promise without evidence acceptable? No.
+**1. What does the fictional proposal offer?**
+
+- A) Guarantee double sales.
+- B) Acquire twenty new customers.
+- C) Organize twenty product listings in an editable template.
+
+**Correct: C.** Organize twenty product listings in an editable template.
+
+**Review:** module 03, section Original practice case.
+
+**2. Is a sales promise without evidence acceptable?**
+
+- A) No.
+- B) Yes, in every case.
+- C) Yes, without checking evidence.
+
+**Correct: A.** No.
+
+**Review:** module 03, section Objective and foundations / Original practice case.
+
 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
