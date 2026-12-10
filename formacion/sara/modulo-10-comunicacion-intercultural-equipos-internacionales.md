@@ -288,25 +288,85 @@ Correo, actualización asincrónica, diálogo de aclaración y agenda accesible.
 
 ## 8. Evaluación
 
-Responde con tus palabras:
-1. ¿Por qué no debemos asumir que todas las personas de un país se comunican igual?
-2. ¿Qué información debe incluir una fecha de reunión internacional?
-3. ¿Cuándo conviene usar correo, chat, videollamada o documento compartido?
-4. ¿Qué elementos debe incluir una actualización asincrónica?
-5. ¿Cómo aclaras una expresión ambigua sin culpar a nadie?
-6. ¿Qué haces si la traducción automática produce una frase dudosa?
-7. Menciona tres medidas de accesibilidad para una reunión remota.
-8. ¿Por qué no se debe grabar o compartir información sin autorización?
+**1. ¿Por qué no debemos asumir que todas las personas de un país se comunican igual?**
 
-### Clave orientativa
-1. Porque las personas tienen experiencias y preferencias individuales; la nacionalidad no determina su conducta.
-2. Fecha completa, hora y zona horaria explícita.
-3. Según complejidad, urgencia, necesidad de registro y participación.
-4. Avances, próximos pasos, bloqueos, decisiones, responsables y fechas.
-5. Explicar qué se entendió, preguntar qué quiso decir y confirmar una definición compartida.
-6. Revisar el sentido, pedir aclaración y no enviar la frase hasta verificarla.
-7. Subtítulos, agenda anticipada, documentos estructurados, contraste y resumen escrito.
-8. Por privacidad, consentimiento, seguridad y posibles obligaciones legales o contractuales.
+- A) Porque la nacionalidad determina el tono exacto.
+- B) Porque las personas tienen experiencias y preferencias individuales; la nacionalidad no determina su conducta.
+- C) Porque todos prefieren el mismo canal.
+
+**Correcta: B.** Porque las personas tienen experiencias y preferencias individuales; la nacionalidad no determina su conducta.
+
+**Repasa:** módulo 10, apartado 3.1 Cultura no es una etiqueta.
+
+**2. ¿Qué información debe incluir una fecha de reunión internacional?**
+
+- A) Solo el día de la semana.
+- B) Solo la hora local sin indicar lugar.
+- C) Fecha completa, hora y zona horaria explícita.
+
+**Correcta: C.** Fecha completa, hora y zona horaria explícita.
+
+**Repasa:** módulo 10, apartado 4.3 Zonas horarias y calendario.
+
+**3. ¿Cuándo conviene usar correo, chat, videollamada o documento compartido?**
+
+- A) Según complejidad, urgencia, necesidad de registro y participación.
+- B) Siempre videollamada.
+- C) Siempre chat, aunque haga falta registro formal.
+
+**Correcta: A.** Según complejidad, urgencia, necesidad de registro y participación.
+
+**Repasa:** módulo 10, apartado 4.1 Elegir el canal correcto.
+
+**4. ¿Qué elementos debe incluir una actualización asincrónica?**
+
+- A) Solo un saludo.
+- B) Avances, próximos pasos, bloqueos, decisiones, responsables y fechas.
+- C) Solo tareas terminadas sin responsables.
+
+**Correcta: B.** Avances, próximos pasos, bloqueos, decisiones, responsables y fechas.
+
+**Repasa:** módulo 10, apartado 4.2 Trabajo asincrónico.
+
+**5. ¿Cómo aclaras una expresión ambigua sin culpar a nadie?**
+
+- A) Atribuir el error a la nacionalidad.
+- B) Elegir un significado sin consultar.
+- C) Explicar qué se entendió, preguntar qué quiso decir y confirmar una definición compartida.
+
+**Correcta: C.** Explicar qué se entendió, preguntar qué quiso decir y confirmar una definición compartida.
+
+**Repasa:** módulo 10, apartado 5.1 Método para aclarar un malentendido.
+
+**6. ¿Qué haces si la traducción automática produce una frase dudosa?**
+
+- A) Revisar el sentido, pedir aclaración y no enviar la frase hasta verificarla.
+- B) Enviarla sin revisión.
+- C) Sustituir los datos por otros inventados.
+
+**Correcta: A.** Revisar el sentido, pedir aclaración y no enviar la frase hasta verificarla.
+
+**Repasa:** módulo 10, apartado 5.2 Cuando el idioma dificulta el trabajo.
+
+**7. Menciona tres medidas de accesibilidad para una reunión remota.**
+
+- A) Solo sonido y colores.
+- B) Subtítulos, agenda anticipada, documentos estructurados, contraste y resumen escrito.
+- C) Texto diminuto, sin agenda ni subtítulos.
+
+**Correcta: B.** Subtítulos, agenda anticipada, documentos estructurados, contraste y resumen escrito.
+
+**Repasa:** módulo 10, apartado 5.3 Inclusión y accesibilidad.
+
+**8. ¿Por qué no se debe grabar o compartir información sin autorización?**
+
+- A) Porque toda reunión debe hacerse pública.
+- B) Porque la grabación sustituye el consentimiento.
+- C) Por privacidad, consentimiento, seguridad y posibles obligaciones legales o contractuales.
+
+**Correcta: C.** Por privacidad, consentimiento, seguridad y posibles obligaciones legales o contractuales.
+
+**Repasa:** módulo 10, apartado 5.4 Confidencialidad, seguridad y derechos.
 
 ## 9. Rúbrica de POLO · 100 puntos
 
@@ -628,25 +688,85 @@ Email, asynchronous update, clarification dialogue, and accessible agenda. Use f
 
 ## 8. Assessment
 
-Answer in your own words:
-1. Why should we not assume that everyone from one country communicates in the same way?
-2. What information should an international meeting date include?
-3. When is email, chat, video calling, or a shared document appropriate?
-4. What should an asynchronous update include?
-5. How do you clarify an ambiguous phrase without blaming anyone?
-6. What do you do if machine translation produces a questionable sentence?
-7. Name three accessibility measures for a remote meeting.
-8. Why should information not be recorded or shared without permission?
+**1. Why should we not assume that everyone from one country communicates in the same way?**
 
-### Suggested answer key
-1. People have individual experiences and preferences; nationality does not determine behavior.
-2. Full date, time, and explicit time zone.
-3. According to complexity, urgency, record requirements, and participation needs.
-4. Progress, next steps, blockers, decisions, owners, and dates.
-5. Explain what you understood, ask what was meant, and confirm a shared definition.
-6. Review the meaning, ask for clarification, and verify before sending.
-7. Captions, advance agenda, structured documents, contrast, and written summary.
-8. Because of privacy, consent, security, and possible legal or contractual obligations.
+- A) Because nationality determines the exact tone.
+- B) People have individual experiences and preferences; nationality does not determine behavior.
+- C) Because everyone prefers the same channel.
+
+**Correct: B.** People have individual experiences and preferences; nationality does not determine behavior.
+
+**Review:** module 10, section 3.1 Culture is not a label.
+
+**2. What information should an international meeting date include?**
+
+- A) Only the weekday.
+- B) Only the local time without a location.
+- C) Full date, time, and explicit time zone.
+
+**Correct: C.** Full date, time, and explicit time zone.
+
+**Review:** module 10, section 4.3 Time zones and calendars.
+
+**3. When is email, chat, video calling, or a shared document appropriate?**
+
+- A) According to complexity, urgency, record requirements, and participation needs.
+- B) Always video calls.
+- C) Always chat, even if a formal record is needed.
+
+**Correct: A.** According to complexity, urgency, record requirements, and participation needs.
+
+**Review:** module 10, section 4.1 Choose the right channel.
+
+**4. What should an asynchronous update include?**
+
+- A) Only a greeting.
+- B) Progress, next steps, blockers, decisions, owners, and dates.
+- C) Only completed tasks without owners.
+
+**Correct: B.** Progress, next steps, blockers, decisions, owners, and dates.
+
+**Review:** module 10, section 4.2 Asynchronous work.
+
+**5. How do you clarify an ambiguous phrase without blaming anyone?**
+
+- A) Blame nationality.
+- B) Choose a meaning without checking.
+- C) Explain what you understood, ask what was meant, and confirm a shared definition.
+
+**Correct: C.** Explain what you understood, ask what was meant, and confirm a shared definition.
+
+**Review:** module 10, section 5.1 A method for clarifying misunderstandings.
+
+**6. What do you do if machine translation produces a questionable sentence?**
+
+- A) Review the meaning, ask for clarification, and verify before sending.
+- B) Send it without review.
+- C) Replace the facts with invented ones.
+
+**Correct: A.** Review the meaning, ask for clarification, and verify before sending.
+
+**Review:** module 10, section 5.2 When language makes work difficult.
+
+**7. Name three accessibility measures for a remote meeting.**
+
+- A) Sound and colors only.
+- B) Captions, advance agenda, structured documents, contrast, and written summary.
+- C) Tiny text, no agenda or captions.
+
+**Correct: B.** Captions, advance agenda, structured documents, contrast, and written summary.
+
+**Review:** module 10, section 5.3 Inclusion and accessibility.
+
+**8. Why should information not be recorded or shared without permission?**
+
+- A) Because every meeting must be public.
+- B) Because recording replaces consent.
+- C) Because of privacy, consent, security, and possible legal or contractual obligations.
+
+**Correct: C.** Because of privacy, consent, security, and possible legal or contractual obligations.
+
+**Review:** module 10, section 5.4 Confidentiality, security, and rights.
 
 ## 9. POLO assessment rubric · 100 points
 
