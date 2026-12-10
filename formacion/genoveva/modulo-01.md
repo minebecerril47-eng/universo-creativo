@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿Qué delimita una pregunta investigable?**
+
+- A) Población, contexto, periodo y resultado de interés.
+- B) Solo el título.
+- C) La conclusión antes de investigar.
+
+**Correcta: A.** Población, contexto, periodo y resultado de interés.
+
+**Repasa:** módulo 01, apartado Fundamentos.
+
+**2. ¿Qué permite describir el caso de cinco voluntarios?**
+
+- A) Las dificultades de toda la población.
+- B) Las dificultades de esa muestra pequeña.
+- C) La causa de todos los problemas de organización.
+
+**Correcta: B.** Las dificultades de esa muestra pequeña.
+
+**Repasa:** módulo 01, apartado Caso original.
+
+**3. ¿Qué debes definir después de elegir una pregunta?**
+
+- A) El resultado sin buscar evidencia.
+- B) Solo el nombre del archivo.
+- C) Alcance, criterios de exclusión y evidencia necesaria.
+
+**Correcta: C.** Alcance, criterios de exclusión y evidencia necesaria.
+
+**Repasa:** módulo 01, apartado Taller guiado.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) No; debe limitarse al respaldo disponible.
+- B) Sí, si suena convincente.
+- C) Sí, si faltan datos.
+
+**Correcta: A.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 01, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. What does a researchable question define?**
+
+- A) Population, context, time period, and outcome of interest.
+- B) Only the title.
+- C) The conclusion before research.
+
+**Correct: A.** Population, context, time period, and outcome of interest.
+
+**Review:** module 01, section Foundations.
+
+**2. What can the five-volunteer case describe?**
+
+- A) The difficulties of the entire population.
+- B) The difficulties of that small sample.
+- C) The cause of all organization problems.
+
+**Correct: B.** The difficulties of that small sample.
+
+**Review:** module 01, section Original case.
+
+**3. What should you define after selecting a question?**
+
+- A) The result without seeking evidence.
+- B) Only the filename.
+- C) Scope, exclusion criteria, and evidence needed.
+
+**Correct: C.** Scope, exclusion criteria, and evidence needed.
+
+**Review:** module 01, section Guided workshop.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) No; it must be limited to the available support.
+- B) Yes, if it sounds convincing.
+- C) Yes, if data is missing.
+
+**Correct: A.** No; it must be limited to the available support.
+
+**Review:** module 01, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
