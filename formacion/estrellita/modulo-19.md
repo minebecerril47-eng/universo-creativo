@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué hacer con los casos que no se ejecutaron?**
+
+- A) Marcarlos exitosos.
+- B) Conservarlos como pendientes.
+- C) Eliminarlos del registro sin explicación.
+
+**Correcta: B.** Conservarlos como pendientes.
+
+**Repasa:** módulo 19, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Qué requiere una corrección?**
+
+- A) Solo cambiar el nombre de versión.
+- B) Ignorar el resultado observado.
+- C) Repetir las pruebas afectadas.
+
+**Correcta: C.** Repetir las pruebas afectadas.
+
+**Repasa:** módulo 19, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What should happen to cases that were not executed?**
+
+- A) Mark them successful.
+- B) Keep them pending.
+- C) Remove them without explanation.
+
+**Correct: B.** Keep them pending.
+
+**Review:** module 19, section Guided workshop: ESCORZALUZ.
+
+**2. What does a fix require?**
+
+- A) Only change the version name.
+- B) Ignore the observed result.
+- C) Repeat affected tests.
+
+**Correct: C.** Repeat affected tests.
+
+**Review:** module 19, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

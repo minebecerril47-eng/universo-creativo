@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Cuántos FPS corresponden a 40 ms por fotograma uniforme?**
+
+- A) 25 FPS.
+- B) 50 FPS.
+- C) 100 FPS.
+
+**Correcta: A.** 25 FPS.
+
+**Repasa:** módulo 18, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Qué debe hacerse antes de optimizar?**
+
+- A) Cambiar todo sin medir.
+- B) Medir el rendimiento.
+- C) Declarar que la mejora funcionó.
+
+**Correcta: B.** Medir el rendimiento.
+
+**Repasa:** módulo 18, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. How many FPS correspond to 40 ms per uniform frame?**
+
+- A) 25 FPS.
+- B) 50 FPS.
+- C) 100 FPS.
+
+**Correct: A.** 25 FPS.
+
+**Review:** module 18, section Guided workshop: ESCORZALUZ.
+
+**2. What should be done before optimizing?**
+
+- A) Change everything without measuring.
+- B) Measure performance.
+- C) Declare the improvement successful.
+
+**Correct: B.** Measure performance.
+
+**Review:** module 18, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

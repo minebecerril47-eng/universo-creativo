@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué debe integrar el proyecto final?**
+
+- A) Menú, nivel, tres semillas únicas, salida condicionada y reinicio.
+- B) Solo una imagen de portada.
+- C) Una pantalla de victoria sin partida.
+
+**Correcta: A.** Menú, nivel, tres semillas únicas, salida condicionada y reinicio.
+
+**Repasa:** módulo 21, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Cuándo puede presentarse como juego ejecutable?**
+
+- A) Cuando exista un dibujo.
+- B) Cuando se haya implementado y comprobado su funcionamiento.
+- C) Cuando se haya redactado el concepto.
+
+**Correcta: B.** Cuando se haya implementado y comprobado su funcionamiento.
+
+**Repasa:** módulo 21, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What must the capstone integrate?**
+
+- A) Menu, level, three unique seeds, conditional exit, and reset.
+- B) Only a cover image.
+- C) A victory screen without gameplay.
+
+**Correct: A.** Menu, level, three unique seeds, conditional exit, and reset.
+
+**Review:** module 21, section Guided workshop: ESCORZALUZ.
+
+**2. When can it be presented as an executable game?**
+
+- A) When there is a drawing.
+- B) When it has been implemented and its operation verified.
+- C) When the concept is written.
+
+**Correct: B.** When it has been implemented and its operation verified.
+
+**Review:** module 21, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

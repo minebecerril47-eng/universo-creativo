@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Cuál de los casos debe rechazarse al validar el guardado?**
+
+- A) Nivel 2 y tres semillas.
+- B) Semillas negativas.
+- C) Un guardado válido.
+
+**Correcta: B.** Semillas negativas.
+
+**Repasa:** módulo 16, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Qué revisar antes de restaurar?**
+
+- A) Solo el nombre del archivo.
+- B) Solo el tamaño de la ventana.
+- C) Estructura, versión y dominio de valores.
+
+**Correcta: C.** Estructura, versión y dominio de valores.
+
+**Repasa:** módulo 16, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. Which case must be rejected when validating a save?**
+
+- A) Level 2 and three seeds.
+- B) Negative seeds.
+- C) A valid save.
+
+**Correct: B.** Negative seeds.
+
+**Review:** module 16, section Guided workshop: ESCORZALUZ.
+
+**2. What should be checked before restoring?**
+
+- A) Only the filename.
+- B) Only window size.
+- C) Structure, version, and value domain.
+
+**Correct: C.** Structure, version, and value domain.
+
+**Review:** module 16, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

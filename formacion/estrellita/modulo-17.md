@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué variante adicional favorece distintas necesidades de acceso?**
+
+- A) Un límite obligatorio de 10 segundos.
+- B) Eliminar los controles.
+- C) Una opción sin límite de tiempo.
+
+**Correcta: C.** Una opción sin límite de tiempo.
+
+**Repasa:** módulo 17, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Cómo comparar ajustes de dificultad?**
+
+- A) Cambiar una variable a la vez cuando sea viable.
+- B) Cambiar todos los elementos simultáneamente.
+- C) Inventar resultados de jugadores.
+
+**Correcta: A.** Cambiar una variable a la vez cuando sea viable.
+
+**Repasa:** módulo 17, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. Which additional variant supports different access needs?**
+
+- A) A mandatory 10-second limit.
+- B) Remove the controls.
+- C) An option with no time limit.
+
+**Correct: C.** An option with no time limit.
+
+**Review:** module 17, section Guided workshop: ESCORZALUZ.
+
+**2. How should difficulty adjustments be compared?**
+
+- A) Change one variable at a time when feasible.
+- B) Change every element simultaneously.
+- C) Invent player results.
+
+**Correct: A.** Change one variable at a time when feasible.
+
+**Review:** module 17, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

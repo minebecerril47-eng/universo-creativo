@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué conteos produce la secuencia A,A,B,C?**
+
+- A) 1, 1, 2, 3.
+- B) 1, 2, 3, 4.
+- C) 0, 0, 1, 2.
+
+**Correcta: A.** 1, 1, 2, 3.
+
+**Repasa:** módulo 15, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿El HUD debe ser la única fuente del estado?**
+
+- A) Sí, siempre.
+- B) No; presenta el estado de otros componentes.
+- C) Sí, porque contiene el contador.
+
+**Correcta: B.** No; presenta el estado de otros componentes.
+
+**Repasa:** módulo 15, apartado Fundamentos.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What counts does sequence A,A,B,C produce?**
+
+- A) 1, 1, 2, 3.
+- B) 1, 2, 3, 4.
+- C) 0, 0, 1, 2.
+
+**Correct: A.** 1, 1, 2, 3.
+
+**Review:** module 15, section Guided workshop: ESCORZALUZ.
+
+**2. Should the HUD be the only source of game state?**
+
+- A) Yes, always.
+- B) No; it displays state from other components.
+- C) Yes, because it contains the counter.
+
+**Correct: B.** No; it displays state from other components.
+
+**Review:** module 15, section Foundations.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script
