@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Una fuente pertinente a un tema prueba todas sus afirmaciones? No. Justifica la respuesta con el caso.
+**1. ¿Qué debe acompañar cada afirmación?**
+
+- A) Solo una URL.
+- B) Fuente identificable, ubicación, fecha y respaldo.
+- C) Una opinión sin registro.
+
+**Correcta: B.** Fuente identificable, ubicación, fecha y respaldo.
+
+**Repasa:** módulo 09, apartado Fundamentos.
+
+**2. ¿Una captura de dos archivos demuestra uniformidad de ocho?**
+
+- A) Sí, siempre.
+- B) Sí, si son del mismo proyecto.
+- C) No; solo respalda lo observado en esos dos.
+
+**Correcta: C.** No; solo respalda lo observado en esos dos.
+
+**Repasa:** módulo 09, apartado Caso original.
+
+**Reflexión:** ¿Una fuente pertinente a un tema prueba todas sus afirmaciones? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does a relevant source establish every claim about a topic? No. Justify your answer using the case.
+**1. What should accompany each claim?**
+
+- A) Only a URL.
+- B) Identifiable source, location, date, and support.
+- C) An unrecorded opinion.
+
+**Correct: B.** Identifiable source, location, date, and support.
+
+**Review:** module 09, section Foundations.
+
+**2. Does a screenshot of two files establish consistency across eight?**
+
+- A) Yes, always.
+- B) Yes, if they belong to the same project.
+- C) No; it supports only what was observed in those two.
+
+**Correct: C.** No; it supports only what was observed in those two.
+
+**Review:** module 09, section Original case.
+
+**Reflection:** Does a relevant source establish every claim about a topic? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

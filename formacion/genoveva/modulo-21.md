@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Un dossier académico equivale a investigación certificada? No. Justifica la respuesta con el caso.
+**1. ¿Qué distingue una conclusión del proyecto final?**
+
+- A) No necesita fuentes.
+- B) Puede rastrearse a evidencia y distingue hechos de simulaciones.
+- C) Debe ser siempre definitiva.
+
+**Correcta: B.** Puede rastrearse a evidencia y distingue hechos de simulaciones.
+
+**Repasa:** módulo 21, apartado Fundamentos.
+
+**2. ¿Cuándo registrar los tiempos de recuperación?**
+
+- A) Aunque no se midieran.
+- B) Solo si son favorables.
+- C) Si se midieron.
+
+**Correcta: C.** Si se midieron.
+
+**Repasa:** módulo 21, apartado Caso original.
+
+**Reflexión:** ¿Un dossier académico equivale a investigación certificada? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does an academic dossier equal certified research? No. Justify your answer using the case.
+**1. What distinguishes a conclusion in the final project?**
+
+- A) It needs no sources.
+- B) It is traceable to evidence and distinguishes facts from simulations.
+- C) It must always be final.
+
+**Correct: B.** It is traceable to evidence and distinguishes facts from simulations.
+
+**Review:** module 21, section Foundations.
+
+**2. When should retrieval times be recorded?**
+
+- A) Even if they were not measured.
+- B) Only if favorable.
+- C) If they were measured.
+
+**Correct: C.** If they were measured.
+
+**Review:** module 21, section Original case.
+
+**Reflection:** Does an academic dossier equal certified research? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

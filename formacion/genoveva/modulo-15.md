@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Guardar archivos garantiza recuperación eficaz? No. Justifica la respuesta con el caso.
+**1. ¿Qué integra un sistema de conocimiento?**
+
+- A) Solo una carpeta.
+- B) Contenidos, responsables, búsqueda, permisos y mantenimiento.
+- C) Solo nombres de archivos.
+
+**Correcta: B.** Contenidos, responsables, búsqueda, permisos y mantenimiento.
+
+**Repasa:** módulo 15, apartado Fundamentos.
+
+**2. ¿Qué ayuda a distinguir las dos guías obsoletas del caso?**
+
+- A) Borrar todas las guías.
+- B) Darles el mismo nombre.
+- C) Un índice con versión, estado y responsable.
+
+**Correcta: C.** Un índice con versión, estado y responsable.
+
+**Repasa:** módulo 15, apartado Caso original.
+
+**Reflexión:** ¿Guardar archivos garantiza recuperación eficaz? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does storing files guarantee effective retrieval? No. Justify your answer using the case.
+**1. What does a knowledge system bring together?**
+
+- A) Only one folder.
+- B) Content, owners, search, permissions, and maintenance.
+- C) Only filenames.
+
+**Correct: B.** Content, owners, search, permissions, and maintenance.
+
+**Review:** module 15, section Foundations.
+
+**2. What helps identify the two obsolete guides in the case?**
+
+- A) Delete every guide.
+- B) Give them the same name.
+- C) An index with version, status, and owner.
+
+**Correct: C.** An index with version, status, and owner.
+
+**Review:** module 15, section Original case.
+
+**Reflection:** Does storing files guarantee effective retrieval? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

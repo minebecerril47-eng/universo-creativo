@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Una muestra grande elimina automáticamente sesgos? No. Justifica la respuesta con el caso.
+**1. ¿Qué se debe documentar al evaluar sesgos?**
+
+- A) Solo resultados favorables.
+- B) Únicamente tamaño de muestra.
+- C) Exclusiones e incertidumbre.
+
+**Correcta: C.** Exclusiones e incertidumbre.
+
+**Repasa:** módulo 10, apartado Fundamentos.
+
+**2. ¿A quién excluye la encuesta del caso?**
+
+- A) A quienes abandonaron el curso.
+- B) A quienes lo terminaron.
+- C) A todos los participantes.
+
+**Correcta: A.** A quienes abandonaron el curso.
+
+**Repasa:** módulo 10, apartado Caso original.
+
+**Reflexión:** ¿Una muestra grande elimina automáticamente sesgos? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does a large sample automatically eliminate bias? No. Justify your answer using the case.
+**1. What should be documented when assessing bias?**
+
+- A) Only favorable results.
+- B) Only sample size.
+- C) Exclusions and uncertainty.
+
+**Correct: C.** Exclusions and uncertainty.
+
+**Review:** module 10, section Foundations.
+
+**2. Who is excluded from the case survey?**
+
+- A) Learners who dropped out.
+- B) Learners who completed the course.
+- C) All participants.
+
+**Correct: A.** Learners who dropped out.
+
+**Review:** module 10, section Original case.
+
+**Reflection:** Does a large sample automatically eliminate bias? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

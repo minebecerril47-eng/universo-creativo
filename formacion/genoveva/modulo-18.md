@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Una diferencia observada prueba causalidad general? No. Justifica la respuesta con el caso.
+**1. ¿Cuándo definir variables y criterios?**
+
+- A) Después de elegir el ganador.
+- B) Antes de medir.
+- C) Solo al publicar.
+
+**Correcta: B.** Antes de medir.
+
+**Repasa:** módulo 18, apartado Fundamentos.
+
+**2. ¿Cuál es la reducción de 60 a 45 segundos respecto a A?**
+
+- A) 45 segundos, 75 %.
+- B) 15 segundos, 15 %.
+- C) 15 segundos, 25 %.
+
+**Correcta: C.** 15 segundos, 25 %.
+
+**Repasa:** módulo 18, apartado Caso original.
+
+**Reflexión:** ¿Una diferencia observada prueba causalidad general? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does an observed difference establish general causation? No. Justify your answer using the case.
+**1. When should variables and criteria be defined?**
+
+- A) After choosing a winner.
+- B) Before measuring.
+- C) Only at publication.
+
+**Correct: B.** Before measuring.
+
+**Review:** module 18, section Foundations.
+
+**2. What is the reduction from 60 to 45 seconds relative to A?**
+
+- A) 45 seconds, 75%.
+- B) 15 seconds, 15%.
+- C) 15 seconds, 25%.
+
+**Correct: C.** 15 seconds, 25%.
+
+**Review:** module 18, section Original case.
+
+**Reflection:** Does an observed difference establish general causation? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

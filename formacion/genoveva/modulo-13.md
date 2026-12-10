@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Un resumen de IA es evidencia independiente? No. Justifica la respuesta con el caso.
+**1. ¿Cómo revisar una salida de IA?**
+
+- A) Aceptando todo sin leer.
+- B) Inventando datos faltantes.
+- C) Contrastándola con el texto original autorizado.
+
+**Correcta: C.** Contrastándola con el texto original autorizado.
+
+**Repasa:** módulo 13, apartado Fundamentos.
+
+**2. ¿Cuántos documentos del caso tienen versión identificada?**
+
+- A) Tres.
+- B) Cinco.
+- C) Dos.
+
+**Correcta: A.** Tres.
+
+**Repasa:** módulo 13, apartado Caso original.
+
+**Reflexión:** ¿Un resumen de IA es evidencia independiente? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Is an AI summary independent evidence? No. Justify your answer using the case.
+**1. How should an AI output be reviewed?**
+
+- A) Accept everything without reading.
+- B) Invent missing data.
+- C) Compare it with the authorized original text.
+
+**Correct: C.** Compare it with the authorized original text.
+
+**Review:** module 13, section Foundations.
+
+**2. How many documents in the case have an identified version?**
+
+- A) Three.
+- B) Five.
+- C) Two.
+
+**Correct: A.** Three.
+
+**Review:** module 13, section Original case.
+
+**Reflection:** Is an AI summary independent evidence? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

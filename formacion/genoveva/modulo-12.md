@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿D puede iniciar antes de completar B y C? No. Justifica la respuesta con el caso.
+**1. ¿Qué identifica una dependencia?**
+
+- A) El color de cada tarea.
+- B) Qué tarea precede a otra.
+- C) El costo final garantizado.
+
+**Correcta: B.** Qué tarea precede a otra.
+
+**Repasa:** módulo 12, apartado Fundamentos.
+
+**2. ¿Cuánto dura el caso con recursos suficientes y paralelismo?**
+
+- A) Cinco días.
+- B) Ocho días sin importar condiciones.
+- C) Siete días estimados.
+
+**Correcta: C.** Siete días estimados.
+
+**Repasa:** módulo 12, apartado Caso original.
+
+**Reflexión:** ¿D puede iniciar antes de completar B y C? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Can D start before B and C finish? No. Justify your answer using the case.
+**1. What does a dependency identify?**
+
+- A) Each task's color.
+- B) Which task precedes another.
+- C) The guaranteed final cost.
+
+**Correct: B.** Which task precedes another.
+
+**Review:** module 12, section Foundations.
+
+**2. How long does the case take with sufficient resources and parallel work?**
+
+- A) Five days.
+- B) Eight days regardless of conditions.
+- C) An estimated seven days.
+
+**Correct: C.** An estimated seven days.
+
+**Review:** module 12, section Original case.
+
+**Reflection:** Can D start before B and C finish? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

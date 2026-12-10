@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Una instrucción redactada equivale a una instrucción probada? No. Justifica la respuesta con el caso.
+**1. ¿Qué incluye un procedimiento reproducible?**
+
+- A) Propósito, requisitos, pasos, excepciones, resultado y responsable.
+- B) Solo una orden.
+- C) Solo una captura.
+
+**Correcta: A.** Propósito, requisitos, pasos, excepciones, resultado y responsable.
+
+**Repasa:** módulo 17, apartado Fundamentos.
+
+**2. ¿Qué falta en la guía del caso?**
+
+- A) Un color de fondo.
+- B) Identificar inequívocamente el archivo que se edita.
+- C) Un precio.
+
+**Correcta: B.** Identificar inequívocamente el archivo que se edita.
+
+**Repasa:** módulo 17, apartado Caso original.
+
+**Reflexión:** ¿Una instrucción redactada equivale a una instrucción probada? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does writing an instruction equal testing it? No. Justify your answer using the case.
+**1. What does a reproducible procedure include?**
+
+- A) Purpose, requirements, steps, exceptions, outcome, and owner.
+- B) Only an instruction.
+- C) Only a screenshot.
+
+**Correct: A.** Purpose, requirements, steps, exceptions, outcome, and owner.
+
+**Review:** module 17, section Foundations.
+
+**2. What is missing from the case guide?**
+
+- A) A background color.
+- B) Unambiguous identification of the file to edit.
+- C) A price.
+
+**Correct: B.** Unambiguous identification of the file to edit.
+
+**Review:** module 17, section Original case.
+
+**Reflection:** Does writing an instruction equal testing it? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Un hito previsto equivale a aprobación? No. Justifica la respuesta con el caso.
+**1. ¿Cuándo definir la aceptación de un proyecto?**
+
+- A) Antes del inicio.
+- B) Solo al final.
+- C) Después de publicarlo.
+
+**Correcta: A.** Antes del inicio.
+
+**Repasa:** módulo 11, apartado Fundamentos.
+
+**2. ¿Cuál es la estimación secuencial del dossier?**
+
+- A) Dos días.
+- B) Cuatro días sin imprevistos.
+- C) Seis días.
+
+**Correcta: B.** Cuatro días sin imprevistos.
+
+**Repasa:** módulo 11, apartado Caso original.
+
+**Reflexión:** ¿Un hito previsto equivale a aprobación? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does a planned milestone equal approval? No. Justify your answer using the case.
+**1. When should project acceptance be defined?**
+
+- A) Before starting.
+- B) Only at the end.
+- C) After publication.
+
+**Correct: A.** Before starting.
+
+**Review:** module 11, section Foundations.
+
+**2. What is the dossier's sequential estimate?**
+
+- A) Two days.
+- B) Four days without unexpected events.
+- C) Six days.
+
+**Correct: B.** Four days without unexpected events.
+
+**Review:** module 11, section Original case.
+
+**Reflection:** Does a planned milestone equal approval? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

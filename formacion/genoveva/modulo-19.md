@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Un permiso de lectura autoriza publicación? No. Justifica la respuesta con el caso.
+**1. ¿Qué principio se aplica a información personal?**
+
+- A) Publicar todo.
+- B) Conservar todo indefinidamente.
+- C) Minimizar los datos y controlar acceso y retención.
+
+**Correcta: C.** Minimizar los datos y controlar acceso y retención.
+
+**Repasa:** módulo 19, apartado Fundamentos.
+
+**2. ¿Qué usa el índice minimizado del caso?**
+
+- A) Códigos no vinculados a personas reales.
+- B) Nombres completos.
+- C) Datos personales adicionales.
+
+**Correcta: A.** Códigos no vinculados a personas reales.
+
+**Repasa:** módulo 19, apartado Caso original.
+
+**Reflexión:** ¿Un permiso de lectura autoriza publicación? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does read permission authorize publication? No. Justify your answer using the case.
+**1. What principle applies to personal information?**
+
+- A) Publish everything.
+- B) Retain everything indefinitely.
+- C) Minimize data and control access and retention.
+
+**Correct: C.** Minimize data and control access and retention.
+
+**Review:** module 19, section Foundations.
+
+**2. What does the minimized index in the case use?**
+
+- A) Codes not linked to real people.
+- B) Full names.
+- C) Additional personal data.
+
+**Correct: A.** Codes not linked to real people.
+
+**Review:** module 19, section Original case.
+
+**Reflection:** Does read permission authorize publication? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

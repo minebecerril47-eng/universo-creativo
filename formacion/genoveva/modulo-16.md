@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Desconocido y vacío son necesariamente equivalentes? No; define sus significados. Justifica la respuesta con el caso.
+**1. ¿Qué describe un metadato?**
+
+- A) Un resultado garantizado.
+- B) Una aprobación automática.
+- C) Un recurso.
+
+**Correcta: C.** Un recurso.
+
+**Repasa:** módulo 16, apartado Fundamentos.
+
+**2. ¿Qué sucede si todos los tipos se etiquetan como informe?**
+
+- A) Disminuye la precisión de búsqueda.
+- B) Aumenta necesariamente la precisión.
+- C) No cambia nada.
+
+**Correcta: A.** Disminuye la precisión de búsqueda.
+
+**Repasa:** módulo 16, apartado Caso original.
+
+**Reflexión:** ¿Desconocido y vacío son necesariamente equivalentes? No; define sus significados. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Are unknown and blank necessarily equivalent? No; define their meanings. Justify your answer using the case.
+**1. What does metadata describe?**
+
+- A) A guaranteed result.
+- B) Automatic approval.
+- C) A resource.
+
+**Correct: C.** A resource.
+
+**Review:** module 16, section Foundations.
+
+**2. What happens if every document type is labeled report?**
+
+- A) Search precision decreases.
+- B) Precision necessarily increases.
+- C) Nothing changes.
+
+**Correct: A.** Search precision decreases.
+
+**Review:** module 16, section Original case.
+
+**Reflection:** Are unknown and blank necessarily equivalent? No; define their meanings. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 

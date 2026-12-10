@@ -26,7 +26,27 @@ Repite el método sobre un segundo caso con condiciones distintas. Registra la c
 | Límites | Incertidumbre y siguiente comprobación |
 
 ## Autoevaluación
-¿Una respuesta convincente prueba exactitud? No. Justifica la respuesta con el caso.
+**1. ¿Qué revisar en una respuesta generada?**
+
+- A) Cálculos, fechas, citas, versiones y atribuciones.
+- B) Solo la fluidez.
+- C) Solo la extensión.
+
+**Correcta: A.** Cálculos, fechas, citas, versiones y atribuciones.
+
+**Repasa:** módulo 14, apartado Fundamentos.
+
+**2. ¿Cuál es el porcentaje correcto de siete sobre diez?**
+
+- A) 80 %.
+- B) 70 %.
+- C) 7 %.
+
+**Correcta: B.** 70 %.
+
+**Repasa:** módulo 14, apartado Caso original.
+
+**Reflexión:** ¿Una respuesta convincente prueba exactitud? No. Justifica la respuesta con el caso.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. Una revisión simulada no equivale a evaluación real ni certificación.
 
@@ -55,7 +75,27 @@ Repeat the method on a second case with different conditions. Record the changed
 | Limits | Uncertainty and next verification |
 
 ## Self-assessment
-Does a convincing answer establish accuracy? No. Justify your answer using the case.
+**1. What should be checked in a generated answer?**
+
+- A) Calculations, dates, citations, versions, and attributions.
+- B) Only fluency.
+- C) Only length.
+
+**Correct: A.** Calculations, dates, citations, versions, and attributions.
+
+**Review:** module 14, section Foundations.
+
+**2. What is the correct percentage for seven out of ten?**
+
+- A) 80%.
+- B) 70%.
+- C) 7%.
+
+**Correct: B.** 70%.
+
+**Review:** module 14, section Original case.
+
+**Reflection:** Does a convincing answer establish accuracy? No. Justify your answer using the case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. Simulated review is not actual assessment or certification.
 
