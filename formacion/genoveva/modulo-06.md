@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿Para qué sirve una cita?**
+
+- A) Para sustituir la evidencia.
+- B) Para ocultar la autoría.
+- C) Para identificar el origen de una afirmación.
+
+**Correcta: C.** Para identificar el origen de una afirmación.
+
+**Repasa:** módulo 06, apartado Fundamentos.
+
+**2. ¿Una explicación redactada con palabras propias necesita citar su fuente?**
+
+- A) Sí, cuando se basa en ideas o información de esa fuente.
+- B) No, porque se cambiaron las palabras.
+- C) Solo si se inventa un enlace.
+
+**Correcta: A.** Sí, cuando se basa en ideas o información de esa fuente.
+
+**Repasa:** módulo 06, apartado Caso original.
+
+**3. ¿Cómo se comprueba una referencia?**
+
+- A) Comprobando únicamente que tenga formato de URL.
+- B) Verificando que exista y respalde la afirmación asociada.
+- C) Inventando los datos bibliográficos faltantes.
+
+**Correcta: B.** Verificando que exista y respalde la afirmación asociada.
+
+**Repasa:** módulo 06, apartado Taller guiado.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) Sí, si suena convincente.
+- B) Sí, si faltan datos.
+- C) No; debe limitarse al respaldo disponible.
+
+**Correcta: C.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 06, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. What is a citation for?**
+
+- A) Replacing evidence.
+- B) Hiding authorship.
+- C) Identifying the origin of a claim.
+
+**Correct: C.** Identifying the origin of a claim.
+
+**Review:** module 06, section Foundations.
+
+**2. Does an explanation written in your own words need a source citation?**
+
+- A) Yes, when it draws on that source's ideas or information.
+- B) No, because the words changed.
+- C) Only if a link is invented.
+
+**Correct: A.** Yes, when it draws on that source's ideas or information.
+
+**Review:** module 06, section Original case.
+
+**3. How do you verify a reference?**
+
+- A) Check only that it looks like a URL.
+- B) Check that it exists and supports the associated claim.
+- C) Invent missing bibliographic information.
+
+**Correct: B.** Check that it exists and supports the associated claim.
+
+**Review:** module 06, section Guided workshop.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) Yes, if it sounds convincing.
+- B) Yes, if data is missing.
+- C) No; it must be limited to the available support.
+
+**Correct: C.** No; it must be limited to the available support.
+
+**Review:** module 06, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
