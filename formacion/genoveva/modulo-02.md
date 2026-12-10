@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿Cómo se prepara una búsqueda?**
+
+- A) Repitiendo una palabra sin cambios.
+- B) Dividiendo la pregunta en conceptos, sinónimos y restricciones.
+- C) Eligiendo primero la conclusión.
+
+**Correcta: B.** Dividiendo la pregunta en conceptos, sinónimos y restricciones.
+
+**Repasa:** módulo 02, apartado Fundamentos.
+
+**2. ¿Por qué comparar file naming, version control y document management?**
+
+- A) Porque son sinónimos exactos.
+- B) Porque garantizan resultados exhaustivos.
+- C) Porque abarcan aspectos distintos de la organización de archivos.
+
+**Correcta: C.** Porque abarcan aspectos distintos de la organización de archivos.
+
+**Repasa:** módulo 02, apartado Caso original.
+
+**3. ¿Qué debe registrar el estudiante?**
+
+- A) Consultas, fuentes realmente consultadas y motivos de exclusión.
+- B) Solo las páginas que confirman su opinión.
+- C) Referencias inventadas para completar la lista.
+
+**Correcta: A.** Consultas, fuentes realmente consultadas y motivos de exclusión.
+
+**Repasa:** módulo 02, apartado Taller guiado.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) Sí, si suena convincente.
+- B) No; debe limitarse al respaldo disponible.
+- C) Sí, si faltan datos.
+
+**Correcta: B.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 02, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. How do you prepare a search?**
+
+- A) Repeat one word without changes.
+- B) Break the question into concepts, synonyms, and constraints.
+- C) Choose the conclusion first.
+
+**Correct: B.** Break the question into concepts, synonyms, and constraints.
+
+**Review:** module 02, section Foundations.
+
+**2. Why compare file naming, version control, and document management?**
+
+- A) They are exact synonyms.
+- B) They guarantee exhaustive results.
+- C) They cover different aspects of file organization.
+
+**Correct: C.** They cover different aspects of file organization.
+
+**Review:** module 02, section Original case.
+
+**3. What should the learner record?**
+
+- A) Queries, sources actually consulted, and reasons for exclusion.
+- B) Only pages that confirm an opinion.
+- C) Invented references to complete the list.
+
+**Correct: A.** Queries, sources actually consulted, and reasons for exclusion.
+
+**Review:** module 02, section Guided workshop.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) Yes, if it sounds convincing.
+- B) No; it must be limited to the available support.
+- C) Yes, if data is missing.
+
+**Correct: B.** No; it must be limited to the available support.
+
+**Review:** module 02, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
