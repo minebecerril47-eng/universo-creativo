@@ -268,12 +268,16 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 **Respuesta correcta:** A. Una carpeta ayuda a organizar; por sí sola no garantiza privacidad.
 
+**Repasa:** módulo 02, escena 2 · Archivo, carpeta y ubicación.
+
 **Pregunta 2.** Una persona solo necesita consultar un procedimiento. ¿Qué permiso suele ser suficiente?
 - A) Edición.
 - B) Lectura.
 - C) Administración.
 
 **Respuesta correcta:** B. Se concede el acceso mínimo que permite la tarea.
+
+**Repasa:** módulo 02, escena 6 · El principio de acceso mínimo.
 
 **Pregunta 3.** ¿Qué significa dar permiso de edición?
 - A) La persona puede modificar el contenido según las capacidades de la plataforma.
@@ -282,11 +286,15 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 **Respuesta correcta:** A. La edición permite modificar; no significa necesariamente que el archivo sea público.
 
+**Repasa:** módulo 02, escena 5 · Permisos: leer, comentar y editar.
+
 **Pregunta 4.** ¿Es recomendable compartir un enlace abierto para evitar solicitudes de acceso?
 - A) Sí, siempre.
 - B) No; hay que comprobar el alcance del enlace y seguir la política de acceso.
 
 **Respuesta correcta:** B. La comodidad no justifica ampliar el acceso sin autorización.
+
+**Repasa:** módulo 02, escena 6 · El principio de acceso mínimo.
 
 **Pregunta 5.** ¿Qué hacemos antes de borrar una versión antigua de un documento de trabajo?
 - A) La borramos inmediatamente.
@@ -294,11 +302,15 @@ No utilizar nombres, correos ni documentos reales de clientes o empleadores.
 
 **Respuesta correcta:** B. Las versiones pueden ser necesarias para auditoría, recuperación o trazabilidad.
 
+**Repasa:** módulo 02, escena 3 · Nombres claros y versiones.
+
 **Pregunta 6.** Si la plataforma no ofrece permiso de comentario, ¿qué hacemos?
 - A) Damos edición automáticamente.
 - B) Consultamos al responsable y acordamos un método alternativo autorizado, como enviar observaciones por un canal aprobado.
 
 **Respuesta correcta:** B. No ampliamos permisos por nuestra cuenta.
+
+**Repasa:** módulo 02, escena 5 · Permisos: leer, comentar y editar.
 
 ## 6. Accesibilidad y control de calidad audiovisual
 
@@ -618,12 +630,16 @@ Do not use real customer or employer names, email addresses, or documents.
 
 **Correct answer: A.** A folder helps organize files; by itself, it does not guarantee privacy.
 
+**Review:** module 02, scene 2 · Files, folders, and locations.
+
 **Question 2.** Someone only needs to read a procedure. Which permission is usually sufficient?
 - A) Edit.
 - B) View.
 - C) Administrator.
 
 **Correct answer: B.** Grant the minimum access that allows the task.
+
+**Review:** module 02, scene 6 · The principle of least privilege.
 
 **Question 3.** What does edit permission mean?
 - A) The person can modify the content, according to the platform's capabilities.
@@ -632,11 +648,15 @@ Do not use real customer or employer names, email addresses, or documents.
 
 **Correct answer: A.** Edit permission allows changes; it does not necessarily make a file public.
 
+**Review:** module 02, scene 5 · Permissions: view, comment, and edit.
+
 **Question 4.** Is it a good idea to share an open link to avoid access requests?
 - A) Yes, always.
 - B) No; check the link's scope and follow the access policy.
 
 **Correct answer: B.** Convenience does not justify expanding access without authorization.
+
+**Review:** module 02, scene 6 · The principle of least privilege.
 
 **Question 5.** What should you do before deleting an old version of a work document?
 - A) Delete it immediately.
@@ -644,11 +664,15 @@ Do not use real customer or employer names, email addresses, or documents.
 
 **Correct answer: B.** Earlier versions may be needed for audits, recovery, or traceability.
 
+**Review:** module 02, scene 3 · Clear names and versions.
+
 **Question 6.** What if the platform does not offer comment permission?
 - A) Automatically grant edit access.
 - B) Ask the responsible person and agree on an authorized alternative, such as sending feedback through an approved channel.
 
 **Correct answer: B.** Do not expand permissions on your own.
+
+**Review:** module 02, scene 5 · Permissions: view, comment, and edit.
 
 ## 6. Accessibility and audiovisual quality control
 
