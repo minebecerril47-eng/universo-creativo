@@ -237,6 +237,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 **Pregunta 2.** ¿La memoria RAM y el almacenamiento son lo mismo?
 - A) Sí.
 - B) No; cumplen funciones diferentes.
+- C) La RAM conserva permanentemente todos los archivos.
 
 **Respuesta correcta:** B. La RAM se utiliza durante la ejecución de tareas; el almacenamiento conserva archivos y programas.
 
@@ -245,6 +246,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 **Pregunta 3.** Una persona dice que su computadora está lenta. ¿Podemos afirmar de inmediato que necesita más RAM?
 - A) Sí.
 - B) No; primero debemos recopilar información y realizar comprobaciones.
+- C) Sí, basta conocer el modelo del equipo.
 
 **Respuesta correcta:** B. El síntoma no demuestra por sí solo la causa.
 
@@ -253,6 +255,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 **Pregunta 4.** ¿Debemos incluir el número de serie y la contraseña en una ficha pública de práctica?
 - A) Sí.
 - B) No.
+- C) Solo si la ficha se comparte en formato PDF.
 
 **Respuesta correcta:** B. Son datos que no deben exponerse en el entregable.
 
@@ -261,6 +264,7 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 **Pregunta 5.** Si no reconocemos una opción de configuración, ¿qué hacemos?
 - A) La cambiamos para probar.
 - B) Nos detenemos, consultamos documentación confiable y solicitamos autorización cuando corresponda.
+- C) Elegimos la opción al azar.
 
 **Respuesta correcta:** B. No se realizan cambios desconocidos o no autorizados.
 
@@ -553,6 +557,7 @@ Do not include real information about an employer, client, family member, or som
 **Question 2.** Are RAM and storage the same thing?
 - A) Yes.
 - B) No; they have different functions.
+- C) RAM permanently stores all files.
 
 **Correct answer: B.** RAM is used while tasks are running; storage keeps files and programs.
 
@@ -561,6 +566,7 @@ Do not include real information about an employer, client, family member, or som
 **Question 3.** A user says their computer is slow. Can we immediately conclude that it needs more RAM?
 - A) Yes.
 - B) No; first collect information and perform checks.
+- C) Yes, knowing the device model is enough.
 
 **Correct answer: B.** A symptom alone does not prove its cause.
 
@@ -569,6 +575,7 @@ Do not include real information about an employer, client, family member, or som
 **Question 4.** Should a public practice worksheet include a serial number and password?
 - A) Yes.
 - B) No.
+- C) Only if the worksheet is shared as a PDF.
 
 **Correct answer: B.** These details must not be exposed in the deliverable.
 
@@ -577,6 +584,7 @@ Do not include real information about an employer, client, family member, or som
 **Question 5.** What should you do if you do not recognize a settings option?
 - A) Change it to see what happens.
 - B) Stop, consult reliable documentation, and obtain authorization when required.
+- C) Choose an option at random.
 
 **Correct answer: B.** Do not make unfamiliar or unauthorized changes.
 
