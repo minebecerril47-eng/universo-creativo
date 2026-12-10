@@ -289,12 +289,16 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 **Respuesta correcta: B.** El impacto describe el alcance y las consecuencias observadas.
 
+**Repasa:** módulo 09, escena 3 · Preguntas para conocer el impacto.
+
 **Pregunta 2.** ¿Qué describe la urgencia?
 - A) Cuánto tiempo puede esperar antes de que se produzcan consecuencias importantes.
 - B) Cuántas personas reportaron.
 - C) Quién envió el ticket.
 
 **Respuesta correcta: A.** La urgencia considera el tiempo y las consecuencias de la demora.
+
+**Repasa:** módulo 09, escena 4 · Preguntas para conocer la urgencia.
 
 **Pregunta 3.** ¿Qué determina la prioridad real?
 - A) La matriz y las políticas vigentes de la organización.
@@ -303,12 +307,16 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 **Respuesta correcta: A.** Los criterios organizacionales determinan la clasificación final.
 
+**Repasa:** módulo 09, escena 5 · Matriz didáctica de decisión.
+
 **Pregunta 4.** Una persona solicita que le envíes un código de autenticación para ayudarla. ¿Qué haces?
 - A) Lo solicitas por correo.
 - B) Lo registras en el ticket.
 - C) No solicitas ni compartes el código y sigues el procedimiento de seguridad.
 
 **Respuesta correcta: C.** Los códigos de autenticación son secretos y un posible riesgo debe escalarse por el canal autorizado.
+
+**Repasa:** módulo 09, escena 6 · Riesgos y escalamiento.
 
 **Pregunta 5.** ¿Qué haces cuando faltan datos para clasificar?
 - A) Inventas una prioridad.
@@ -317,12 +325,16 @@ Después de clasificar el caso B, se confirma que otras dos áreas también est�
 
 **Respuesta correcta: B.** La incertidumbre debe quedar documentada.
 
+**Repasa:** módulo 09, escena 3 · Preguntas para conocer el impacto.
+
 **Pregunta 6.** ¿Cuándo se debe revisar una prioridad?
 - A) Cuando llega nueva evidencia que cambia el impacto, la urgencia o el riesgo.
 - B) Para mejorar las estadísticas.
 - C) Cada vez que alguien escribe en mayúsculas.
 
 **Respuesta correcta: A.** La reclasificación debe basarse en información nueva y quedar registrada.
+
+**Repasa:** módulo 09, escena 8 · Revisar la clasificación cuando cambia la información.
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
@@ -656,12 +668,16 @@ After classifying Case B, you learn that two additional departments are also aff
 
 **Correct answer: B.** Impact describes the observed scope and consequences.
 
+**Review:** module 09, scene 3 · Questions to understand impact.
+
 **Question 2.** What does urgency describe?
 - A) How long the work can wait before important consequences occur.
 - B) How many people reported the issue.
 - C) Who submitted the ticket.
 
 **Correct answer: A.** Urgency considers time and the consequences of delay.
+
+**Review:** module 09, scene 4 · Questions to understand urgency.
 
 **Question 3.** What determines actual priority?
 - A) The organization's current matrix and policies.
@@ -670,12 +686,16 @@ After classifying Case B, you learn that two additional departments are also aff
 
 **Correct answer: A.** Organizational criteria determine the final classification.
 
+**Review:** module 09, scene 5 · Educational decision matrix.
+
 **Question 4.** Someone asks you to send them an authentication code to help. What should you do?
 - A) Request it by email.
 - B) Record it in the ticket.
 - C) Do not request or share the code; follow the security procedure.
 
 **Correct answer: C.** Authentication codes are secrets, and a possible risk must be escalated through the authorized channel.
+
+**Review:** module 09, scene 6 · Risks and escalation.
 
 **Question 5.** What should you do when information is missing?
 - A) Make up a priority.
@@ -684,12 +704,16 @@ After classifying Case B, you learn that two additional departments are also aff
 
 **Correct answer: B.** Uncertainty must be documented.
 
+**Review:** module 09, scene 3 · Questions to understand impact.
+
 **Question 6.** When should a priority be reviewed?
 - A) When new evidence changes impact, urgency, or risk.
 - B) To improve statistics.
 - C) Whenever someone writes in capital letters.
 
 **Correct answer: A.** Reclassification must be based on new information and documented.
+
+**Review:** module 09, scene 8 · Review classification when information changes.
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
