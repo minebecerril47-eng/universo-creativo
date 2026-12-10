@@ -74,15 +74,26 @@ Entrega el esquema y una explicación de 100–150 palabras sobre por qué elegi
 1. ¿Qué conviene definir antes de redactar?  
    A) El color del documento. B) El propósito y el lector. C) La conclusión sin conocer el tema.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 02, apartado 2. Lección para el estudiante.
+
 2. ¿Qué haces con una idea que aún no tiene evidencia?  
    A) La presentas como hecho. B) La marcas como supuesto o pendiente. C) La eliminas siempre.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 02, apartado 2. Lección para el estudiante.
+
 3. ¿Para qué sirve un esquema?  
    A) Para impedir cambios. B) Para ordenar ideas y detectar vacíos antes de redactar. C) Para reemplazar la investigación.  
    **Respuesta:** B.
+
+   **Repasa:** módulo 02, apartado 2. Lección para el estudiante.
+
 4. ¿Qué hace una buena estructura?  
    A) Ordena la información según el propósito y las necesidades del lector. B) Repite la misma idea. C) Oculta las limitaciones.  
    **Respuesta:** A.
+
+   **Repasa:** módulo 02, apartado 2. Lección para el estudiante.
 
 ### 7. Rúbrica de POLO
 - Propósito y lector definidos: 20 puntos.
@@ -176,15 +187,26 @@ Submit the outline and a 100–150 word explanation of why you chose that order.
 1. What should you define before drafting?  
    A) The document color. B) Purpose and audience. C) A conclusion without knowing the topic.  
    **Answer:** B.
+
+   **Review:** module 02, section 2. Student lesson.
+
 2. What should you do with an idea that has no evidence yet?  
    A) Present it as fact. B) Mark it as an assumption or pending item. C) Always delete it.  
    **Answer:** B.
+
+   **Review:** module 02, section 2. Student lesson.
+
 3. What is an outline for?  
    A) Preventing changes. B) Organizing ideas and finding gaps before drafting. C) Replacing research.  
    **Answer:** B.
+
+   **Review:** module 02, section 2. Student lesson.
+
 4. What does a good structure do?  
    A) Organizes information around purpose and reader needs. B) Repeats the same idea. C) Hides limitations.  
    **Answer:** A.
+
+   **Review:** module 02, section 2. Student lesson.
 
 ### 7. POLO assessment rubric
 - Purpose and audience defined: 20 points.
