@@ -203,25 +203,37 @@ Estos resultados son cálculos del calendario ficticio, no compromisos contractu
 A) Solución definitiva. B) Primer contacto válido según el acuerdo. C) Cierre del ticket.  
 **Correcta: B.**
 
+**Repasa:** módulo 13, escena 2 · Respuesta, actualización y resolución.
+
 **2. ¿Una actualización garantiza que el problema está resuelto?**  
 A) Sí. B) No; informa el estado o siguiente paso. C) Solo si el mensaje es largo.  
 **Correcta: B.**
+
+**Repasa:** módulo 13, escena 2 · Respuesta, actualización y resolución.
 
 **3. ¿Qué se necesita para calcular un objetivo de respuesta?**  
 A) Horario de cobertura, calendario, prioridad y regla aplicable. B) Solo la hora del ticket. C) La opinión del agente.  
 **Correcta: A.**
 
+**Repasa:** módulo 13, escena 5 · Demostración de cálculo.
+
 **4. Si un ticket llega fuera de cobertura, ¿qué haces?**  
 A) Inventas un vencimiento. B) Aplicar el calendario y regla del SLA vigente. C) Lo cierras.  
 **Correcta: B.**
+
+**Repasa:** módulo 13, escena 3 · Cobertura y calendario.
 
 **5. ¿Puedes prometer resolución en el mismo plazo de primera respuesta?**  
 A) Sí, siempre. B) Solo si está expresamente comprometido y autorizado. C) Para tranquilizar a la persona.  
 **Correcta: B.**
 
+**Repasa:** módulo 13, escena 7 · Comunicar sin prometer de más.
+
 **6. ¿Cuándo se pausa el reloj?**  
 A) Cuando el agente está ocupado. B) Solo si el acuerdo y el procedimiento permiten la pausa y se documenta. C) Siempre que falte información.  
 **Correcta: B.**
+
+**Repasa:** módulo 13, escena 6 · Pausas, dependencias y exclusiones.
 
 ## 5. Accesibilidad, privacidad y control
 
@@ -453,25 +465,37 @@ These are calculations for the fictional calendar, not contractual commitments o
 A) Final solution. B) First valid contact under the agreement. C) Ticket closure.  
 **Correct: B.**
 
+**Review:** module 13, scene 2 · Response, update, and resolution.
+
 **2. Does an update guarantee that the issue is resolved?**  
 A) Yes. B) No; it reports status or the next step. C) Only if the message is long.  
 **Correct: B.**
+
+**Review:** module 13, scene 2 · Response, update, and resolution.
 
 **3. What is needed to calculate a response target?**  
 A) Coverage schedule, calendar, priority, and applicable rule. B) Only the ticket time. C) The agent's opinion.  
 **Correct: A.**
 
+**Review:** module 13, scene 5 · Calculation demonstration.
+
 **4. What if a ticket arrives outside coverage?**  
 A) Make up a due time. B) Apply the current SLA calendar and rule. C) Close it.  
 **Correct: B.**
+
+**Review:** module 13, scene 3 · Coverage and calendars.
 
 **5. Can you promise resolution within the first-response target?**  
 A) Yes, always. B) Only if expressly committed and authorized. C) To reassure the person.  
 **Correct: B.**
 
+**Review:** module 13, scene 7 · Communicate without overpromising.
+
 **6. When may the clock pause?**  
 A) When the agent is busy. B) Only when the agreement and procedure allow it and the pause is documented. C) Whenever information is missing.  
 **Correct: B.**
+
+**Review:** module 13, scene 6 · Pauses, dependencies, and exclusions.
 
 ## 5. Accessibility, privacy, and control
 
