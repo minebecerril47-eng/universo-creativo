@@ -22,7 +22,26 @@ Construye una previsión de cuatro semanas con saldo inicial, cobros, pagos, sal
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Una venta a crédito es efectivo disponible? No.
+**1. ¿Qué saldo resulta si se retrasa el cobro de 900?**
+
+- A) 750 MXN ficticios.
+- B) −150 MXN ficticios.
+- C) 100 MXN ficticios.
+
+**Correcta: B.** −150 MXN ficticios.
+
+**Repasa:** módulo 15, apartado Caso original.
+
+**2. ¿Una venta a crédito es efectivo disponible?**
+
+- A) Sí, en todos los casos.
+- B) Sí, incluso sin comprobar las condiciones.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 15, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Build a four-week forecast with opening balance, receipts, payments, closing bal
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Is a credit sale available cash? No.
+**1. What balance results if the 900 payment is delayed?**
+
+- A) A fictional MXN 750.
+- B) A fictional −MXN 150.
+- C) A fictional MXN 100.
+
+**Correct: B.** A fictional −MXN 150.
+
+**Review:** module 15, section Original case.
+
+**2. Is a credit sale available cash?**
+
+- A) Yes, in every case.
+- B) Yes, even without verifying conditions.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 15, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

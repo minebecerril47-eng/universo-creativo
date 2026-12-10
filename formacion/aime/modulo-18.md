@@ -22,7 +22,26 @@ Diseña una hoja de cálculo de pedidos con validación de datos y una regla par
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Una automatización debe eliminar todos los controles? No.
+**1. ¿Cuál es el ahorro estimado del proceso automatizado?**
+
+- A) 35 minutos incluyendo mantenimiento.
+- B) 25 minutos, sin mantenimiento ni correcciones.
+- C) 60 minutos garantizados.
+
+**Correcta: B.** 25 minutos, sin mantenimiento ni correcciones.
+
+**Repasa:** módulo 18, apartado Caso original.
+
+**2. ¿Una automatización debe eliminar todos los controles?**
+
+- A) Sí, en todos los casos.
+- B) Sí, incluso sin comprobar las condiciones.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 18, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Design an order spreadsheet with data validation and a rule detecting empty fiel
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Should automation remove every control? No.
+**1. What is the estimated time saved by automation?**
+
+- A) 35 minutes including maintenance.
+- B) 25 minutes, excluding maintenance and corrections.
+- C) 60 guaranteed minutes.
+
+**Correct: B.** 25 minutes, excluding maintenance and corrections.
+
+**Review:** module 18, section Original case.
+
+**2. Should automation remove every control?**
+
+- A) Yes, in every case.
+- B) Yes, even without verifying conditions.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 18, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

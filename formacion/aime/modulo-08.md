@@ -22,7 +22,26 @@ Diseña dos modelos para el mismo servicio; completa una matriz de cliente, bene
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Ingresos recurrentes garantizan rentabilidad? No: dependen de costos y permanencia, entre otros factores.
+**1. ¿Qué exige el modelo de mensualidad?**
+
+- A) Cumplir las actualizaciones acordadas.
+- B) Solo captar nuevos clientes.
+- C) No prestar servicio después del cobro.
+
+**Correcta: A.** Cumplir las actualizaciones acordadas.
+
+**Repasa:** módulo 08, apartado Caso original.
+
+**2. ¿Ingresos recurrentes garantizan rentabilidad?**
+
+- A) Sí, en todos los casos.
+- B) No: dependen de costos y permanencia, entre otros factores.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: B.** No: dependen de costos y permanencia, entre otros factores.
+
+**Repasa:** módulo 08, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Design two models for the same service; complete a matrix of customer, benefit, 
 | Validation | Completed and pending checks |
 
 ## Assessment
-Does recurring revenue guarantee profitability? No: costs and retention matter.
+**1. What does a monthly model require?**
+
+- A) Deliver the agreed updates.
+- B) Only acquire new customers.
+- C) Provide no service after payment.
+
+**Correct: A.** Deliver the agreed updates.
+
+**Review:** module 08, section Original case.
+
+**2. Does recurring revenue guarantee profitability?**
+
+- A) Yes, in every case.
+- B) No: costs and retention matter.
+- C) Yes, even without verifying conditions.
+
+**Correct: B.** No: costs and retention matter.
+
+**Review:** module 08, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

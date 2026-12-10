@@ -22,7 +22,26 @@ Compara tres opciones de crecimiento con costos, riesgos y calidad. Calcula cuá
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Más ventas garantizan mayor beneficio? No.
+**1. ¿Cuál es el resultado con la capacidad ampliada y 15 pedidos?**
+
+- A) 200 MXN ficticios.
+- B) 360 MXN ficticios.
+- C) 600 MXN ficticios.
+
+**Correcta: A.** 200 MXN ficticios.
+
+**Repasa:** módulo 20, apartado Caso original.
+
+**2. ¿Más ventas garantizan mayor beneficio?**
+
+- A) Sí, en todos los casos.
+- B) No.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 20, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Compare three growth options by costs, risks, and quality. Calculate orders at M
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Do more sales guarantee greater profit? No.
+**1. What is the result with expanded capacity and 15 orders?**
+
+- A) A fictional MXN 200.
+- B) A fictional MXN 360.
+- C) A fictional MXN 600.
+
+**Correct: A.** A fictional MXN 200.
+
+**Review:** module 20, section Original case.
+
+**2. Do more sales guarantee greater profit?**
+
+- A) Yes, in every case.
+- B) No.
+- C) Yes, even without verifying conditions.
+
+**Correct: B.** No.
+
+**Review:** module 20, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

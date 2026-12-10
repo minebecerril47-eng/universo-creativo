@@ -22,7 +22,26 @@ Investiga tres oportunidades directamente en páginas oficiales, registra fecha,
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Trabajo remoto significa contratación mundial? No.
+**1. ¿Cuánto queda de 200 USD tras una comisión hipotética del 8%?**
+
+- A) 184 USD antes de otros gastos.
+- B) 192 USD antes de otros gastos.
+- C) 216 USD antes de otros gastos.
+
+**Correcta: A.** 184 USD antes de otros gastos.
+
+**Repasa:** módulo 17, apartado Caso original.
+
+**2. ¿Trabajo remoto significa contratación mundial?**
+
+- A) Sí, en todos los casos.
+- B) No.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 17, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Research three opportunities directly on official pages, recording date, eligibi
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Does remote work mean worldwide hiring? No.
+**1. How much remains of USD 200 after a hypothetical 8% fee?**
+
+- A) USD 184 before other costs.
+- B) USD 192 before other costs.
+- C) USD 216 before other costs.
+
+**Correct: A.** USD 184 before other costs.
+
+**Review:** module 17, section Original case.
+
+**2. Does remote work mean worldwide hiring?**
+
+- A) Yes, in every case.
+- B) No.
+- C) Yes, even without verifying conditions.
+
+**Correct: B.** No.
+
+**Review:** module 17, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

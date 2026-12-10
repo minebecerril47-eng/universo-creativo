@@ -22,7 +22,26 @@ Dibuja un recorrido de cinco etapas con necesidades, fricciones y responsables. 
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Una queja aislada demuestra que todos los clientes tienen el mismo problema? No.
+**1. ¿Qué ayuda a evitar incertidumbre por pedidos duplicados?**
+
+- A) Ocultar el estado.
+- B) Pedir otro envío siempre.
+- C) Referencia, confirmación accesible y canal de ayuda.
+
+**Correcta: C.** Referencia, confirmación accesible y canal de ayuda.
+
+**Repasa:** módulo 10, apartado Caso original.
+
+**2. ¿Una queja aislada demuestra que todos los clientes tienen el mismo problema?**
+
+- A) No.
+- B) Sí, en todos los casos.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 10, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Map a five-stage journey with needs, friction, and owners. Write a confirmation 
 | Validation | Completed and pending checks |
 
 ## Assessment
-Does one complaint prove every customer has the same problem? No.
+**1. What helps reduce uncertainty about duplicate orders?**
+
+- A) Hide the status.
+- B) Always request another submission.
+- C) A reference, accessible confirmation, and help channel.
+
+**Correct: C.** A reference, accessible confirmation, and help channel.
+
+**Review:** module 10, section Original case.
+
+**2. Does one complaint prove every customer has the same problem?**
+
+- A) No.
+- B) Yes, in every case.
+- C) Yes, even without verifying conditions.
+
+**Correct: A.** No.
+
+**Review:** module 10, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

@@ -22,7 +22,26 @@ Construye un registro de cinco movimientos y compara dos proveedores ficticios. 
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿El proveedor más barato siempre es mejor? No; considera costo total, calidad y plazos.
+**1. ¿Cuál es el punto de reorden?**
+
+- A) 12 unidades.
+- B) 17 unidades.
+- C) 23 unidades.
+
+**Correcta: B.** 17 unidades.
+
+**Repasa:** módulo 12, apartado Caso original.
+
+**2. ¿El proveedor más barato siempre es mejor?**
+
+- A) Sí, en todos los casos.
+- B) Sí, incluso sin comprobar las condiciones.
+- C) No; considera costo total, calidad y plazos.
+
+**Correcta: C.** No; considera costo total, calidad y plazos.
+
+**Repasa:** módulo 12, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Build a five-movement inventory log and compare two fictional suppliers. Calcula
 | Validation | Completed and pending checks |
 
 ## Assessment
-Is the cheapest supplier always best? No; consider total cost, quality, and lead time.
+**1. What is the reorder point?**
+
+- A) 12 units.
+- B) 17 units.
+- C) 23 units.
+
+**Correct: B.** 17 units.
+
+**Review:** module 12, section Original case.
+
+**2. Is the cheapest supplier always best?**
+
+- A) Yes, in every case.
+- B) Yes, even without verifying conditions.
+- C) No; consider total cost, quality, and lead time.
+
+**Correct: C.** No; consider total cost, quality, and lead time.
+
+**Review:** module 12, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

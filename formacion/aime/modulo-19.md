@@ -22,7 +22,26 @@ Elabora un calendario de cuatro semanas con preparación, prueba, lanzamiento li
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Más consultas siempre justifican aceptar más pedidos? No, depende de capacidad y condiciones.
+**1. ¿Qué debe hacer el piloto ante siete consultas y capacidad de cuatro pedidos?**
+
+- A) Aceptar siete entregas simultáneas.
+- B) Registrar siete ventas sin confirmación.
+- C) Confirmar requisitos y comunicar disponibilidad.
+
+**Correcta: C.** Confirmar requisitos y comunicar disponibilidad.
+
+**Repasa:** módulo 19, apartado Caso original.
+
+**2. ¿Más consultas siempre justifican aceptar más pedidos?**
+
+- A) No, depende de capacidad y condiciones.
+- B) Sí, en todos los casos.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: A.** No, depende de capacidad y condiciones.
+
+**Repasa:** módulo 19, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Build a four-week calendar for preparation, testing, limited launch, and review.
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Do more inquiries always justify accepting more orders? No, it depends on capacity and terms.
+**1. What should the pilot do with seven inquiries and capacity for four orders?**
+
+- A) Accept seven simultaneous deliveries.
+- B) Record seven unconfirmed sales.
+- C) Confirm requirements and communicate availability.
+
+**Correct: C.** Confirm requirements and communicate availability.
+
+**Review:** module 19, section Original case.
+
+**2. Do more inquiries always justify accepting more orders?**
+
+- A) No, it depends on capacity and terms.
+- B) Yes, in every case.
+- C) Yes, even without verifying conditions.
+
+**Correct: A.** No, it depends on capacity and terms.
+
+**Review:** module 19, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

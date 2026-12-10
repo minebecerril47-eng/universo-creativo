@@ -22,7 +22,26 @@ Crea una comparación de dos canales con fuentes oficiales consultadas por el al
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Mayor conversión implica menor costo por venta? No necesariamente; el caso muestra lo contrario.
+**1. ¿Cuál es el costo publicitario por venta del canal B?**
+
+- A) 50 MXN ficticios.
+- B) 60 MXN ficticios.
+- C) 180 MXN ficticios.
+
+**Correcta: B.** 60 MXN ficticios.
+
+**Repasa:** módulo 09, apartado Caso original.
+
+**2. ¿Mayor conversión implica menor costo por venta?**
+
+- A) Sí, en todos los casos.
+- B) Sí, incluso sin comprobar las condiciones.
+- C) No necesariamente; el caso muestra lo contrario.
+
+**Correcta: C.** No necesariamente; el caso muestra lo contrario.
+
+**Repasa:** módulo 09, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Compare two channels using official sources independently consulted by the learn
 | Validation | Completed and pending checks |
 
 ## Assessment
-Does higher conversion imply lower cost per sale? Not necessarily; the case shows otherwise.
+**1. What is channel B's advertising cost per sale?**
+
+- A) A fictional MXN 50.
+- B) A fictional MXN 60.
+- C) A fictional MXN 180.
+
+**Correct: B.** A fictional MXN 60.
+
+**Review:** module 09, section Original case.
+
+**2. Does higher conversion imply lower cost per sale?**
+
+- A) Yes, in every case.
+- B) Yes, even without verifying conditions.
+- C) Not necessarily; the case shows otherwise.
+
+**Correct: C.** Not necessarily; the case shows otherwise.
+
+**Review:** module 09, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

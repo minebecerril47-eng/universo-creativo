@@ -22,7 +22,26 @@ Documenta un procedimiento de seis pasos con control de calidad, alternativa por
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Capacidad teórica equivale a capacidad real? No; faltan pausas, variabilidad y otras tareas.
+**1. ¿Cuántas fichas completas caben en 180 minutos?**
+
+- A) Cuatro, con 20 minutos restantes.
+- B) Cinco, sin tiempo restante.
+- C) Tres, con 10 minutos restantes.
+
+**Correcta: A.** Cuatro, con 20 minutos restantes.
+
+**Repasa:** módulo 11, apartado Caso original.
+
+**2. ¿Capacidad teórica equivale a capacidad real?**
+
+- A) Sí, en todos los casos.
+- B) No; faltan pausas, variabilidad y otras tareas.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: B.** No; faltan pausas, variabilidad y otras tareas.
+
+**Repasa:** módulo 11, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Document a six-step procedure with quality checks, error handling, and delivery 
 | Validation | Completed and pending checks |
 
 ## Assessment
-Does theoretical capacity equal actual capacity? No; breaks, variability, and other tasks are excluded.
+**1. How many complete listings fit into 180 minutes?**
+
+- A) Four, with 20 minutes remaining.
+- B) Five, with no time remaining.
+- C) Three, with 10 minutes remaining.
+
+**Correct: A.** Four, with 20 minutes remaining.
+
+**Review:** module 11, section Original case.
+
+**2. Does theoretical capacity equal actual capacity?**
+
+- A) Yes, in every case.
+- B) No; breaks, variability, and other tasks are excluded.
+- C) Yes, even without verifying conditions.
+
+**Correct: B.** No; breaks, variability, and other tasks are excluded.
+
+**Review:** module 11, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

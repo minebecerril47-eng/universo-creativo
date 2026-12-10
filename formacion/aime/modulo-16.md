@@ -22,7 +22,26 @@ Crea tres escenarios cambiando volumen y costo. Registra cinco riesgos, señales
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿El escenario optimista es una promesa? No.
+**1. ¿Qué resultado corresponde a ocho pedidos?**
+
+- A) 0 MXN ficticios.
+- B) −180 MXN ficticios.
+- C) 270 MXN ficticios.
+
+**Correcta: C.** 270 MXN ficticios.
+
+**Repasa:** módulo 16, apartado Caso original.
+
+**2. ¿El escenario optimista es una promesa?**
+
+- A) No.
+- B) Sí, en todos los casos.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 16, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Create three scenarios changing volume and cost. Record five risks, warning sign
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Is the optimistic scenario a promise? No.
+**1. What result corresponds to eight orders?**
+
+- A) A fictional MXN 0.
+- B) A fictional −MXN 180.
+- C) A fictional MXN 270.
+
+**Correct: C.** A fictional MXN 270.
+
+**Review:** module 16, section Original case.
+
+**2. Is the optimistic scenario a promise?**
+
+- A) No.
+- B) Yes, in every case.
+- C) Yes, even without verifying conditions.
+
+**Correct: A.** No.
+
+**Review:** module 16, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

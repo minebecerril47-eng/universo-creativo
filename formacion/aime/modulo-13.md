@@ -22,7 +22,26 @@ Crea una hoja de ocho movimientos ficticios con moneda, fecha, categoría y esta
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Una factura no cobrada equivale a efectivo disponible? No.
+**1. ¿Cuál es la variación neta de efectivo?**
+
+- A) 2,300 MXN ficticios.
+- B) 750 MXN ficticios.
+- C) 1,550 MXN ficticios.
+
+**Correcta: C.** 1,550 MXN ficticios.
+
+**Repasa:** módulo 13, apartado Caso original.
+
+**2. ¿Una factura no cobrada equivale a efectivo disponible?**
+
+- A) No.
+- B) Sí, en todos los casos.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 13, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Create a worksheet of eight fictional transactions with currency, date, category
 | Validation | Completed and pending checks |
 
 ## Assessment
-Does an unpaid invoice equal available cash? No.
+**1. What is the net cash change?**
+
+- A) A fictional MXN 2,300.
+- B) A fictional MXN 750.
+- C) A fictional MXN 1,550.
+
+**Correct: C.** A fictional MXN 1,550.
+
+**Review:** module 13, section Original case.
+
+**2. Does an unpaid invoice equal available cash?**
+
+- A) No.
+- B) Yes, in every case.
+- C) Yes, even without verifying conditions.
+
+**Correct: A.** No.
+
+**Review:** module 13, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script

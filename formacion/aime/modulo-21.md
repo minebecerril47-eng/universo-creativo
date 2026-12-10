@@ -22,7 +22,26 @@ Entrega brief, dos segmentos, propuesta, matriz de validación, modelo de negoci
 | Validación | Evidencias reales y pruebas pendientes |
 
 ## Evaluación
-¿Una prueba ficticia puede presentarse como venta real? No.
+**1. ¿Cuántos pedidos cubren los costos?**
+
+- A) Ocho.
+- B) Cinco.
+- C) Tres.
+
+**Correcta: B.** Cinco.
+
+**Repasa:** módulo 21, apartado Caso original.
+
+**2. ¿Una prueba ficticia puede presentarse como venta real?**
+
+- A) Sí, en todos los casos.
+- B) Sí, incluso sin comprobar las condiciones.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 21, apartado Fundamentos y objetivo / Caso original.
+
 Explica una limitación, una alternativa y cómo comprobarías su resultado. Rúbrica: Investigación 15; propuesta y validación 20; cálculos 20; operaciones y riesgos 20; presentación bilingüe 15; evidencia y ética 10. Total 100. POLO verifica cálculos, distingue datos ficticios de evidencia y solicita dos mejoras concretas antes de aprobar. No marca pruebas no realizadas como exitosas.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Submit a brief, two segments, proposition, validation matrix, business model, bu
 | Validation | Actual evidence and pending tests |
 
 ## Assessment
-Can a fictional test be presented as a real sale? No.
+**1. How many orders cover costs?**
+
+- A) Eight.
+- B) Five.
+- C) Three.
+
+**Correct: B.** Five.
+
+**Review:** module 21, section Original case.
+
+**2. Can a fictional test be presented as a real sale?**
+
+- A) Yes, in every case.
+- B) Yes, even without verifying conditions.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 21, section Foundations and objective / Original case.
+
 Explain one limitation, one alternative, and how you would verify its outcome. Rubric: Research 15; proposition and validation 20; calculations 20; operations and risks 20; bilingual presentation 15; evidence and ethics 10. Total 100. POLO verifies calculations, distinguishes fictional data from evidence, and requests two specific improvements before approval. Never mark unperformed tests as successful.
 
 ## Original AIME teaching script

@@ -22,7 +22,26 @@ Diseña un tablero de cuatro indicadores: entregas a tiempo, consultas convertid
 | Validación | Comprobaciones realizadas y pendientes |
 
 ## Evaluación
-¿Una tasa con denominador cero se registra como 0%? No; se marca no aplicable o sin datos.
+**1. ¿Qué diferencia hay entre 87.5% y 90%?**
+
+- A) 2.5 puntos porcentuales.
+- B) 25 puntos porcentuales.
+- C) 12.5 puntos porcentuales.
+
+**Correcta: A.** 2.5 puntos porcentuales.
+
+**Repasa:** módulo 14, apartado Caso original.
+
+**2. ¿Una tasa con denominador cero se registra como 0%?**
+
+- A) Sí, en todos los casos.
+- B) No; se marca no aplicable o sin datos.
+- C) Sí, incluso sin comprobar las condiciones.
+
+**Correcta: B.** No; se marca no aplicable o sin datos.
+
+**Repasa:** módulo 14, apartado Fundamentos y objetivo / Caso original.
+
 Explica además una limitación del caso y propone una mejora que pueda comprobarse. Rúbrica: comprensión 25, aplicación 35, evidencia y límites 25, comunicación 15. Total 100. POLO revisa cálculos y evidencia, identifica una fortaleza y dos mejoras y solicita corrección antes de aprobación.
 
 ## Guion original de AIME
@@ -59,7 +78,26 @@ Design a dashboard of four metrics: on-time delivery, inquiry conversion, cost p
 | Validation | Completed and pending checks |
 
 ## Assessment
-Should a zero-denominator rate be recorded as 0%? No; mark not applicable or no data.
+**1. What is the difference between 87.5% and 90%?**
+
+- A) 2.5 percentage points.
+- B) 25 percentage points.
+- C) 12.5 percentage points.
+
+**Correct: A.** 2.5 percentage points.
+
+**Review:** module 14, section Original case.
+
+**2. Should a zero-denominator rate be recorded as 0%?**
+
+- A) Yes, in every case.
+- B) No; mark not applicable or no data.
+- C) Yes, even without verifying conditions.
+
+**Correct: B.** No; mark not applicable or no data.
+
+**Review:** module 14, section Foundations and objective / Original case.
+
 Also explain one limitation of the case and propose a verifiable improvement. Rubric: understanding 25, application 35, evidence and limitations 25, communication 15. Total 100. POLO reviews calculations and evidence, identifies one strength and two improvements, and requests revision before approval.
 
 ## Original AIME teaching script
