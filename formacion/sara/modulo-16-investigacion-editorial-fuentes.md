@@ -58,11 +58,56 @@ Para corregir una publicación, identifica el error, reemplaza el dato, indica e
 Prepara un informe bilingüe de 400–600 palabras por idioma sobre una herramienta de escritura o un proceso editorial. Incluye tres fuentes pertinentes como mínimo, una matriz de cinco afirmaciones, fechas, limitaciones, referencias y un registro de revisión. Si no encuentras evidencia independiente, decláralo. No inventes vacantes, resultados ni testimonios.
 
 ## 8. Evaluación y POLO
-1. ¿Dos artículos que repiten un comunicado son confirmaciones independientes? No.
-2. ¿Qué diferencia hay entre fecha del hecho y fecha de publicación? Una indica cuándo ocurrió; otra cuándo se divulgó.
-3. ¿De 20 a 30 cuál es el aumento relativo? 50 %.
-4. ¿Puede una respuesta de IA sustituir un documento original? No.
-5. ¿Qué hacer con una afirmación no comprobada? Omitirla o indicar claramente la incertidumbre.
+**1. ¿Dos artículos que repiten un comunicado son confirmaciones independientes?**
+
+- A) Sí, siempre.
+- B) No.
+- C) Sí, si tienen títulos diferentes.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 16, apartado 2. Evaluación de fuentes.
+
+**2. ¿Qué diferencia hay entre fecha del hecho y fecha de publicación?**
+
+- A) Ambas indican cuándo se consultó la fuente.
+- B) La fecha de publicación siempre precede al hecho.
+- C) Una indica cuándo ocurrió; otra cuándo se divulgó.
+
+**Correcta: C.** Una indica cuándo ocurrió; otra cuándo se divulgó.
+
+**Repasa:** módulo 16, apartado 2. Evaluación de fuentes.
+
+**3. ¿De 20 a 30 cuál es el aumento relativo?**
+
+- A) 50 %.
+- B) 10 %.
+- C) 150 %.
+
+**Correcta: A.** 50 %.
+
+**Repasa:** módulo 16, apartado 4. Caso original: Editorial Brújula.
+
+**4. ¿Puede una respuesta de IA sustituir un documento original?**
+
+- A) Sí, si suena convincente.
+- B) No.
+- C) Sí, si incluye una referencia no comprobada.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 16, apartado 6. Citas, IA y correcciones.
+
+**5. ¿Qué hacer con una afirmación no comprobada?**
+
+- A) Publicarla como un hecho.
+- B) Inventar una fuente.
+- C) Omitirla o indicar claramente la incertidumbre.
+
+**Correcta: C.** Omitirla o indicar claramente la incertidumbre.
+
+**Repasa:** módulo 16, apartado 3. Flujo visual de verificación.
+
 
 Rúbrica: pregunta 10; fuentes 25; trazabilidad 20; interpretación 20; citas y ética 15; claridad bilingüe 10. Total 100. POLO revisa dos afirmaciones contra sus fuentes, señala una fortaleza y dos mejoras; pide corregir cualquier dato no respaldado antes de publicar.
 
@@ -124,11 +169,56 @@ To correct a publication, identify the mistake, replace the incorrect informatio
 Prepare a bilingual report of 400–600 words per language about a writing tool or editorial process. Include at least three relevant sources, a five-claim evidence matrix, dates, limitations, references, and a revision log. Disclose missing independent evidence. Never invent vacancies, results, or testimonials.
 
 ## 8. Assessment and POLO
-1. Are two articles repeating one press release independent confirmations? No.
-2. How do event and publication dates differ? One records when it occurred; the other when it was disclosed.
-3. What is the relative increase from 20 to 30? 50%.
-4. Can an AI answer replace an original document? No.
-5. What should you do with an unverified claim? Omit it or clearly disclose uncertainty.
+**1. Are two articles repeating one press release independent confirmations?**
+
+- A) Yes, always.
+- B) No.
+- C) Yes, if they have different headlines.
+
+**Correct: B.** No.
+
+**Review:** module 16, section 2. Source assessment.
+
+**2. How do event and publication dates differ?**
+
+- A) Both show when the source was accessed.
+- B) The publication date always precedes the event.
+- C) One records when it occurred; the other when it was disclosed.
+
+**Correct: C.** One records when it occurred; the other when it was disclosed.
+
+**Review:** module 16, section 2. Source assessment.
+
+**3. What is the relative increase from 20 to 30?**
+
+- A) 50%.
+- B) 10%.
+- C) 150%.
+
+**Correct: A.** 50%.
+
+**Review:** module 16, section 4. Original case: Compass Editorial.
+
+**4. Can an AI answer replace an original document?**
+
+- A) Yes, if it sounds convincing.
+- B) No.
+- C) Yes, if it includes an unchecked reference.
+
+**Correct: B.** No.
+
+**Review:** module 16, section 6. Citations, AI, and corrections.
+
+**5. What should you do with an unverified claim?**
+
+- A) Publish it as fact.
+- B) Invent a source.
+- C) Omit it or clearly disclose uncertainty.
+
+**Correct: C.** Omit it or clearly disclose uncertainty.
+
+**Review:** module 16, section 3. Visual verification workflow.
+
 
 Rubric: research question 10; sources 25; traceability 20; interpretation 20; citations and ethics 15; bilingual clarity 10. Total 100. POLO checks two claims against their sources, identifies one strength and two improvements, and requests correction of unsupported claims before publication.
 
