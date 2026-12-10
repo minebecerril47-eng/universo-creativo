@@ -135,13 +135,59 @@ C. **Solicitud de código:** una persona recibe un mensaje inesperado que solici
 
 ## 4. Autoevaluación
 
-1. ¿Se desactiva una protección para probar? **No.**
-2. ¿Se abre un enlace sospechoso? **No.**
-3. ¿Se borra evidencia? **No.**
-4. ¿Se comparte un código? **Nunca.**
-5. ¿Quién decide aislar un dispositivo real? **El equipo autorizado según procedimiento.**
-6. ¿Qué debe contener el reporte? **Hechos, hora, activo ficticio, acciones seguras y escalamiento.**
+**1. ¿Se desactiva una protección para probar?**
+A) No.  
+B) Sí, si el programa no abre.  
+C) Sí, antes de registrar la alerta.
 
+**Correcta: A.** No.
+
+**Repasa:** módulo 18, escena 3 · Actualizaciones y protección.
+
+**2. ¿Se abre un enlace sospechoso?**
+A) Sí, para comprobar su contenido.  
+B) No.  
+C) Sí, desde una cuenta personal.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 18, escena 4 · Reconocer señales de riesgo.
+
+**3. ¿Se borra evidencia?**
+A) Sí, si parece innecesaria.  
+B) Sí, antes de informar.  
+C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 18, escena 7 · Reporte inicial y preservación.
+
+**4. ¿Se comparte un código?**
+A) Nunca.  
+B) Sí, si lo pide un desconocido.  
+C) Sí, en un ticket compartido.
+
+**Correcta: A.** Nunca.
+
+**Repasa:** módulo 18, escena 6 · Tres escenarios de alerta.
+
+**5. ¿Quién decide aislar un dispositivo real?**
+A) Cualquier usuario sin consultar.  
+B) El equipo autorizado según procedimiento.  
+C) El estudiante de forma independiente.
+
+**Correcta: B.** El equipo autorizado según procedimiento.
+
+**Repasa:** módulo 18, escena 7 · Reporte inicial y preservación.
+
+**6. ¿Qué debe contener el reporte?**
+A) Contraseñas y suposiciones.  
+B) Solo una opinión sobre la causa.  
+C) Hechos, hora, activo ficticio, acciones seguras y escalamiento.
+
+**Correcta: C.** Hechos, hora, activo ficticio, acciones seguras y escalamiento.
+
+**Repasa:** módulo 18, escena 7 · Reporte inicial y preservación.
 ## 5. Accesibilidad, privacidad y referencias
 
 - Entregar checklist y reportes en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados y orden de lectura claro.
@@ -297,13 +343,59 @@ C. **Code request:** a person receives an unexpected message asking for an authe
 
 ## 4. Knowledge check
 
-1. Should protection be disabled for testing? **No.**
-2. Should a suspicious link be opened? **No.**
-3. Should evidence be deleted? **No.**
-4. Should an authentication code be shared? **Never.**
-5. Who decides whether a real device is isolated? **The authorized team under procedure.**
-6. What should the report contain? **Facts, time, fictional asset, safe actions, and escalation.**
+**1. Should protection be disabled for testing?**
+A) No.  
+B) Yes, if the app will not open.  
+C) Yes, before recording the alert.
 
+**Correct: A.** No.
+
+**Review:** module 18, scene 3 · Updates and protection.
+
+**2. Should a suspicious link be opened?**
+A) Yes, to check its content.  
+B) No.  
+C) Yes, from a personal account.
+
+**Correct: B.** No.
+
+**Review:** module 18, scene 4 · Recognize risk indicators.
+
+**3. Should evidence be deleted?**
+A) Yes, if it seems unnecessary.  
+B) Yes, before reporting.  
+C) No.
+
+**Correct: C.** No.
+
+**Review:** module 18, scene 7 · Initial report and preservation.
+
+**4. Should an authentication code be shared?**
+A) Never.  
+B) Yes, if a stranger requests it.  
+C) Yes, in a shared ticket.
+
+**Correct: A.** Never.
+
+**Review:** module 18, scene 6 · Three alert scenarios.
+
+**5. Who decides whether a real device is isolated?**
+A) Any user without consultation.  
+B) The authorized team under procedure.  
+C) The learner independently.
+
+**Correct: B.** The authorized team under procedure.
+
+**Review:** module 18, scene 7 · Initial report and preservation.
+
+**6. What should the report contain?**
+A) Passwords and assumptions.  
+B) Only an opinion about the cause.  
+C) Facts, time, fictional asset, safe actions, and escalation.
+
+**Correct: C.** Facts, time, fictional asset, safe actions, and escalation.
+
+**Review:** module 18, scene 7 · Initial report and preservation.
 ## 5. Accessibility, privacy, and references
 
 - Provide checklists and reports in a screen-reader-friendly format, with structured headings, labeled fields, and a clear reading order.
