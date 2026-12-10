@@ -323,12 +323,16 @@ Redacta una guía de seis pasos que explique cómo decidir entre lectura, coment
 
 **Correcta: B.** Primero se recopilan datos no sensibles y se comprueba el contexto.
 
+**Repasa:** módulo 10, escena 7 · Caso práctico 1: no puedo abrir un documento.
+
 **2. ¿Qué permiso debe elegirse?**
 - A) El más amplio, para evitar problemas.
 - B) El mínimo que permite realizar la tarea.
 - C) Editor para todas las personas.
 
 **Correcta: B.** Se aplica el principio de mínimo acceso.
+
+**Repasa:** módulo 10, escena 5 · Compartir documentos con mínimo acceso.
 
 **3. ¿Qué haces para demostrar cómo compartir?**
 - A) Envías una invitación a un correo real.
@@ -337,12 +341,16 @@ Redacta una guía de seis pasos que explique cómo decidir entre lectura, coment
 
 **Correcta: C.** La demostración debe evitar accesos no autorizados.
 
+**Repasa:** módulo 10, escena 5 · Compartir documentos con mínimo acceso.
+
 **4. Una reunión aparece a una hora distinta. ¿Qué verificas?**
 - A) Zona horaria, cuenta y configuración del calendario.
 - B) Borras y vuelves a crear la reunión.
 - C) Cambias la hora sin consultar.
 
 **Correcta: A.** Primero se comprueba la configuración y se distingue visualización de cambio real.
+
+**Repasa:** módulo 10, escena 8 · Caso práctico 2: conflicto de calendario.
 
 **5. ¿Todas las personas tienen las mismas funciones en Microsoft 365 y Google Workspace?**
 - A) Sí, siempre.
@@ -351,12 +359,16 @@ Redacta una guía de seis pasos que explique cómo decidir entre lectura, coment
 
 **Correcta: B.** La disponibilidad varía según licencia y configuración.
 
+**Repasa:** módulo 10, escena 2 · Qué incluye cada suite.
+
 **6. ¿Cuándo se cierra un ticket?**
 - A) Cuando se ejecuta una acción.
 - B) Cuando el agente supone que funcionó.
 - C) Cuando el resultado se verifica y queda documentado según el procedimiento.
 
 **Correcta: C.** El cierre requiere evidencia.
+
+**Repasa:** módulo 10, escena 7 · Caso práctico 1: no puedo abrir un documento.
 
 ## 5. Accesibilidad, privacidad y control de producción
 
@@ -717,12 +729,16 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 **Correct: B.** First collect non-sensitive facts and confirm the context.
 
+**Review:** module 10, scene 7 · Practice case 1: I cannot open a document.
+
 **2. Which permission should be selected?**
 - A) The broadest one to avoid problems.
 - B) The minimum permission needed for the task.
 - C) Editor for everyone.
 
 **Correct: B.** Apply the principle of minimum access.
+
+**Review:** module 10, scene 5 · Share documents with minimum access.
 
 **3. How should you demonstrate sharing?**
 - A) Send an invitation to a real email address.
@@ -731,12 +747,16 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 **Correct: C.** The demonstration must not create unauthorized access.
 
+**Review:** module 10, scene 5 · Share documents with minimum access.
+
 **4. A meeting appears at a different time. What should you check?**
 - A) Time zone, account, and calendar settings.
 - B) Delete and recreate the meeting.
 - C) Change the time without checking.
 
 **Correct: A.** Check the configuration first and distinguish a display issue from an actual event change.
+
+**Review:** module 10, scene 8 · Practice case 2: calendar conflict.
 
 **5. Does everyone have the same features in Microsoft 365 and Google Workspace?**
 - A) Yes, always.
@@ -745,12 +765,16 @@ Write a six-step guide explaining how to choose between viewing, commenting, and
 
 **Correct: B.** Availability varies by license and configuration.
 
+**Review:** module 10, scene 2 · What each suite includes.
+
 **6. When should a ticket be closed?**
 - A) As soon as an action is taken.
 - B) When the agent assumes it worked.
 - C) When the result is verified and documented according to the procedure.
 
 **Correct: C.** Closure requires evidence.
+
+**Review:** module 10, scene 7 · Practice case 1: I cannot open a document.
 
 ## 5. Accessibility, privacy, and production control
 
