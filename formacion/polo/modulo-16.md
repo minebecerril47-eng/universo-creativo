@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una lista completa garantiza seguridad absoluta? No.
+**1. ¿Qué hacer si se descubre una credencial auténtica expuesta?**
+
+- A) Publicar el valor como evidencia.
+- B) Tratarla como exposición y remitirla al responsable autorizado.
+- C) Ignorarla si la lista de control está completa.
+
+**Correcta: B.** Tratarla como exposición y remitirla al responsable autorizado.
+
+**Repasa:** módulo 16, apartado Caso original.
+
+**2. ¿Una lista completa garantiza seguridad absoluta?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 16, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a completed checklist guarantee absolute security? No.
+**1. What should happen if a real exposed credential is discovered?**
+
+- A) Publish its value as evidence.
+- B) Treat it as exposure and refer it to the authorized owner.
+- C) Ignore it if the checklist is complete.
+
+**Correct: B.** Treat it as exposure and refer it to the authorized owner.
+
+**Review:** module 16, section Original case.
+
+**2. Does a completed checklist guarantee absolute security?**
+
+- A) Yes, always.
+- B) Yes, without checking evidence.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 16, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

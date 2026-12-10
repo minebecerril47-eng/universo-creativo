@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Nueve conformes de doce equivalen a aprobación automática? No; aplica condiciones críticas y evidencia.
+**1. ¿Qué porcentaje de conformidad sobre el total corresponde a nueve de doce requisitos?**
+
+- A) 75 %.
+- B) 90 %.
+- C) 100 %.
+
+**Correcta: A.** 75 %.
+
+**Repasa:** módulo 21, apartado Caso original.
+
+**2. ¿Nueve conformes de doce equivalen a aprobación automática?**
+
+- A) Sí, siempre.
+- B) No; aplica condiciones críticas y evidencia.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No; aplica condiciones críticas y evidencia.
+
+**Repasa:** módulo 21, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Do nine passing requirements out of twelve mean automatic approval? No; apply critical conditions and evidence.
+**1. What percentage of compliance out of the total corresponds to nine out of twelve requirements?**
+
+- A) 75%.
+- B) 90%.
+- C) 100%.
+
+**Correct: A.** 75%.
+
+**Review:** module 21, section Original case.
+
+**2. Do nine passing requirements out of twelve mean automatic approval?**
+
+- A) Yes, always.
+- B) No; apply critical conditions and evidence.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No; apply critical conditions and evidence.
+
+**Review:** module 21, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

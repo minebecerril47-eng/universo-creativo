@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Puede presentarse una simulación como experiencia laboral real? No.
+**1. ¿Cómo se presenta un presupuesto simulado en el portafolio?**
+
+- A) Como venta real a un cliente inventado.
+- B) Como ingreso garantizado.
+- C) Como proyecto académico, con cálculos, supuestos y aprendizaje.
+
+**Correcta: C.** Como proyecto académico, con cálculos, supuestos y aprendizaje.
+
+**Repasa:** módulo 20, apartado Caso original.
+
+**2. ¿Puede presentarse una simulación como experiencia laboral real?**
+
+- A) No.
+- B) Sí, siempre.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 20, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Can a simulation be represented as actual work experience? No.
+**1. How should a simulated budget be presented in a portfolio?**
+
+- A) As a real sale to an invented client.
+- B) As guaranteed income.
+- C) As an academic project, with calculations, assumptions, and learning.
+
+**Correct: C.** As an academic project, with calculations, assumptions, and learning.
+
+**Review:** module 20, section Original case.
+
+**2. Can a simulation be represented as actual work experience?**
+
+- A) No.
+- B) Yes, always.
+- C) Yes, without checking evidence.
+
+**Correct: A.** No.
+
+**Review:** module 20, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

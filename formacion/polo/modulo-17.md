@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una prueba sin requisito asociado demuestra cobertura completa? No.
+**1. ¿Cómo registrar el requisito de exportación que solo figura en el diseño?**
+
+- A) Verificado por completo.
+- B) No aplicable sin justificación.
+- C) Pendiente.
+
+**Correcta: C.** Pendiente.
+
+**Repasa:** módulo 17, apartado Caso original.
+
+**2. ¿Una prueba sin requisito asociado demuestra cobertura completa?**
+
+- A) No.
+- B) Sí, siempre.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 17, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a test without an associated requirement establish full coverage? No.
+**1. How should an export requirement that exists only in the design be recorded?**
+
+- A) Fully verified.
+- B) Not applicable without justification.
+- C) Pending.
+
+**Correct: C.** Pending.
+
+**Review:** module 17, section Original case.
+
+**2. Does a test without an associated requirement establish full coverage?**
+
+- A) No.
+- B) Yes, always.
+- C) Yes, without checking evidence.
+
+**Correct: A.** No.
+
+**Review:** module 17, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

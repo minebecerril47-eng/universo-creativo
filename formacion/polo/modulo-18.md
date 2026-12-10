@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Una puntuación alta en diseño sustituye una prueba técnica obligatoria? No.
+**1. ¿Qué hacer si el catálogo tiene una función de pedido que falla?**
+
+- A) Evaluar el componente técnico y su integración; no compensarlo automáticamente con la calidad editorial.
+- B) Aprobarlo por su diseño.
+- C) Excluir la función sin documentarlo.
+
+**Correcta: A.** Evaluar el componente técnico y su integración; no compensarlo automáticamente con la calidad editorial.
+
+**Repasa:** módulo 18, apartado Caso original.
+
+**2. ¿Una puntuación alta en diseño sustituye una prueba técnica obligatoria?**
+
+- A) Sí, siempre.
+- B) No.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 18, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a high design score replace a mandatory technical test? No.
+**1. What should be done if the catalog's ordering function fails?**
+
+- A) Assess the technical component and its integration; do not automatically offset the failure with editorial quality.
+- B) Approve it based on design.
+- C) Exclude the function without documentation.
+
+**Correct: A.** Assess the technical component and its integration; do not automatically offset the failure with editorial quality.
+
+**Review:** module 18, section Original case.
+
+**2. Does a high design score replace a mandatory technical test?**
+
+- A) Yes, always.
+- B) No.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No.
+
+**Review:** module 18, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

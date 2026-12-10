@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿La confianza del expositor demuestra que el proyecto funciona? No.
+**1. ¿Qué evidencia se necesita para afirmar que una aplicación está publicada?**
+
+- A) Únicamente una presentación convincente.
+- B) Evidencia del despliegue, no solo una captura local.
+- C) El nombre del proyecto.
+
+**Correcta: B.** Evidencia del despliegue, no solo una captura local.
+
+**Repasa:** módulo 19, apartado Caso original.
+
+**2. ¿La confianza del expositor demuestra que el proyecto funciona?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobar la evidencia.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 19, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a confident speaker prove the project works? No.
+**1. What evidence is needed to claim that an application is published?**
+
+- A) Only a convincing presentation.
+- B) Deployment evidence, not just a local screenshot.
+- C) The project name.
+
+**Correct: B.** Deployment evidence, not just a local screenshot.
+
+**Review:** module 19, section Original case.
+
+**2. Does a confident speaker prove the project works?**
+
+- A) Yes, always.
+- B) Yes, without checking evidence.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 19, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 

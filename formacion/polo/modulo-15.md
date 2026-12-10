@@ -26,7 +26,26 @@ Antes de revisar, declara el alcance y define criterios observables. Aplica el m
 | Acción | Corrección, responsable y nueva comprobación |
 
 ## Autoevaluación con respuesta
-¿Un denominador cero produce una tasa de 0%? No; indica no aplicable.
+**1. ¿Qué porcentaje de cobertura resulta al revisar 10 de 20 entregas?**
+
+- A) 50 %.
+- B) 90 %.
+- C) 20 %.
+
+**Correcta: A.** 50 %.
+
+**Repasa:** módulo 15, apartado Caso original.
+
+**2. ¿Un denominador cero produce una tasa de 0%?**
+
+- A) Sí, siempre.
+- B) No; indica no aplicable.
+- C) Sí, sin comprobar la evidencia.
+
+**Correcta: B.** No; indica no aplicable.
+
+**Repasa:** módulo 15, apartado Fundamentos y objetivo / Caso original.
+
 
 Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de evidencia 25; claridad y trato respetuoso 15. Total 100. Una condición crítica pendiente impide aprobación, independientemente de la puntuación. No se afirma que un profesor real haya revisado el trabajo.
 
@@ -55,7 +74,26 @@ Before review, declare scope and define observable criteria. Apply the case meth
 | Action | Correction, owner, and recheck |
 
 ## Self-assessment with answer
-Does a zero denominator yield a 0% rate? No; mark not applicable.
+**1. What review coverage results from reviewing 10 of 20 submissions?**
+
+- A) 50%.
+- B) 90%.
+- C) 20%.
+
+**Correct: A.** 50%.
+
+**Review:** module 15, section Original case.
+
+**2. Does a zero denominator yield a 0% rate?**
+
+- A) Yes, always.
+- B) No; mark not applicable.
+- C) Yes, without checking evidence.
+
+**Correct: B.** No; mark not applicable.
+
+**Review:** module 15, section Foundations and objective / Original case.
+
 
 Practice rubric: understanding 25; application of criteria 35; evidence quality 25; clarity and respectful feedback 15. Total 100. A pending critical condition prevents approval regardless of score. No claim is made that a real instructor reviewed the work.
 
