@@ -146,13 +146,59 @@ Recuerda: evidencia antes que suposición, mejora antes que culpa. ¡Hasta el si
 
 ## 4. Autoevaluación
 
-1. ¿El RCA busca culpables? **No; busca causas y mejoras del sistema.**
-2. ¿Una hipótesis es un hecho? **No.**
-3. ¿Cada porqué debe tener evidencia? **Sí, o quedar marcado como pendiente.**
-4. ¿Existe siempre una sola causa raíz? **No necesariamente.**
-5. ¿Una acción debe ser medible? **Sí.**
-6. ¿Se debe alterar evidencia? **Nunca.**
+**1. ¿El RCA busca culpables?**
+A) Sí, busca sancionar a una persona.  
+B) No; busca causas y mejoras del sistema.  
+C) Sí, busca asignar culpa antes de revisar datos.
 
+**Correcta: B.** No; busca causas y mejoras del sistema.
+
+**Repasa:** módulo 19, escena 1 · Bienvenida.
+
+**2. ¿Una hipótesis es un hecho?**
+A) Sí, si parece probable.  
+B) Sí, aunque falten pruebas.  
+C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 19, escena 2 · Síntoma, causa y factor contribuyente.
+
+**3. ¿Cada porqué debe tener evidencia?**
+A) Sí, o quedar marcado como pendiente.  
+B) No, basta con una opinión.  
+C) No, se inventan respuestas para completar cinco.
+
+**Correcta: A.** Sí, o quedar marcado como pendiente.
+
+**Repasa:** módulo 19, escena 4 · Técnica de los cinco porqués.
+
+**4. ¿Existe siempre una sola causa raíz?**
+A) Sí, exactamente una en todos los casos.  
+B) No necesariamente.  
+C) Sí, aunque la evidencia muestre varios factores.
+
+**Correcta: B.** No necesariamente.
+
+**Repasa:** módulo 19, escena 2 · Síntoma, causa y factor contribuyente.
+
+**5. ¿Una acción debe ser medible?**
+A) No, basta decir que se tendrá cuidado.  
+B) No, basta registrar una intención.  
+C) Sí.
+
+**Correcta: C.** Sí.
+
+**Repasa:** módulo 19, escena 7 · Acciones correctivas y preventivas.
+
+**6. ¿Se debe alterar evidencia?**
+A) Nunca.  
+B) Sí, para simplificar el informe.  
+C) Sí, cuando contradice una hipótesis.
+
+**Correcta: A.** Nunca.
+
+**Repasa:** módulo 19, escena 3 · Línea de tiempo y evidencia.
 ## 5. Accesibilidad, privacidad y referencias
 
 - Entregar línea de tiempo, diagrama y plantilla en formato compatible con lectores de pantalla, con encabezados estructurados, tablas con encabezados y orden de lectura claro.
@@ -314,13 +360,59 @@ Remember: evidence before assumption, improvement before blame. See you in the n
 
 ## 4. Knowledge check
 
-1. Is RCA about blame? **No; it is about causes and system improvement.**
-2. Is a hypothesis a fact? **No.**
-3. Does each Why need evidence? **Yes, or it must be marked pending.**
-4. Is there always one root cause? **Not necessarily.**
-5. Should an action be measurable? **Yes.**
-6. Should evidence be altered? **Never.**
+**1. Is RCA about blame?**
+A) Yes, it seeks to punish a person.  
+B) No; it is about causes and system improvement.  
+C) Yes, it assigns blame before reviewing evidence.
 
+**Correct: B.** No; it is about causes and system improvement.
+
+**Review:** module 19, scene 1 · Welcome.
+
+**2. Is a hypothesis a fact?**
+A) Yes, if it seems likely.  
+B) Yes, even without evidence.  
+C) No.
+
+**Correct: C.** No.
+
+**Review:** module 19, scene 2 · Symptom, cause, and contributing factor.
+
+**3. Does each Why need evidence?**
+A) Yes, or it must be marked pending.  
+B) No, an opinion is enough.  
+C) No, invent answers to reach five.
+
+**Correct: A.** Yes, or it must be marked pending.
+
+**Review:** module 19, scene 4 · Five Whys technique.
+
+**4. Is there always one root cause?**
+A) Yes, exactly one in every case.  
+B) Not necessarily.  
+C) Yes, even if evidence shows several factors.
+
+**Correct: B.** Not necessarily.
+
+**Review:** module 19, scene 2 · Symptom, cause, and contributing factor.
+
+**5. Should an action be measurable?**
+A) No, saying to be more careful is enough.  
+B) No, recording an intention is enough.  
+C) Yes.
+
+**Correct: C.** Yes.
+
+**Review:** module 19, scene 7 · Corrective and preventive actions.
+
+**6. Should evidence be altered?**
+A) Never.  
+B) Yes, to simplify the report.  
+C) Yes, when it contradicts a hypothesis.
+
+**Correct: A.** Never.
+
+**Review:** module 19, scene 3 · Timeline and evidence.
 ## 5. Accessibility, privacy, and references
 
 - Provide the timeline, diagram, and template in a screen-reader-friendly format, with structured headings, properly identified table headers, and a clear reading order.
