@@ -256,6 +256,30 @@ Esta competencia se utiliza en:
 - Organiza mensajes extensos con encabezados y listas; evita depender solo del color o de imágenes para transmitir instrucciones.
 - Revisa que los documentos adjuntos tengan títulos claros y puedan utilizarse con tecnologías de asistencia.
 
+## 15. Guion docente original de SARA · Español
+
+**Apertura (2 minutos)**  
+“Hola, soy SARA. En esta clase vamos a practicar algo que hacemos constantemente en el trabajo: escribir correos y mensajes. Un buen mensaje no se mide por lo elegante que parece, sino por lo fácil que resulta comprenderlo y saber qué hacer después.”
+
+**Definir intención y canal (4 minutos)**  
+“Antes de escribir, identifica a quién te diriges, qué necesitas comunicar, qué datos puedes confirmar y qué acción esperas. Después elige el canal. Un correo permite dejar constancia; un chat ayuda a coordinar algo breve; una llamada puede servir para un asunto complejo. Si una conversación oral termina en un acuerdo importante, resume los puntos por escrito usando el canal autorizado.”
+
+**Construir el correo (5 minutos)**  
+“Un correo profesional tiene un asunto específico, saludo, contexto, mensaje central, acción solicitada y cierre. Observa que no necesitamos párrafos interminables. Si hacemos dos preguntas, podemos enumerarlas. Si pedimos una respuesta para cierta fecha, debemos explicar por qué la necesitamos y evitar imponer un plazo irreal.”
+
+**Practicar el chat (4 minutos)**  
+“En un chat no hace falta repetir toda la estructura del correo. Pero sí debemos nombrar el proyecto, el archivo o la tarea. ‘¿Ya está?’ deja al lector adivinando. ‘¿Pudiste revisar la versión del informe que compartí esta mañana?’ permite responder con precisión.”
+
+**Responder a una queja (5 minutos)**  
+“Cuando alguien está molesto, no respondas a la defensiva. Reconoce la preocupación, aclara qué ocurrió, verifica los datos, propone el siguiente paso y ofrece seguimiento únicamente si puedes cumplirlo. La empatía no exige inventar una solución ni aceptar una responsabilidad que todavía no se ha comprobado.”
+
+**Demostración (4 minutos)**  
+“Vamos a responder a un cliente que espera un archivo. Sabemos que el borrador está listo, pero falta una revisión. No vamos a decir que el archivo está aprobado ni a inventar una fecha. Diremos qué está terminado, qué falta y cuándo podremos dar una actualización si ese compromiso es real.”
+
+**Cierre (2 minutos)**  
+“Antes de pulsar enviar, revisa destinatarios, asunto, adjuntos, enlaces y datos privados. Lee el mensaje una vez como si fueras la persona que lo recibe. ¿Entiende qué ocurrió y qué debe hacer? Si la respuesta es sí, tu comunicación está cumpliendo su propósito.”
+
+
 # ENGLISH (US)
 
 ## 1. Purpose and learning outcomes
@@ -501,29 +525,6 @@ These skills are used in:
 - Use direct, respectful, understandable language.
 - Organize long messages with headings and lists; do not rely only on color or images to communicate instructions.
 - Check that attachments have clear titles and can be used with assistive technologies.
-
-## 15. Guion docente original de SARA · Español
-
-**Apertura (2 minutos)**  
-“Hola, soy SARA. En esta clase vamos a practicar algo que hacemos constantemente en el trabajo: escribir correos y mensajes. Un buen mensaje no se mide por lo elegante que parece, sino por lo fácil que resulta comprenderlo y saber qué hacer después.”
-
-**Definir intención y canal (4 minutos)**  
-“Antes de escribir, identifica a quién te diriges, qué necesitas comunicar, qué datos puedes confirmar y qué acción esperas. Después elige el canal. Un correo permite dejar constancia; un chat ayuda a coordinar algo breve; una llamada puede servir para un asunto complejo. Si una conversación oral termina en un acuerdo importante, resume los puntos por escrito usando el canal autorizado.”
-
-**Construir el correo (5 minutos)**  
-“Un correo profesional tiene un asunto específico, saludo, contexto, mensaje central, acción solicitada y cierre. Observa que no necesitamos párrafos interminables. Si hacemos dos preguntas, podemos enumerarlas. Si pedimos una respuesta para cierta fecha, debemos explicar por qué la necesitamos y evitar imponer un plazo irreal.”
-
-**Practicar el chat (4 minutos)**  
-“En un chat no hace falta repetir toda la estructura del correo. Pero sí debemos nombrar el proyecto, el archivo o la tarea. ‘¿Ya está?’ deja al lector adivinando. ‘¿Pudiste revisar la versión del informe que compartí esta mañana?’ permite responder con precisión.”
-
-**Responder a una queja (5 minutos)**  
-“Cuando alguien está molesto, no respondas a la defensiva. Reconoce la preocupación, aclara qué ocurrió, verifica los datos, propone el siguiente paso y ofrece seguimiento únicamente si puedes cumplirlo. La empatía no exige inventar una solución ni aceptar una responsabilidad que todavía no se ha comprobado.”
-
-**Demostración (4 minutos)**  
-“Vamos a responder a un cliente que espera un archivo. Sabemos que el borrador está listo, pero falta una revisión. No vamos a decir que el archivo está aprobado ni a inventar una fecha. Diremos qué está terminado, qué falta y cuándo podremos dar una actualización si ese compromiso es real.”
-
-**Cierre (2 minutos)**  
-“Antes de pulsar enviar, revisa destinatarios, asunto, adjuntos, enlaces y datos privados. Lee el mensaje una vez como si fueras la persona que lo recibe. ¿Entiende qué ocurrió y qué debe hacer? Si la respuesta es sí, tu comunicación está cumpliendo su propósito.”
 
 ## 16. SARA's original teaching script · English (US)
 
