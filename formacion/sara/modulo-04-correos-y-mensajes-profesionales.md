@@ -207,18 +207,55 @@ Entrega:
 
 ## 11. Evaluación de aprendizaje
 
-1. ¿Qué información debe comunicar un asunto eficaz?
-2. ¿Por qué un mensaje de chat también necesita contexto?
-3. ¿Cuáles son los cinco pasos para responder responsablemente a una queja?
-4. Si no conoces la fecha de aprobación de un proyecto, ¿qué debes decir?
-5. Nombra dos comprobaciones que debes realizar antes de enviar un correo.
+**1. ¿Qué información debe comunicar un asunto eficaz?**
 
-**Respuestas orientativas**
-1. El tema o propósito concreto del mensaje.
-2. Para que el destinatario identifique a qué proyecto, archivo o solicitud se refiere y pueda actuar.
-3. Reconocer, aclarar, verificar, proponer y dar seguimiento.
-4. Explicar que el plazo está pendiente de confirmación y comprometerse a informar solo cuando haya datos fiables.
-5. Verificar destinatarios y adjuntos; también revisar enlaces, permisos y datos privados.
+- A) El nivel jerárquico del remitente.
+- B) El tema o propósito concreto del mensaje.
+- C) Una frase genérica que oculte el tema.
+
+**Correcta: B.** El tema o propósito concreto del mensaje.
+
+**Repasa:** módulo 04, apartado 4. Asuntos útiles: precisión antes que dramatismo.
+
+**2. ¿Por qué un mensaje de chat también necesita contexto?**
+
+- A) Para repetir todo el historial del proyecto.
+- B) Para exigir una respuesta inmediata.
+- C) Para que el destinatario identifique a qué proyecto, archivo o solicitud se refiere y pueda actuar.
+
+**Correcta: C.** Para que el destinatario identifique a qué proyecto, archivo o solicitud se refiere y pueda actuar.
+
+**Repasa:** módulo 04, apartado 5. Mensajes breves en chat laboral.
+
+**3. ¿Cuáles son los cinco pasos para responder responsablemente a una queja?**
+
+- A) Reconocer, aclarar, verificar, proponer y dar seguimiento.
+- B) Culpar, discutir, prometer, cerrar y olvidar.
+- C) Responder sin verificar ni dar seguimiento.
+
+**Correcta: A.** Reconocer, aclarar, verificar, proponer y dar seguimiento.
+
+**Repasa:** módulo 04, apartado 6. Responder a una queja: método en cinco pasos.
+
+**4. Si no conoces la fecha de aprobación de un proyecto, ¿qué debes decir?**
+
+- A) Inventar una fecha definitiva.
+- B) Explicar que el plazo está pendiente de confirmación y comprometerse a informar solo cuando haya datos fiables.
+- C) Garantizar la aprobación al día siguiente.
+
+**Correcta: B.** Explicar que el plazo está pendiente de confirmación y comprometerse a informar solo cuando haya datos fiables.
+
+**Repasa:** módulo 04, apartado 7. Situaciones delicadas y límites profesionales.
+
+**5. Nombra dos comprobaciones que debes realizar antes de enviar un correo.**
+
+- A) Solo el color y tamaño de la letra.
+- B) Solo la extensión del asunto.
+- C) Verificar destinatarios y adjuntos; también revisar enlaces, permisos y datos privados.
+
+**Correcta: C.** Verificar destinatarios y adjuntos; también revisar enlaces, permisos y datos privados.
+
+**Repasa:** módulo 04, apartado 7. Situaciones delicadas y límites profesionales.
 
 ## 12. Evaluación de POLO · Rúbrica de 100 puntos
 
@@ -477,18 +514,55 @@ Submit:
 
 ## 11. Knowledge check
 
-1. What should an effective subject line communicate?
-2. Why does a chat message also need context?
-3. What are the five steps for responding responsibly to a complaint?
-4. If you do not know a project's approval date, what should you say?
-5. Name two checks to make before sending an email.
+**1. What should an effective subject line communicate?**
 
-**Suggested answers**
-1. The specific topic or purpose of the message.
-2. So the recipient knows which project, file, or request is involved and can respond appropriately.
-3. Acknowledge, clarify, verify, propose, and follow up.
-4. Explain that the timeline is awaiting confirmation and provide an update only when reliable information is available.
-5. Check recipients and attachments; also review links, permissions, and private information.
+- A) The sender's seniority.
+- B) The specific topic or purpose of the message.
+- C) A generic phrase hiding the topic.
+
+**Correct: B.** The specific topic or purpose of the message.
+
+**Review:** module 04, section 4. Useful subject lines: be precise, not dramatic.
+
+**2. Why does a chat message also need context?**
+
+- A) To repeat the entire project history.
+- B) To demand an immediate reply.
+- C) So the recipient knows which project, file, or request is involved and can respond appropriately.
+
+**Correct: C.** So the recipient knows which project, file, or request is involved and can respond appropriately.
+
+**Review:** module 04, section 5. Short workplace chat messages.
+
+**3. What are the five steps for responding responsibly to a complaint?**
+
+- A) Acknowledge, clarify, verify, propose, and follow up.
+- B) Blame, argue, promise, close, and forget.
+- C) Reply without verification or follow-up.
+
+**Correct: A.** Acknowledge, clarify, verify, propose, and follow up.
+
+**Review:** module 04, section 6. Responding to a complaint: a five-step method.
+
+**4. If you do not know a project's approval date, what should you say?**
+
+- A) Invent a definite date.
+- B) Explain that the timeline is awaiting confirmation and provide an update only when reliable information is available.
+- C) Guarantee approval tomorrow.
+
+**Correct: B.** Explain that the timeline is awaiting confirmation and provide an update only when reliable information is available.
+
+**Review:** module 04, section 7. Sensitive situations and professional boundaries.
+
+**5. Name two checks to make before sending an email.**
+
+- A) Only font color and size.
+- B) Only the subject line length.
+- C) Check recipients and attachments; also review links, permissions, and private information.
+
+**Correct: C.** Check recipients and attachments; also review links, permissions, and private information.
+
+**Review:** module 04, section 7. Sensitive situations and professional boundaries.
 
 ## 12. POLO assessment · 100-point rubric
 
