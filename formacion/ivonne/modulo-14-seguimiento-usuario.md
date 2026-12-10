@@ -146,11 +146,17 @@ Redacta para cada uno: estado real, próximo paso, responsable, mensaje, dato qu
 ## 4. Autoevaluación
 
 1. ¿Qué debe contener una actualización? **Estado confirmado y siguiente paso.**
+   **Repasa:** módulo 14, escena 4 · Mensajes de actualización.
 2. ¿Se debe pedir una contraseña para diagnosticar? **No.**
+   **Repasa:** módulo 14, escena 3 · Solicitar información de forma segura.
 3. ¿Se cierra como resuelto sin verificar? **No.**
+   **Repasa:** módulo 14, escena 5 · Confirmar la solución.
 4. ¿Qué hacer si el problema continúa? **Seguir el proceso de reapertura o continuidad.**
+   **Repasa:** módulo 14, escena 7 · Cierre y reapertura.
 5. ¿Se debe prometer una hora no confirmada? **No.**
+   **Repasa:** módulo 14, escena 4 · Mensajes de actualización.
 6. ¿Cómo se mantiene la accesibilidad? **Lenguaje claro, estructura y alternativas de comunicación.**
+   **Repasa:** módulo 14, escena 8 · Accesibilidad y tono.
 
 ## 5. Accesibilidad, privacidad y referencias
 
@@ -322,11 +328,17 @@ For each, record actual status, next step, owner, message, missing information, 
 ## 4. Knowledge check
 
 1. What should an update contain? **Confirmed status and next step.**
+   **Review:** module 14, scene 4 · Status updates.
 2. Should you request a password for diagnosis? **No.**
+   **Review:** module 14, scene 3 · Request information safely.
 3. Should a ticket be closed as resolved without verification? **No.**
+   **Review:** module 14, scene 5 · Confirm the solution.
 4. What if the issue continues? **Follow the reopening or continuation process.**
+   **Review:** module 14, scene 7 · Closure and reopening.
 5. Should you promise an unconfirmed time? **No.**
+   **Review:** module 14, scene 4 · Status updates.
 6. How do you support accessibility? **Plain language, structure, and communication alternatives.**
+   **Review:** module 14, scene 8 · Accessibility and tone.
 
 ## 5. Accessibility, privacy, and references
 
