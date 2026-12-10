@@ -213,6 +213,26 @@ Ensaya dos veces y registra la duración. Si no deseas grabarte, puedes practica
 
 **Clave:** 1-A, 2-B, 3-C, 4-B, 5-A.
 
+**1. Correcta: A.** El objetivo, el público y el mensaje central.
+
+**Repasa:** módulo 07, apartado 2. Lección: comunicar una idea ante otras personas.
+
+**2. Correcta: B.** Apoyar y hacer más comprensible una idea.
+
+**Repasa:** módulo 07, apartado 2.3 Diapositivas que apoyan la explicación.
+
+**3. Correcta: C.** Dices que no tienes el dato confirmado y explicas cómo lo verificarás.
+
+**Repasa:** módulo 07, apartado 2.6 Preguntas difíciles e interrupciones.
+
+**4. Correcta: B.** Usar títulos estructurados, contraste y descripciones de gráficos.
+
+**Repasa:** módulo 07, apartado 2.4 Accesibilidad de la presentación.
+
+**5. Correcta: A.** Ensayando con cronómetro y ajustando el contenido.
+
+**Repasa:** módulo 07, apartado 2.1 Estructura de una exposición.
+
 ## 6. Rúbrica de POLO · 100 puntos
 
 | Criterio | Puntos |
@@ -501,6 +521,26 @@ Rehearse twice and record the duration. If you do not wish to record yourself, p
    - C) Speak faster and faster.
 
 **Answer key:** 1-A, 2-B, 3-C, 4-B, 5-A.
+
+**1. Correct: A.** The objective, audience, and central message.
+
+**Review:** module 07, section 2. Lesson: communicating an idea to an audience.
+
+**2. Correct: B.** Support and clarify an idea.
+
+**Review:** module 07, section 2.3 Slides that support the explanation.
+
+**3. Correct: C.** Say the information is not confirmed and explain how you will verify it.
+
+**Review:** module 07, section 2.6 Difficult questions and interruptions.
+
+**4. Correct: B.** Using structured headings, contrast, and chart descriptions.
+
+**Review:** module 07, section 2.4 Presentation accessibility.
+
+**5. Correct: A.** Rehearse with a timer and adjust the content.
+
+**Review:** module 07, section 2.1 A presentation structure.
 
 ## 6. POLO assessment rubric · 100 points
 
