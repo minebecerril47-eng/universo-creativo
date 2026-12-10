@@ -65,11 +65,56 @@ Si el cliente solicita cuatro páginas adicionales, registra solicitud, motivo, 
 Diseña un proyecto editorial bilingüe para un manual ficticio de cuatro páginas por idioma. Entrega brief, tablero con seis tareas, calendario con dependencias, matriz de responsables, historial de tres versiones y formulario de cambio. Simula un retraso y explica cómo afecta las fechas. Redacta un correo de entrega que identifique los archivos, versión, restricciones y estado de aprobación. Incluye una revisión de accesibilidad y derechos. No inventes clientes, aprobaciones ni pruebas.
 
 ## 8. Evaluación
-1. ¿Un commit equivale a una aprobación? No.
-2. ¿Qué se registra al cambiar alcance? Solicitud, impacto y decisión.
-3. ¿Cuánto cuestan ocho horas a 15 USD/h? 120 USD antes de otros gastos.
-4. ¿Se puede llamar final a un borrador no aprobado? No.
-5. ¿Dónde se guardan documentos confidenciales? En sistemas privados autorizados con permisos adecuados.
+**1. ¿Un commit equivale a una aprobación?**
+
+- A) Sí, automáticamente.
+- B) No.
+- C) Sí, si el mensaje dice final.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 19, apartado 5. Versiones y colaboración.
+
+**2. ¿Qué se registra al cambiar alcance?**
+
+- A) Solo el nombre del archivo.
+- B) Solo el costo, sin decisión.
+- C) Solicitud, impacto y decisión.
+
+**Correcta: C.** Solicitud, impacto y decisión.
+
+**Repasa:** módulo 19, apartado 6. Gestión de cambios.
+
+**3. ¿Cuánto cuestan ocho horas a 15 USD/h?**
+
+- A) 120 USD antes de otros gastos.
+- B) 80 USD.
+- C) 150 USD.
+
+**Correcta: A.** 120 USD antes de otros gastos.
+
+**Repasa:** módulo 19, apartado 6. Gestión de cambios.
+
+**4. ¿Se puede llamar final a un borrador no aprobado?**
+
+- A) Sí, si ya tiene nombre de archivo.
+- B) No.
+- C) Sí, si se subió a un repositorio.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 19, apartado 5. Versiones y colaboración.
+
+**5. ¿Dónde se guardan documentos confidenciales?**
+
+- A) En un repositorio público.
+- B) En un enlace abierto sin permisos.
+- C) En sistemas privados autorizados con permisos adecuados.
+
+**Correcta: C.** En sistemas privados autorizados con permisos adecuados.
+
+**Repasa:** módulo 19, apartado 5. Versiones y colaboración.
+
 
 Rúbrica: alcance 20; planificación y dependencias 20; tablero y responsabilidades 15; versiones y trazabilidad 20; gestión de cambios 15; presentación bilingüe y accesibilidad 10. Total 100.
 POLO verifica coherencia entre calendario, tablero y versiones; comprueba cálculos; identifica una fortaleza y dos mejoras; solicita evidencia de aprobación antes de marcar el proyecto terminado.
@@ -139,11 +184,56 @@ If a client requests four additional pages, log the request, reason, impact on b
 Design a bilingual editorial project for a fictional four-page-per-language manual. Submit a brief, six-task board, dependency schedule, responsibility matrix, three-version history, and change request form. Simulate a delay and explain its schedule impact. Write a delivery email identifying files, versions, restrictions, and approval status. Include accessibility and rights reviews. Do not fabricate clients, approvals, or tests.
 
 ## 8. Assessment
-1. Does a commit equal approval? No.
-2. What should a scope change log contain? Request, impact, and decision.
-3. What do eight hours at USD 15/hour cost? USD 120 before other expenses.
-4. Can an unapproved draft be called final? No.
-5. Where should confidential documents be stored? Authorized private systems with appropriate permissions.
+**1. Does a commit equal approval?**
+
+- A) Yes, automatically.
+- B) No.
+- C) Yes, if the message says final.
+
+**Correct: B.** No.
+
+**Review:** module 19, section 5. Versions and collaboration.
+
+**2. What should a scope change log contain?**
+
+- A) Only the file name.
+- B) Only the cost, without a decision.
+- C) Request, impact, and decision.
+
+**Correct: C.** Request, impact, and decision.
+
+**Review:** module 19, section 6. Change management.
+
+**3. What do eight hours at USD 15/hour cost?**
+
+- A) USD 120 before other expenses.
+- B) USD 80.
+- C) USD 150.
+
+**Correct: A.** USD 120 before other expenses.
+
+**Review:** module 19, section 6. Change management.
+
+**4. Can an unapproved draft be called final?**
+
+- A) Yes, if it already has a filename.
+- B) No.
+- C) Yes, if it was uploaded to a repository.
+
+**Correct: B.** No.
+
+**Review:** module 19, section 5. Versions and collaboration.
+
+**5. Where should confidential documents be stored?**
+
+- A) In a public repository.
+- B) In an open link without permissions.
+- C) Authorized private systems with appropriate permissions.
+
+**Correct: C.** Authorized private systems with appropriate permissions.
+
+**Review:** module 19, section 5. Versions and collaboration.
+
 
 Rubric: scope 20; planning and dependencies 20; board and responsibilities 15; versions and traceability 20; change management 15; bilingual presentation and accessibility 10. Total 100.
 POLO checks consistency across schedule, board, and versions; verifies calculations; identifies one strength and two improvements; requests approval evidence before marking completion.
