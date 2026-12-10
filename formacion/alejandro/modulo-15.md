@@ -37,7 +37,26 @@ for key in ('A', 'B', ''):
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Más servicios garantizan escalabilidad? No; depende de cargas, arquitectura y operación.
+**1. ¿Cómo debe responder el catálogo si una dependencia no está disponible?**
+
+- A) Con un error controlado.
+- B) Con éxito inventado.
+- C) Con una respuesta que oculte el fallo.
+
+**Correcta: A.** Con un error controlado.
+
+**Repasa:** módulo 15, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Más servicios garantizan escalabilidad?**
+
+- A) Sí, siempre.
+- B) No; depende de cargas, arquitectura y operación.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; depende de cargas, arquitectura y operación.
+
+**Repasa:** módulo 15, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -88,7 +107,26 @@ for key in ('A', 'B', ''):
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Do more services guarantee scalability? No; workload, architecture, and operations matter.
+**1. How should the catalog respond if a dependency is unavailable?**
+
+- A) With a controlled error.
+- B) With invented success.
+- C) With a response that conceals the failure.
+
+**Correct: A.** With a controlled error.
+
+**Review:** module 15, section Original case / Guided lab.
+
+**2. Do more services guarantee scalability?**
+
+- A) Yes, always.
+- B) No; workload, architecture, and operations matter.
+- C) Yes, without further verification.
+
+**Correct: B.** No; workload, architecture, and operations matter.
+
+**Review:** module 15, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

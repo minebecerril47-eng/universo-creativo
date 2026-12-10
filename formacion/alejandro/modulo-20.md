@@ -42,7 +42,26 @@ with TemporaryDirectory() as folder:
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Tener respaldo garantiza poder restaurar? No; deben probarse recuperación y dependencias.
+**1. ¿Qué verifica comparar la huella SHA-256 de los archivos?**
+
+- A) Recuperación completa de cualquier servicio.
+- B) Consistencia de cualquier base de datos.
+- C) Igualdad de bytes de la copia y el original.
+
+**Correcta: C.** Igualdad de bytes de la copia y el original.
+
+**Repasa:** módulo 20, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Tener respaldo garantiza poder restaurar?**
+
+- A) No; deben probarse recuperación y dependencias.
+- B) Sí, siempre.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: A.** No; deben probarse recuperación y dependencias.
+
+**Repasa:** módulo 20, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -98,7 +117,26 @@ with TemporaryDirectory() as folder:
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Does having a backup guarantee restoration? No; recovery and dependencies need testing.
+**1. What does comparing the files' SHA-256 digests verify?**
+
+- A) Complete recovery of any service.
+- B) Consistency of any database.
+- C) Byte equality of the copy and original.
+
+**Correct: C.** Byte equality of the copy and original.
+
+**Review:** module 20, section Original case / Guided lab.
+
+**2. Does having a backup guarantee restoration?**
+
+- A) No; recovery and dependencies need testing.
+- B) Yes, always.
+- C) Yes, without further verification.
+
+**Correct: A.** No; recovery and dependencies need testing.
+
+**Review:** module 20, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

@@ -48,7 +48,26 @@ if __name__ == '__main__':
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Un diseño de pipeline es evidencia de ejecución? No; requiere resultados de una ejecución real.
+**1. ¿Qué requiere prueba separada en Biblioteca Nube?**
+
+- A) Servidor HTTP, contenedor y pipeline.
+- B) Nada, las funciones locales prueban todas las extensiones.
+- C) Solo el nombre del proyecto.
+
+**Correcta: A.** Servidor HTTP, contenedor y pipeline.
+
+**Repasa:** módulo 21, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Un diseño de pipeline es evidencia de ejecución?**
+
+- A) Sí, siempre.
+- B) No; requiere resultados de una ejecución real.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; requiere resultados de una ejecución real.
+
+**Repasa:** módulo 21, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Arquitectura 20; código y pruebas 30; operación y recuperación 20; seguridad 15; documentación bilingüe y evidencia 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -110,7 +129,26 @@ if __name__ == '__main__':
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Is a pipeline design evidence of execution? No; actual run results are required.
+**1. What requires separate testing in Biblioteca Nube?**
+
+- A) The HTTP server, container, and pipeline.
+- B) Nothing; local functions test every extension.
+- C) Only the project name.
+
+**Correct: A.** The HTTP server, container, and pipeline.
+
+**Review:** module 21, section Original case / Guided lab.
+
+**2. Is a pipeline design evidence of execution?**
+
+- A) Yes, always.
+- B) No; actual run results are required.
+- C) Yes, without further verification.
+
+**Correct: B.** No; actual run results are required.
+
+**Review:** module 21, section Foundations / Guided lab.
+
 
 POLO rubric: Architecture 20; code and tests 30; operations and recovery 20; security 15; bilingual documentation and evidence 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

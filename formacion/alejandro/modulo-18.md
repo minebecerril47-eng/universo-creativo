@@ -35,7 +35,26 @@ else:
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿La media permite conocer la latencia de todas las solicitudes? No; puede ocultar extremos.
+**1. ¿Cuál es la tasa de errores de una solicitud fallida entre cinco?**
+
+- A) 20 %.
+- B) 5 %.
+- C) 80 %.
+
+**Correcta: A.** 20 %.
+
+**Repasa:** módulo 18, apartado Caso original / Laboratorio guiado.
+
+**2. ¿La media permite conocer la latencia de todas las solicitudes?**
+
+- A) Sí, siempre.
+- B) No; puede ocultar extremos.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; puede ocultar extremos.
+
+**Repasa:** módulo 18, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -84,7 +103,26 @@ else:
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Does the mean reveal every request's latency? No; it can hide extremes.
+**1. What is the error rate for one failed request out of five?**
+
+- A) 20%.
+- B) 5%.
+- C) 80%.
+
+**Correct: A.** 20%.
+
+**Review:** module 18, section Original case / Guided lab.
+
+**2. Does the mean reveal every request's latency?**
+
+- A) Yes, always.
+- B) No; it can hide extremes.
+- C) Yes, without further verification.
+
+**Correct: B.** No; it can hide extremes.
+
+**Review:** module 18, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

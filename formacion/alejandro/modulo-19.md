@@ -33,7 +33,26 @@ print(config_status({'DEMO_TOKEN': 'fictional-placeholder', 'DEMO_MODE': ''}))
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Borrar una clave del último commit elimina todas sus copias? No; si fue real, debe tratarse como expuesta.
+**1. ¿Qué debe mostrar la comprobación de una credencial ficticia?**
+
+- A) Su valor completo.
+- B) Solo si está configurada, sin revelar su valor.
+- C) El contenido de todas las credenciales.
+
+**Correcta: B.** Solo si está configurada, sin revelar su valor.
+
+**Repasa:** módulo 19, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Borrar una clave del último commit elimina todas sus copias?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobación adicional.
+- C) No; si fue real, debe tratarse como expuesta.
+
+**Correcta: C.** No; si fue real, debe tratarse como expuesta.
+
+**Repasa:** módulo 19, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -80,7 +99,26 @@ print(config_status({'DEMO_TOKEN': 'fictional-placeholder', 'DEMO_MODE': ''}))
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Does deleting a key from the latest commit erase all copies? No; if real, treat it as exposed.
+**1. What should a fictional credential check display?**
+
+- A) Its full value.
+- B) Only whether it is configured, without revealing its value.
+- C) The contents of every credential.
+
+**Correct: B.** Only whether it is configured, without revealing its value.
+
+**Review:** module 19, section Original case / Guided lab.
+
+**2. Does deleting a key from the latest commit erase all copies?**
+
+- A) Yes, always.
+- B) Yes, without further verification.
+- C) No; if real, treat it as exposed.
+
+**Correct: C.** No; if real, treat it as exposed.
+
+**Review:** module 19, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

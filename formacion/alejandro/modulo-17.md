@@ -33,7 +33,26 @@ else:
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Una prueba exitosa autoriza por sí sola un despliegue? No; también deben cumplirse los controles definidos.
+**1. ¿Qué comprobar antes de revertir v2 a v1?**
+
+- A) Solo el nombre de la versión.
+- B) Nada, la reversión garantiza recuperación.
+- C) Compatibilidad de datos y autorización.
+
+**Correcta: C.** Compatibilidad de datos y autorización.
+
+**Repasa:** módulo 17, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Una prueba exitosa autoriza por sí sola un despliegue?**
+
+- A) No; también deben cumplirse los controles definidos.
+- B) Sí, siempre.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: A.** No; también deben cumplirse los controles definidos.
+
+**Repasa:** módulo 17, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -80,7 +99,26 @@ else:
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Does a passing test alone authorize deployment? No; defined controls must also be met.
+**1. What must be checked before rolling v2 back to v1?**
+
+- A) Only the version name.
+- B) Nothing; rollback guarantees recovery.
+- C) Data compatibility and authorization.
+
+**Correct: C.** Data compatibility and authorization.
+
+**Review:** module 17, section Original case / Guided lab.
+
+**2. Does a passing test alone authorize deployment?**
+
+- A) No; defined controls must also be met.
+- B) Yes, always.
+- C) Yes, without further verification.
+
+**Correct: A.** No; defined controls must also be met.
+
+**Review:** module 17, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 

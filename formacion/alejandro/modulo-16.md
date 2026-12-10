@@ -33,7 +33,26 @@ print('Change:', sorted(k for k in current.keys() & desired.keys()
 | Entrega | Procedimiento reproducible y elementos pendientes |
 
 ## Autoevaluación
-¿Un plan revisado equivale a un despliegue exitoso? No, todavía requiere ejecución y verificación.
+**1. ¿Qué alta propuesta espera la comparación local?**
+
+- A) Eliminar todos los servicios.
+- B) El servicio report.
+- C) Crear recursos reales en la nube.
+
+**Correcta: B.** El servicio report.
+
+**Repasa:** módulo 16, apartado Caso original / Laboratorio guiado.
+
+**2. ¿Un plan revisado equivale a un despliegue exitoso?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobación adicional.
+- C) No, todavía requiere ejecución y verificación.
+
+**Correcta: C.** No, todavía requiere ejecución y verificación.
+
+**Repasa:** módulo 16, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: Fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. Revisar evidencia antes de aprobar; no atribuir ejecución a ejemplos no probados.
 
@@ -80,7 +99,26 @@ print('Change:', sorted(k for k in current.keys() & desired.keys()
 | Delivery | Reproducible method and pending items |
 
 ## Self-assessment
-Does a reviewed plan equal a successful deployment? No, execution and verification remain necessary.
+**1. Which addition is expected in the local comparison?**
+
+- A) Delete all services.
+- B) The report service.
+- C) Create real cloud resources.
+
+**Correct: B.** The report service.
+
+**Review:** module 16, section Original case / Guided lab.
+
+**2. Does a reviewed plan equal a successful deployment?**
+
+- A) Yes, always.
+- B) Yes, without further verification.
+- C) No, execution and verification remain necessary.
+
+**Correct: C.** No, execution and verification remain necessary.
+
+**Review:** module 16, section Foundations / Guided lab.
+
 
 POLO rubric: Foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Review evidence before approval; do not claim execution for untested examples.
 
