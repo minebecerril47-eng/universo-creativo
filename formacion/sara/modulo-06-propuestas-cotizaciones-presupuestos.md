@@ -201,6 +201,26 @@ Prepara una propuesta de 2 a 4 páginas que incluya:
 
 **Clave:** 1-A, 2-B, 3-B, 4-C, 5-B.
 
+**1. Correcta: A.** Propuesta.
+
+**Repasa:** módulo 06, apartado 2.1 Diferencias entre documentos.
+
+**2. Correcta: B.** Pedir aclaraciones o presentar una estimación condicionada.
+
+**Repasa:** módulo 06, apartado 2.2 Antes de redactar: descubre la necesidad.
+
+**3. Correcta: B.** Describir el trabajo incluido y sus límites.
+
+**Repasa:** módulo 06, apartado 2.4 Cómo describir el alcance.
+
+**4. Correcta: C.** Explicar el impacto y obtener aprobación de la ampliación.
+
+**Repasa:** módulo 06, apartado 2.7 Cambios de alcance.
+
+**5. Correcta: B.** No; son documentos distintos.
+
+**Repasa:** módulo 06, apartado 2.1 Diferencias entre documentos.
+
 ## 6. Rúbrica de POLO · 100 puntos
 
 | Criterio | Puntos |
@@ -467,6 +487,26 @@ Prepare a 2–4 page proposal containing:
    - C) Only when it has many pages.
 
 **Answer key:** 1-A, 2-B, 3-B, 4-C, 5-B.
+
+**1. Correct: A.** Proposal.
+
+**Review:** module 06, section 2.1 Document types.
+
+**2. Correct: B.** Ask for clarification or provide a conditional estimate.
+
+**Review:** module 06, section 2.2 Before writing: understand the need.
+
+**3. Correct: B.** Describing included work and its limits.
+
+**Review:** module 06, section 2.4 Describing scope.
+
+**4. Correct: C.** Explain the impact and obtain approval for the change.
+
+**Review:** module 06, section 2.7 Scope changes.
+
+**5. Correct: B.** No; they are different documents.
+
+**Review:** module 06, section 2.1 Document types.
 
 ## 6. POLO assessment rubric · 100 points
 
