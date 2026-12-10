@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿En qué debe basarse la estructura de archivos?**
+
+- A) Solo en colores de carpetas.
+- B) En las tareas y la recuperación, con nombres, versiones y permisos consistentes.
+- C) En compartir todos los archivos públicamente.
+
+**Correcta: B.** En las tareas y la recuperación, con nombres, versiones y permisos consistentes.
+
+**Repasa:** módulo 05, apartado Fundamentos.
+
+**2. ¿Qué indica informe-v02.md?**
+
+- A) La aprobación definitiva.
+- B) Que el informe es público.
+- C) Una versión del archivo, no necesariamente aprobada.
+
+**Correcta: C.** Una versión del archivo, no necesariamente aprobada.
+
+**Repasa:** módulo 05, apartado Caso original.
+
+**3. ¿Cuándo puedes informar cuánto tardaste en recuperar un archivo?**
+
+- A) Cuando realmente hayas medido el tiempo.
+- B) Cuando parezca una cifra razonable.
+- C) Siempre, aunque no hayas realizado la prueba.
+
+**Correcta: A.** Cuando realmente hayas medido el tiempo.
+
+**Repasa:** módulo 05, apartado Taller guiado.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) Sí, si suena convincente.
+- B) No; debe limitarse al respaldo disponible.
+- C) Sí, si faltan datos.
+
+**Correcta: B.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 05, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. What should a file structure be based on?**
+
+- A) Folder colors alone.
+- B) Tasks and retrieval, with consistent names, versions, and permissions.
+- C) Sharing every file publicly.
+
+**Correct: B.** Tasks and retrieval, with consistent names, versions, and permissions.
+
+**Review:** module 05, section Foundations.
+
+**2. What does informe-v02.md indicate?**
+
+- A) Final approval.
+- B) That the report is public.
+- C) A file version, not necessarily approved.
+
+**Correct: C.** A file version, not necessarily approved.
+
+**Review:** module 05, section Original case.
+
+**3. When can you report how long file retrieval took?**
+
+- A) When you actually measured the time.
+- B) When a number seems reasonable.
+- C) Always, even if you did not perform the test.
+
+**Correct: A.** When you actually measured the time.
+
+**Review:** module 05, section Guided workshop.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) Yes, if it sounds convincing.
+- B) No; it must be limited to the available support.
+- C) Yes, if data is missing.
+
+**Correct: B.** No; it must be limited to the available support.
+
+**Review:** module 05, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
