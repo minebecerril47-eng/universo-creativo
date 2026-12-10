@@ -257,12 +257,16 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 
 **Respuesta correcta: A.** Describe lo que ocurre; todavía no explica por qué.
 
+**Repasa:** módulo 06, escena 2 · Síntoma no es causa.
+
 **Pregunta 2.** ¿Qué significa alcance?
 - A) Cuánto tiempo tarda la persona en responder.
 - B) A cuántas personas, dispositivos o ubicaciones afecta el problema.
 - C) El nombre del sistema operativo.
 
 **Respuesta correcta: B.** El alcance ayuda a dimensionar el impacto y decidir el siguiente paso.
+
+**Repasa:** módulo 06, escena 3 · Cinco dimensiones del diagnóstico.
 
 **Pregunta 3.** ¿Cómo registramos un cambio reciente que la persona no recuerda?
 - A) Escribimos que no hubo cambios.
@@ -271,12 +275,16 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 
 **Respuesta correcta: B.** La falta de recuerdo no demuestra que no haya ocurrido un cambio.
 
+**Repasa:** módulo 06, escena 7 · Demostración guiada: convertir una queja en diagnóstico.
+
 **Pregunta 4.** ¿Qué hacemos si no tenemos permiso para reiniciar un equipo compartido?
 - A) Lo reiniciamos rápidamente.
 - B) No lo hacemos; consultamos el procedimiento y a la persona autorizada.
 - C) Pedimos a otra persona que lo haga sin avisar.
 
 **Respuesta correcta: B.** La autorización y el impacto sobre otras personas deben respetarse.
+
+**Repasa:** módulo 06, escena 5 · Comprobaciones iniciales no invasivas.
 
 **Pregunta 5.** ¿Cuándo se considera resuelto un problema?
 - A) Cuando se propone una solución.
@@ -285,12 +293,16 @@ No incluyas nombres reales, contraseñas, códigos, datos personales, direccione
 
 **Respuesta correcta: C.** Una propuesta o un cambio no prueban por sí solos que el problema esté resuelto.
 
+**Repasa:** módulo 06, escena 6 · Hecho, hipótesis y siguiente acción.
+
 **Pregunta 6.** ¿Qué información nunca debe pedirse para una ficha académica?
 - A) El síntoma general.
 - B) La hora aproximada.
 - C) La contraseña o el código de autenticación.
 
 **Respuesta correcta: C.** Las credenciales y códigos son secretos y no forman parte de la evidencia académica.
+
+**Repasa:** módulo 06, escena 4 · Cómo preguntar sin culpar.
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
@@ -589,12 +601,16 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 
 **Correct answer: A.** It describes what happens; it does not explain why.
 
+**Review:** module 06, scene 2 · A symptom is not a cause.
+
 **Question 2.** What does scope mean?
 - A) How long the user takes to reply.
 - B) How many people, devices, or locations are affected.
 - C) The operating system name.
 
 **Correct answer: B.** Scope helps determine impact and the appropriate next step.
+
+**Review:** module 06, scene 3 · Five dimensions of troubleshooting.
 
 **Question 3.** How should you record a recent change the user does not remember?
 - A) Write that no changes occurred.
@@ -603,12 +619,16 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 
 **Correct answer: B.** Not remembering a change does not prove that no change occurred.
 
+**Review:** module 06, scene 7 · Guided demonstration: turn a complaint into a troubleshooting record.
+
 **Question 4.** What should you do if you are not authorized to restart a shared device?
 - A) Restart it quickly.
 - B) Do not restart it; check the procedure and contact the authorized person.
 - C) Ask someone else to do it without notifying anyone.
 
 **Correct answer: B.** Authorization and the impact on other people must be respected.
+
+**Review:** module 06, scene 5 · Safe, non-invasive initial checks.
 
 **Question 5.** When can an issue be considered resolved?
 - A) When a solution is suggested.
@@ -617,12 +637,16 @@ Do not include real names, passwords, codes, personal data, internal IP addresse
 
 **Correct answer: C.** A suggestion or a change does not, by itself, prove that the issue is resolved.
 
+**Review:** module 06, scene 6 · Fact, hypothesis, and next action.
+
 **Question 6.** What information must never be requested for an academic troubleshooting record?
 - A) The general symptom.
 - B) The approximate time.
 - C) The password or authentication code.
 
 **Correct answer: C.** Credentials and codes are secrets and are not part of academic evidence.
+
+**Review:** module 06, scene 4 · Ask without blaming.
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
