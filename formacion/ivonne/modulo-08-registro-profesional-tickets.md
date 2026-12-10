@@ -292,12 +292,16 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 **Respuesta correcta: B.** El ticket organiza la información, las acciones y el seguimiento; no garantiza por sí solo una resolución.
 
+**Repasa:** módulo 08, escena 2 · Solicitud, incidencia y ticket.
+
 **Pregunta 2.** La persona informa que aparece “Acceso denegado”. ¿Qué debes registrar?
 - A) “El administrador eliminó los permisos”.
 - B) “La persona informa el mensaje ‘Acceso denegado’; la causa está pendiente de comprobación”.
 - C) “La persona no sabe utilizar el calendario”.
 
 **Respuesta correcta: B.** Separa el reporte de una causa todavía no confirmada y evita juzgar.
+
+**Repasa:** módulo 08, escena 7 · Demostración guiada: crear el ticket HZ-208.
 
 **Pregunta 3.** ¿Cómo se determina la prioridad?
 - A) Según quién se queje más.
@@ -306,12 +310,16 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 **Respuesta correcta: B.** Impacto y urgencia se evalúan con criterios definidos por el equipo.
 
+**Repasa:** módulo 08, escena 5 · Impacto, urgencia y prioridad.
+
 **Pregunta 4.** ¿Qué información nunca debe incluirse en un ticket ordinario?
 - A) El mensaje de error necesario para diagnosticar.
 - B) La acción realizada y su resultado.
 - C) Contraseñas y códigos de autenticación.
 
 **Respuesta correcta: C.** Los secretos no deben almacenarse en el ticket.
+
+**Repasa:** módulo 08, escena 9 · Privacidad, accesibilidad y errores que evitar.
 
 **Pregunta 5.** ¿Qué debe incluir una nota de diagnóstico útil?
 - A) Una sospecha presentada como certeza.
@@ -320,12 +328,16 @@ Utiliza alias e información sintética. No incluyas contraseñas, códigos, dat
 
 **Respuesta correcta: B.** La cronología verificable permite continuar el trabajo y protege la información.
 
+**Repasa:** módulo 08, escena 6 · Registrar diagnóstico y acciones.
+
 **Pregunta 6.** ¿Cuándo se cierra un ticket?
 - A) Cuando el equipo quiere reducir pendientes.
 - B) Cuando se cumplen las condiciones de cierre de la organización y el resultado está documentado y comunicado.
 - C) Cuando deja de llegar un mensaje.
 
 **Respuesta correcta: B.** El cierre debe seguir el procedimiento y no ocultar trabajo pendiente.
+
+**Repasa:** módulo 08, escena 8 · Estados, seguimiento y comunicación.
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
@@ -670,12 +682,16 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 
 **Correct answer: B.** A ticket organizes information, actions, and follow-up; it does not guarantee resolution by itself.
 
+**Review:** module 08, scene 2 · Request, incident, and ticket.
+
 **Question 2.** A person reports the message “Access denied.” What should you record?
 - A) “The administrator removed the permissions.”
 - B) “The person reports the message ‘Access denied’; the cause has not yet been verified.”
 - C) “The person does not know how to use the calendar.”
 
 **Correct answer: B.** It separates the report from an unconfirmed cause and avoids judgment.
+
+**Review:** module 08, scene 7 · Guided demonstration: create ticket HZ-208.
 
 **Question 3.** How is priority determined?
 - A) By who complains the most.
@@ -684,12 +700,16 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 
 **Correct answer: B.** Impact and urgency are assessed using the team's defined criteria.
 
+**Review:** module 08, scene 5 · Impact, urgency, and priority.
+
 **Question 4.** Which information should never be included in an ordinary ticket?
 - A) An error message needed for troubleshooting.
 - B) The action performed and its result.
 - C) Passwords and authentication codes.
 
 **Correct answer: C.** Secrets must not be stored in the ticket.
+
+**Review:** module 08, scene 9 · Privacy, accessibility, and mistakes to avoid.
 
 **Question 5.** What should a useful troubleshooting note include?
 - A) A suspicion presented as certainty.
@@ -698,12 +718,16 @@ Use aliases and synthetic information. Do not include passwords, codes, financia
 
 **Correct answer: B.** A verifiable timeline helps others continue the work and protects information.
 
+**Review:** module 08, scene 6 · Record troubleshooting and actions.
+
 **Question 6.** When should a ticket be closed?
 - A) When the team wants to reduce its backlog.
 - B) When the organization's closure requirements are met and the outcome is documented and communicated.
 - C) When no new message arrives.
 
 **Correct answer: B.** Closure must follow the process and must not hide pending work.
+
+**Review:** module 08, scene 8 · Status, follow-up, and communication.
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
