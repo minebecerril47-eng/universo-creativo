@@ -154,13 +154,59 @@ No calcular satisfacción porque no hay respuestas de encuesta. No comparar indi
 
 ## 5. Autoevaluación
 
-1. ¿El promedio y la mediana son iguales siempre? **No.**
-2. ¿Se comparan métricas sin definiciones equivalentes? **No.**
-3. ¿Un porcentaje de 100% con dos casos prueba estabilidad? **No.**
-4. ¿Se incluyen nombres de clientes en el informe público? **No.**
-5. ¿Una reapertura demuestra automáticamente mal desempeño? **No.**
-6. ¿Qué debe acompañar a un indicador? **Periodo, definición, muestra, unidades y contexto.**
+**1. ¿El promedio y la mediana son iguales siempre?**
+A) Sí, por definición.  
+B) Sí, en toda distribución desigual.  
+C) No.
 
+**Correcta: C.** No.
+
+**Repasa:** módulo 20, escena 3 · Primera respuesta y resolución.
+
+**2. ¿Se comparan métricas sin definiciones equivalentes?**
+A) No.  
+B) Sí, sin importar las unidades.  
+C) Sí, si los títulos son parecidos.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 20, escena 5 · Datos sintéticos y cálculo.
+
+**3. ¿Un porcentaje de 100% con dos casos prueba estabilidad?**
+A) Sí, es una muestra definitiva.  
+B) No.  
+C) Sí, elimina la necesidad de revisar el contexto.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 20, escena 6 · Interpretar sin engañar.
+
+**4. ¿Se incluyen nombres de clientes en el informe público?**
+A) Sí, para identificar a cada cliente.  
+B) Sí, si están en la hoja de origen.  
+C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 20, escena 7 · Calidad y privacidad.
+
+**5. ¿Una reapertura demuestra automáticamente mal desempeño?**
+A) No.  
+B) Sí, sin revisar el caso.  
+C) Sí, independientemente del motivo.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 20, escena 4 · Cumplimiento y reaperturas.
+
+**6. ¿Qué debe acompañar a un indicador?**
+A) Solo el porcentaje final.  
+B) Periodo, definición, muestra, unidades y contexto.  
+C) Solo el nombre del equipo.
+
+**Correcta: B.** Periodo, definición, muestra, unidades y contexto.
+
+**Repasa:** módulo 20, escena 5 · Datos sintéticos y cálculo.
 ## 6. Accesibilidad, privacidad y referencias
 
 - Entregar tablas y hojas en formato compatible con lectores de pantalla, con encabezados estructurados, nombres de columnas claros y orden de lectura lógico.
@@ -329,13 +375,59 @@ Do not calculate satisfaction because no survey responses are provided. Do not c
 
 ## 5. Knowledge check
 
-1. Are average and median always equal? **No.**
-2. Should metrics with different definitions be compared? **No.**
-3. Does 100% across two cases prove stability? **No.**
-4. Should customer names appear in a public report? **No.**
-5. Does a reopening automatically prove poor performance? **No.**
-6. What should accompany a metric? **Period, definition, sample, units, and context.**
+**1. Are average and median always equal?**
+A) Yes, by definition.  
+B) Yes, in every uneven distribution.  
+C) No.
 
+**Correct: C.** No.
+
+**Review:** module 20, scene 3 · First response and resolution.
+
+**2. Should metrics with different definitions be compared?**
+A) No.  
+B) Yes, regardless of units.  
+C) Yes, if titles are similar.
+
+**Correct: A.** No.
+
+**Review:** module 20, scene 5 · Synthetic data and calculation.
+
+**3. Does 100% across two cases prove stability?**
+A) Yes, it is a conclusive sample.  
+B) No.  
+C) Yes, it removes the need to review context.
+
+**Correct: B.** No.
+
+**Review:** module 20, scene 6 · Interpret without misleading.
+
+**4. Should customer names appear in a public report?**
+A) Yes, to identify every customer.  
+B) Yes, if they are in the source sheet.  
+C) No.
+
+**Correct: C.** No.
+
+**Review:** module 20, scene 7 · Quality and privacy.
+
+**5. Does a reopening automatically prove poor performance?**
+A) No.  
+B) Yes, without reviewing the case.  
+C) Yes, regardless of the reason.
+
+**Correct: A.** No.
+
+**Review:** module 20, scene 4 · Compliance and reopenings.
+
+**6. What should accompany a metric?**
+A) Only the final percentage.  
+B) Period, definition, sample, units, and context.  
+C) Only the team name.
+
+**Correct: B.** Period, definition, sample, units, and context.
+
+**Review:** module 20, scene 5 · Synthetic data and calculation.
 ## 6. Accessibility, privacy, and references
 
 - Provide tables and spreadsheets in a screen-reader-friendly format, with structured headings, clear column names, and a logical reading order.
