@@ -81,6 +81,69 @@ jobs:
               expect(tutor.locator('#name')).to_contain_text('ESTRELLITA', ignore_case=True)
               assert not tutor_errors, tutor_errors
               tutor.close()
+              # Verify the actual lesson parser against all 147 documents in both languages.
+              academic = browser.new_page(viewport={'width': 1360, 'height': 900})
+              academic_errors = []
+              academic.on('pageerror', lambda e: academic_errors.append(str(e)))
+              base = 'http://127.0.0.1:8765/formacion/practicas.html'
+              response = academic.goto(base + '?teacher=ivonne&lang=es')
+              assert response and response.ok
+              expect(academic.locator('#spoken-class')).to_be_visible(timeout=15000)
+              modules = sorted(Path('formacion').glob('*/modulo-*.md'))
+              audit = academic.evaluate("""async (files) => {
+                  const result = [];
+                  const original = language;
+                  try {
+                      for (const file of files) {
+                          const res = await fetch('../' + file);
+                          if (!res.ok) { result.push({file, error: res.status}); continue; }
+                          const md = await res.text();
+                          const item = {file};
+                          for (const lang of ['es', 'en']) {
+                              language = lang;
+                              const sections = sectionText(md);
+                              const scenes = sections ? findSpoken(sections) : [];
+                              item[lang] = {scenes: scenes.length, words: scenes.reduce((sum,s)=>sum+s.text.trim().split(/\s+/).length,0)};
+                          }
+                          result.push(item);
+                      }
+                  } finally { language = original; }
+                  return result;
+              }""", [f.as_posix() for f in modules])
+              import json
+              Path('revision-guiones.json').write_text(json.dumps(audit, ensure_ascii=False, indent=2), encoding='utf-8')
+              missing = [a for a in audit if a.get('error') or not a.get('es',{}).get('scenes') or not a.get('en',{}).get('scenes')]
+              print('NARRATED LESSONS:', len(audit), 'DOCUMENTS; FLAGS:', missing)
+              assert len(audit) == 147
+              assert not missing, missing
+              for teacher in ['ivonne','sara','aime','alejandro','polo','genoveva','estrellita']:
+                  for level in ['1','2','3']:
+                      for lang in ['es','en']:
+                          academic.goto(base + '?teacher=' + teacher + '&level=' + level + '&lang=' + lang)
+                          expect(academic.locator('#spoken-class')).to_be_visible(timeout=15000)
+                          expect(academic.locator('#spoken-teacher')).to_have_text(teacher.upper())
+                          expect(academic.locator('html')).to_have_attribute('lang','es-MX' if lang == 'es' else 'en-US')
+                          assert academic.locator('#module option').count() == 7
+                          expect(academic.locator('#spoken-text')).not_to_be_empty()
+                          academic.locator('#spoken-portrait').evaluate('(img) => img.decode()')
+                          if academic.locator('#spoken-illustration-link').is_visible():
+                              academic.locator('#spoken-illustration').evaluate('(img) => img.decode()')
+              academic.goto(base + '?teacher=ivonne&lang=es')
+              expect(academic.locator('#spoken-class')).to_be_visible(timeout=15000)
+              academic.locator('#mark-reviewed').click()
+              expect(academic.locator('#mark-reviewed')).to_have_attribute('aria-pressed','true')
+              academic.reload()
+              expect(academic.locator('#mark-reviewed')).to_have_attribute('aria-pressed','true')
+              academic.locator('#mark-reviewed').click()
+              expect(academic.locator('#mark-reviewed')).to_have_attribute('aria-pressed','false')
+              academic.locator('#module').select_option(index=6)
+              expect(academic.locator('#spoken-class')).to_be_visible(timeout=15000)
+              academic.locator('#next').click()
+              expect(academic.locator('#level')).to_have_value('2')
+              expect(academic.locator('#spoken-class')).to_be_visible(timeout=15000)
+              assert not academic_errors, academic_errors
+              academic.close()
+              print('ACADEMY: 147 bilingual script checks, 42 representative classroom visits and progress/navigation checks passed; audible speech not assessed')
               # Render every educational illustration, including collapsed library cards.
               from xml.etree import ElementTree as ET
               files = sorted(Path('formacion').glob('*/disenos/modulo-*.svg'))
@@ -223,6 +286,7 @@ jobs:
           path: |
             mobile.png
             revision-legibilidad.json
+            revision-guiones.json
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         if: always()
