@@ -243,11 +243,15 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 
 **Respuesta correcta:** B. Reutilizar una contraseña permite que la exposición de un servicio ponga en riesgo otros.
 
+**Repasa:** módulo 03, escena 3 · Qué hace fuerte a una contraseña.
+
 **Pregunta 2.** ¿Qué haces si recibes una solicitud MFA que no iniciaste?
 - A) La apruebas para que desaparezca.
 - B) La rechazas y sigues el procedimiento de seguridad.
 
 **Respuesta correcta:** B. Una aprobación inesperada puede ser señal de intento de acceso.
+
+**Repasa:** módulo 03, escena 5 · Autenticación multifactor.
 
 **Pregunta 3.** Una persona que dice ser soporte te pide un código temporal. ¿Qué haces?
 - A) Se lo compartes.
@@ -255,11 +259,15 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 
 **Respuesta correcta:** B. Los códigos son secretos de autenticación.
 
+**Repasa:** módulo 03, escena 6 · Códigos y recuperación: secretos que no se comparten.
+
 **Pregunta 4.** ¿Un mensaje bien escrito siempre es legítimo?
 - A) Sí.
 - B) No; también puede ser un intento de phishing.
 
 **Respuesta correcta:** B. La ortografía no demuestra la autenticidad.
+
+**Repasa:** módulo 03, escena 7 · Reconocer phishing.
 
 **Pregunta 5.** ¿Cómo verificas una alerta inesperada?
 - A) Abres el enlace del mensaje.
@@ -267,11 +275,15 @@ No incluir contraseñas, códigos, correos reales, capturas de autenticación ni
 
 **Respuesta correcta:** B. Se evita depender del enlace recibido.
 
+**Repasa:** módulo 03, escena 7 · Reconocer phishing.
+
 **Pregunta 6.** Si crees que una cuenta laboral fue comprometida, ¿qué haces?
 - A) Lo ocultas y borras los mensajes.
 - B) Informas por el canal autorizado y sigues el proceso oficial de respuesta.
 
 **Respuesta correcta:** B. La notificación oportuna permite contener y revisar el incidente.
+
+**Repasa:** módulo 03, escena 8 · Qué hacer ante una sospecha.
 
 ## 6. Accesibilidad y control de calidad audiovisual
 
@@ -567,11 +579,15 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 
 **Correct answer: B.** Reusing a password can allow a breach at one service to put other accounts at risk.
 
+**Review:** module 03, scene 3 · What makes a password strong?.
+
 **Question 2.** What should you do if you receive an MFA request that you did not initiate?
 - A) Approve it so the notification goes away.
 - B) Deny it and follow the security procedure.
 
 **Correct answer: B.** An unexpected approval request may indicate an attempted sign-in.
+
+**Review:** module 03, scene 5 · Multifactor authentication.
 
 **Question 3.** Someone claiming to be support asks for a temporary code. What should you do?
 - A) Share it.
@@ -579,11 +595,15 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 
 **Correct answer: B.** Codes are authentication secrets.
 
+**Review:** module 03, scene 6 · Codes and recovery: secrets that must not be shared.
+
 **Question 4.** Is a well-written message always legitimate?
 - A) Yes.
 - B) No; it may still be a phishing attempt.
 
 **Correct answer: B.** Good spelling does not prove authenticity.
+
+**Review:** module 03, scene 7 · Recognizing phishing.
 
 **Question 5.** How should you verify an unexpected alert?
 - A) Open the link in the message.
@@ -591,11 +611,15 @@ Do not include passwords, codes, real email addresses, authentication screenshot
 
 **Correct answer: B.** This avoids relying on a link in the received message.
 
+**Review:** module 03, scene 7 · Recognizing phishing.
+
 **Question 6.** What should you do if you believe a work account has been compromised?
 - A) Hide it and delete the messages.
 - B) Report it through the authorized channel and follow the official response process.
 
 **Correct answer: B.** Prompt reporting helps the organization contain and investigate the incident.
+
+**Review:** module 03, scene 8 · What to do when you suspect a problem.
 
 ## 6. Accessibility and audiovisual quality control
 
