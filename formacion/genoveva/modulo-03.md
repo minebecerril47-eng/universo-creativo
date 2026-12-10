@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿Qué elementos ayudan a evaluar la credibilidad?**
+
+- A) Solo el aspecto visual de la fuente.
+- B) Solo su posición en el buscador.
+- C) Autoría, fecha, propósito, metodología y evidencia.
+
+**Correcta: C.** Autoría, fecha, propósito, metodología y evidencia.
+
+**Repasa:** módulo 03, apartado Fundamentos.
+
+**2. ¿Cómo debe tratarse la afirmación comercial de un ahorro del 80 % sin método?**
+
+- A) Como una afirmación no verificada.
+- B) Como un resultado demostrado.
+- C) Como una garantía universal.
+
+**Correcta: A.** Como una afirmación no verificada.
+
+**Repasa:** módulo 03, apartado Caso original.
+
+**3. ¿Qué debe incluir la ficha de cada una de las tres fuentes?**
+
+- A) Solo una dirección inventada.
+- B) Autoría, fecha, propósito, método, evidencia y limitaciones.
+- C) Únicamente el título y la opinión personal.
+
+**Correcta: B.** Autoría, fecha, propósito, método, evidencia y limitaciones.
+
+**Repasa:** módulo 03, apartado Taller guiado.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) Sí, si suena convincente.
+- B) Sí, si faltan datos.
+- C) No; debe limitarse al respaldo disponible.
+
+**Correcta: C.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 03, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. What helps evaluate credibility?**
+
+- A) Only the source's appearance.
+- B) Only its search ranking.
+- C) Authorship, date, purpose, methodology, and evidence.
+
+**Correct: C.** Authorship, date, purpose, methodology, and evidence.
+
+**Review:** module 03, section Foundations.
+
+**2. How should an 80% time-saving claim without a method be treated?**
+
+- A) As an unverified claim.
+- B) As a demonstrated result.
+- C) As a universal guarantee.
+
+**Correct: A.** As an unverified claim.
+
+**Review:** module 03, section Original case.
+
+**3. What should each of the three source records include?**
+
+- A) Only an invented address.
+- B) Authorship, date, purpose, method, evidence, and limitations.
+- C) Only a title and personal opinion.
+
+**Correct: B.** Authorship, date, purpose, method, evidence, and limitations.
+
+**Review:** module 03, section Guided workshop.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) Yes, if it sounds convincing.
+- B) Yes, if data is missing.
+- C) No; it must be limited to the available support.
+
+**Correct: C.** No; it must be limited to the available support.
+
+**Review:** module 03, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
