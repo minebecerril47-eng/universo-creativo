@@ -113,14 +113,86 @@ No es obligatorio publicar en GitHub. Trabaja localmente o en un espacio privado
 Practica una exposición de cinco minutos: problema y público (45 s), investigación (60 s), muestras de escritura y diseño (90 s), pruebas y limitaciones (60 s), conclusión (45 s). Ofrece una transcripción si grabas. No incluyas información de terceros sin permiso.
 
 ## 8. Evaluación
-1. ¿Una muestra académica puede atribuirse a un cliente real inexistente? No.
-2. ¿Qué hacer con una afirmación sin respaldo? Corregirla, retirarla o expresar incertidumbre.
-3. ¿Cómo verificar equivalencia bilingüe? Comparar hechos, cifras, condiciones, acciones y sentido.
-4. ¿Cuánto suman 15 horas a 20 USD/h? 300 USD ficticios.
-5. ¿Guardar un archivo implica aprobación o publicación? No.
-6. ¿Una prueba no realizada puede marcarse aprobada? No.
-7. ¿Cómo corregir una barrera de accesibilidad? Identificarla, ofrecer una alternativa y volver a probar.
-8. ¿Qué proteger antes de compartir? Privacidad, derechos, permisos y datos confidenciales.
+**1. ¿Una muestra académica puede atribuirse a un cliente real inexistente?**
+
+- A) No.
+- B) Sí, si se inventa un testimonio.
+- C) Sí, si se presenta con un logotipo.
+
+**Correcta: A.** No.
+
+**Repasa:** módulo 21, apartado 2. Encargo original: Centro Cultural Semilla.
+
+**2. ¿Qué hacer con una afirmación sin respaldo?**
+
+- A) Publicarla sin comprobar.
+- B) Corregirla, retirarla o expresar incertidumbre.
+- C) Inventar una referencia.
+
+**Correcta: B.** Corregirla, retirarla o expresar incertidumbre.
+
+**Repasa:** módulo 21, apartado 5. Taller por fases.
+
+**3. ¿Cómo verificar equivalencia bilingüe?**
+
+- A) Comparar solo la cantidad de palabras.
+- B) Comparar solo la tipografía.
+- C) Comparar hechos, cifras, condiciones, acciones y sentido.
+
+**Correcta: C.** Comparar hechos, cifras, condiciones, acciones y sentido.
+
+**Repasa:** módulo 21, apartado 5. Taller por fases.
+
+**4. ¿Cuánto suman 15 horas a 20 USD/h?**
+
+- A) 300 USD ficticios.
+- B) 200 USD ficticios.
+- C) 350 USD ficticios.
+
+**Correcta: A.** 300 USD ficticios.
+
+**Repasa:** módulo 21, apartado 5. Taller por fases.
+
+**5. ¿Guardar un archivo implica aprobación o publicación?**
+
+- A) Sí, automáticamente.
+- B) No.
+- C) Sí, si el nombre incluye «final».
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 21, apartado 6. Estructura de entrega.
+
+**6. ¿Una prueba no realizada puede marcarse aprobada?**
+
+- A) Sí, si la prueba parece sencilla.
+- B) Sí, si se entregó el archivo.
+- C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 21, apartado 5. Taller por fases.
+
+**7. ¿Cómo corregir una barrera de accesibilidad?**
+
+- A) Identificarla, ofrecer una alternativa y volver a probar.
+- B) Ocultarla y no revisar.
+- C) Cambiar solo el color sin probar.
+
+**Correcta: A.** Identificarla, ofrecer una alternativa y volver a probar.
+
+**Repasa:** módulo 21, apartado 5. Taller por fases.
+
+**8. ¿Qué proteger antes de compartir?**
+
+- A) Solo el tamaño del archivo.
+- B) Privacidad, derechos, permisos y datos confidenciales.
+- C) Nada, si el proyecto es académico.
+
+**Correcta: B.** Privacidad, derechos, permisos y datos confidenciales.
+
+**Repasa:** módulo 21, apartado 6. Estructura de entrega.
+
 
 | Rúbrica | Puntos |
 |---|---:|
@@ -259,14 +331,86 @@ GitHub publication is optional. Work locally or in an authorized private workspa
 Practice a five-minute presentation: problem and audience (45 s), research (60 s), writing and design samples (90 s), tests and limitations (60 s), conclusion (45 s). Offer a transcript if recording. Do not include third-party information without authorization.
 
 ## 8. Assessment
-1. Can an academic sample be attributed to a nonexistent real client? No.
-2. What should you do with unsupported claims? Correct, remove, or express uncertainty.
-3. How do you check bilingual equivalence? Compare facts, figures, conditions, actions, and meaning.
-4. What is 15 hours at USD 20/hour? A fictional USD 300.
-5. Does saving a file establish approval or publication? No.
-6. Can an unperformed test be marked approved? No.
-7. How do you correct an accessibility barrier? Identify it, offer an alternative, and retest.
-8. What must be protected before sharing? Privacy, rights, permissions, and confidential data.
+**1. Can an academic sample be attributed to a nonexistent real client?**
+
+- A) No.
+- B) Yes, if a testimonial is invented.
+- C) Yes, if presented with a logo.
+
+**Correct: A.** No.
+
+**Review:** module 21, section 2. Original assignment: Seed Cultural Center.
+
+**2. What should you do with unsupported claims?**
+
+- A) Publish it without checking.
+- B) Correct, remove, or express uncertainty.
+- C) Invent a reference.
+
+**Correct: B.** Correct, remove, or express uncertainty.
+
+**Review:** module 21, section 5. Workshop phases.
+
+**3. How do you check bilingual equivalence?**
+
+- A) Compare only word counts.
+- B) Compare only typography.
+- C) Compare facts, figures, conditions, actions, and meaning.
+
+**Correct: C.** Compare facts, figures, conditions, actions, and meaning.
+
+**Review:** module 21, section 5. Workshop phases.
+
+**4. What is 15 hours at USD 20/hour?**
+
+- A) A fictional USD 300.
+- B) A fictional USD 200.
+- C) A fictional USD 350.
+
+**Correct: A.** A fictional USD 300.
+
+**Review:** module 21, section 5. Workshop phases.
+
+**5. Does saving a file establish approval or publication?**
+
+- A) Yes, automatically.
+- B) No.
+- C) Yes, if the filename contains 'final'.
+
+**Correct: B.** No.
+
+**Review:** module 21, section 6. Delivery structure.
+
+**6. Can an unperformed test be marked approved?**
+
+- A) Yes, if the test seems easy.
+- B) Yes, if the file was submitted.
+- C) No.
+
+**Correct: C.** No.
+
+**Review:** module 21, section 5. Workshop phases.
+
+**7. How do you correct an accessibility barrier?**
+
+- A) Identify it, offer an alternative, and retest.
+- B) Hide it without review.
+- C) Change only the color without testing.
+
+**Correct: A.** Identify it, offer an alternative, and retest.
+
+**Review:** module 21, section 5. Workshop phases.
+
+**8. What must be protected before sharing?**
+
+- A) Only the file size.
+- B) Privacy, rights, permissions, and confidential data.
+- C) Nothing, if it is an academic project.
+
+**Correct: B.** Privacy, rights, permissions, and confidential data.
+
+**Review:** module 21, section 6. Delivery structure.
+
 
 | Rubric | Points |
 |---|---:|
