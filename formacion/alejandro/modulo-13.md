@@ -29,7 +29,26 @@ python -m unittest test_stock
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿Compilar código demuestra que su lógica es correcta? No; las pruebas de comportamiento son necesarias.
+**1. ¿Qué hacer si CI detecta una prueba fallida?**
+
+- A) Mostrar el fallo y conservar contexto; detener la promoción.
+- B) Desplegar automáticamente la versión.
+- C) Borrar el registro de error.
+
+**Correcta: A.** Mostrar el fallo y conservar contexto; detener la promoción.
+
+**Repasa:** módulo 13, apartado Caso original.
+
+**2. ¿Compilar código demuestra que su lógica es correcta?**
+
+- A) Sí, siempre.
+- B) No; las pruebas de comportamiento son necesarias.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; las pruebas de comportamiento son necesarias.
+
+**Repasa:** módulo 13, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -72,7 +91,26 @@ python -m unittest test_stock
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Does compiling code demonstrate correct logic? No; behavior tests are needed.
+**1. What should CI do when a test fails?**
+
+- A) Show the failure and retain context; stop promotion.
+- B) Automatically deploy the version.
+- C) Delete the error record.
+
+**Correct: A.** Show the failure and retain context; stop promotion.
+
+**Review:** module 13, section Original case.
+
+**2. Does compiling code demonstrate correct logic?**
+
+- A) Yes, always.
+- B) No; behavior tests are needed.
+- C) Yes, without further verification.
+
+**Correct: B.** No; behavior tests are needed.
+
+**Review:** module 13, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

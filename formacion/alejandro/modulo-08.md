@@ -36,7 +36,26 @@ for quantity in (5, 0, -2):
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿Por qué capturar ValueError en vez de ocultar todas las excepciones? Para manejar el error previsto sin esconder otros fallos.
+**1. ¿Qué debe hacer la función ante cantidad cero?**
+
+- A) Devolver un precio ficticio.
+- B) Informar un error en vez de inventar un resultado.
+- C) Dividir por cero sin validación.
+
+**Correcta: B.** Informar un error en vez de inventar un resultado.
+
+**Repasa:** módulo 08, apartado Caso original.
+
+**2. ¿Por qué capturar ValueError en vez de ocultar todas las excepciones?**
+
+- A) Para ocultar errores inesperados.
+- B) Para evitar validar entradas.
+- C) Para manejar el error previsto sin esconder otros fallos.
+
+**Correcta: C.** Para manejar el error previsto sin esconder otros fallos.
+
+**Repasa:** módulo 08, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -86,7 +105,26 @@ for quantity in (5, 0, -2):
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Why catch ValueError instead of hiding every exception? To handle the expected error without concealing other failures.
+**1. What should the function do when quantity is zero?**
+
+- A) Return a fictional price.
+- B) Report an error rather than invent a result.
+- C) Divide by zero without validation.
+
+**Correct: B.** Report an error rather than invent a result.
+
+**Review:** module 08, section Original case.
+
+**2. Why catch ValueError instead of hiding every exception?**
+
+- A) To hide unexpected errors.
+- B) To avoid validating inputs.
+- C) To handle the expected error without concealing other failures.
+
+**Correct: C.** To handle the expected error without concealing other failures.
+
+**Review:** module 08, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

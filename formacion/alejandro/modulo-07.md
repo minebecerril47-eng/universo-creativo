@@ -20,7 +20,28 @@ usuario autorizado -> aplicación local -> archivo de práctica
 Diagrama conceptual, no comando ejecutable. No se crean recursos ni se envían datos a proveedores.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Una cuenta gratuita garantiza ausencia de cargos? No; depende de condiciones y consumo.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué componentes separa la aplicación ficticia?**
+
+- A) Cómputo, almacenamiento e identidad.
+- B) Solo el almacenamiento.
+- C) Contraseñas y código en un único archivo.
+
+**Correcta: A.** Cómputo, almacenamiento e identidad.
+
+**Repasa:** módulo 07, apartado Caso original.
+
+**2. ¿Una cuenta gratuita garantiza ausencia de cargos?**
+
+- A) Sí, siempre.
+- B) No; depende de condiciones y consumo.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; depende de condiciones y consumo.
+
+**Repasa:** módulo 07, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -54,7 +75,28 @@ usuario autorizado -> aplicación local -> archivo de práctica
 Conceptual diagram, not an executable command. No resources are created and no data is sent to providers.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Does a free account guarantee no charges? No; terms and usage matter.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. Which components does the fictional application separate?**
+
+- A) Compute, storage, and identity.
+- B) Storage alone.
+- C) Passwords and code in one file.
+
+**Correct: A.** Compute, storage, and identity.
+
+**Review:** module 07, section Original case.
+
+**2. Does a free account guarantee no charges?**
+
+- A) Yes, always.
+- B) No; terms and usage matter.
+- C) Yes, without further verification.
+
+**Correct: B.** No; terms and usage matter.
+
+**Review:** module 07, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

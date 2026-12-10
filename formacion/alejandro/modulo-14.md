@@ -38,7 +38,26 @@ with HTTPServer(('127.0.0.1', 8000), Handler) as server:
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿Un 200 en /health garantiza disponibilidad de todas las dependencias? No; depende de qué verifica esa ruta.
+**1. ¿Qué devuelve /health en el caso ficticio?**
+
+- A) 404 en todas las rutas.
+- B) 200 y texto OK.
+- C) 500 y contraseña.
+
+**Correcta: B.** 200 y texto OK.
+
+**Repasa:** módulo 14, apartado Caso original.
+
+**2. ¿Un 200 en /health garantiza disponibilidad de todas las dependencias?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobación adicional.
+- C) No; depende de qué verifica esa ruta.
+
+**Correcta: C.** No; depende de qué verifica esa ruta.
+
+**Repasa:** módulo 14, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -90,7 +109,26 @@ with HTTPServer(('127.0.0.1', 8000), Handler) as server:
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Does a 200 at /health guarantee all dependencies are available? No; it depends on what the route checks.
+**1. What does /health return in the fictional case?**
+
+- A) 404 on every route.
+- B) 200 and text OK.
+- C) 500 and a password.
+
+**Correct: B.** 200 and text OK.
+
+**Review:** module 14, section Original case.
+
+**2. Does a 200 at /health guarantee all dependencies are available?**
+
+- A) Yes, always.
+- B) Yes, without further verification.
+- C) No; it depends on what the route checks.
+
+**Correct: C.** No; it depends on what the route checks.
+
+**Review:** module 14, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

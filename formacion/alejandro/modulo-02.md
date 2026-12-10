@@ -23,7 +23,28 @@ ls -a
 Usa un nombre de carpeta que no exista previamente. Si falla mkdir, detente y revisa el contexto antes de continuar.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Una ruta relativa depende del directorio actual? Sí.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué muestra pwd en una terminal POSIX?**
+
+- A) La lista de archivos.
+- B) El directorio actual.
+- C) La versión de Python.
+
+**Correcta: B.** El directorio actual.
+
+**Repasa:** módulo 02, apartado Caso original.
+
+**2. ¿Una ruta relativa depende del directorio actual?**
+
+- A) No, siempre es absoluta.
+- B) No, depende del nombre del usuario.
+- C) Sí.
+
+**Correcta: C.** Sí.
+
+**Repasa:** módulo 02, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -60,7 +81,28 @@ ls -a
 Use a directory name that does not already exist. If mkdir fails, stop and check context before continuing.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Does a relative path depend on the current directory? Yes.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What does pwd show in a POSIX terminal?**
+
+- A) The file list.
+- B) The current directory.
+- C) The Python version.
+
+**Correct: B.** The current directory.
+
+**Review:** module 02, section Original case.
+
+**2. Does a relative path depend on the current directory?**
+
+- A) No, it is always absolute.
+- B) No, it depends on the username.
+- C) Yes.
+
+**Correct: C.** Yes.
+
+**Review:** module 02, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

@@ -21,7 +21,28 @@ ps
 Ejecuta en POSIX y crea notas.txt con un editor antes del listado. La salida depende del sistema y de los procesos activos.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Todos los usuarios necesitan escritura? No, depende de la función.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué hacer antes de ampliar permisos?**
+
+- A) Permitir acceso universal.
+- B) Publicar el archivo.
+- C) Confirmar quién necesita acceso y para qué.
+
+**Correcta: C.** Confirmar quién necesita acceso y para qué.
+
+**Repasa:** módulo 03, apartado Caso original.
+
+**2. ¿Todos los usuarios necesitan escritura?**
+
+- A) No, depende de la función.
+- B) Sí, siempre.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: A.** No, depende de la función.
+
+**Repasa:** módulo 03, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -56,7 +77,28 @@ ps
 Run in POSIX and create notes.txt using an editor before listing. Output depends on the system and running processes.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Do all users need write access? No, it depends on their role.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What should you do before expanding permissions?**
+
+- A) Allow universal access.
+- B) Publish the file.
+- C) Confirm who needs access and why.
+
+**Correct: C.** Confirm who needs access and why.
+
+**Review:** module 03, section Original case.
+
+**2. Do all users need write access?**
+
+- A) No, it depends on their role.
+- B) Yes, always.
+- C) Yes, without further verification.
+
+**Correct: A.** No, it depends on their role.
+
+**Review:** module 03, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

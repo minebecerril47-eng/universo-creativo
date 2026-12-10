@@ -26,7 +26,28 @@ print(positive)
 Salida esperada: 8 y 2 en líneas separadas. No se afirma que el código se haya ejecutado en el entorno del alumno.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Cuál es la suma de una lista vacía con sum? Cero.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Cuál es la suma de 3, 0 y 5?**
+
+- A) 5.
+- B) 3.
+- C) 8.
+
+**Correcta: C.** 8.
+
+**Repasa:** módulo 06, apartado Caso original.
+
+**2. ¿Cuál es la suma de una lista vacía con sum?**
+
+- A) Cero.
+- B) Uno.
+- C) No existe resultado.
+
+**Correcta: A.** Cero.
+
+**Repasa:** módulo 06, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -66,7 +87,28 @@ print(positive)
 Expected output: 8 and 2 on separate lines. No claim is made that code ran in the learner's environment.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. What is the sum of an empty list with sum? Zero.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What is the sum of 3, 0, and 5?**
+
+- A) 5.
+- B) 3.
+- C) 8.
+
+**Correct: C.** 8.
+
+**Review:** module 06, section Original case.
+
+**2. What is the sum of an empty list with sum?**
+
+- A) Zero.
+- B) One.
+- C) There is no result.
+
+**Correct: A.** Zero.
+
+**Review:** module 06, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

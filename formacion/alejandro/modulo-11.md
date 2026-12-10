@@ -34,7 +34,26 @@ print('Review rows:', issues)
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿Una automatización debe corregir datos ambiguos sin revisión? No; debe señalar excepciones.
+**1. ¿Qué hacer con un estado desconocido?**
+
+- A) Convertirlo siempre en listo.
+- B) Señalarlo en vez de convertirlo silenciosamente.
+- C) Ignorarlo sin registro.
+
+**Correcta: B.** Señalarlo en vez de convertirlo silenciosamente.
+
+**Repasa:** módulo 11, apartado Caso original.
+
+**2. ¿Una automatización debe corregir datos ambiguos sin revisión?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobación adicional.
+- C) No; debe señalar excepciones.
+
+**Correcta: C.** No; debe señalar excepciones.
+
+**Repasa:** módulo 11, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -82,7 +101,26 @@ print('Review rows:', issues)
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Should automation correct ambiguous data without review? No; flag exceptions.
+**1. What should happen to an unknown status?**
+
+- A) Always convert it to ready.
+- B) Flag it rather than silently convert it.
+- C) Ignore it without recording it.
+
+**Correct: B.** Flag it rather than silently convert it.
+
+**Review:** module 11, section Original case.
+
+**2. Should automation correct ambiguous data without review?**
+
+- A) Yes, always.
+- B) Yes, without further verification.
+- C) No; flag exceptions.
+
+**Correct: C.** No; flag exceptions.
+
+**Review:** module 11, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

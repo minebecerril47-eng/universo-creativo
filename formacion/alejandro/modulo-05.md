@@ -24,7 +24,28 @@ git commit -m "Initial practice documentation"
 Crea README.md antes de git add. Si Git solicita identidad, configura un nombre y correo de práctica apropiados para ese repositorio; no publiques nada.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿git add publica archivos en internet? No, prepara cambios locales.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué se revisa antes de confirmar cambios?**
+
+- A) Las contraseñas del usuario.
+- B) Las diferencias de los archivos.
+- C) Solo el nombre de la rama.
+
+**Correcta: B.** Las diferencias de los archivos.
+
+**Repasa:** módulo 05, apartado Caso original.
+
+**2. ¿git add publica archivos en internet?**
+
+- A) Sí, siempre.
+- B) Sí, sin comprobación adicional.
+- C) No, prepara cambios locales.
+
+**Correcta: C.** No, prepara cambios locales.
+
+**Repasa:** módulo 05, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -62,7 +83,28 @@ git commit -m "Initial practice documentation"
 Create README.md before git add. If Git requests identity, configure an appropriate practice name and email for that repository; do not publish anything.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Does git add publish files online? No, it stages local changes.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What should be reviewed before committing changes?**
+
+- A) User passwords.
+- B) File differences.
+- C) Only the branch name.
+
+**Correct: B.** File differences.
+
+**Review:** module 05, section Original case.
+
+**2. Does git add publish files online?**
+
+- A) Yes, always.
+- B) Yes, without further verification.
+- C) No, it stages local changes.
+
+**Correct: C.** No, it stages local changes.
+
+**Review:** module 05, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

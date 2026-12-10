@@ -44,7 +44,26 @@ if __name__ == '__main__':
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿Tres pruebas exitosas prueban que no hay errores? No; solo verifican los casos cubiertos.
+**1. ¿Qué entradas debe rechazar la función de inventario?**
+
+- A) Retiros negativos o superiores a la existencia.
+- B) Todos los retiros válidos.
+- C) Únicamente el número cero.
+
+**Correcta: A.** Retiros negativos o superiores a la existencia.
+
+**Repasa:** módulo 10, apartado Caso original.
+
+**2. ¿Tres pruebas exitosas prueban que no hay errores?**
+
+- A) Sí, siempre.
+- B) No; solo verifican los casos cubiertos.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No; solo verifican los casos cubiertos.
+
+**Repasa:** módulo 10, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -102,7 +121,26 @@ if __name__ == '__main__':
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Do three passing tests prove there are no bugs? No; they verify only covered cases.
+**1. Which inputs should the inventory function reject?**
+
+- A) Negative withdrawals or withdrawals exceeding stock.
+- B) All valid withdrawals.
+- C) Only zero.
+
+**Correct: A.** Negative withdrawals or withdrawals exceeding stock.
+
+**Review:** module 10, section Original case.
+
+**2. Do three passing tests prove there are no bugs?**
+
+- A) Yes, always.
+- B) No; they verify only covered cases.
+- C) Yes, without further verification.
+
+**Correct: B.** No; they verify only covered cases.
+
+**Review:** module 10, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

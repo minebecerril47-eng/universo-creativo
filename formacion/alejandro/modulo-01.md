@@ -20,7 +20,28 @@ python --version
 El comando informa la versión instalada si Python está disponible; no garantiza una versión específica.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Una respuesta de IA prueba que un comando funciona? No: debe verificarse.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué comprobar primero si el programa no abre el archivo?**
+
+- A) Reproducir el error con un archivo ficticio, registrar el mensaje y comprobar la ruta.
+- B) Cambiar todo el código.
+- C) Conceder permisos universales.
+
+**Correcta: A.** Reproducir el error con un archivo ficticio, registrar el mensaje y comprobar la ruta.
+
+**Repasa:** módulo 01, apartado Caso original.
+
+**2. ¿Una respuesta de IA prueba que un comando funciona?**
+
+- A) Sí, siempre.
+- B) No: debe verificarse.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No: debe verificarse.
+
+**Repasa:** módulo 01, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -54,7 +75,28 @@ python --version
 The command reports the installed version if Python is available; it does not guarantee a specific version.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Does an AI answer prove a command works? No: verify it.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What should you check first when a program cannot open a file?**
+
+- A) Reproduce the error with a fictional file, record the message, and check the path.
+- B) Change all code.
+- C) Grant universal permissions.
+
+**Correct: A.** Reproduce the error with a fictional file, record the message, and check the path.
+
+**Review:** module 01, section Original case.
+
+**2. Does an AI answer prove a command works?**
+
+- A) Yes, always.
+- B) No: verify it.
+- C) Yes, without further verification.
+
+**Correct: B.** No: verify it.
+
+**Review:** module 01, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

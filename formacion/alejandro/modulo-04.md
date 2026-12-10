@@ -20,7 +20,28 @@ python -m http.server 8000 --bind 127.0.0.1
 Requiere Python 3. Usa exclusivamente archivos de práctica sin información privada; el servidor es didáctico, no de producción.
 
 ## Evidencia y evaluación
-Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica. ¿Un servidor de prueba local es apropiado para producción? No.
+Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado observado, errores y correcciones. Usa únicamente datos propios de práctica.
+
+**1. ¿Qué indica HTTP 404 en el caso?**
+
+- A) El recurso solicitado no se encontró.
+- B) Todo el sistema funciona.
+- C) Se validaron todas las dependencias.
+
+**Correcta: A.** El recurso solicitado no se encontró.
+
+**Repasa:** módulo 04, apartado Caso original.
+
+**2. ¿Un servidor de prueba local es apropiado para producción?**
+
+- A) Sí, siempre.
+- B) No.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 04, apartado Objetivo y fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
@@ -54,7 +75,28 @@ python -m http.server 8000 --bind 127.0.0.1
 Requires Python 3. Use only practice files without private information; this server is educational, not production-grade.
 
 ## Evidence and assessment
-Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data. Is a local test server appropriate for production? No.
+Submit a record with environment, version, input, expected outcome, observed outcome, errors, and corrections. Use only your own practice data.
+
+**1. What does HTTP 404 indicate in the case?**
+
+- A) The requested resource was not found.
+- B) The whole system works.
+- C) All dependencies were validated.
+
+**Correct: A.** The requested resource was not found.
+
+**Review:** module 04, section Original case.
+
+**2. Is a local test server appropriate for production?**
+
+- A) Yes, always.
+- B) No.
+- C) Yes, without further verification.
+
+**Correct: B.** No.
+
+**Review:** module 04, section Objective and foundations / Guided lab.
+
 
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 

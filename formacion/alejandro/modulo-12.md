@@ -39,7 +39,26 @@ CMD ["python", "/app/hello.py"]
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿La etiqueta de una imagen garantiza que siempre sea idéntica? No; puede cambiar.
+**1. ¿Qué requiere una imagen de producción?**
+
+- A) Confiar siempre en una etiqueta mutable.
+- B) Incluir secretos dentro de la imagen.
+- C) Gestionar versión, procedencia, actualizaciones y huella verificable.
+
+**Correcta: C.** Gestionar versión, procedencia, actualizaciones y huella verificable.
+
+**Repasa:** módulo 12, apartado Caso original.
+
+**2. ¿La etiqueta de una imagen garantiza que siempre sea idéntica?**
+
+- A) No; puede cambiar.
+- B) Sí, siempre.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: A.** No; puede cambiar.
+
+**Repasa:** módulo 12, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -92,7 +111,26 @@ CMD ["python", "/app/hello.py"]
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Does an image tag guarantee identical content forever? No; it can change.
+**1. What does a production image require?**
+
+- A) Always trust a mutable tag.
+- B) Include secrets inside the image.
+- C) Manage version, provenance, updates, and verifiable digest.
+
+**Correct: C.** Manage version, provenance, updates, and verifiable digest.
+
+**Review:** module 12, section Original case.
+
+**2. Does an image tag guarantee identical content forever?**
+
+- A) No; it can change.
+- B) Yes, always.
+- C) Yes, without further verification.
+
+**Correct: A.** No; it can change.
+
+**Review:** module 12, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 

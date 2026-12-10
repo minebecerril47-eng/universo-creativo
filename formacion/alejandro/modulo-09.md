@@ -36,7 +36,26 @@ print(sum(row['qty'] for row in loaded))
 | Revisión | Correcciones, pruebas pendientes y limitaciones |
 
 ## Autoevaluación
-¿El JSON válido garantiza registros correctos? No; también se debe validar su estructura y significado.
+**1. ¿Qué total debe recuperar la lectura JSON de cantidades 3 y 5?**
+
+- A) 15.
+- B) 2.
+- C) 8.
+
+**Correcta: C.** 8.
+
+**Repasa:** módulo 09, apartado Caso original.
+
+**2. ¿El JSON válido garantiza registros correctos?**
+
+- A) No; también se debe validar su estructura y significado.
+- B) Sí, siempre.
+- C) Sí, sin comprobación adicional.
+
+**Correcta: A.** No; también se debe validar su estructura y significado.
+
+**Repasa:** módulo 09, apartado Fundamentos / Laboratorio guiado.
+
 
 Rúbrica POLO: fundamentos 25; procedimiento y pruebas 35; evidencia 25; seguridad y claridad 15. Total 100. No calificar como exitoso un laboratorio no ejecutado.
 
@@ -86,7 +105,26 @@ print(sum(row['qty'] for row in loaded))
 | Review | Corrections, pending tests and limitations |
 
 ## Self-assessment
-Does valid JSON guarantee correct records? No; structure and meaning also need validation.
+**1. What total should reading JSON quantities 3 and 5 recover?**
+
+- A) 15.
+- B) 2.
+- C) 8.
+
+**Correct: C.** 8.
+
+**Review:** module 09, section Original case.
+
+**2. Does valid JSON guarantee correct records?**
+
+- A) No; structure and meaning also need validation.
+- B) Yes, always.
+- C) Yes, without further verification.
+
+**Correct: A.** No; structure and meaning also need validation.
+
+**Review:** module 09, section Foundations / Guided lab.
+
 
 POLO rubric: foundations 25; procedure and tests 35; evidence 25; safety and clarity 15. Total 100. Do not mark an unexecuted lab as successful.
 
