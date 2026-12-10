@@ -211,13 +211,59 @@ Organiza evidencias de M01–M21 en tres secciones: Principiante, Intermedio y A
 
 ## 5. Autoevaluación
 
-1. ¿Un SOP debe indicar roles y autorizaciones? **Sí.**
-2. ¿Se ejecuta un cambio sin aprobación? **No.**
-3. ¿Qué describe la reversión? **Cómo volver a un estado conocido o detenerse de forma controlada.**
-4. ¿Un escalamiento es solo reenviar el ticket? **No; requiere contexto, evidencia y una pregunta concreta.**
-5. ¿Se incluyen secretos en el paquete? **Nunca.**
-6. ¿El portafolio garantiza empleo o certificación oficial? **No.**
+**1. ¿Un SOP debe indicar roles y autorizaciones?**
+A) Sí.  
+B) No, basta una lista de herramientas.  
+C) No, los roles se dejan implícitos.
 
+**Correcta: A.** Sí.
+
+**Repasa:** módulo 21, escena 2 · Qué es un SOP.
+
+**2. ¿Se ejecuta un cambio sin aprobación?**
+A) Sí, si parece un cambio pequeño.  
+B) No.  
+C) Sí, si no hay tiempo para documentarlo.
+
+**Correcta: B.** No.
+
+**Repasa:** módulo 21, escena 3 · Control de cambios y reversión.
+
+**3. ¿Qué describe la reversión?**
+A) Cómo eliminar el historial del cambio.  
+B) Cómo repetir el cambio sin comprobarlo.  
+C) Cómo volver a un estado conocido o detenerse de forma controlada.
+
+**Correcta: C.** Cómo volver a un estado conocido o detenerse de forma controlada.
+
+**Repasa:** módulo 21, escena 3 · Control de cambios y reversión.
+
+**4. ¿Un escalamiento es solo reenviar el ticket?**
+A) No; requiere contexto, evidencia y una pregunta concreta.  
+B) Sí, sin más información.  
+C) Sí, con una carpeta completa sin filtrar.
+
+**Correcta: A.** No; requiere contexto, evidencia y una pregunta concreta.
+
+**Repasa:** módulo 21, escena 4 · Paquete de escalamiento.
+
+**5. ¿Se incluyen secretos en el paquete?**
+A) Sí, para que cualquiera pueda usarlos.  
+B) Nunca.  
+C) Sí, junto al resumen público.
+
+**Correcta: B.** Nunca.
+
+**Repasa:** módulo 21, escena 4 · Paquete de escalamiento.
+
+**6. ¿El portafolio garantiza empleo o certificación oficial?**
+A) Sí, garantiza un puesto de trabajo.  
+B) Sí, equivale a una certificación oficial.  
+C) No.
+
+**Correcta: C.** No.
+
+**Repasa:** módulo 21, escena 8 · Proyecto integrador de 12 semanas.
 ## 6. Accesibilidad, privacidad y referencias
 
 - Entregar SOP y paquetes en formato compatible con lectores de pantalla, con encabezados estructurados, campos identificados, tablas con encabezados y orden de lectura claro.
@@ -448,13 +494,59 @@ Organize M01–M21 evidence into three sections: Beginner, Intermediate, and Adv
 
 ## 5. Knowledge check
 
-1. Should an SOP state roles and approvals? **Yes.**
-2. Should a change be performed without approval? **No.**
-3. What does rollback describe? **How to return to a known state or stop in a controlled way.**
-4. Is escalation just forwarding a ticket? **No; it needs context, evidence, and a specific question.**
-5. Should secrets be included in the package? **Never.**
-6. Does the portfolio guarantee employment or official certification? **No.**
+**1. Should an SOP state roles and approvals?**
+A) Yes.  
+B) No, a list of tools is enough.  
+C) No, leave roles implicit.
 
+**Correct: A.** Yes.
+
+**Review:** module 21, scene 2 · What is an SOP?.
+
+**2. Should a change be performed without approval?**
+A) Yes, if the change seems small.  
+B) No.  
+C) Yes, if there is no time to document it.
+
+**Correct: B.** No.
+
+**Review:** module 21, scene 3 · Change control and rollback.
+
+**3. What does rollback describe?**
+A) How to delete change history.  
+B) How to repeat the change without checking it.  
+C) How to return to a known state or stop in a controlled way.
+
+**Correct: C.** How to return to a known state or stop in a controlled way.
+
+**Review:** module 21, scene 3 · Change control and rollback.
+
+**4. Is escalation just forwarding a ticket?**
+A) No; it needs context, evidence, and a specific question.  
+B) Yes, with no additional information.  
+C) Yes, with an entire unfiltered folder.
+
+**Correct: A.** No; it needs context, evidence, and a specific question.
+
+**Review:** module 21, scene 4 · Escalation package.
+
+**5. Should secrets be included in the package?**
+A) Yes, so anyone can use them.  
+B) Never.  
+C) Yes, alongside the public summary.
+
+**Correct: B.** Never.
+
+**Review:** module 21, scene 4 · Escalation package.
+
+**6. Does the portfolio guarantee employment or official certification?**
+A) Yes, it guarantees a job.  
+B) Yes, it is equivalent to official certification.  
+C) No.
+
+**Correct: C.** No.
+
+**Review:** module 21, scene 8 · 12-week capstone project.
 ## 6. Accessibility, privacy, and references
 
 - Provide SOPs and escalation packages in a screen-reader-friendly format, with structured headings, labeled fields, properly identified table headers, and a clear reading order.
