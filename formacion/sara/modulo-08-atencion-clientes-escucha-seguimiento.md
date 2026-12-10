@@ -215,6 +215,26 @@ Después representa el caso en dos formatos: correo y chat. Compara qué informa
 
 **Clave:** 1-B, 2-A, 3-C, 4-B, 5-C.
 
+**1. Correcta: B.** Parafrasear y confirmar lo entendido.
+
+**Repasa:** módulo 08, apartado 2.2 Escucha activa.
+
+**2. Correcta: A.** Confirmar hechos, alcance y capacidad de respuesta.
+
+**Repasa:** módulo 08, apartado 2.4 Confirmar antes de actuar.
+
+**3. Correcta: C.** Explicar el paso siguiente y acordar una actualización realista.
+
+**Repasa:** módulo 08, apartado 2.7 Cuando no puedes resolver de inmediato.
+
+**4. Correcta: B.** Solo los datos necesarios para dar seguimiento.
+
+**Repasa:** módulo 08, apartado 2.9 Registro y privacidad.
+
+**5. Correcta: C.** Explicas el límite y la canalizas por el procedimiento adecuado.
+
+**Repasa:** módulo 08, apartado 2.8 Límites profesionales y situaciones difíciles.
+
 ## 6. Rúbrica de POLO · 100 puntos
 
 | Criterio | Puntos |
@@ -511,6 +531,26 @@ Then represent the case in two formats: email and chat. Compare what each channe
    - C) Explain the limitation and route it through the appropriate process.
 
 **Answer key:** 1-B, 2-A, 3-C, 4-B, 5-C.
+
+**1. Correct: B.** Paraphrasing and confirming what you understood.
+
+**Review:** module 08, section 2.2 Active listening.
+
+**2. Correct: A.** Confirm facts, scope, and ability to respond.
+
+**Review:** module 08, section 2.4 Confirm before taking action.
+
+**3. Correct: C.** Explain the next step and agree on a realistic update.
+
+**Review:** module 08, section 2.7 When you cannot resolve an issue immediately.
+
+**4. Correct: B.** Only the information needed for follow-up.
+
+**Review:** module 08, section 2.9 Records and privacy.
+
+**5. Correct: C.** Explain the limitation and route it through the appropriate process.
+
+**Review:** module 08, section 2.8 Professional boundaries and difficult situations.
 
 ## 6. POLO assessment rubric · 100 points
 
