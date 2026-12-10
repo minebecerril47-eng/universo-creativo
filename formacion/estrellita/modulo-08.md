@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. A 120 unidades/s, ¿cuánto se recorre en 0.25 s?**
+
+- A) 60 unidades.
+- B) 30 unidades.
+- C) 120 unidades.
+
+**Correcta: B.** 30 unidades.
+
+**Repasa:** módulo 08, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Cómo se calcula el desplazamiento ideal?**
+
+- A) Velocidad más tiempo.
+- B) Tiempo dividido entre velocidad.
+- C) Velocidad por tiempo.
+
+**Correcta: C.** Velocidad por tiempo.
+
+**Repasa:** módulo 08, apartado Fundamentos / Taller guiado.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. At 120 units/s, how far is traveled in 0.25 s?**
+
+- A) 60 units.
+- B) 30 units.
+- C) 120 units.
+
+**Correct: B.** 30 units.
+
+**Review:** module 08, section Guided workshop: ESCORZALUZ.
+
+**2. How is ideal displacement calculated?**
+
+- A) Speed plus time.
+- B) Time divided by speed.
+- C) Speed multiplied by time.
+
+**Correct: C.** Speed multiplied by time.
+
+**Review:** module 08, section Foundations / Guided workshop.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

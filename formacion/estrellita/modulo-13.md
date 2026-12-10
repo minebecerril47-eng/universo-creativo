@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué debe registrar el inventario de recursos?**
+
+- A) Autoría, licencia y atribución.
+- B) Solo el nombre de archivo.
+- C) Únicamente el tamaño.
+
+**Correcta: A.** Autoría, licencia y atribución.
+
+**Repasa:** módulo 13, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Cómo comprobar señales alternativas?**
+
+- A) Subir el volumen al máximo.
+- B) Probar con audio desactivado.
+- C) Ocultar toda señal visual.
+
+**Correcta: B.** Probar con audio desactivado.
+
+**Repasa:** módulo 13, apartado Fundamentos / Taller guiado.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What should the asset inventory record?**
+
+- A) Authorship, license, and attribution.
+- B) Only filename.
+- C) Only size.
+
+**Correct: A.** Authorship, license, and attribution.
+
+**Review:** module 13, section Guided workshop: ESCORZALUZ.
+
+**2. How can alternative cues be checked?**
+
+- A) Turn volume to maximum.
+- B) Test with audio disabled.
+- C) Hide every visual cue.
+
+**Correct: B.** Test with audio disabled.
+
+**Review:** module 13, section Foundations / Guided workshop.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

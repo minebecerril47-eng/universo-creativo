@@ -24,6 +24,26 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 | Reinicio | Recupera estado inicial | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Cuántos puntos valen tres semillas?**
+
+- A) 10.
+- B) 60.
+- C) 30.
+
+**Correcta: C.** 30.
+
+**Repasa:** módulo 03, apartado Caso original: ESCORZALUZ / Taller guiado.
+
+**2. ¿Cómo evitar puntuación duplicada?**
+
+- A) Desactivar cada semilla recolectada.
+- B) Sumar en cada contacto continuo.
+- C) Reiniciar el contador en cada fotograma.
+
+**Correcta: A.** Desactivar cada semilla recolectada.
+
+**Repasa:** módulo 03, apartado Fundamentos / Taller guiado.
+
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
@@ -49,6 +69,26 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 | Reset | Restores initial state | Not run | Pending |
 
 ## POLO assessment
+**1. How many points are three seeds worth?**
+
+- A) 10.
+- B) 60.
+- C) 30.
+
+**Correct: C.** 30.
+
+**Review:** module 03, section Original case: ESCORZALUZ / Guided workshop.
+
+**2. How can duplicate scoring be avoided?**
+
+- A) Deactivate each collected seed.
+- B) Add points continuously during contact.
+- C) Reset the counter every frame.
+
+**Correct: A.** Deactivate each collected seed.
+
+**Review:** module 03, section Foundations / Guided workshop.
+
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script

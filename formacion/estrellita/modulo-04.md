@@ -24,6 +24,26 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 | Reinicio | Recupera estado inicial | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué pasa al tocar la salida con dos semillas?**
+
+- A) No se concede victoria.
+- B) Se gana.
+- C) Se agregan todas las semillas faltantes.
+
+**Correcta: A.** No se concede victoria.
+
+**Repasa:** módulo 04, apartado Caso original: ESCORZALUZ / Taller guiado.
+
+**2. ¿Qué diferencia hay entre colisión y condición?**
+
+- A) Ambas dibujan el escenario.
+- B) La colisión detecta contacto; la condición decide la acción.
+- C) La condición sustituye todo el estado.
+
+**Correcta: B.** La colisión detecta contacto; la condición decide la acción.
+
+**Repasa:** módulo 04, apartado Fundamentos / Taller guiado.
+
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
@@ -49,6 +69,26 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 | Reset | Restores initial state | Not run | Pending |
 
 ## POLO assessment
+**1. What happens if the exit is reached with two seeds?**
+
+- A) Victory is not granted.
+- B) The player wins.
+- C) All missing seeds are added.
+
+**Correct: A.** Victory is not granted.
+
+**Review:** module 04, section Original case: ESCORZALUZ / Guided workshop.
+
+**2. What is the difference between collision and condition?**
+
+- A) Both draw the scene.
+- B) Collision detects contact; a condition decides the action.
+- C) The condition replaces all state.
+
+**Correct: B.** Collision detects contact; a condition decides the action.
+
+**Review:** module 04, section Foundations / Guided workshop.
+
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script

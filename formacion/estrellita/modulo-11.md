@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Cómo evitar exigir igualdad exacta de coordenadas?**
+
+- A) Exigir coincidencia exacta.
+- B) Usar tolerancia de llegada.
+- C) Duplicar velocidad sin control.
+
+**Correcta: B.** Usar tolerancia de llegada.
+
+**Repasa:** módulo 11, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Es obligatorio el aprendizaje automático para patrullar?**
+
+- A) Sí, siempre.
+- B) Sí, aunque haya dos puntos fijos.
+- C) No; bastan reglas y estados.
+
+**Correcta: C.** No; bastan reglas y estados.
+
+**Repasa:** módulo 11, apartado Fundamentos / Taller guiado.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. How can exact coordinate equality be avoided?**
+
+- A) Require exact equality.
+- B) Use an arrival tolerance.
+- C) Double speed without control.
+
+**Correct: B.** Use an arrival tolerance.
+
+**Review:** module 11, section Guided workshop: ESCORZALUZ.
+
+**2. Is machine learning required for patrol behavior?**
+
+- A) Yes, always.
+- B) Yes, even with two fixed points.
+- C) No; rules and states can suffice.
+
+**Correct: C.** No; rules and states can suffice.
+
+**Review:** module 11, section Foundations / Guided workshop.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

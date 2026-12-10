@@ -24,6 +24,26 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 | Reinicio | Recupera estado inicial | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué escenas incluye el taller?**
+
+- A) Solo Menú.
+- B) Menú, Jardín y Victoria.
+- C) Inventario y Tienda.
+
+**Correcta: B.** Menú, Jardín y Victoria.
+
+**Repasa:** módulo 05, apartado Caso original: ESCORZALUZ / Taller guiado.
+
+**2. ¿Qué se debe definir entre escenas?**
+
+- A) Solo el tamaño de la ventana.
+- B) Que todas las variables se borren siempre.
+- C) Qué variables persisten.
+
+**Correcta: C.** Qué variables persisten.
+
+**Repasa:** módulo 05, apartado Fundamentos / Taller guiado.
+
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
@@ -49,6 +69,26 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 | Reset | Restores initial state | Not run | Pending |
 
 ## POLO assessment
+**1. Which scenes does the workshop include?**
+
+- A) Menu alone.
+- B) Menu, Garden, and Victory.
+- C) Inventory and Shop.
+
+**Correct: B.** Menu, Garden, and Victory.
+
+**Review:** module 05, section Original case: ESCORZALUZ / Guided workshop.
+
+**2. What must be defined between scenes?**
+
+- A) Only window size.
+- B) That all variables are always erased.
+- C) Which variables persist.
+
+**Correct: C.** Which variables persist.
+
+**Review:** module 05, section Foundations / Guided workshop.
+
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script

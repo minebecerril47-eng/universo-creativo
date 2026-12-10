@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué muestra el HUD del taller?**
+
+- A) Solo un fondo.
+- B) Una contraseña.
+- C) Contador 0/3, controles y pausa.
+
+**Correcta: C.** Contador 0/3, controles y pausa.
+
+**Repasa:** módulo 12, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Cómo ofrecer retroalimentación accesible?**
+
+- A) Combinar texto y señales visuales sin depender solo de color o sonido.
+- B) Usar únicamente sonidos.
+- C) Usar únicamente color.
+
+**Correcta: A.** Combinar texto y señales visuales sin depender solo de color o sonido.
+
+**Repasa:** módulo 12, apartado Fundamentos / Taller guiado.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What does the workshop HUD display?**
+
+- A) Only a background.
+- B) A password.
+- C) A 0/3 counter, controls, and pause.
+
+**Correct: C.** A 0/3 counter, controls, and pause.
+
+**Review:** module 12, section Guided workshop: ESCORZALUZ.
+
+**2. How can feedback be made accessible?**
+
+- A) Combine text and visual cues without relying only on color or sound.
+- B) Use only sounds.
+- C) Use only color.
+
+**Correct: A.** Combine text and visual cues without relying only on color or sound.
+
+**Review:** module 12, section Foundations / Guided workshop.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

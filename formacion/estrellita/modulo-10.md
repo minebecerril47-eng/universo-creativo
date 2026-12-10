@@ -21,6 +21,26 @@ Crea una segunda versión cambiando una condición relevante del taller. Escribe
 | Regresión | Conserva funciones previas | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué se comprueba al añadir una pared?**
+
+- A) Que siga existiendo una ruta válida.
+- B) Que aumente el precio.
+- C) Que cambie la música.
+
+**Correcta: A.** Que siga existiendo una ruta válida.
+
+**Repasa:** módulo 10, apartado Taller guiado: ESCORZALUZ.
+
+**2. ¿Qué necesita un nivel válido?**
+
+- A) Bloquear todos los objetos.
+- B) Permitir alcanzar los objetos necesarios antes de la meta.
+- C) Eliminar toda retroalimentación.
+
+**Correcta: B.** Permitir alcanzar los objetos necesarios antes de la meta.
+
+**Repasa:** módulo 10, apartado Fundamentos / Taller guiado.
+
 Diseño y reglas 25; implementación 35; evidencia 25; documentación y créditos 15. Total 100. Describe un hallazgo verificable y una limitación. La rúbrica no implica revisión real ni certificación.
 
 ## Guion original de Estrellita
@@ -43,6 +63,26 @@ Create a second version by changing one relevant workshop condition. Write the p
 | Regression | Retains previous features | Not run | Pending |
 
 ## POLO assessment
+**1. What must be checked after adding a wall?**
+
+- A) That a valid route still exists.
+- B) That the price increases.
+- C) That the music changes.
+
+**Correct: A.** That a valid route still exists.
+
+**Review:** module 10, section Guided workshop: ESCORZALUZ.
+
+**2. What does a valid level require?**
+
+- A) Block every object.
+- B) Allow necessary objects to be reached before the goal.
+- C) Remove all feedback.
+
+**Correct: B.** Allow necessary objects to be reached before the goal.
+
+**Review:** module 10, section Foundations / Guided workshop.
+
 Design and rules 25; implementation 35; evidence 25; documentation and credits 15. Total 100. Describe a verifiable finding and a limitation. The rubric does not establish actual review or certification.
 
 ## Original Estrellita teaching script

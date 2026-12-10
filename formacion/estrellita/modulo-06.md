@@ -24,6 +24,26 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 | Reinicio | Recupera estado inicial | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Qué contiene el árbol conceptual?**
+
+- A) Solo una imagen plana.
+- B) Únicamente el menú.
+- C) Nivel, jugador, semillas y salida.
+
+**Correcta: C.** Nivel, jugador, semillas y salida.
+
+**Repasa:** módulo 06, apartado Caso original: ESCORZALUZ / Taller guiado.
+
+**2. ¿Qué hacer si Godot no está disponible?**
+
+- A) Entregar el diseño como conceptual.
+- B) Declarar que se ejecutó.
+- C) Comprar un servicio obligatorio.
+
+**Correcta: A.** Entregar el diseño como conceptual.
+
+**Repasa:** módulo 06, apartado Fundamentos / Taller guiado.
+
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
@@ -49,6 +69,26 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 | Reset | Restores initial state | Not run | Pending |
 
 ## POLO assessment
+**1. What does the conceptual tree contain?**
+
+- A) Only a flat image.
+- B) Only the menu.
+- C) Level, player, seeds, and exit.
+
+**Correct: C.** Level, player, seeds, and exit.
+
+**Review:** module 06, section Original case: ESCORZALUZ / Guided workshop.
+
+**2. What if Godot is unavailable?**
+
+- A) Submit the design as conceptual.
+- B) Claim it was run.
+- C) Buy a required service.
+
+**Correct: A.** Submit the design as conceptual.
+
+**Review:** module 06, section Foundations / Guided workshop.
+
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script

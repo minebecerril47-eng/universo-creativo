@@ -24,6 +24,26 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 | Reinicio | Recupera estado inicial | Sin ejecutar | Pendiente |
 
 ## Evaluación POLO
+**1. ¿Cuántas semillas debe reunir ESCORZALUZ antes de ganar?**
+
+- A) Tres.
+- B) Una.
+- C) Ninguna.
+
+**Correcta: A.** Tres.
+
+**Repasa:** módulo 01, apartado Caso original: ESCORZALUZ / Taller guiado.
+
+**2. ¿Qué debe definir un juego mínimo?**
+
+- A) Solo colores.
+- B) Meta, acciones permitidas, obstáculos y condición de victoria.
+- C) Solo una imagen.
+
+**Correcta: B.** Meta, acciones permitidas, obstáculos y condición de victoria.
+
+**Repasa:** módulo 01, apartado Fundamentos / Taller guiado.
+
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
@@ -49,6 +69,26 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 | Reset | Restores initial state | Not run | Pending |
 
 ## POLO assessment
+**1. How many seeds must ESCORZALUZ collect before winning?**
+
+- A) Three.
+- B) One.
+- C) None.
+
+**Correct: A.** Three.
+
+**Review:** module 01, section Original case: ESCORZALUZ / Guided workshop.
+
+**2. What must a minimal game define?**
+
+- A) Only colors.
+- B) Goal, allowed actions, obstacles, and win condition.
+- C) Only an image.
+
+**Correct: B.** Goal, allowed actions, obstacles, and win condition.
+
+**Review:** module 01, section Foundations / Guided workshop.
+
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script
