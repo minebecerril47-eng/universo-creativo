@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html translate="no" lang="es" translate="no">
+<html translate="no" lang="es-MX">
 <head><meta name="google" content="notranslate">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -2852,7 +2852,7 @@ function setLanguage(value){
  const answer=document.getElementById("interview-answer");
  const draft=answer?answer.value:null;
  lang=baseLanguage;
- document.documentElement.lang=baseLanguage;
+ document.documentElement.lang=baseLanguage==="en"?"en-US":"es-MX";
  document.documentElement.setAttribute("xml:lang",document.documentElement.lang);
  document.title=baseLanguage==="en"?"MINERVA B. ESCORZA · CREATIVE UNIVERSE":"MINERVA B. ESCORZA · UNIVERSO CREATIVO";
  const pageDescription=document.querySelector('meta[name="description"]');
@@ -3117,8 +3117,8 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  const synth=window.speechSynthesis;
  const supported=!!(synth&&window.SpeechSynthesisUtterance);
  if(!play||!pause||!stop)return;
- let queue=[],position=0,active=false,paused=false,runId=0;
- const pageLang=()=>document.getElementById("language")?.value==="en"?"en-US":"es-MX";
+ let queue=[],position=0,active=false,paused=false,runId=0,inFlight=false;
+ const pageLang=()=>document.documentElement.lang.toLowerCase().startsWith("en")?"en-US":"es-MX";
  const message=(es,en)=>{if(status)status.textContent=document.documentElement.lang.toLowerCase().startsWith("en")?en:es};
  function sync(){
   pause.disabled=!active;stop.disabled=!active;
@@ -3171,6 +3171,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(id!==runId||!active||paused)return;
   if(position>=queue.length){active=false;paused=false;sync();message("Lectura terminada.","Reading finished.");return}
   const utterance=new SpeechSynthesisUtterance(queue[position++]);
+  inFlight=true;
   const preferredLocale=pageLang();
   const voice=selectedVoice(preferredLocale);
   /* Match the utterance locale to the actual selected voice (en-GB or en-US),
@@ -3180,8 +3181,8 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   utterance.voice=voice;
   utterance.rate=Number(rateSelect?.value||0.92);
   utterance.pitch=0.96;
-  utterance.onend=()=>{if(id===runId&&active&&!paused)speakNext(id)};
-  utterance.onerror=(event)=>{if(id!==runId||!active||event.error==="canceled"||event.error==="interrupted")return;active=false;paused=false;sync();message("La voz se interrumpió. Pulsa Escuchar para volver a empezar.","Speech was interrupted. Press Listen to start again.")};
+  utterance.onend=()=>{if(id!==runId)return;inFlight=false;if(active&&!paused)speakNext(id)};
+  utterance.onerror=(event)=>{if(id!==runId||!active||event.error==="canceled"||event.error==="interrupted")return;inFlight=false;active=false;paused=false;sync();message("La voz se interrumpió. Pulsa Escuchar para volver a empezar.","Speech was interrupted. Press Listen to start again.")};
   synth.speak(utterance);
  }
  function currentPageSource(){
@@ -3195,21 +3196,21 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
    let id=hash;
    try{id=decodeURIComponent(hash)}catch(e){}
    const target=document.getElementById(id);
-   if(target&&main.contains(target)){
+   if(target&&document.body.contains(target)){
     const section=target.matches("section")?target:target.closest("section");
-    if(section&&main.contains(section))return section;
+    if(section)return section;
     if(target!==main)return target;
    }
   }
   /* Without a section hash, follow the section currently in view instead
      of reading the entire academy from top to bottom. */
-  const sections=Array.from(main.querySelectorAll(":scope > section[id]"));
+  const sections=Array.from(document.querySelectorAll("main > section[id], body > section[id]")).filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=="hidden");
   const marker=Math.min(Math.max(window.innerHeight*0.32,120),260);
   const visible=sections.find(section=>{
    const rect=section.getBoundingClientRect();
    return rect.top<=marker&&rect.bottom>marker;
   });
-  return visible||sections[0]||main;
+  return visible||sections.filter(section=>{const r=section.getBoundingClientRect();return r.bottom>0&&r.top<window.innerHeight}).sort((a,b)=>Math.abs(a.getBoundingClientRect().top-marker)-Math.abs(b.getBoundingClientRect().top-marker))[0]||sections[0]||main;
  }
  function start(){
   if(!supported){message("Tu navegador no ofrece lectura en voz alta.","Your browser does not support text-to-speech.");return}
@@ -3217,12 +3218,12 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(!source){message("No se encontró el contenido de esta página.","The content of this page could not be found.");return}
   /* Invalidate the previous run before cancelling it: some browsers emit a
      delayed onend event for the utterance that was just cancelled. */
-  runId++;const thisRun=runId;synth.cancel();active=false;paused=false;position=0;
+  runId++;const thisRun=runId;synth.cancel();inFlight=false;active=false;paused=false;position=0;
   const copy=source.cloneNode(true);
   const originalNodes=[source,...source.querySelectorAll("*")], clonedNodes=[copy,...copy.querySelectorAll("*")];
   originalNodes.forEach((node,i)=>{if(node!==source&&(getComputedStyle(node).display==="none"||getComputedStyle(node).visibility==="hidden"))clonedNodes[i]?.setAttribute("hidden","");});
   copy.querySelectorAll("button,input,select,textarea,script,style,nav,footer,.header-audio-panel,.access-tools,.blind-audio-tools,.quick-audio,.a11y-voice,.close,[aria-hidden='true'],[hidden]").forEach(el=>el.remove());
-  const raw=(source.innerText||"").trim();
+  const raw=(copy.textContent||"").replace(/\s+/g," ").trim();
   const readable=Array.from(source.querySelectorAll("h1,h2,h3,h4,p,li,figcaption")).filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=="hidden"&&!el.closest("button,nav,footer,[aria-hidden=true],.header-audio-panel")&&!el.querySelector("h1,h2,h3,h4,p,li,figcaption")).map(el=>{const v=pageLang()==="en-US"?"en":"es";const translated=el.getAttribute("data-"+v);return translated&&!translated.includes("<")?translated:el.innerText.trim()}).filter(Boolean).join(". ");
   queue=makeQueue(readable||raw);
   if(!queue.length){message("No hay texto disponible en esta sección.","The content of this section could not be found.");sync();return}
@@ -3233,10 +3234,10 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
  function togglePause(){
   if(!active||!supported)return;
   if(!paused){paused=true;synth.pause();sync();message("Lectura en pausa.","Reading paused.");}
-  else{paused=false;synth.resume();sync();message("Lectura reanudada.","Reading resumed.");if(!synth.speaking)speakNext(runId);}
+  else{paused=false;synth.resume();sync();message("Lectura reanudada.","Reading resumed.");if(!inFlight)speakNext(runId);}
  }
  function stopReading(){
-  runId++;if(supported)synth.cancel();queue=[];position=0;active=false;paused=false;sync();message("Lectura detenida.","Reading stopped.");
+  runId++;if(supported)synth.cancel();queue=[];position=0;inFlight=false;active=false;paused=false;sync();message("Lectura detenida.","Reading stopped.");
  }
  /* Shared stop hook: page, classroom, level and language changes must never
     leave an old queue speaking over the newly displayed content. */
@@ -5083,5 +5084,15 @@ document.addEventListener("DOMContentLoaded",function(){
  let v="es";try{const query=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uc_language");v=query==="en"||query==="es"?query:saved==="en"?"en":"es"}catch(e){}apply(v);syncLinks();
 });
 </script>
-<style>#al-gallery .al-open-visual{display:block;text-decoration:none;cursor:pointer}#al-gallery .al-open-visual:hover .engineering,#al-gallery .al-open-visual:focus-visible .engineering{outline:2px solid #d8b66a}#al-gallery .al-action,#al-gallery .al-tools button{display:inline-block;padding:12px 16px;background:#d8b66a;color:#081426!important;border:1px solid #d8b66a;border-radius:8px;font-weight:700;cursor:pointer;text-decoration:none}#al-gallery summary{cursor:pointer;padding:14px;list-style:revert}#al-gallery .al-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}#al-gallery a:focus-visible,#al-gallery button:focus-visible,#al-gallery summary:focus-visible{outline:3px solid white;outline-offset:3px}</style><script>(()=>{const g=document.getElementById('al-gallery');if(!g)return;document.getElementById('al-expand').onclick=()=>g.querySelectorAll('details').forEach(d=>d.open=true);document.getElementById('al-collapse').onclick=()=>g.querySelectorAll('details').forEach(d=>d.open=false);g.addEventListener('click',e=>{const a=e.target.closest('a[href*="laminas.html"]');if(!a)return;const u=new URL(a.href,location.href);u.searchParams.set('lang',document.getElementById('language')?.value==='en'?'en':'es');u.searchParams.set('v','ceff771');a.href=u.href});})();</script><style>.uc-print-owner{display:none}@media print{@page{margin-bottom:20mm}.uc-print-owner{display:block;position:fixed;bottom:-13mm;left:0;right:0;font-size:8pt;text-align:center;color:#111;background:#fff;border-top:1px solid #946e29;padding:2mm 0}.uc-print-owner span{display:none}html[lang^="es"] .uc-print-owner .es,html[lang^="en"] .uc-print-owner .en{display:inline}}</style><div class="uc-print-owner"><span class="es">© 2026 MINERVA B. ESCORZA · UNIVERSO CREATIVO · Todos los derechos reservados.</span><span class="en">© 2026 MINERVA B. ESCORZA · CREATIVE UNIVERSE · All rights reserved.</span></div></body>
+<style>#al-gallery .al-open-visual{display:block;text-decoration:none;cursor:pointer}#al-gallery .al-open-visual:hover .engineering,#al-gallery .al-open-visual:focus-visible .engineering{outline:2px solid #d8b66a}#al-gallery .al-action,#al-gallery .al-tools button{display:inline-block;padding:12px 16px;background:#d8b66a;color:#081426!important;border:1px solid #d8b66a;border-radius:8px;font-weight:700;cursor:pointer;text-decoration:none}#al-gallery summary{cursor:pointer;padding:14px;list-style:revert}#al-gallery .al-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}#al-gallery a:focus-visible,#al-gallery button:focus-visible,#al-gallery summary:focus-visible{outline:3px solid white;outline-offset:3px}</style><script>(()=>{const g=document.getElementById('al-gallery');if(!g)return;document.getElementById('al-expand').onclick=()=>g.querySelectorAll('details').forEach(d=>d.open=true);document.getElementById('al-collapse').onclick=()=>g.querySelectorAll('details').forEach(d=>d.open=false);g.addEventListener('click',e=>{const a=e.target.closest('a[href*="laminas.html"]');if(!a)return;const u=new URL(a.href,location.href);u.searchParams.set('lang',document.getElementById('language')?.value==='en'?'en':'es');u.searchParams.set('v','ceff771');a.href=u.href});})();</script><style>.uc-print-owner{display:none}@media print{@page{margin-bottom:20mm}.uc-print-owner{display:block;position:fixed;bottom:-13mm;left:0;right:0;font-size:8pt;text-align:center;color:#111;background:#fff;border-top:1px solid #946e29;padding:2mm 0}.uc-print-owner span{display:none}html[lang^="es"] .uc-print-owner .es,html[lang^="en"] .uc-print-owner .en{display:inline}}</style><div class="uc-print-owner"><span class="es">© 2026 MINERVA B. ESCORZA · UNIVERSO CREATIVO · Todos los derechos reservados.</span><span class="en">© 2026 MINERVA B. ESCORZA · CREATIVE UNIVERSE · All rights reserved.</span></div><style id="uc-library-finish-20261209">
+#uc-visual-library{background:radial-gradient(ellipse at top left,#152741 0%,#080f1d 46%,#05070d 100%)!important;color:#fff!important}
+#uc-visual-library .ucv-card{background:linear-gradient(150deg,#17273c,#0a1322 65%)!important;border:1px solid #9c8050!important;border-top:3px solid #d8b66a!important;box-shadow:0 18px 32px #0008,inset 0 1px 0 #ffffff18!important;transition:transform .22s ease,box-shadow .22s ease}
+#uc-visual-library .ucv-card:focus-within{outline:2px solid #e8c985;outline-offset:3px}
+#uc-visual-library summary{background:#111e30!important;border-color:#9c8050!important;color:#fff!important}
+#uc-visual-library a.ucv-link{background:#17263a!important;color:#fff!important;border-color:#d8b66a!important}
+#uc-visual-library .ucv-diagram-link{color:#f0d293!important}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#uc-visual-library .ucv-card:hover{transform:translateY(-4px);box-shadow:0 24px 38px #000a,inset 0 1px 0 #ffffff24!important}}
+@media(prefers-reduced-motion:reduce){#uc-visual-library .ucv-card{transition:none}}
+@media print{#uc-visual-library,#uc-visual-library .ucv-card,#uc-visual-library summary{background:#fff!important;color:#111!important;box-shadow:none!important}#uc-visual-library h2,#uc-visual-library h3,#uc-visual-library p{color:#111!important}}
+</style></body>
 </html>
