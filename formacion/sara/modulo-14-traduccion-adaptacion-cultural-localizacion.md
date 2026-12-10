@@ -236,18 +236,105 @@ OmegaT y otras herramientas ofrecen opciones gratuitas o de código abierto; otr
 **Entregables:** ficha del encargo, texto traducido y revisado, glosario, guía de localización, informe de calidad y registro de consultas.
 
 ## 9. Evaluación
-1. ¿Qué diferencia hay entre traducción, adaptación, transcreación y localización?
-2. ¿Qué datos deben confirmarse antes de iniciar un proyecto?
-3. ¿Por qué la fidelidad no exige conservar el orden de las palabras?
-4. ¿Qué es un falso amigo? Escribe un ejemplo.
-5. ¿Qué elementos culturales deben investigarse antes de adaptar un mensaje?
-6. ¿Por qué las fechas numéricas pueden resultar ambiguas?
-7. ¿Qué elementos de una interfaz deben localizarse además del texto principal?
-8. ¿Qué diferencia existe entre una herramienta CAT y un traductor automático?
-9. ¿Qué precauciones se deben tomar al utilizar IA?
-10. ¿Qué distingue un error crítico de una preferencia editorial?
+**1. ¿Qué diferencia hay entre traducción, adaptación, transcreación y localización?**
 
-**Clave orientativa:** 1) son procesos distintos con alcances distintos: traslado de significado, ajuste de contenido, recreación creativa y adaptación integral a un mercado. 2) idiomas, variantes, público, propósito, canal, tono, formato, plazos, aprobación y confidencialidad. 3) porque la gramática y el uso natural cambian entre idiomas. 4) palabra parecida con significado diferente, como “actually”. 5) humor, modismos, referencias, símbolos, cortesía y contexto del sector. 6) el orden día/mes varía. 7) botones, menús, formularios, errores, fechas, unidades, etiquetas, enlaces y ayudas. 8) CAT organiza segmentos, memorias y glosarios; la traducción automática genera propuestas de traducción. 9) proteger datos, comparar con el original y verificar todo. 10) el crítico puede alterar seguridad, sentido u obligaciones; la preferencia es una alternativa no obligatoria.
+- A) Son cuatro nombres para traducir palabra por palabra.
+- B) Todos consisten exclusivamente en cambiar el idioma.
+- C) son procesos distintos con alcances distintos: traslado de significado, ajuste de contenido, recreación creativa y adaptación integral a un mercado.
+
+**Correcta: C.** son procesos distintos con alcances distintos: traslado de significado, ajuste de contenido, recreación creativa y adaptación integral a un mercado.
+
+**Repasa:** módulo 14, apartado 3.1 Cuatro conceptos esenciales.
+
+**2. ¿Qué datos deben confirmarse antes de iniciar un proyecto?**
+
+- A) idiomas, variantes, público, propósito, canal, tono, formato, plazos, aprobación y confidencialidad.
+- B) Solo el número de palabras.
+- C) Solo el precio sin conocer el público.
+
+**Correcta: A.** idiomas, variantes, público, propósito, canal, tono, formato, plazos, aprobación y confidencialidad.
+
+**Repasa:** módulo 14, apartado 3.2 Antes de traducir: analiza el encargo.
+
+**3. ¿Por qué la fidelidad no exige conservar el orden de las palabras?**
+
+- A) Porque la fidelidad consiste en omitir ideas.
+- B) porque la gramática y el uso natural cambian entre idiomas.
+- C) Porque todas las lenguas tienen el mismo orden.
+
+**Correcta: B.** porque la gramática y el uso natural cambian entre idiomas.
+
+**Repasa:** módulo 14, apartado 3.3 Equivalencia de significado.
+
+**4. ¿Qué es un falso amigo? Escribe un ejemplo.**
+
+- A) Una palabra idéntica en significado en todos los idiomas.
+- B) Una palabra necesariamente mal escrita.
+- C) palabra parecida con significado diferente, como “actually”.
+
+**Correcta: C.** palabra parecida con significado diferente, como “actually”.
+
+**Repasa:** módulo 14, apartado 3.4 Falsos amigos y calcos.
+
+**5. ¿Qué elementos culturales deben investigarse antes de adaptar un mensaje?**
+
+- A) humor, modismos, referencias, símbolos, cortesía y contexto del sector.
+- B) Solo el color favorito del traductor.
+- C) Únicamente el número de caracteres.
+
+**Correcta: A.** humor, modismos, referencias, símbolos, cortesía y contexto del sector.
+
+**Repasa:** módulo 14, apartado 4.1 Adaptar sin estereotipar.
+
+**6. ¿Por qué las fechas numéricas pueden resultar ambiguas?**
+
+- A) Porque todos los países usan el mismo orden.
+- B) el orden día/mes varía.
+- C) Porque las fechas nunca incluyen números.
+
+**Correcta: B.** el orden día/mes varía.
+
+**Repasa:** módulo 14, apartado 4.2 Fechas, horas, cifras y moneda.
+
+**7. ¿Qué elementos de una interfaz deben localizarse además del texto principal?**
+
+- A) Ninguno; solo se traduce el cuerpo del texto.
+- B) Solo el logotipo.
+- C) botones, menús, formularios, errores, fechas, unidades, etiquetas, enlaces y ayudas.
+
+**Correcta: C.** botones, menús, formularios, errores, fechas, unidades, etiquetas, enlaces y ayudas.
+
+**Repasa:** módulo 14, apartado 4.3 Localización de sitios web y aplicaciones.
+
+**8. ¿Qué diferencia existe entre una herramienta CAT y un traductor automático?**
+
+- A) CAT organiza segmentos, memorias y glosarios; la traducción automática genera propuestas de traducción.
+- B) CAT traduce siempre sin intervención humana.
+- C) Son exactamente la misma herramienta.
+
+**Correcta: A.** CAT organiza segmentos, memorias y glosarios; la traducción automática genera propuestas de traducción.
+
+**Repasa:** módulo 14, apartado 5.2 Traducción asistida por computadora (CAT).
+
+**9. ¿Qué precauciones se deben tomar al utilizar IA?**
+
+- A) Subir secretos y aceptar todos los resultados.
+- B) proteger datos, comparar con el original y verificar todo.
+- C) Eliminar el original antes de comprobar.
+
+**Correcta: B.** proteger datos, comparar con el original y verificar todo.
+
+**Repasa:** módulo 14, apartado 5.3 Traducción automática e IA generativa.
+
+**10. ¿Qué distingue un error crítico de una preferencia editorial?**
+
+- A) Todo cambio de estilo es crítico.
+- B) Una preferencia siempre altera obligaciones.
+- C) el crítico puede alterar seguridad, sentido u obligaciones; la preferencia es una alternativa no obligatoria.
+
+**Correcta: C.** el crítico puede alterar seguridad, sentido u obligaciones; la preferencia es una alternativa no obligatoria.
+
+**Repasa:** módulo 14, apartado 5.4 Control de calidad bilingüe.
 
 ## 10. Rúbrica de POLO · 100 puntos
 
@@ -469,18 +556,105 @@ F. **Quality assurance:** submit a severity-ranked error table, bilingual report
 **Deliverables:** brief, translated and reviewed text, glossary, localization guide, quality report, and query log.
 
 ## 9. Assessment
-1. How do translation, adaptation, transcreation, and localization differ?
-2. What information should be confirmed before a project begins?
-3. Why does fidelity not require keeping the original word order?
-4. What is a false friend? Give an example.
-5. Which cultural elements should be researched before adapting a message?
-6. Why can numeric dates be ambiguous?
-7. Which interface elements need localization beyond the main text?
-8. How does a CAT tool differ from a machine translator?
-9. What precautions are necessary when using AI?
-10. What distinguishes a critical error from an editorial preference?
+**1. How do translation, adaptation, transcreation, and localization differ?**
 
-**Suggested answers:** They are different processes with different scopes: transferring meaning, adjusting content, creatively recreating a message, and adapting a product or content to a market. Confirm languages, varieties, audience, purpose, channel, tone, format, deadlines, approval, and confidentiality. Grammar and natural usage differ between languages. A false friend is a similar-looking word with a different meaning, such as “actually”. Research humor, idioms, references, symbols, courtesy, and industry context. Day/month order varies. Localize buttons, menus, forms, errors, dates, units, labels, links, and help text. CAT organizes segments, memories, and glossaries; machine translation generates translation suggestions. Protect data, compare against the source, and verify everything. Critical errors can affect safety, meaning, or obligations; preferences are optional alternatives.
+- A) Four names for word-for-word translation.
+- B) They all consist exclusively of changing the language.
+- C) Transferring meaning, adjusting content, creatively recreating a message, and adapting a product or content to a market.
+
+**Correct: C.** Transferring meaning, adjusting content, creatively recreating a message, and adapting a product or content to a market.
+
+**Review:** module 14, section 3.1 Four essential concepts.
+
+**2. What information should be confirmed before a project begins?**
+
+- A) Languages, varieties, audience, purpose, channel, tone, format, deadlines, approval, and confidentiality.
+- B) Only the word count.
+- C) Only the price without knowing the audience.
+
+**Correct: A.** Languages, varieties, audience, purpose, channel, tone, format, deadlines, approval, and confidentiality.
+
+**Review:** module 14, section 3.2 Before translating: analyze the brief.
+
+**3. Why does fidelity not require keeping the original word order?**
+
+- A) Because fidelity means omitting ideas.
+- B) Grammar and natural usage differ between languages.
+- C) Because every language uses the same word order.
+
+**Correct: B.** Grammar and natural usage differ between languages.
+
+**Review:** module 14, section 3.3 Meaning equivalence.
+
+**4. What is a false friend? Give an example.**
+
+- A) A word with identical meaning across all languages.
+- B) A word that is necessarily misspelled.
+- C) A similar-looking word with a different meaning, such as 'actually' (not 'actualmente').
+
+**Correct: C.** A similar-looking word with a different meaning, such as 'actually' (not 'actualmente').
+
+**Review:** module 14, section 3.4 False friends and calques.
+
+**5. Which cultural elements should be researched before adapting a message?**
+
+- A) Humor, idioms, references, symbols, courtesy, and industry context.
+- B) Only the translator's favorite color.
+- C) Only the character count.
+
+**Correct: A.** Humor, idioms, references, symbols, courtesy, and industry context.
+
+**Review:** module 14, section 4.1 Adapt without stereotyping.
+
+**6. Why can numeric dates be ambiguous?**
+
+- A) Because all countries use the same order.
+- B) Day/month order varies.
+- C) Because dates never contain numbers.
+
+**Correct: B.** Day/month order varies.
+
+**Review:** module 14, section 4.2 Dates, times, numbers, and currency.
+
+**7. Which interface elements need localization beyond the main text?**
+
+- A) None; only the main body is translated.
+- B) Only the logo.
+- C) Buttons, menus, forms, errors, dates, units, labels, links, and help text.
+
+**Correct: C.** Buttons, menus, forms, errors, dates, units, labels, links, and help text.
+
+**Review:** module 14, section 4.3 Website and app localization.
+
+**8. How does a CAT tool differ from a machine translator?**
+
+- A) CAT organizes segments, memories, and glossaries; machine translation generates translation suggestions.
+- B) CAT always translates without human involvement.
+- C) They are exactly the same tool.
+
+**Correct: A.** CAT organizes segments, memories, and glossaries; machine translation generates translation suggestions.
+
+**Review:** module 14, section 5.2 Computer-assisted translation (CAT).
+
+**9. What precautions are necessary when using AI?**
+
+- A) Upload secrets and accept every output.
+- B) Protect data, compare against the source, and verify everything.
+- C) Delete the original before checking.
+
+**Correct: B.** Protect data, compare against the source, and verify everything.
+
+**Review:** module 14, section 5.3 Machine translation and generative AI.
+
+**10. What distinguishes a critical error from an editorial preference?**
+
+- A) Every style change is critical.
+- B) A preference always changes obligations.
+- C) Critical errors can affect safety, meaning, or obligations; preferences are optional alternatives.
+
+**Correct: C.** Critical errors can affect safety, meaning, or obligations; preferences are optional alternatives.
+
+**Review:** module 14, section 5.4 Bilingual quality assurance.
 
 ## 10. POLO assessment rubric · 100 points
 
