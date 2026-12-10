@@ -223,18 +223,105 @@ Puedes practicar con herramientas gratuitas o versiones básicas. Algunas funcio
 **Entregables:** diagnóstico inicial, documento con cambios visibles, hoja de estilo, comparación bilingüe e informe final de calidad.
 
 ## 9. Evaluación
-1. ¿En qué se diferencia la edición de contenido de la corrección ortotipográfica?
-2. ¿Por qué se revisa primero la estructura?
-3. ¿Qué diferencia hay entre coherencia y cohesión?
-4. ¿Qué debe contener una hoja de estilo?
-5. ¿Por qué una traducción literal puede ser incorrecta?
-6. ¿Cómo debe formularse un comentario editorial útil?
-7. ¿Qué elementos factuales se deben comprobar antes de entregar?
-8. ¿Por qué la corrección lingüística no garantiza la veracidad?
-9. ¿Qué precauciones se aplican al usar correctores con IA?
-10. ¿Qué debe documentarse en el alcance acordado con un cliente?
+**1. ¿En qué se diferencia la edición de contenido de la corrección ortotipográfica?**
 
-**Clave orientativa:** 1) la edición revisa propósito y estructura; la ortotipografía corrige convenciones formales. 2) para evitar pulir secciones que quizá deban cambiar de lugar o eliminarse. 3) coherencia es lógica global; cohesión son conexiones lingüísticas. 4) nombres, tono, variante, puntuación, cifras y términos. 5) porque gramática, cultura y expresiones difieren. 6) señalar el problema y plantear una pregunta o propuesta concreta. 7) nombres, cargos, fechas, cifras, unidades, fuentes, enlaces y referencias. 8) porque un texto correcto puede contener datos falsos. 9) proteger datos y revisar cada sugerencia. 10) tipo de edición, extensión, idioma, rondas, fechas, entregables, confidencialidad, precio y exclusiones.
+- A) Ambas tareas verifican solo la ortografía.
+- B) la edición revisa propósito y estructura; la ortotipografía corrige convenciones formales.
+- C) La corrección formal siempre reestructura el contenido.
+
+**Correcta: B.** la edición revisa propósito y estructura; la ortotipografía corrige convenciones formales.
+
+**Repasa:** módulo 13, apartado 3.1 Cuatro trabajos diferentes.
+
+**2. ¿Por qué se revisa primero la estructura?**
+
+- A) Para fijar el diseño antes de entender el texto.
+- B) Para evitar cambios de contenido aunque sean necesarios.
+- C) para evitar pulir secciones que quizá deban cambiar de lugar o eliminarse.
+
+**Correcta: C.** para evitar pulir secciones que quizá deban cambiar de lugar o eliminarse.
+
+**Repasa:** módulo 13, apartado 3.2 Orden de revisión.
+
+**3. ¿Qué diferencia hay entre coherencia y cohesión?**
+
+- A) coherencia es lógica global; cohesión son conexiones lingüísticas.
+- B) Coherencia es ortografía; cohesión es tipografía.
+- C) No existe diferencia.
+
+**Correcta: A.** coherencia es lógica global; cohesión son conexiones lingüísticas.
+
+**Repasa:** módulo 13, apartado 3.4 Cohesión y coherencia.
+
+**4. ¿Qué debe contener una hoja de estilo?**
+
+- A) Solo el nombre del cliente.
+- B) nombres, tono, variante, puntuación, cifras y términos.
+- C) Únicamente las fechas de entrega.
+
+**Correcta: B.** nombres, tono, variante, puntuación, cifras y términos.
+
+**Repasa:** módulo 13, apartado 4.2 Hoja de estilo.
+
+**5. ¿Por qué una traducción literal puede ser incorrecta?**
+
+- A) Porque todas las lenguas tienen idéntica sintaxis.
+- B) Porque siempre debe conservarse cada palabra.
+- C) porque gramática, cultura y expresiones difieren.
+
+**Correcta: C.** porque gramática, cultura y expresiones difieren.
+
+**Repasa:** módulo 13, apartado 4.3 Revisión de español e inglés.
+
+**6. ¿Cómo debe formularse un comentario editorial útil?**
+
+- A) señalar el problema y plantear una pregunta o propuesta concreta.
+- B) Criticar al autor sin indicar el problema.
+- C) Escribir únicamente «mal».
+
+**Correcta: A.** señalar el problema y plantear una pregunta o propuesta concreta.
+
+**Repasa:** módulo 13, apartado 4.5 Comentarios editoriales.
+
+**7. ¿Qué elementos factuales se deben comprobar antes de entregar?**
+
+- A) Solo márgenes y tipografía.
+- B) nombres, cargos, fechas, cifras, unidades, fuentes, enlaces y referencias.
+- C) Solo el número de párrafos.
+
+**Correcta: B.** nombres, cargos, fechas, cifras, unidades, fuentes, enlaces y referencias.
+
+**Repasa:** módulo 13, apartado 5.2 Verificación factual.
+
+**8. ¿Por qué la corrección lingüística no garantiza la veracidad?**
+
+- A) Porque la gramática convierte cualquier dato en verdadero.
+- B) Porque un corrector verifica todas las fuentes automáticamente.
+- C) porque un texto correcto puede contener datos falsos.
+
+**Correcta: C.** porque un texto correcto puede contener datos falsos.
+
+**Repasa:** módulo 13, apartado 5.2 Verificación factual.
+
+**9. ¿Qué precauciones se aplican al usar correctores con IA?**
+
+- A) proteger datos y revisar cada sugerencia.
+- B) Cargar documentos privados sin autorización.
+- C) Aceptar automáticamente todas las sugerencias.
+
+**Correcta: A.** proteger datos y revisar cada sugerencia.
+
+**Repasa:** módulo 13, apartado 5.5 Uso de IA y correctores automáticos.
+
+**10. ¿Qué debe documentarse en el alcance acordado con un cliente?**
+
+- A) Solo el precio sin describir el servicio.
+- B) tipo de edición, extensión, idioma, rondas, fechas, entregables, confidencialidad, precio y exclusiones.
+- C) Solo el título del archivo.
+
+**Correcta: B.** tipo de edición, extensión, idioma, rondas, fechas, entregables, confidencialidad, precio y exclusiones.
+
+**Repasa:** módulo 13, apartado 5.4 Flujo de trabajo con clientes.
 
 ## 10. Rúbrica de POLO · 100 puntos
 
@@ -444,18 +531,105 @@ F. **Client report:** write a respectful summary of required changes, recommenda
 **Deliverables:** initial diagnosis, document with visible edits, style sheet, bilingual comparison, and final quality report.
 
 ## 9. Assessment
-1. How does content editing differ from proofreading?
-2. Why should structure be reviewed first?
-3. What is the difference between coherence and cohesion?
-4. What should a style sheet include?
-5. Why can literal translation be incorrect?
-6. How should a useful editorial comment be written?
-7. Which factual elements should be checked before delivery?
-8. Why does language correction not guarantee factual accuracy?
-9. What precautions apply when using AI proofreaders?
-10. What should be documented in the agreed client scope?
+**1. How does content editing differ from proofreading?**
 
-**Suggested answers:** content editing reviews purpose and structure; proofreading checks formal conventions. Structure comes first to avoid polishing material that may move or be removed. Coherence is overall logic; cohesion is linguistic connection. A style sheet includes names, tone, language variety, punctuation, numbers, and terms. Literal translation can fail because grammar, culture, and idioms differ. A useful comment identifies the issue and asks a concrete question or suggests a solution. Check names, roles, dates, numbers, units, sources, links, and references. A grammatically correct text can still contain false information. Protect data and review each suggestion. Document editing type, length, language, rounds, deadlines, deliverables, confidentiality, price, and exclusions.
+- A) Both tasks check spelling only.
+- B) Content editing reviews purpose and structure; proofreading checks formal conventions.
+- C) Proofreading always restructures the content.
+
+**Correct: B.** Content editing reviews purpose and structure; proofreading checks formal conventions.
+
+**Review:** module 13, section 3.1 Four different tasks.
+
+**2. Why should structure be reviewed first?**
+
+- A) To finalize design before understanding the text.
+- B) To avoid necessary content changes.
+- C) Structure comes first to avoid polishing material that may move or be removed.
+
+**Correct: C.** Structure comes first to avoid polishing material that may move or be removed.
+
+**Review:** module 13, section 3.2 Review order.
+
+**3. What is the difference between coherence and cohesion?**
+
+- A) Coherence is overall logic; cohesion is linguistic connection.
+- B) Coherence is spelling; cohesion is typography.
+- C) There is no difference.
+
+**Correct: A.** Coherence is overall logic; cohesion is linguistic connection.
+
+**Review:** module 13, section 3.4 Coherence and cohesion.
+
+**4. What should a style sheet include?**
+
+- A) Only the client's name.
+- B) Names, tone, language variety, punctuation, numbers, and terms.
+- C) Only delivery dates.
+
+**Correct: B.** Names, tone, language variety, punctuation, numbers, and terms.
+
+**Review:** module 13, section 4.2 Style sheet.
+
+**5. Why can literal translation be incorrect?**
+
+- A) Because every language has identical syntax.
+- B) Because every word must always be preserved.
+- C) Grammar, culture, and idioms differ.
+
+**Correct: C.** Grammar, culture, and idioms differ.
+
+**Review:** module 13, section 4.3 Reviewing Spanish and English.
+
+**6. How should a useful editorial comment be written?**
+
+- A) Identify the issue and ask a concrete question or suggest a solution.
+- B) Criticize the author without identifying the issue.
+- C) Write only 'wrong'.
+
+**Correct: A.** Identify the issue and ask a concrete question or suggest a solution.
+
+**Review:** module 13, section 4.5 Editorial comments.
+
+**7. Which factual elements should be checked before delivery?**
+
+- A) Only margins and typography.
+- B) Names, roles, dates, numbers, units, sources, links, and references.
+- C) Only the paragraph count.
+
+**Correct: B.** Names, roles, dates, numbers, units, sources, links, and references.
+
+**Review:** module 13, section 5.2 Fact-checking.
+
+**8. Why does language correction not guarantee factual accuracy?**
+
+- A) Because grammar makes every claim true.
+- B) Because a proofreader automatically verifies every source.
+- C) A grammatically correct text can still contain false information.
+
+**Correct: C.** A grammatically correct text can still contain false information.
+
+**Review:** module 13, section 5.2 Fact-checking.
+
+**9. What precautions apply when using AI proofreaders?**
+
+- A) Protect data and review each suggestion.
+- B) Upload private documents without permission.
+- C) Automatically accept every suggestion.
+
+**Correct: A.** Protect data and review each suggestion.
+
+**Review:** module 13, section 5.5 AI and automated proofreaders.
+
+**10. What should be documented in the agreed client scope?**
+
+- A) Only the price without describing the service.
+- B) Editing type, length, language, rounds, deadlines, deliverables, confidentiality, price, and exclusions.
+- C) Only the file title.
+
+**Correct: B.** Editing type, length, language, rounds, deadlines, deliverables, confidentiality, price, and exclusions.
+
+**Review:** module 13, section 5.4 Client workflow.
 
 ## 10. POLO assessment rubric · 100 points
 
