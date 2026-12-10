@@ -231,25 +231,37 @@ Redacta un artículo con:
 A) Cualquier ticket, sin revisar. B) Una solución verificada y reutilizable. C) Una conversación privada completa.  
 **Correcta: B.** La información debe ser útil, comprobada y depurada.
 
+**Repasa:** módulo 12, escena 5 · Demostración: convertir un ticket en artículo.
+
 **2. ¿Qué título es mejor?**  
 A) “Problemas”. B) “Ayuda”. C) “Cómo comprobar la cuenta y la ubicación de un archivo compartido”.  
 **Correcta: C.** Es específico y facilita la búsqueda.
+
+**Repasa:** módulo 12, escena 2 · Qué debe contener un artículo.
 
 **3. ¿Qué información debe eliminarse?**  
 A) Pasos genéricos. B) Contraseñas y datos personales. C) El resultado esperado.  
 **Correcta: B.** Los secretos y datos identificables no deben publicarse.
 
+**Repasa:** módulo 12, escena 4 · Seguridad, privacidad y alcance.
+
 **4. ¿Qué se hace cuando una instrucción cambia?**  
 A) Se deja sin modificar. B) Se revisa, actualiza o retira según el procedimiento. C) Se oculta la fecha.  
 **Correcta: B.**
+
+**Repasa:** módulo 12, escena 6 · Búsqueda y mantenimiento.
 
 **5. ¿Cómo se mejora la accesibilidad?**  
 A) Instrucciones basadas solo en colores. B) Capturas sin explicación. C) Títulos estructurados, enlaces descriptivos y pasos en texto.  
 **Correcta: C.**
 
+**Repasa:** módulo 12, escena 7 · Accesibilidad y calidad editorial.
+
 **6. ¿Cómo se comprueba que un artículo es reproducible?**  
 A) El autor lo lee una vez. B) Otra persona sigue los pasos y registra dudas. C) Se publica sin probar.  
 **Correcta: B.**
+
+**Repasa:** módulo 12, escena 5 · Demostración: convertir un ticket en artículo.
 
 ## 5. Accesibilidad, privacidad y control
 
@@ -513,25 +525,37 @@ Write an article with:
 A) Any ticket, without review. B) A verified and reusable solution. C) An entire private conversation.  
 **Correct: B.** Information must be useful, verified, and cleaned.
 
+**Review:** module 12, scene 5 · Demonstration: turn a ticket into an article.
+
 **2. Which title is best?**  
 A) “Problems”. B) “Help”. C) “How to check the account and location of a shared file”.  
 **Correct: C.** It is specific and easier to find.
+
+**Review:** module 12, scene 2 · What an article should contain.
 
 **3. Which information must be removed?**  
 A) Generic steps. B) Passwords and personal data. C) Expected results.  
 **Correct: B.** Secrets and identifying data must not be published.
 
+**Review:** module 12, scene 4 · Security, privacy, and scope.
+
 **4. What should happen when an instruction changes?**  
 A) Leave it unchanged. B) Review, update, or retire it according to procedure. C) Hide the date.  
 **Correct: B.**
+
+**Review:** module 12, scene 6 · Search and maintenance.
 
 **5. How can accessibility be improved?**  
 A) Instructions based only on colors. B) Screenshots without explanations. C) Structured headings, descriptive links, and text steps.  
 **Correct: C.**
 
+**Review:** module 12, scene 7 · Accessibility and editorial quality.
+
 **6. How do you verify that an article is reproducible?**  
 A) The author reads it once. B) Another person follows the steps and records questions. C) Publish without testing.  
 **Correct: B.**
+
+**Review:** module 12, scene 5 · Demonstration: turn a ticket into an article.
 
 ## 5. Accessibility, privacy, and control
 
