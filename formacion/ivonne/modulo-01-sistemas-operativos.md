@@ -232,11 +232,15 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 
 **Respuesta correcta:** A. El sistema operativo administra recursos y ofrece el entorno para ejecutar aplicaciones; no elimina todos los errores.
 
+**Repasa:** módulo 01, escena 2 · ¿Qué es un sistema operativo?.
+
 **Pregunta 2.** ¿La memoria RAM y el almacenamiento son lo mismo?
 - A) Sí.
 - B) No; cumplen funciones diferentes.
 
 **Respuesta correcta:** B. La RAM se utiliza durante la ejecución de tareas; el almacenamiento conserva archivos y programas.
+
+**Repasa:** módulo 01, escena 6 · Memoria y almacenamiento no son lo mismo.
 
 **Pregunta 3.** Una persona dice que su computadora está lenta. ¿Podemos afirmar de inmediato que necesita más RAM?
 - A) Sí.
@@ -244,17 +248,23 @@ No incluir información real de un empleador, cliente, familiar o dispositivo aj
 
 **Respuesta correcta:** B. El síntoma no demuestra por sí solo la causa.
 
+**Repasa:** módulo 01, escena 8 · Actividad guiada.
+
 **Pregunta 4.** ¿Debemos incluir el número de serie y la contraseña en una ficha pública de práctica?
 - A) Sí.
 - B) No.
 
 **Respuesta correcta:** B. Son datos que no deben exponerse en el entregable.
 
+**Repasa:** módulo 01, escena 7 · Qué información sí y qué información no registrar.
+
 **Pregunta 5.** Si no reconocemos una opción de configuración, ¿qué hacemos?
 - A) La cambiamos para probar.
 - B) Nos detenemos, consultamos documentación confiable y solicitamos autorización cuando corresponda.
 
 **Respuesta correcta:** B. No se realizan cambios desconocidos o no autorizados.
+
+**Repasa:** módulo 01, escena 4 · Demostración segura en Windows.
 
 ## 6. Accesibilidad y control de calidad audiovisual
 
@@ -538,11 +548,15 @@ Do not include real information about an employer, client, family member, or som
 
 **Correct answer: A.** The operating system manages resources and provides an environment for applications; it does not eliminate all errors.
 
+**Review:** module 01, scene 2 · What is an operating system?.
+
 **Question 2.** Are RAM and storage the same thing?
 - A) Yes.
 - B) No; they have different functions.
 
 **Correct answer: B.** RAM is used while tasks are running; storage keeps files and programs.
+
+**Review:** module 01, scene 6 · Memory and storage are different.
 
 **Question 3.** A user says their computer is slow. Can we immediately conclude that it needs more RAM?
 - A) Yes.
@@ -550,17 +564,23 @@ Do not include real information about an employer, client, family member, or som
 
 **Correct answer: B.** A symptom alone does not prove its cause.
 
+**Review:** module 01, scene 8 · Guided activity.
+
 **Question 4.** Should a public practice worksheet include a serial number and password?
 - A) Yes.
 - B) No.
 
 **Correct answer: B.** These details must not be exposed in the deliverable.
 
+**Review:** module 01, scene 7 · What to record—and what not to share.
+
 **Question 5.** What should you do if you do not recognize a settings option?
 - A) Change it to see what happens.
 - B) Stop, consult reliable documentation, and obtain authorization when required.
 
 **Correct answer: B.** Do not make unfamiliar or unauthorized changes.
+
+**Review:** module 01, scene 4 · Safe demonstration in Windows.
 
 ## 6. Accessibility and audiovisual quality control
 
