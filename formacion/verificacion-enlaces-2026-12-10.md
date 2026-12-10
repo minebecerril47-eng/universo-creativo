@@ -15,3 +15,21 @@ La auditoría automática del commit f5aec9e registró 454 respuestas, 30 restri
 ## English
 Official indexed pages were located for the resources above. Automated access restrictions are not evidence of a nonexistent website. Jobs, geographic eligibility, fees and payment terms must be checked individually. The remaining flagged URLs require further review. No lesson links were removed or replaced in this audit.
 
+
+## Segunda revisión: tecnología y administración
+
+Fuentes oficiales localizadas mediante búsqueda web el 10 de diciembre de 2026:
+
+| Recurso | URL | Aplicación |
+|---|---|---|
+| Red Hat | https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux | Suscripción individual, consultar condiciones. |
+| Azure | https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account | Cuenta gratuita y opciones de pago; alternativa a la ruta anterior. |
+| QuickBooks | https://quickbooks.intuit.com/pricing/ | Precios y condiciones comerciales, variables según región. |
+| Cloudflare ES | https://www.cloudflare.com/es-la/learning/dns/what-is-dns/ | DNS en español latinoamericano. |
+| Cloudflare EN | https://www.cloudflare.com/learning/dns/what-is-dns/ | Recurso en inglés, localizado indexado. |
+| Microsoft Entra | https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id | Gestión de identidad y acceso. |
+| ServiceNow EN | https://www.servicenow.com/products/itsm/what-is-sla.html | Acuerdos de nivel de servicio. |
+| ServiceNow ES | https://www.servicenow.com/latam/products/itsm/what-is-sla.html | Alternativa en español latinoamericano. |
+| ASQ | https://asq.org/quality-resources/root-cause-analysis | Análisis de causa raíz. |
+
+English: Official indexed resources located; direct browser availability and regional pricing are not guaranteed. No course content or links have been replaced in this update.
