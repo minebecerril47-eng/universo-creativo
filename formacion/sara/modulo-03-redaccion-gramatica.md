@@ -160,18 +160,45 @@ Entrega:
 
 ## 11. Evaluación de aprendizaje
 
-Responde sin consultar primero la clave:
+**1. ¿Por qué no debe colocarse una coma automáticamente entre el sujeto y el verbo?**
 
-1. ¿Por qué no debe colocarse una coma automáticamente entre el sujeto y el verbo?
-2. Corrige: “El equipo de soporte respondieron las solicitudes.”
-3. ¿Qué tres partes puede contener un párrafo profesional?
-4. ¿Qué debes hacer si una herramienta automática propone un cambio que altera el sentido?
+- A) Porque separaría dos elementos que forman la estructura básica de la oración; solo se intercala una coma cuando existe un inciso u otra construcción que la justifique.
+- B) Porque siempre debe haber una pausa entre sujeto y verbo.
+- C) Porque la coma sustituye al verbo.
 
-**Clave orientativa**
-1. Porque separaría dos elementos que forman la estructura básica de la oración; solo se intercala una coma cuando existe un inciso u otra construcción que la justifique.
-2. “El equipo de soporte respondió las solicitudes.”
-3. Idea principal, desarrollo y cierre o transición.
-4. Rechazar o adaptar la sugerencia, revisar el contexto y conservar el significado que se desea comunicar.
+**Correcta: A.** Porque separaría dos elementos que forman la estructura básica de la oración; solo se intercala una coma cuando existe un inciso u otra construcción que la justifique.
+
+**Repasa:** módulo 03, apartado 4. Puntuación que ayuda a comprender.
+
+**2. Corrige: “El equipo de soporte respondieron las solicitudes.”**
+
+- A) “El equipo de soporte respondieron las solicitudes.”
+- B) “El equipo de soporte respondió las solicitudes.”
+- C) “El equipo de soporte responder las solicitudes.”
+
+**Correcta: B.** “El equipo de soporte respondió las solicitudes.”
+
+**Repasa:** módulo 03, apartado 3. Concordancia y consistencia.
+
+**3. ¿Qué tres partes puede contener un párrafo profesional?**
+
+- A) Saludo, firma y fecha.
+- B) Tres ideas sin relación.
+- C) Idea principal, desarrollo y cierre o transición.
+
+**Correcta: C.** Idea principal, desarrollo y cierre o transición.
+
+**Repasa:** módulo 03, apartado 5. Construcción de párrafos profesionales.
+
+**4. ¿Qué debes hacer si una herramienta automática propone un cambio que altera el sentido?**
+
+- A) Rechazar o adaptar la sugerencia, revisar el contexto y conservar el significado que se desea comunicar.
+- B) Aceptar todos los cambios.
+- C) Eliminar el contexto original.
+
+**Correcta: A.** Rechazar o adaptar la sugerencia, revisar el contexto y conservar el significado que se desea comunicar.
+
+**Repasa:** módulo 03, apartado 7. Método de edición en cinco pasadas.
 
 ## 12. Revisión de POLO · Rúbrica de 100 puntos
 
@@ -373,16 +400,45 @@ Submit:
 
 ## 11. Knowledge check
 
-1. What is a comma splice?
-2. Correct: “The list of requests are ready.”
-3. What are three useful parts of a professional paragraph?
-4. What should you do when an automated suggestion changes your intended meaning?
+**1. What is a comma splice?**
 
-**Suggested answers**
-1. Joining two independent clauses with only a comma.
-2. “The list of requests is ready.”
-3. Topic sentence, supporting detail, and closing or transition.
-4. Reject or revise the suggestion, check the context, and preserve the intended meaning.
+- A) Joining two independent clauses with only a comma.
+- B) A comma after an introductory phrase.
+- C) A comma separating items in a list.
+
+**Correct: A.** Joining two independent clauses with only a comma.
+
+**Review:** module 03, section 4. Punctuation for readability.
+
+**2. Correct: “The list of requests are ready.”**
+
+- A) “The list of requests are ready.”
+- B) “The list of requests is ready.”
+- C) “The list of requests be ready.”
+
+**Correct: B.** “The list of requests is ready.”
+
+**Review:** module 03, section 3. Agreement and consistency.
+
+**3. What are three useful parts of a professional paragraph?**
+
+- A) Greeting, signature, and date.
+- B) Three unrelated ideas.
+- C) Topic sentence, supporting detail, and closing or transition.
+
+**Correct: C.** Topic sentence, supporting detail, and closing or transition.
+
+**Review:** module 03, section 5. Build professional paragraphs.
+
+**4. What should you do when an automated suggestion changes your intended meaning?**
+
+- A) Reject or revise the suggestion, check the context, and preserve the intended meaning.
+- B) Accept every change.
+- C) Remove the original context.
+
+**Correct: A.** Reject or revise the suggestion, check the context, and preserve the intended meaning.
+
+**Review:** module 03, section 7. A five-pass editing method.
 
 ## 12. POLO assessment · 100-point rubric
 
