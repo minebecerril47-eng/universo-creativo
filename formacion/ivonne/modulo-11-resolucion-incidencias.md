@@ -241,25 +241,37 @@ Una persona recibió un mensaje inesperado que solicita iniciar sesión desde un
 A) La causa confirmada. B) Lo que se observa. C) La solución.  
 **Correcta: B.** El síntoma describe el comportamiento observado.
 
+**Repasa:** módulo 11, escena 2 · Síntoma, causa e impacto.
+
 **2. ¿Cuántas hipótesis conviene probar a la vez?**  
 A) Todas las posibles. B) Una prueba controlada cada vez. C) Ninguna debe registrarse.  
 **Correcta: B.** Así se puede relacionar el resultado con la prueba.
+
+**Repasa:** módulo 11, escena 4 · Hipótesis y prueba controlada.
 
 **3. ¿Qué haces si varias personas reportan el mismo problema?**  
 A) Las ignoras por separado. B) Relacionas los reportes y revisas el alcance. C) Cambias sus cuentas.  
 **Correcta: B.** Los reportes relacionados pueden indicar una incidencia compartida.
 
+**Repasa:** módulo 11, escena 7 · Demostración: caso B, varias personas afectadas.
+
 **4. ¿Qué haces ante un posible mensaje de suplantación?**  
 A) Abrir el enlace. B) Reenviarlo a tu correo personal. C) Seguir el procedimiento de seguridad y escalar.  
 **Correcta: C.** No se investiga ni se manipula fuera de autorización.
+
+**Repasa:** módulo 11, escena 8 · Demostración: caso C, posible riesgo de seguridad.
 
 **5. ¿Cuándo se considera verificada una solución?**  
 A) Cuando se intenta una acción. B) Cuando se confirma el resultado esperado y se documenta. C) Cuando el ticket lleva mucho tiempo abierto.  
 **Correcta: B.**
 
+**Repasa:** módulo 11, escena 9 · Verificación y cierre.
+
 **6. ¿Qué debe hacerse si una acción requiere permisos administrativos?**  
 A) Utilizar la cuenta de otra persona. B) Solicitar autorización y seguir el procedimiento. C) Buscar una forma de evitar el control.  
 **Correcta: B.**
+
+**Repasa:** módulo 11, escena 5 · Autorización, riesgo y reversión.
 
 ## 5. Accesibilidad, privacidad y calidad
 
@@ -527,25 +539,37 @@ A person received an unexpected message asking them to sign in through a link. I
 A) A confirmed cause. B) What is observed. C) The solution.  
 **Correct: B.** A symptom describes the observed behavior.
 
+**Review:** module 11, scene 2 · Symptom, cause, and impact.
+
 **2. How many hypotheses should be tested at a time?**  
 A) All possible ones. B) One controlled test at a time. C) None should be recorded.  
 **Correct: B.** This helps connect the outcome to the test.
+
+**Review:** module 11, scene 4 · Hypothesis and controlled test.
 
 **3. What should you do when several people report the same issue?**  
 A) Ignore the reports separately. B) Link the reports and review the scope. C) Change their accounts.  
 **Correct: B.** Related reports may indicate a shared incident.
 
+**Review:** module 11, scene 7 · Demonstration: case B, multiple people affected.
+
 **4. What should you do with a possible impersonation message?**  
 A) Open the link. B) Forward it to your personal email. C) Follow the security procedure and escalate.  
 **Correct: C.** Do not investigate or handle it outside authorization.
+
+**Review:** module 11, scene 8 · Demonstration: case C, possible security risk.
 
 **5. When is a solution verified?**  
 A) When an action is attempted. B) When the expected result is confirmed and documented. C) When the ticket has been open for a long time.  
 **Correct: B.**
 
+**Review:** module 11, scene 9 · Verification and closure.
+
 **6. What should happen if an action requires administrator permissions?**  
 A) Use another person's account. B) Obtain authorization and follow the procedure. C) Find a way around the control.  
 **Correct: B.**
+
+**Review:** module 11, scene 5 · Authorization, risk, and rollback.
 
 ## 5. Accessibility, privacy, and quality
 
