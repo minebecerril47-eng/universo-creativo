@@ -248,16 +248,85 @@ Revisión de CV, preparación de entrevistas, plantillas premium y membresías p
 **Entregables:** CV, perfil ES/EN, carta, dos respuestas STAR y lista de verificación. No incluyas datos personales reales ni documentos de identidad.
 
 ## 8. Evaluación
-1. ¿Cuál es la diferencia general entre CV y resume?
-2. ¿Por qué conviene adaptar el CV a cada vacante?
-3. ¿Qué información no deberías publicar innecesariamente?
-4. ¿Cómo se estructura STAR?
-5. ¿Qué debes confirmar sobre una vacante remota internacional?
-6. Menciona cuatro señales de posible fraude laboral.
-7. ¿Cómo describes tu inglés de forma honesta?
-8. ¿Qué preguntas ayudan a entender una oferta antes de aceptarla?
+**1. ¿Cuál es la diferencia general entre CV y resume?**
 
-**Clave orientativa:** 1) El nombre y extensión varían; resume suele ser más breve en Estados Unidos. 2) Para mostrar evidencia pertinente sin falsear experiencia. 3) Domicilio completo, identificaciones, datos bancarios, contraseñas y datos sensibles innecesarios. 4) Situación, tarea, acción y resultado. 5) País elegible, contrato, entidad, horario, pago, obligaciones y autorización. 6) Pago para conseguir empleo, transferencias, dominios falsos, solicitud de códigos, presión extrema o tareas vagas. 7) Indicando capacidad real y ejemplos. 8) Compensación, contrato, horario, beneficios, ubicación y siguientes pasos.
+- A) Son siempre documentos de diez páginas.
+- B) Resume siempre significa título universitario.
+- C) El nombre y extensión varían; resume suele ser más breve en Estados Unidos.
+
+**Correcta: C.** El nombre y extensión varían; resume suele ser más breve en Estados Unidos.
+
+**Repasa:** módulo 11, apartado 3.1 CV, currículum y resume.
+
+**2. ¿Por qué conviene adaptar el CV a cada vacante?**
+
+- A) Para mostrar evidencia pertinente sin falsear experiencia.
+- B) Para inventar palabras clave y experiencia.
+- C) Para enviar el mismo texto sin revisar.
+
+**Correcta: A.** Para mostrar evidencia pertinente sin falsear experiencia.
+
+**Repasa:** módulo 11, apartado 4.2 Palabras clave y adaptación.
+
+**3. ¿Qué información no deberías publicar innecesariamente?**
+
+- A) Habilidades relevantes y proyectos propios.
+- B) Domicilio completo, identificaciones, datos bancarios, contraseñas y datos sensibles innecesarios.
+- C) Correo profesional y ciudad de trabajo.
+
+**Correcta: B.** Domicilio completo, identificaciones, datos bancarios, contraseñas y datos sensibles innecesarios.
+
+**Repasa:** módulo 11, apartado 3.2 Estructura recomendada.
+
+**4. ¿Cómo se estructura STAR?**
+
+- A) Salario, título, antigüedad y referencias.
+- B) Situación, traducción, archivo y revisión.
+- C) Situación, tarea, acción y resultado.
+
+**Correcta: C.** Situación, tarea, acción y resultado.
+
+**Repasa:** módulo 11, apartado 4.4 Preguntas frecuentes.
+
+**5. ¿Qué debes confirmar sobre una vacante remota internacional?**
+
+- A) País elegible, contrato, entidad, horario, pago, obligaciones y autorización.
+- B) Solo el título de la vacante.
+- C) Que remoto significa cualquier país sin restricciones.
+
+**Correcta: A.** País elegible, contrato, entidad, horario, pago, obligaciones y autorización.
+
+**Repasa:** módulo 11, apartado 5.3 Trabajo remoto internacional.
+
+**6. Menciona cuatro señales de posible fraude laboral.**
+
+- A) Contrato claro, entrevista y canal oficial.
+- B) Pago para conseguir empleo, transferencias, dominios falsos, solicitud de códigos, presión extrema o tareas vagas.
+- C) Descripción concreta, dominio verificado y condiciones escritas.
+
+**Correcta: B.** Pago para conseguir empleo, transferencias, dominios falsos, solicitud de códigos, presión extrema o tareas vagas.
+
+**Repasa:** módulo 11, apartado 5.4 Señales de fraude laboral.
+
+**7. ¿Cómo describes tu inglés de forma honesta?**
+
+- A) Declarando fluidez sin poder conversar.
+- B) Copiando el nivel de otra persona.
+- C) Indicando capacidad real y ejemplos.
+
+**Correcta: C.** Indicando capacidad real y ejemplos.
+
+**Repasa:** módulo 11, apartado 4.5 Entrevistas en inglés.
+
+**8. ¿Qué preguntas ayudan a entender una oferta antes de aceptarla?**
+
+- A) Compensación, contrato, horario, beneficios, ubicación y siguientes pasos.
+- B) Solo el color del logotipo.
+- C) Aceptar primero y consultar el contrato después.
+
+**Correcta: A.** Compensación, contrato, horario, beneficios, ubicación y siguientes pasos.
+
+**Repasa:** módulo 11, apartado 5.5 Negociar una oferta.
 
 ## 9. Rúbrica de POLO · 100 puntos
 
@@ -458,16 +527,85 @@ E. Review a fictional vacancy for company, domain, location, eligible countries,
 Deliver résumé, bilingual profile, letter, two STAR answers, and verification checklist. Do not include real personal data or identity documents.
 
 ## 8. Assessment
-1. What is the general difference between a CV and a resume?
-2. Why tailor a résumé to each vacancy?
-3. What information should not be published unnecessarily?
-4. How is STAR structured?
-5. What should be confirmed about an international remote vacancy?
-6. Name four possible job scam warning signs.
-7. How do you describe your English level honestly?
-8. What questions help you understand an offer?
+**1. What is the general difference between a CV and a resume?**
 
-**Suggested answers:** CV/resume usage and length vary; a resume is often more concise in the US. Tailoring highlights relevant evidence without misrepresentation. Avoid full address, IDs, banking details, passwords, and unnecessary sensitive data. STAR means Situation, Task, Action, Result. Verify country eligibility, contract, entity, schedule, payment, obligations, and authorization. Scam signs include upfront fees, money transfers, fake domains, requests for codes, extreme pressure, and vague duties. Describe actual ability with examples. Ask about compensation, contract, schedule, benefits, location, and next steps.
+- A) They are always ten-page documents.
+- B) Resume always means university degree.
+- C) CV/resume usage and length vary; a resume is often more concise in the US.
+
+**Correct: C.** CV/resume usage and length vary; a resume is often more concise in the US.
+
+**Review:** module 11, section 3.1 CV, résumé, and resume.
+
+**2. Why tailor a résumé to each vacancy?**
+
+- A) Tailoring highlights relevant evidence without misrepresentation.
+- B) To invent keywords and experience.
+- C) To send the same text without review.
+
+**Correct: A.** Tailoring highlights relevant evidence without misrepresentation.
+
+**Review:** module 11, section 4.2 Tailor keywords.
+
+**3. What information should not be published unnecessarily?**
+
+- A) Relevant skills and your own projects.
+- B) Avoid full address, IDs, banking details, passwords, and unnecessary sensitive data.
+- C) Professional email and work city.
+
+**Correct: B.** Avoid full address, IDs, banking details, passwords, and unnecessary sensitive data.
+
+**Review:** module 11, section 3.2 Recommended structure.
+
+**4. How is STAR structured?**
+
+- A) Salary, title, seniority, and references.
+- B) Situation, translation, archive, and review.
+- C) Situation, Task, Action, Result.
+
+**Correct: C.** Situation, Task, Action, Result.
+
+**Review:** module 11, section 4.4 Common interview questions.
+
+**5. What should be confirmed about an international remote vacancy?**
+
+- A) Verify country eligibility, contract, entity, schedule, payment, obligations, and authorization.
+- B) Only the job title.
+- C) That remote means any country without restrictions.
+
+**Correct: A.** Verify country eligibility, contract, entity, schedule, payment, obligations, and authorization.
+
+**Review:** module 11, section 5.3 International remote work.
+
+**6. Name four possible job scam warning signs.**
+
+- A) Clear contract, interview, and official channel.
+- B) Upfront fees, money transfers, fake domains, requests for codes, extreme pressure, or vague duties.
+- C) Specific description, verified domain, and written terms.
+
+**Correct: B.** Upfront fees, money transfers, fake domains, requests for codes, extreme pressure, or vague duties.
+
+**Review:** module 11, section 5.4 Job scam warning signs.
+
+**7. How do you describe your English level honestly?**
+
+- A) Claim fluency without conversational ability.
+- B) Copy someone else's level.
+- C) Describe actual ability with examples.
+
+**Correct: C.** Describe actual ability with examples.
+
+**Review:** module 11, section 4.5 Interview English.
+
+**8. What questions help you understand an offer?**
+
+- A) Ask about compensation, contract, schedule, benefits, location, and next steps.
+- B) Only the logo color.
+- C) Accept first and check the contract afterward.
+
+**Correct: A.** Ask about compensation, contract, schedule, benefits, location, and next steps.
+
+**Review:** module 11, section 5.5 Negotiate an offer.
 
 ## 9. POLO assessment rubric · 100 points
 
