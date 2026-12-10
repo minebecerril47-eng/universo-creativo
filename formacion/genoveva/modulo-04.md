@@ -26,7 +26,47 @@ Repite el método con un segundo caso de alcance diferente. Compara las evidenci
 | Límites | Incertidumbre y comprobaciones pendientes |
 
 ## Autoevaluación
-¿Puede una conclusión superar el alcance de su evidencia? No; debe limitarse al respaldo disponible. Explica cómo se aplica esta regla al caso del módulo.
+**1. ¿Qué distingue una hipótesis de un hecho comprobado?**
+
+- A) La hipótesis es una explicación que todavía requiere prueba.
+- B) La hipótesis es siempre cierta.
+- C) El hecho comprobado no necesita evidencia.
+
+**Correcta: A.** La hipótesis es una explicación que todavía requiere prueba.
+
+**Repasa:** módulo 04, apartado Fundamentos.
+
+**2. ¿Qué tipo de afirmación es decir que el sistema resulta incómodo?**
+
+- A) Una causa demostrada.
+- B) Una opinión o valoración.
+- C) Una medición objetiva de rendimiento.
+
+**Correcta: B.** Una opinión o valoración.
+
+**Repasa:** módulo 04, apartado Caso original.
+
+**3. ¿Qué representa atribuir los duplicados a capacitación insuficiente?**
+
+- A) Un hecho demostrado por la cantidad de archivos.
+- B) Una solución ya verificada.
+- C) Una hipótesis que requiere evidencia.
+
+**Correcta: C.** Una hipótesis que requiere evidencia.
+
+**Repasa:** módulo 04, apartado Caso original.
+
+**4. ¿Puede una conclusión superar el alcance de su evidencia?**
+
+- A) No; debe limitarse al respaldo disponible.
+- B) Sí, si suena convincente.
+- C) Sí, si faltan datos.
+
+**Correcta: A.** No; debe limitarse al respaldo disponible.
+
+**Repasa:** módulo 04, apartado Ampliación didáctica.
+
+**Reflexión:** Explica cómo se aplica esta regla al caso del módulo.
 
 Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y límites 25; comunicación 15. Total 100. No atribuye revisión real a un profesor virtual.
 
@@ -55,7 +95,47 @@ Repeat the method with a second case of a different scope. Compare available evi
 | Limits | Uncertainty and pending checks |
 
 ## Self-assessment
-Can a conclusion exceed the scope of its evidence? No; limit it to available support. Explain how this rule applies to the module's case.
+**1. What distinguishes a hypothesis from a verified fact?**
+
+- A) A hypothesis is an explanation that still needs testing.
+- B) A hypothesis is always true.
+- C) A verified fact needs no evidence.
+
+**Correct: A.** A hypothesis is an explanation that still needs testing.
+
+**Review:** module 04, section Foundations.
+
+**2. What kind of statement is saying the system is inconvenient?**
+
+- A) A demonstrated cause.
+- B) An opinion or judgment.
+- C) An objective performance measurement.
+
+**Correct: B.** An opinion or judgment.
+
+**Review:** module 04, section Original case.
+
+**3. What does attributing duplicate names to insufficient training represent?**
+
+- A) A fact demonstrated by the file count.
+- B) An already verified solution.
+- C) A hypothesis that requires evidence.
+
+**Correct: C.** A hypothesis that requires evidence.
+
+**Review:** module 04, section Original case.
+
+**4. Can a conclusion exceed the scope of its evidence?**
+
+- A) No; it must be limited to the available support.
+- B) Yes, if it sounds convincing.
+- C) Yes, if data is missing.
+
+**Correct: A.** No; it must be limited to the available support.
+
+**Review:** module 04, section Extended lesson.
+
+**Reflection:** Explain how this rule applies to the module's case.
 
 POLO rubric: method 25; source quality and traceability 35; analysis and limitations 25; communication 15. Total 100. No actual review by a virtual teacher is claimed.
 
