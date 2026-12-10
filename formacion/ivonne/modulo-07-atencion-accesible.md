@@ -282,12 +282,16 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 
 **Respuesta correcta: B.** Las preferencias varían; preguntar respeta la autonomía.
 
+**Repasa:** módulo 07, escena 2 · Preguntar antes de ayudar.
+
 **Pregunta 2.** ¿Qué instrucción es más accesible?
 - A) “Pulsa el botón azul de la derecha”.
 - B) “Pulsa el control llamado Guardar”.
 - C) “Pulsa el que está junto al dibujo”.
 
 **Respuesta correcta: B.** Identifica el nombre y la función, no solo el color o la posición.
+
+**Repasa:** módulo 07, escena 3 · Atención a personas invidentes: describir sin depender de lo visual.
 
 **Pregunta 3.** Una alerta solo se escucha. ¿Qué alternativa puedes explorar?
 - A) Una notificación visual o escrita, si el sistema la ofrece y la persona la prefiere.
@@ -296,12 +300,16 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 
 **Respuesta correcta: A.** Se ofrece una alternativa y se comprueba su disponibilidad antes de prometerla.
 
+**Repasa:** módulo 07, escena 5 · Atención a personas con discapacidad auditiva: no depender solo del sonido.
+
 **Pregunta 4.** ¿Debes pedir un diagnóstico médico para configurar una alternativa de notificación?
 - A) Sí, siempre.
 - B) Solo si la persona no quiere.
 - C) No; normalmente basta con conocer la barrera concreta y la preferencia funcional necesaria para el soporte.
 
 **Respuesta correcta: C.** No se recopilan datos clínicos innecesarios.
+
+**Repasa:** módulo 07, escena 7 · Demostración guiada: resolver una notificación inaccesible.
 
 **Pregunta 5.** ¿Qué haces antes de activar una función o tomar control remoto?
 - A) Lo haces para ahorrar tiempo.
@@ -310,12 +318,16 @@ No registres diagnósticos, expedientes médicos, nombres reales, contraseñas, 
 
 **Respuesta correcta: B.** Se requiere consentimiento y autorización; nunca se solicitan secretos.
 
+**Repasa:** módulo 07, escena 8 · Errores que debemos evitar.
+
 **Pregunta 6.** ¿Qué debes hacer con subtítulos automáticos en una instrucción importante?
 - A) Suponer que siempre son exactos.
 - B) Revisarlos y confirmar por escrito la información esencial.
 - C) Quitarlos para simplificar.
 
 **Respuesta correcta: B.** El reconocimiento automático puede cometer errores.
+
+**Repasa:** módulo 07, escena 5 · Atención a personas con discapacidad auditiva: no depender solo del sonido.
 
 ## 6. Accesibilidad, privacidad y calidad audiovisual
 
@@ -646,12 +658,16 @@ Do not record diagnoses, medical records, real names, passwords, codes, or unnec
 
 **Correct answer: B.** Preferences vary; asking respects the person's autonomy.
 
+**Review:** module 07, scene 2 · Ask before helping.
+
 **Question 2.** Which instruction is more accessible?
 - A) “Click the blue button on the right.”
 - B) “Select the control labeled Save.”
 - C) “Click the one next to the picture.”
 
 **Correct answer: B.** It identifies the control by name and purpose, not only by color or position.
+
+**Review:** module 07, scene 3 · Supporting blind people: describe information without relying on visuals.
 
 **Question 3.** An alert can only be heard. What alternative could you explore?
 - A) A visual or written notification, if the system offers it and the person prefers it.
@@ -660,12 +676,16 @@ Do not record diagnoses, medical records, real names, passwords, codes, or unnec
 
 **Correct answer: A.** Offer an alternative and verify availability before promising it.
 
+**Review:** module 07, scene 5 · Supporting people with hearing disabilities: don't rely only on sound.
+
 **Question 4.** Should you request a medical diagnosis before configuring an alternative notification?
 - A) Yes, always.
 - B) Only if the person does not want to share it.
 - C) No; the specific barrier and functional preference needed for support are usually enough.
 
 **Correct answer: C.** Unnecessary clinical information should not be collected.
+
+**Review:** module 07, scene 7 · Guided demonstration: make an inaccessible notification usable.
 
 **Question 5.** What should you do before enabling a feature or taking remote control?
 - A) Do it to save time.
@@ -674,12 +694,16 @@ Do not record diagnoses, medical records, real names, passwords, codes, or unnec
 
 **Correct answer: B.** Consent and authorization are required; never request secrets.
 
+**Review:** module 07, scene 8 · Mistakes to avoid.
+
 **Question 6.** What should you do with automatic captions in an important instruction?
 - A) Assume they are always accurate.
 - B) Review them and confirm essential information in writing.
 - C) Remove them to simplify the screen.
 
 **Correct answer: B.** Automatic speech recognition can make mistakes.
+
+**Review:** module 07, scene 5 · Supporting people with hearing disabilities: don't rely only on sound.
 
 ## 6. Accessibility, privacy, and audiovisual quality control
 
