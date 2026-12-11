@@ -30,8 +30,9 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid #bda16d66;
-  border-radius: 12px;
-  background: #0c1422;
+  border-radius: 6px;
+  background: linear-gradient(155deg, #152034 0%, #0b111c 64%);
+  box-shadow: 0 16px 32px #0005;
   color: #fff;
 }
 
@@ -42,36 +43,76 @@
 .uc-ed-art {
   display: grid;
   position: relative;
-  grid-template-columns: 41% 1fr;
+  grid-template-columns: 39% 1fr;
   align-items: center;
   overflow: hidden;
   isolation: isolate;
   aspect-ratio: 16 / 10;
-  background: radial-gradient(ellipse at 80% 20%, #25334c, #101a2c 55%, #080e18);
+  background: radial-gradient(ellipse at 78% 26%, #38445b, #182235 45%, #090f1b 82%);
   border-bottom: 1px solid #bda16d66;
-  padding-right: 7%;
+  padding-right: 10%;
+  perspective: 850px;
+}
+
+.uc-ed-art::before {
+  content: "";
+  position: absolute;
+  inset: 9% 7%;
+  z-index: 1;
+  pointer-events: none;
+  border: 1px solid #d7b77f49;
+  border-radius: 2px;
+}
+
+.uc-ed-art::after {
+  content: "";
+  position: absolute;
+  inset: auto 7% 7% 40%;
+  height: 19%;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse, #000d, transparent 72%);
+  transform: skewX(-19deg);
 }
 
 #uc-visual-library .uc-ed-portrait {
   position: absolute;
   inset: 0 auto 0 0;
-  width: 55%;
+  width: 56%;
   height: 100%;
   object-fit: cover;
   object-position: center 26%;
-  mask-image: linear-gradient(to right, #000 72%, transparent 100%);
+  filter: saturate(.86);
+  mask-image: linear-gradient(to right, #000 69%, transparent 100%);
 }
 
 #uc-visual-library .uc-ed-sheet {
   grid-column: 2;
   position: relative;
+  z-index: 2;
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #d5b67d99;
-  border-radius: 5px;
-  box-shadow: 0 12px 28px #000a;
-  transform: perspective(850px) rotateY(-8deg);
+  border: 1px solid #d5b67dbb;
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 #9b8259, 4px 4px 0 #51442e, 7px 13px 28px #000c;
+  transform: rotateY(-13deg) rotateX(8deg) rotateZ(-4deg);
+  transform-origin: center;
+}
+
+#uc-visual-library .uc-ed-art:focus-visible .uc-ed-sheet {
+  transform: none;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #uc-visual-library .uc-ed-sheet {
+    transition: transform .42s cubic-bezier(.2, .7, .2, 1), box-shadow .42s ease;
+  }
+
+  #uc-visual-library .uc-ed-art:hover .uc-ed-sheet {
+    transform: translateZ(28px) rotateY(-3deg) rotateX(2deg);
+    box-shadow: 2px 2px 0 #b89c6c, 4px 4px 0 #635137, 8px 22px 35px #000b;
+  }
 }
 
 .uc-ed-info {
@@ -85,6 +126,7 @@
   font-family: Georgia, serif;
   font-size: clamp(1.25rem, 2.1vw, 1.8rem);
   font-weight: 400;
+  letter-spacing: .035em;
   margin: 0;
 }
 
@@ -125,5 +167,15 @@
   .uc-ed-card,
   .uc-ed-card:nth-child(-n+2) {
     grid-column: auto;
+  }
+
+  #uc-visual-library .uc-ed-sheet {
+    transform: rotateY(-7deg) rotateZ(-2deg);
+  }
+}
+
+@media print {
+  #uc-visual-library .uc-ed-grid {
+    display: none;
   }
 }
