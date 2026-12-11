@@ -176,7 +176,7 @@ header{padding-bottom:16px}
 #fold .note{color:#ffda91;margin:16px 0}
 @media(max-width:650px){#fold section{grid-template-columns:1fr}#fold .paper svg{height:148px}#fold .copy{padding:18px}}
 @media(prefers-reduced-motion:reduce){#fold .paper svg{transition:none}}
-</style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
+</style><style>#fold details{border-left:2px solid #f1b563;padding:6px 12px;margin-bottom:18px;overflow-wrap:anywhere}#fold summary{cursor:pointer;color:#ffda91}#fold details div{padding:6px 0}#fold .opts button:disabled{opacity:.8}#fold .opts button[aria-pressed=true]{opacity:1}</style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
@@ -410,7 +410,7 @@ function practice(n,title){
  function draw(){
  d.className='';
  const line=path?path[deck[stage]]:quick[idx*10+n-2];
- const question=path?tr('¿A qué paso de la lámina corresponde este ejemplo?','Which step in the illustration matches this example?'):line[l];
+ const question=path?tr('¿Cómo se llama el paso '+pad(deck[stage]+1)+' en la lámina «'+title+'»?','What is step '+pad(deck[stage]+1)+' called in the “'+title+'” illustration?'):line[l];
  const answer=path?line[l]:line[2+l],options=shuffle(path?path.map(r=>r[l]):[answer,line[4+l]]);
  const why=path?pad(deck[stage]+1)+' · '+answer+' — '+line[2+l]:line[6+l];
  const accent=['#ff7256','#f59b47','#ac88ff','#ffce60','#41ceae','#fa626e','#e379ac'][idx];
@@ -420,7 +420,13 @@ function practice(n,title){
  const get=s=>d.querySelector(s),close=get('.closefold'),next=get('.more');
  close.textContent=tr('Cerrar','Close')+' ×';close.onclick=()=>d.close();
  get('small').textContent=teacher.toUpperCase()+tr(' · MÓDULO ',' · MODULE ')+pad(n)+'　/　'+(stage+1)+' · '+deck.length;
- get('h2').textContent=path?line[2+l]:title;
+ get('h2').textContent=path?(teacher==='sara'&&n===15&&deck[stage]===0?tr('La meta de esta guía es ejecutar una prueba.','The aim of this guide is to run a test.'):line[2+l]):title;
+ if(path){
+ const ref=element('details',undefined,get('.copy'));
+ element('summary',tr('Consultar los cuatro pasos','Review the four steps'),ref);
+ path.forEach((r,j)=>{const row=element('div',pad(j+1)+' · '+r[l]+' — '+r[l+2],ref);if(j===deck[stage])row.style.color='#ffda91'});
+ get('.opts').before(ref);
+ }
  get('p').textContent=question;
  options.forEach((x,i)=>{
  const b=element('button','ABCD'[i]+'　'+x,get('.opts'));b.setAttribute('aria-pressed','false');
