@@ -218,6 +218,14 @@ header{padding-bottom:16px}
 #simNav select{flex:1;min-width:min(230px,100%);max-width:100%;text-overflow:ellipsis}
 #simNav button,#grid .links .simJump{background:#ffda91;color:#141729;font-weight:700}
 @media print{#simNav{display:none}}
+</style><style>
+#tourSim .missionActions{display:flex;gap:6px;flex-wrap:wrap}
+#tourSim #missionGoal{font-size:1.02rem;line-height:1.4}
+#tourSim.solved{border-left-color:#65e8c9;background:linear-gradient(115deg,#123436,#111d36)}
+#tourSim [data-won=true]{color:#94f7dc;font-weight:700}
+#tour:has(#simSlider) .copy3{padding-block:14px}
+#tour:has(#simSlider) h2{margin-bottom:12px;font-size:26px}
+#tour:has(#simSlider) p{font-size:16px;margin:6px 0}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
@@ -512,25 +520,63 @@ function simulationFor(id){
  polo15:[18,0,20,1,'Pruebas superadas de 20','Passed tests out of 20',x=>x+' / 20 = '+5*x+'% · '+tr('Fallidas','Failed')+' '+(20-x)]
  })[id];
 }
+const missions={
+ivonne20:[9,'Logra un 90% de entregas a tiempo.','Reach 90% on-time delivery.','Cada caso representa diez puntos porcentuales.','Each case represents ten percentage points.','9 ÷ 10 = 90%'],
+sara17:[3,'Publica 12 artículos en cuatro semanas al mismo ritmo.','Publish 12 articles in four weeks at a steady pace.','Divide el total entre las semanas.','Divide the total by the number of weeks.','12 ÷ 4 = 3'],
+genoveva12:[5,'Completa las tres etapas en ocho horas exactas.','Complete the three stages in exactly eight hours.','Resta las horas de A y C.','Subtract the hours for A and C.','8 − 2 − 1 = 5 h'],
+genoveva13:[8,'Haz que entrega represente la mitad de los comentarios.','Make delivery account for half of all comments.','Iguala la suma de soporte y precio.','Match the combined count for support and price.','5 + 3 = 8 · 8 / 16 = 50%'],
+genoveva20:[7,'Consigue que el 70% de la muestra prefiera A.','Make 70% of the sample prefer A.','La muestra tiene diez personas.','The sample has ten people.','7 / 10 = 70%'],
+aime12:[10,'Ajusta la demanda para reordenar al quedar 62 unidades.','Adjust demand so the reorder point is 62 units.','Resta la reserva y divide entre cinco días.','Subtract the buffer and divide by five days.','(62 − 12) ÷ 5 = 10'],
+aime13:[500,'Encuentra las ventas que cubren los gastos sin dejar excedente.','Find the sales amount that covers expenses with nothing left over.','Suma material y envío.','Add materials and shipping.','350 + 150 = 500 MXN'],
+aime14:[50,'Alcanza exactamente el 5% de conversión.','Reach exactly 5% conversion.','Calcula el 5% de mil visitas.','Find 5% of a thousand visits.','1,000 × 0.05 = 50'],
+aime15:[1500,'Conserva el saldo inicial de 2,000 MXN.','Keep the opening balance of 2,000 MXN.','Iguala entradas y salidas.','Match inflows and outflows.','2,000 + 1,500 − 1,500 = 2,000 MXN'],
+aime16:[2,'Obtén una puntuación de riesgo de 8 sobre 25.','Get a risk score of 8 out of 25.','El impacto se mantiene en cuatro.','Impact stays at four.','8 ÷ 4 = 2'],
+aime17:[100,'Deja un saldo pendiente de 200 USD.','Leave a balance of 200 USD.','Resta el saldo deseado del precio total.','Subtract the desired balance from the total price.','300 − 200 = 100 USD'],
+aime18:[4,'Deja exactamente 28 pedidos válidos.','Leave exactly 28 valid orders.','El total de pedidos se mantiene en 32.','The order count stays at 32.','32 − 28 = 4'],
+aime19:[10,'Consigue un 5% de conversión.','Achieve a 5% conversion rate.','Cada conversión suma medio punto porcentual.','Each conversion adds half a percentage point.','200 × 0.05 = 10'],
+aime20:[50,'Obtén un margen bruto del 50%.','Achieve a 50% gross margin.','El costo debe ser la mitad de la venta.','Cost should be half of sales.','100 − 50 = 50'],
+aime21:[150,'Obtén 350 MXN de contribución por venta.','Get a contribution of 350 MXN per sale.','Resta la contribución deseada del precio.','Subtract the desired contribution from the price.','500 − 350 = 150 MXN'],
+alejandro18:[5,'Encuentra el máximo de errores permitido sin superar el 5%.','Find the maximum error count without exceeding 5%.','Cada solicitud representa un punto porcentual.','Each request represents one percentage point.','5 / 100 = 5%'],
+estrellita14:[4,'Haz que el 80% del grupo termine el tutorial.','Have 80% of the group finish the tutorial.','Cada jugador representa el 20% del grupo.','Each player represents 20% of the group.','4 / 5 = 80%'],
+estrellita17:[50,'Alcanza la meta exacta de éxito del 50%.','Match the 50% success target exactly.','Iguala la longitud de ambas barras.','Match the lengths of the two bars.',tr('De 20% a 50% hay 30 puntos porcentuales.','Going from 20% to 50% adds 30 percentage points.')],
+estrellita18:[60,'Mejora el rendimiento inicial en un 50%.','Improve the original frame rate by 50%.','Suma a los 40 FPS la mitad de ese valor.','Add half of 40 FPS to the starting rate.','40 + 20 = 60 FPS'],
+polo15:[19,'Logra un 95% de pruebas superadas.','Reach a 95% pass rate.','Cada prueba equivale a cinco puntos porcentuales.','Each test represents five percentage points.','19 / 20 = 95%'],
+polo19:[3,'Deja un minuto libre en la presentación de diez minutos.','Leave one minute free in the ten-minute presentation.','Los demás segmentos consumen seis minutos.','The other segments take six minutes.','10 − 1 − 6 = 3 min'],
+polo21:[10,'Simula que todos los casos pasan la prueba.','Simulate all cases passing.','El total de casos es diez.','There are ten cases.','10 / 10 = 100%']
+};
 function showSimulation(id,leaf,saved){
  const box=$('tourSim'),settings=simulationFor(id);
  box.replaceChildren();box.hidden=!settings;
  if(!settings)return;
  const [initial,min,max,step,es,en,describe]=settings;
+ const [target,goalES,goalEN,hintES,hintEN,solution]=missions[id];
+ const goal=element('strong',tr('Reto · ','Challenge · ')+tr(goalES,goalEN),box);
+ goal.id='missionGoal';
  const label=element('label',tr('Simular · ','Simulate · ')+tr(es,en),box);
  label.htmlFor='simSlider';
  const slider=element('input',undefined,box);
- slider.type='range';slider.id='simSlider';slider.min=min;slider.max=max;slider.step=step;slider.value=saved??initial;
+ slider.type='range';slider.id='simSlider';slider.setAttribute('aria-describedby','missionGoal');slider.min=min;slider.max=max;slider.step=step;slider.value=saved??initial;
  const out=element('output',undefined,box);out.setAttribute('for',slider.id);
- const reset=element('button',tr('Restablecer ejemplo','Reset example'),box);
+ const note=element('div',undefined,box);note.setAttribute('role','status');
+ const actions=element('div',undefined,box);actions.className='missionActions';
+ const hint=element('button',tr('Ver pista','Show hint'),actions);
+ const detail=element('div',tr(hintES,hintEN),box);detail.hidden=true;
+ function toggleHint(open){detail.hidden=!open;hint.setAttribute('aria-expanded',String(open));hint.textContent=open?tr('Ocultar pista','Hide hint'):tr('Ver pista','Show hint')}
+ toggleHint(false);hint.onclick=()=>toggleHint(detail.hidden);
+ const reset=element('button',tr('Restablecer ejemplo','Reset example'),actions);
  function refresh(){
  const x=Number(slider.value);
  out.textContent=describe(x);
+ const won=x===target;
+ if(note.dataset.won!==String(won)){
+ note.dataset.won=String(won);note.textContent=won?tr('¡Reto resuelto! ','Challenge solved! ')+solution:'';
+ note.hidden=!won;box.classList.toggle('solved',won);
+ }
  const old=leaf.querySelector('svg'),caption=old.lastElementChild;
  leaf.innerHTML=caseChart(id,x);
  const svg=leaf.querySelector('svg');svg.querySelector('g text:last-child').remove();svg.append(caption);
  }
- slider.oninput=refresh;reset.onclick=()=>{slider.value=initial;refresh()};refresh();
+ slider.oninput=refresh;reset.onclick=()=>{slider.value=initial;toggleHint(false);refresh()};refresh();
 }
 function caseChart(id,value){
  const shares={
