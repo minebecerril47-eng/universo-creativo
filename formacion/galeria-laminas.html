@@ -833,7 +833,8 @@ function tourReader(t){
  if(available)synth.addEventListener?.('voiceschanged',list);
  list();labels();
  return {
- update(){const was=state==='playing';halt();if(!panel.hidden)openGuide();else guideLabels();if(locale!==tr('es-MX','en-US'))list();
+ beforeLanguage(){halt();pauseGuide()},
+ update(){const was=state==='playing',changing=locale!==tr('es-MX','en-US');halt();if(!panel.hidden)openGuide(changing?position:0);else guideLabels();if(locale!==tr('es-MX','en-US'))list();
  if(!available)status.textContent=tr('Este navegador no ofrece lectura en voz alta.','Read aloud is unavailable in this browser.');
  if(was)start()},
  stop:()=>{halt();closeGuide()},
@@ -884,7 +885,7 @@ function openTour(card,n,start=0){
  }
  async function switchTo(next){
  if(busy||lang===next)return;
- reader.stop();$('readStep').disabled=true;
+ reader.beforeLanguage();$('readStep').disabled=true;
  lastValue=$('simSlider')?.value;busy=true;$('tourFull').disabled=true;
  try{await changeGalleryLanguage(next);
  if(modal.open&&modal.onclose===cleanup){card=cards().find(c=>c.dataset.module==='modulo-'+pad(n))||card;paint()}}
