@@ -135,10 +135,33 @@ dialog img{max-height:75vh}
 #tower{height:310px;display:grid;place-items:center;perspective:900px}
 #tower i{grid-area:1/1;width:min(38vw,168px);aspect-ratio:1;position:relative;border-radius:15%;border:2px solid var(--c);background:linear-gradient(135deg,var(--c),transparent 64%),repeating-linear-gradient(90deg,#ffffff18 0 1px,transparent 1px 20px),repeating-linear-gradient(0deg,#ffffff18 0 1px,transparent 1px 20px),#0b1330;box-shadow:5px 5px 0 #101529,7px 7px 0 var(--c),12px 12px 22px #020519;transform:translateY(var(--y)) rotateX(63deg) rotateZ(-38deg);transition:transform .45s,filter .4s;display:grid;place-items:center;color:white;font:bold 46px system-ui;filter:brightness(.68)}
 #tower i.active{transform:translateY(var(--y)) translateX(-22px) rotateX(55deg) rotateZ(-38deg);filter:brightness(1.3);box-shadow:5px 5px 0 #141936,7px 7px 0 var(--c),0 0 32px var(--c)}
-@media(max-width:680px){#lab{grid-template-columns:1fr}#tower{height:280px}}@media(prefers-reduced-motion:reduce){#tower i{transition:none}}@media print{#lab{display:none!important}}</style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
+@media(max-width:680px){#lab{grid-template-columns:1fr}#tower{height:280px}}@media(prefers-reduced-motion:reduce){#tower i{transition:none}}@media print{#lab{display:none!important}}</style><style>
+@media screen{
+body.uc-gallery-depth{background:#060914}
+header{padding-bottom:16px}
+#heading{font-weight:500;letter-spacing:-.045em}
+#atelier:not([hidden]){display:grid;grid-template-columns:42% 1fr;align-items:center;background:#0c1326;border:1px solid #534738;border-radius:18px;overflow:hidden;margin:0 0 26px}
+#atelier svg{width:100%;display:block}
+#atelier article{padding:clamp(18px,3vw,44px);min-width:0}
+#atelier small{letter-spacing:.15em;color:#f7cd87;font-weight:700}
+#atelier h2{font:500 clamp(26px,2.6vw,40px)/1.13 Georgia,serif;margin:14px 0;text-wrap:balance}
+#atelier p{color:#fff;line-height:1.5;margin:12px 0}
+#atelier button{display:block;width:100%;text-align:left;margin:7px 0;background:#101c35;border:1px solid #59647b;border-radius:8px;padding:10px 15px;white-space:normal;color:white}
+#atelier button:hover,#atelier button:focus-visible{border-color:#ffd58b;outline:2px solid #ffd58b}
+#atelier button[aria-pressed=true]{background:#ffda93;color:#11162a}
+#atelier #verdict{color:#ffe1aa}
+#atelier .sun{transition:transform .7s}
+#atelier.solved .sun{transform:translateY(-48px)}
+#grid .card{border:1px solid #534738;border-radius:16px;overflow:hidden;background:#0c1326}
+#grid .meta{letter-spacing:.12em;color:#ffd58b}
+@media(max-width:760px){#atelier:not([hidden]){grid-template-columns:1fr}#atelier svg{max-height:250px}main,header{padding:14px}}
+@media(prefers-reduced-motion:reduce){#atelier .sun{transition:none}}
+}
+@media print{#atelier{display:none!important}}
+</style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
-</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div></header><main><p id="status" class="status" role="status"></p><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
+</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><div class="viewer-tools"><button id="prevSheet"></button><button id="nextSheet"></button><button id="close" type="button"></button><button id="zoom" type="button" aria-pressed="false"></button><button id="orbit-toggle" type="button" aria-pressed="false"></button><button id="print-one" type="button"></button></div><div id="orbit-controls" hidden>
@@ -328,7 +351,40 @@ function prepareGame(){
  $('quiz').showModal();round()
  }
 }
-async function render(){showLayers();
+const studios={
+ivonne:[1,['La carta que sobrevivió al apagón','The letter that survived a power outage'],['Guardaste una carta en el disco local y apagaste el equipo. ¿Dónde sigue la copia al encenderlo?','You saved a letter to the local drive and shut down. Where is the copy when you restart?'],['En la memoria RAM','In RAM'],['En la unidad de almacenamiento','On the storage drive'],['La RAM necesita energía para conservar los datos. El disco conserva el archivo guardado incluso con el equipo apagado.','RAM needs power to retain data. The drive keeps the saved file even when the computer is off.']],
+sara:[0,['Una invitación al atardecer','An invitation at sunset'],['Una galería necesita confirmar asistentes. ¿Qué cierre le dice al lector qué hacer y para cuándo?','A gallery needs a guest count. Which closing gives the reader an action and a deadline?'],['Confirma tu asistencia por correo antes del viernes.','Please RSVP by email before Friday.'],['Nos encantará verte en la exposición.','We’d love to see you at the show.'],['La primera frase indica la acción, el medio y el plazo. La segunda transmite calidez y funciona bien justo antes de la petición.','The first sentence gives the action, channel, and deadline. The second adds warmth and works well just before the request.']],
+genoveva:[1,['El público del museo','Museum visitors'],['Tienes los registros diarios de entrada de octubre. ¿Qué pregunta puedes responder con esos datos?','You have daily admission totals for October. Which question can these records answer?'],['¿Por qué prefieren venir el sábado?','Why do people prefer Saturdays?'],['¿Qué día de octubre hubo más entradas?','Which date in October had the most admissions?'],['Compara los totales diarios para hallar el máximo. Para conocer los motivos necesitas otra fuente, como entrevistas.','Compare daily totals to find the maximum. To learn why visitors came, you need another source, such as interviews.']],
+aime:[0,['La fila del taller','The workshop line'],['Hay una fila larga en recepción. Antes de invertir en una app, ¿cómo averiguarías dónde se pierde tiempo?','There’s a long line at reception. Before investing in an app, how would you find the delay?'],['Cronometrar cada paso y preguntar a los asistentes.','Time each step and ask attendees.'],['Preguntar qué color prefieren para la app.','Ask which app color they prefer.'],['Si el registro tarda un minuto y la entrega de material tarda ocho, conviene investigar primero la entrega. Elegir colores supone que ya conoces la solución.','If check-in takes one minute and supply pickup takes eight, investigate pickup first. Choosing colors assumes you already know the solution.']],
+alejandro:[1,['Una prueba que otros puedan repetir','A test others can repeat'],['Un archivo se abre en un equipo y falla en otro. ¿Qué anotarías para reproducir el fallo?','A file opens on one computer but fails on another. What would help someone reproduce the issue?'],['«A veces falla».','“It sometimes fails.”'],['Versión, archivo de prueba, pasos y error exacto.','Version, sample file, steps, and exact error.'],['Repite los mismos pasos con el mismo archivo en ambos equipos. Compara las versiones y registra el resultado de cada prueba.','Repeat the same steps with the same file on both computers. Compare versions and record each result.']],
+estrellita:[0,['El sendero de las tres semillas','The three-seed trail'],['En este tablero de EscorzaLuz, cada paso avanza una casilla horizontal o vertical. Desde A, recoge las tres semillas doradas y llega a B. ¿Cuál es el mínimo?','On this EscorzaLuz board, each move goes one square horizontally or vertically. Collect all three gold seeds on your way from A to B. What is the minimum?'],['8 pasos','8 moves'],['6 pasos','6 moves'],['Avanza dos a la derecha, dos arriba, dos a la derecha y dos arriba. Para llegar a B necesitas al menos cuatro pasos en cada dirección.','Go two right, two up, two right, and two up. Reaching B requires at least four moves right and four up.']],
+polo:[1,['¿Cómo sabes que funciona?','How do you know it works?'],['Tu objetivo es que cinco personas encuentren una obra en menos de un minuto cada una. ¿Qué evidencia permite evaluarlo?','Your goal is for five people to each find an artwork in under a minute. Which evidence tests that goal?'],['Una captura del catálogo.','A screenshot of the catalog.'],['Los tiempos de búsqueda de las cinco personas.','Search times for all five people.'],['Con 32, 41, 50, 55 y 62 segundos, cuatro personas cumplen el criterio. El promedio es menor a un minuto, pero el objetivo exige que las cinco lo logren.','At 32, 41, 50, 55, and 62 seconds, four people meet the criterion. The average is below one minute, but the goal requires all five to succeed.']]
+};
+function atelier(){
+ const root=$('atelier');root.hidden=level!==1;root.replaceChildren();root.className='';if(root.hidden)return;
+ const [key,...pairs]=studios[teacher], [title,q,a,b,why]=pairs.map(x=>tr(...x)), game=teacher==='estrellita';
+ const color=['#ff7055','#ff9871','#ae87ff','#ffba52','#53d5bb','#ff6946','#ef85ad'][allowed.indexOf(teacher)];
+ let art='<svg aria-hidden="true" viewBox="0 0 500 420"><defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#101833"/><stop offset="1" stop-color="#464079"/></linearGradient><linearGradient id="disk" x2="0" y2="1"><stop stop-color="#ffdf91"/><stop offset="1" stop-color="'+color+'"/></linearGradient></defs><rect width="500" height="420" fill="url(#dusk)"/><g class="sun"><circle cx="315" cy="185" r="111" fill="url(#disk)"/><circle cx="315" cy="185" r="125" stroke="#f4ce89" fill="none"/></g>';
+ for(let i=0;i<6;i++) art+='<path transform="translate(0 '+i*4+')" d="M34 110h218m115 60h112" stroke="#ffdaa2" opacity=".55"/>';
+ art+='<path fill="#393865" d="M0 195L106 151 235 233 407 179 500 217V420H0Z"/><path fill="#161f40" d="M0 290L193 122 390 290Z"/><path fill="'+color+'" d="M193 122L390 290 262 241Z"/><path fill="#fff2d5" d="M136 172L193 122 250 171 211 151 202 169 183 149Z"/><path fill="#091329" d="M0 217L248 321 500 199V420H0Z"/>';
+ for(let i=0;i<24;i++)art+='<path transform="translate(0 '+i*5+')" d="M0 250Q175 390 500 225" stroke="#e9bd76" stroke-opacity=".55" fill="none"/>';
+ if(game){
+ art+='<rect x="85" y="45" width="330" height="330" fill="#071326" rx="18"/>';
+ for(let i=0;i<25;i++){let x=130+i%5*60,y=90+Math.floor(i/5)*60;art+='<rect x="'+(x-28)+'" y="'+(y-28)+'" width="56" height="56" rx="6" fill="#253456"/>';if([22,12,14].includes(i))art+='<ellipse cx="'+x+'" cy="'+y+'" rx="10" ry="17" transform="rotate(35 '+x+' '+y+')" fill="url(#disk)"/>'}
+ art+='<path id="trail" opacity="0" d="M130 330H250V210H370V90" fill="none" stroke="#ffde91" stroke-width="4" stroke-dasharray="6 6"/><g fill="white" font-size="27" text-anchor="middle"><text x="130" y="339">A</text><text x="370" y="99">B</text></g>';
+ }
+ root.innerHTML=art+'</svg><article><small></small><h2></h2><p></p><button></button><button></button><div role="status" id="verdict"></div></article>';
+ root.querySelector('small').textContent=teacher.toUpperCase()+tr('　/　MÓDULO 01','　/　MODULE 01');
+ root.querySelector('h2').textContent=title;root.querySelector('p').textContent=q;
+ if(game){let hint=document.createElement('span');hint.style='position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden';hint.textContent=tr('Desde la esquina superior izquierda, fila y columna. A en 5,1. Semillas en 5,3, 3,3 y 3,5. B en 1,5.','Row and column from top left. A at 5,1. Seeds at 5,3 and 3,3 and 3,5. B at 1,5.');root.querySelector('p').append(hint)}
+ const buttons=root.querySelectorAll('button');
+ buttons.forEach((btn,i)=>{btn.textContent=(i?'B　':'A　')+[a,b][i];btn.setAttribute('aria-pressed','false');btn.onclick=()=>{
+ buttons.forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));root.classList.toggle('solved',i===key);
+ if(game)$('trail').setAttribute('opacity',i===key?'1':'0');
+ $('verdict').textContent=(i===key?tr('¡Correcto! ','Correct! '):tr('Inténtalo otra vez. ','Try again. '))+why;
+ }});
+}
+async function render(){showLayers();atelier();
 if(!$('playQuiz')){const b=document.createElement('button');b.id='playQuiz';$('grid').before(b)}
 $('playQuiz').hidden=true;
 $('playQuiz').textContent=tr('✦ Reto de pistas','✦ Clue challenge');
