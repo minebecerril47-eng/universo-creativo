@@ -226,10 +226,20 @@ header{padding-bottom:16px}
 #tour:has(#simSlider) .copy3{padding-block:14px}
 #tour:has(#simSlider) h2{margin-bottom:12px;font-size:26px}
 #tour:has(#simSlider) p{font-size:16px;margin:6px 0}
+</style><style>
+#progressRow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px}
+#progressRow small,#tourSim #simProgress{color:#f4d298}
+#missionBar{min-width:120px;flex:1;height:10px;accent-color:#ffd28a;border:none;border-radius:8px;overflow:hidden;background:#283353}
+#missionBar::-webkit-progress-bar{background:#283353}
+#missionBar::-webkit-progress-value{background:linear-gradient(90deg,#f29465,#ffda97)}
+#missionResume{font-size:.9rem;white-space:normal}
+#tourSim #missionNext{background:#ffdb99;color:#12192b;font-weight:650}
+#missionNext[hidden],#missionResume[hidden]{display:none!important}
+@media print{#progressRow{display:none}}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
-</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
+</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><div class="viewer-tools"><button id="prevSheet"></button><button id="nextSheet"></button><button id="close" type="button"></button><button id="zoom" type="button" aria-pressed="false"></button><button id="orbit-toggle" type="button" aria-pressed="false"></button><button id="print-one" type="button"></button></div><div id="orbit-controls" hidden>
@@ -544,6 +554,48 @@ polo15:[19,'Logra un 95% de pruebas superadas.','Reach a 95% pass rate.','Cada p
 polo19:[3,'Deja un minuto libre en la presentación de diez minutos.','Leave one minute free in the ten-minute presentation.','Los demás segmentos consumen seis minutos.','The other segments take six minutes.','10 − 1 − 6 = 3 min'],
 polo21:[10,'Simula que todos los casos pasan la prueba.','Simulate all cases passing.','El total de casos es diez.','There are ten cases.','10 / 10 = 100%']
 };
+const challengeOrder=allowed.flatMap(t=>Array.from({length:10},(_,i)=>t+(i+12))).filter(id=>missions[id]);
+const earned=new Set();
+const progressKey='uc.gallery.completed.v1';
+let temporary=false;
+function collectProgress(){
+ try{const data=JSON.parse(localStorage.getItem(progressKey)||'[]');if(Array.isArray(data))for(const id of data)if(challengeOrder.includes(id))earned.add(id)}
+ catch{temporary=true}
+}
+collectProgress();
+function nextPending(id){
+ const start=challengeOrder.indexOf(id)+1;
+ return challengeOrder.slice(start).concat(challengeOrder.slice(0,start)).find(key=>!earned.has(key))
+}
+function displayProgress(){
+ const n=earned.size,total=challengeOrder.length;
+ const message=n===total?tr('¡Completaste los 22 retos!','You completed all 22 challenges!'):tr('Retos resueltos','Challenges solved')+' · '+n+' / '+total;
+ $('progressText').textContent=message;
+ $('missionBar').max=total;$('missionBar').value=n;
+ $('progressWhere').textContent=temporary?tr('Solo durante esta sesión','This session only'):tr('En este navegador','In this browser');
+ const active=$('simProgress');
+ if(active)active.textContent=message;
+ for(const opt of $('simList').options){
+ const key=opt.value.replace('-','');
+ if(!opt.dataset.original)opt.dataset.original=opt.textContent;
+ opt.textContent=(earned.has(key)?'✓ ':'')+opt.dataset.original;
+ }
+ const resume=$('missionResume');resume.hidden=n===total;
+ resume.textContent=tr('Continuar con el primer pendiente','Continue with first unsolved challenge');
+ resume.onclick=()=>jumpChallenge(nextPending(''));
+}
+function jumpChallenge(id){
+ if(!id)return;
+ const launch=()=>{$('simList').value=id.slice(0,-2)+'-'+id.slice(-2);$('simOpen').click()};
+ if($('tour').open){$('tour').addEventListener('close',launch,{once:true});$('tour').close()}else launch()
+}
+function earnChallenge(id){
+ collectProgress();earned.add(id);
+ try{localStorage.setItem(progressKey,JSON.stringify([...earned]));temporary=false}catch{temporary=true}
+ displayProgress()
+}
+window.addEventListener('storage',event=>{if(event.key===progressKey){collectProgress();displayProgress()}});
+
 function showSimulation(id,leaf,saved){
  const box=$('tourSim'),settings=simulationFor(id);
  box.replaceChildren();box.hidden=!settings;
@@ -564,6 +616,14 @@ function showSimulation(id,leaf,saved){
  function toggleHint(open){detail.hidden=!open;hint.setAttribute('aria-expanded',String(open));hint.textContent=open?tr('Ocultar pista','Hide hint'):tr('Ver pista','Show hint')}
  toggleHint(false);hint.onclick=()=>toggleHint(detail.hidden);
  const reset=element('button',tr('Restablecer ejemplo','Reset example'),actions);
+ const prog=element('small',undefined,box);prog.id='simProgress';
+ const advance=element('button',tr('Siguiente reto pendiente →','Next unsolved challenge →'),box);
+ advance.id='missionNext';
+ function updateNext(){advance.hidden=!earned.has(id)||!nextPending(id)}
+ advance.onclick=()=>jumpChallenge(nextPending(id));
+ function record(){if(Number(slider.value)===target){earnChallenge(id);updateNext()}}
+ slider.onchange=record;
+ displayProgress();updateNext();
  function refresh(){
  const x=Number(slider.value);
  out.textContent=describe(x);
@@ -732,12 +792,13 @@ function simulationMenu(){
  option.value=t+'-'+n;if(t===teacher&&(!first||n===Number(p.get('tour'))))first=option.value;
  }
  }
- list.value=first;
+ list.value=first;displayProgress();
  $('simNav').querySelector('label').textContent=tr('22 simulaciones','22 simulations');
  $('simOpen').textContent=tr('Abrir simulación','Open simulation');
  $('simOpen').onclick=async()=>{
  const [person,num]=list.value.split('-'),n=Number(num),targetLevel=Math.ceil(n/7);
  if(person!==teacher||level!==targetLevel){teacher=person;level=targetLevel;await render()}
+ list.value=person+'-'+num;
  const card=cards().find(c=>c.dataset.module==='modulo-'+pad(n));
  if(card&&person===teacher&&!document.querySelector('dialog[open]'))openTour(card,n,4)
  };
