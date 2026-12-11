@@ -511,7 +511,7 @@ function caseChart(id){
 function paperArt(t,n,j,total){
  if(j===4){const graphic=caseChart(t+n);if(graphic)return graphic;}
  if(t==='polo'&&n===19&&j===4){
- const labels=tr(['Contexto','Demo','Preguntas','Cierre'],['Context','Demo','Q&A','Closing']);
+ const labels=tr(['Contexto','Demo','Preguntas','Cierre'],['Context','Demo','Q&amp;A','Closing']);
  let chart='';
  [2,4,3,1].forEach((v,i)=>{const y=64+i*45;chart+='<text x="20" y="'+y+'" fill="white" font-size="14">'+labels[i]+'</text><text x="218" y="'+y+'" fill="#ffdb99" text-anchor="end" font-size="14">'+v+' min</text><rect x="20" y="'+(y+8)+'" width="200" height="9" rx="4" fill="#2a3756"/><rect x="20" y="'+(y+8)+'" width="'+v*50+'" height="9" rx="4" fill="'+['#ffda91','#ff8b96','#ae92ff','#75dbbf'][i]+'"/>'});
  return '<svg viewBox="0 0 240 320"><text x="20" y="30" fill="#ffdc99" font-size="16">POLO · 10 min</text>'+chart+'<g><text/></g></svg>';
