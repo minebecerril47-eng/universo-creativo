@@ -80,8 +80,35 @@ function changeTutorLanguage(nextLanguage){
 $('tutor-es').onclick=()=>changeTutorLanguage('es');
 $('tutor-en').onclick=()=>changeTutorLanguage('en');
 $('clear').onclick=reset;$('big').onclick=()=>document.body.classList.toggle('big');$('high').onclick=()=>document.body.classList.toggle('high');let activeUtterance=null;
+function ucVoiceQuality(v,locale){
+ const name=v.name||'',code=(v.lang||'').replace('_','-').toLowerCase();
+ const tier=/natural|neural|premium|enhanced|multilingual/i.test(name)?4:/espeak|robot|compact|basic|desktop|legacy/i.test(name)?0:/online|google/i.test(name)||v.localService===false?3:1;
+ return tier*1000+(code===locale.toLowerCase()?300:0)
+}
+function ucSpeechText(value,locale){
+ const es=/^es/i.test(locale);
+ return String(value).replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g,'$1').replace(/\*{2}|\x60/g,'').replace(/(?:→|⇒|•|▪|·)\s*/g,', ').replace(/\bUX\s*\/\s*UI\b/gi,es?'u equis, u i':'U X, U I').replace(/\bPDF\b/g,es?'pe de efe':'P D F').replace(/\bMFA\b/g,es?'eme efe a':'M F A').replace(/\bIA\b/g,es?'inteligencia artificial':'IA').replace(/\bAI\b/g,es?'AI':'A I').replace(/\s+/g,' ').replace(/\s+,/g,',').trim()
+}
+function ucSegments(value,locale){
+ const text=ucSpeechText(value,locale);
+ if(!text)return [];
+ const sentences=typeof Intl!=='undefined'&&Intl.Segmenter?Array.from(new Intl.Segmenter(locale,{granularity:'sentence'}).segment(text),s=>s.segment.trim()):text.split(/(?<=[.!?])\s+/);
+ const parts=[];let line='';
+ for(let sentence of sentences){
+  if(line&&line.length+sentence.length>210){parts.push(line);line=''}
+  while(sentence.length>210){
+   let cut=Math.max(sentence.lastIndexOf(', ',205),sentence.lastIndexOf('; ',205))+1;
+   if(cut<85)cut=sentence.lastIndexOf(' ',205);
+   if(cut<1)break;
+   parts.push(sentence.slice(0,cut).trim());sentence=sentence.slice(cut).trim()
+  }
+  line=(line+' '+sentence).trim()
+ }
+ if(line)parts.push(line);
+ return parts
+}
 function speakTutorText(text,locale){
-const info=$('speechStatus');if(!window.speechSynthesis){info.textContent=t('Este navegador no admite lectura en voz alta.','This browser does not support speech.');return}if(!text){info.textContent=t('Todavía no hay texto para leer.','No text to read yet.');return}$('recorded-example-audio').pause();speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);activeUtterance=u;u.lang=locale;const voices=speechSynthesis.getVoices();const matching=voices.filter(v=>v.lang.replace('_','-').toLowerCase()===u.lang.toLowerCase());const preferred=matching.find(v=>/female|sabina|dalia|paulina|zira|jenny|aria|michelle|monica/i.test(v.name))||matching[0]||voices.find(v=>v.lang.split(/[-_]/)[0].toLowerCase()===locale.slice(0,2));if(preferred)u.voice=preferred;u.rate=.95;u.onstart=()=>{info.textContent=t('Leyendo…','Reading…')};u.onend=()=>{info.textContent=t('Lectura terminada.','Reading finished.');activeUtterance=null};u.onerror=e=>{if(e.error!=='canceled'&&e.error!=='interrupted')info.textContent=t('No se pudo reproducir la voz: ','Speech could not play: ')+e.error};info.textContent=t('Iniciando voz…','Starting speech…');speechSynthesis.speak(u)
+const info=$('speechStatus');if(!window.speechSynthesis){info.textContent=t('Este navegador no admite lectura en voz alta.','This browser does not support speech.');return}if(!text){info.textContent=t('Todavía no hay texto para leer.','No text to read yet.');return}$('recorded-example-audio').pause();speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(ucSpeechText(text,locale));activeUtterance=u;u.lang=locale;const voices=speechSynthesis.getVoices();const matching=voices.filter(v=>v.lang.replace('_','-').toLowerCase()===u.lang.toLowerCase());const pool=matching.length?matching:voices.filter(v=>v.lang.split(/[-_]/)[0].toLowerCase()===locale.slice(0,2));const preferred=pool.sort((a,b)=>ucVoiceQuality(b,locale)-ucVoiceQuality(a,locale))[0];if(preferred){u.voice=preferred;u.lang=preferred.lang}u.rate=.98;u.pitch=1;u.onstart=()=>{info.textContent=t('Leyendo…','Reading…')};u.onend=()=>{info.textContent=t('Lectura terminada.','Reading finished.');activeUtterance=null};u.onerror=e=>{if(e.error!=='canceled'&&e.error!=='interrupted')info.textContent=t('No se pudo reproducir la voz: ','Speech could not play: ')+e.error};info.textContent=t('Iniciando voz…','Starting speech…');speechSynthesis.speak(u)
 }
 $('read').onclick=()=>speakTutorText(last,lastLocale);
 $('read-overview').onclick=()=>{
