@@ -236,10 +236,18 @@ header{padding-bottom:16px}
 #tourSim #missionNext{background:#ffdb99;color:#12192b;font-weight:650}
 #missionNext[hidden],#missionResume[hidden]{display:none!important}
 @media print{#progressRow{display:none}}
+</style><style>
+#reading{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+#reading button,#reading select{font-size:14px;padding:7px 10px}
+#reading select{min-width:125px;max-width:100%;width:130px;flex:1;text-overflow:ellipsis}
+#reading #readStep{background:#ffdc97;color:#15192c;font-weight:650}
+#reading button:disabled{opacity:.55}
+#audioNote:not(:empty){flex-basis:100%;color:#ffdc97}
+#audioNote:empty{display:none}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
-</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
+</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div id="reading"><button id="readStep"></button><button id="stopStep"></button><select id="stepVoice"></select><small id="audioNote" role="status"></small></div><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><div class="viewer-tools"><button id="prevSheet"></button><button id="nextSheet"></button><button id="close" type="button"></button><button id="zoom" type="button" aria-pressed="false"></button><button id="orbit-toggle" type="button" aria-pressed="false"></button><button id="print-one" type="button"></button></div><div id="orbit-controls" hidden>
@@ -722,7 +730,77 @@ function tourSteps(t,n,l){
  const [key,name,question,a,b,reason]=studios[t],line=n===1?null:quick[k*10+n-2];
  return [[['Pregunta','Question'][l],line?line[l]:question[l]],[['Respuesta','Answer'][l],line?line[2+l]:[a,b][key][l]],[['Por qué','Why'][l],line?line[6+l]:reason[l]]];
 }
+function tourReader(t){
+ const synth=window.speechSynthesis,available=!!(synth&&window.SpeechSynthesisUtterance);
+ const play=$('readStep'),stop=$('stopStep'),status=$('audioNote'),voices=$('stepVoice');
+ let state='idle',token=0,parts=[],part=0,offset=0,active=null,locale='',timer;
+ const preferred={};
+ function labels(){
+ play.textContent=state==='playing'?tr('Pausar','Pause'):state==='paused'?tr('Reanudar','Resume'):tr('Escuchar','Listen');
+ stop.textContent=tr('Detener','Stop');stop.disabled=state==='idle';
+ play.disabled=!available;
+ voices.setAttribute('aria-label',tr('Voz de lectura','Reading voice'));
+ }
+ function list(){
+ locale=tr('es-MX','en-US');
+ voices.replaceChildren();
+ const auto=element('option',tr('Voz automática · México','Automatic voice · US'),voices);auto.value='';
+ if(!available){voices.disabled=true;return}
+ const male=['alejandro','polo'].includes(t);
+ const rank=v=>(/natural|neural|premium|enhanced/i.test(v.name)?5:0)+((male?/Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan/i:/Dalia|Sabina|Paulina|Mónica|Zira|Jenny|Aria|Ava|Samantha/i).test(v.name)?3:0);
+ const choices=synth.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===locale.toLowerCase()).sort((a,b)=>rank(b)-rank(a));
+ for(const v of choices){const opt=element('option',v.name,voices);opt.value=v.voiceURI}
+ voices.disabled=!choices.length;
+ if(choices.some(v=>v.voiceURI===preferred[locale]))voices.value=preferred[locale];
+ voices.best=choices[0];
+ }
+ function halt(next='idle'){
+ token++;clearTimeout(timer);
+ if(active){active=null;synth.cancel()}
+ state=next;labels();status.textContent='';
+ }
+ function fail(){
+ halt();status.textContent=tr('No se pudo reproducir la voz. Prueba otra voz o revisa las voces de español instaladas.','Playback failed. Choose another voice or check your installed English voices.');
+ }
+ function speak(){
+ if(part>=parts.length){halt();return}
+ const seq=++token,base=offset;
+ const u=new SpeechSynthesisUtterance(parts[part].slice(base));active=u;
+ u.lang=locale;u.rate=.96;
+ const voice=synth.getVoices().find(v=>v.voiceURI===voices.value&&v.lang.replace('_','-').toLowerCase()===locale.toLowerCase())||voices.best;
+ if(voice)u.voice=voice;
+ u.onboundary=e=>{if(seq===token&&e.name==='word'&&Number.isInteger(e.charIndex))offset=base+e.charIndex};
+ u.onstart=()=>{if(seq===token)clearTimeout(timer)};
+ u.onend=()=>{if(seq!==token)return;clearTimeout(timer);active=null;part++;offset=0;speak()};
+ u.onerror=()=>{if(seq===token)fail()};
+ timer=setTimeout(()=>{if(seq===token&&!synth.speaking)fail()},9000);
+ try{synth.speak(u)}catch{fail()}
+ }
+ function start(){
+ if(!available)return;
+ if(state!=='paused'){
+ const detail=$('tourSim').querySelector('.missionActions + div');
+ const labels=[$('tourName').textContent,$('tourLabel').textContent.split('　').pop(),$('tourBody').textContent,$('missionGoal')?.textContent,detail&&!detail.hidden?detail.textContent:'',$('tourSim').querySelector('output')?.textContent];
+ parts=labels.filter(Boolean).flatMap(x=>x.replace(/×/g,tr(' por ',' times ')).replace(/÷/g,tr(' entre ',' divided by ')).replace(/−/g,tr(' menos ',' minus ')).replace(/→/g,tr(' a ',' to ')).replace(/=/g,tr(' igual a ',' equals ')).split(/(?<=[.!?])\s+/));
+ part=offset=0;
+ }
+ state='playing';labels();status.textContent='';speak();
+ }
+ play.onclick=()=>{if(state==='playing')halt('paused');else start()};
+ stop.onclick=()=>halt();
+ voices.onchange=()=>{preferred[locale]=voices.value;const was=state==='playing';halt();if(was)start()};
+ if(available)synth.addEventListener?.('voiceschanged',list);
+ list();labels();
+ return {
+ update(){const was=state==='playing';halt();if(locale!==tr('es-MX','en-US'))list();
+ if(!available)status.textContent=tr('Este navegador no ofrece lectura en voz alta.','Read aloud is unavailable in this browser.');
+ if(was)start()},
+ stop:()=>halt(),
+ destroy(){halt();if(available)synth.removeEventListener?.('voiceschanged',list)}
+ };
+}
 function openTour(card,n,start=0){
+ const reader=tourReader(teacher);
  const modal=$('tour'),deck=$('tourDeck'),dots=$('tourDots'),t=teacher;
  let lastValue,at=start,steps=[],busy=false,origin=null;
  function go(i){
@@ -737,6 +815,9 @@ function openTour(card,n,start=0){
  $('tourLabel').textContent=pad(at+1)+' / '+pad(steps.length)+'　'+steps[at][0];
  $('tourBody').textContent=steps[at][1];
  showSimulation(at===4?t+n:'',deck.children[at],lastValue);lastValue=undefined;
+ reader.update();
+ $('tourSim').oninput=reader.stop;
+ $('tourSim').onclick=e=>{if(e.target.tagName==='BUTTON')reader.stop()};
  $('tourPrev').disabled=!at;
  $('tourNext').textContent=at===steps.length-1?tr('Repetir ↺','Replay ↺'):tr('Siguiente →','Next →');
  }
@@ -762,19 +843,20 @@ function openTour(card,n,start=0){
  }
  async function switchTo(next){
  if(busy||lang===next)return;
+ reader.stop();$('readStep').disabled=true;
  lastValue=$('simSlider')?.value;busy=true;$('tourFull').disabled=true;
  try{await changeGalleryLanguage(next);
  if(modal.open&&modal.onclose===cleanup){card=cards().find(c=>c.dataset.module==='modulo-'+pad(n))||card;paint()}}
  finally{busy=false;if(modal.onclose===cleanup)$('tourFull').disabled=false}
  }
- function cleanup(){origin=null;const url=new URL(location.href);url.searchParams.delete('tour');url.searchParams.delete('step');history.replaceState(null,'',url)}
+ function cleanup(){reader.destroy();origin=null;const url=new URL(location.href);url.searchParams.delete('tour');url.searchParams.delete('step');history.replaceState(null,'',url)}
  modal.onclose=cleanup;
  $('tourFull').disabled=false;
  $('tourES').onclick=()=>switchTo('es');$('tourEN').onclick=()=>switchTo('en');
  $('tourClose').onclick=()=>modal.close();
  $('tourFull').onclick=()=>{modal.close();card.querySelector('.image-trigger').click()};
  $('tourPrev').onclick=()=>go(at-1);$('tourNext').onclick=()=>go((at+1)%steps.length);
- modal.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(at+(e.key==='ArrowLeft'?-1:1))}};
+ modal.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(at+(e.key==='ArrowLeft'?-1:1))}};
  deck.onpointerdown=e=>{origin=e.clientX;deck.setPointerCapture(e.pointerId)};
  deck.onpointercancel=()=>origin=null;
  deck.onpointerup=e=>{if(origin!==null&&Math.abs(e.clientX-origin)>36)go(at+(origin>e.clientX?1:-1));origin=null};
