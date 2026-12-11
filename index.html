@@ -3130,24 +3130,38 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   if(qStop)qStop.disabled=!active;
   if(qPlay)qPlay.disabled=!supported;
  }
- function makeQueue(text){
-  const sentences=(text.match(/[^.!?。！？]+[.!?。！？]?/g)||[text]).map(x=>x.trim()).filter(Boolean);
-  const parts=[];
-  sentences.forEach(sentence=>{
-   let rest=sentence;
-   while(rest.length>180){
-    let cut=rest.lastIndexOf(" ",180);
-    if(cut<70)cut=180;
-    parts.push(rest.slice(0,cut).trim());rest=rest.slice(cut).trim();
-   }
-   if(rest)parts.push(rest);
-  });
-  return parts;
+ function ucVoiceQuality(v,locale){
+ const name=v.name||'',code=(v.lang||'').replace('_','-').toLowerCase();
+ const tier=/natural|neural|premium|enhanced|multilingual/i.test(name)?4:/espeak|robot|compact|basic|desktop|legacy/i.test(name)?0:/online|google/i.test(name)||v.localService===false?3:1;
+ return tier*1000+(code===locale.toLowerCase()?300:0)
+}
+function ucSpeechText(value,locale){
+ const es=/^es/i.test(locale);
+ return String(value).replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g,'$1').replace(/\*{2}|\x60/g,'').replace(/(?:→|⇒|•|▪|·)\s*/g,', ').replace(/\bUX\s*\/\s*UI\b/gi,es?'u equis, u i':'U X, U I').replace(/\bPDF\b/g,es?'pe de efe':'P D F').replace(/\bMFA\b/g,es?'eme efe a':'M F A').replace(/\bIA\b/g,es?'inteligencia artificial':'IA').replace(/\bAI\b/g,es?'AI':'A I').replace(/\s+/g,' ').replace(/\s+,/g,',').trim()
+}
+function ucSegments(value,locale){
+ const text=ucSpeechText(value,locale);
+ if(!text)return [];
+ const sentences=typeof Intl!=='undefined'&&Intl.Segmenter?Array.from(new Intl.Segmenter(locale,{granularity:'sentence'}).segment(text),s=>s.segment.trim()):text.split(/(?<=[.!?])\s+/);
+ const parts=[];let line='';
+ for(let sentence of sentences){
+  if(line&&line.length+sentence.length>210){parts.push(line);line=''}
+  while(sentence.length>210){
+   let cut=Math.max(sentence.lastIndexOf(', ',205),sentence.lastIndexOf('; ',205))+1;
+   if(cut<85)cut=sentence.lastIndexOf(' ',205);
+   if(cut<1)break;
+   parts.push(sentence.slice(0,cut).trim());sentence=sentence.slice(cut).trim()
+  }
+  line=(line+' '+sentence).trim()
  }
+ if(line)parts.push(line);
+ return parts
+}
+function makeQueue(text){return ucSegments(text,pageLang())}
  function voicePriority(v,locale){
   const name=(v.name||"").toLowerCase(),lang=(v.lang||"").toLowerCase();
   const wanted=(locale||"es-MX").toLowerCase();
-  let score=0;
+  let score=-ucVoiceQuality(v,locale);
   if(lang===wanted)score-=100;
   else if(wanted.startsWith("es")&&/^es-(419|mx|us|ar|co|cl|pe)/.test(lang))score-=75;
   else if(lang.startsWith(wanted.slice(0,2)))score-=40;
@@ -3181,7 +3195,7 @@ function nextInterviewQuestion(){saveInterviewAnswer();const id=document.getElem
   utterance.lang=preferredLocale==="en-US"?"en-US":(voice?.lang||preferredLocale);
   if(voice)utterance.voice=voice;
   utterance.rate=Number(rateSelect?.value||0.92);
-  utterance.pitch=0.96;
+  utterance.pitch=1;
   utterance.onend=()=>{if(id!==runId)return;inFlight=false;if(active&&!paused)speakNext(id)};
   utterance.onerror=(event)=>{if(id!==runId||!active||event.error==="canceled"||event.error==="interrupted")return;inFlight=false;active=false;paused=false;sync();message("La voz se interrumpió. Pulsa Escuchar para volver a empezar.","Speech was interrupted. Press Listen to start again.")};
   synth.speak(utterance);
