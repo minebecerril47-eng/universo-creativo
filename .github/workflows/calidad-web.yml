@@ -75,7 +75,9 @@ jobs:
               assert response and response.ok
               expect(tutor.locator('#name')).to_contain_text('IVONNE')
               expect(tutor.locator('#teacher option')).to_have_count(9)
-              tutor.locator('#language').select_option('en')
+              tutor.locator('#tutor-en').click()
+              expect(tutor.locator('#tutor-en')).to_have_attribute('aria-pressed','true')
+              expect(tutor.locator('#tutor-es')).to_have_attribute('aria-pressed','false')
               expect(tutor.locator('#title')).to_have_text('Ask your instructors')
               tutor.locator('#teacher').select_option('estre')
               expect(tutor.locator('#name')).to_contain_text('ESTRELLITA', ignore_case=True)
