@@ -43,21 +43,23 @@
 .uc-ed-art {
   display: grid;
   position: relative;
-  grid-template-columns: 39% 1fr;
+  grid-template-columns: 47% minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  column-gap: 5%;
   align-items: center;
   overflow: hidden;
   isolation: isolate;
   aspect-ratio: 16 / 10;
   background: radial-gradient(ellipse at 78% 26%, #38445b, #182235 45%, #090f1b 82%);
   border-bottom: 1px solid #bda16d66;
-  padding-right: 10%;
+  padding-right: 0;
   perspective: 850px;
 }
 
 .uc-ed-art::before {
   content: "";
   position: absolute;
-  inset: 9% 7%;
+  inset: 9% 2% 9% 49%;
   z-index: 1;
   pointer-events: none;
   border: 1px solid #d7b77f49;
@@ -67,7 +69,7 @@
 .uc-ed-art::after {
   content: "";
   position: absolute;
-  inset: auto 7% 7% 40%;
+  inset: auto 5% 7% 52%;
   height: 19%;
   z-index: 1;
   pointer-events: none;
@@ -76,18 +78,24 @@
 }
 
 #uc-visual-library .uc-ed-portrait {
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 56%;
+  grid-column: 1;
+  grid-row: 1;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 26%;
+  object-position: center top;
   filter: saturate(.86);
-  mask-image: linear-gradient(to right, #000 69%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 90%, transparent 100%);
 }
 
 #uc-visual-library .uc-ed-sheet {
   grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  max-width: 89%;
   position: relative;
   z-index: 2;
   display: block;
@@ -96,7 +104,7 @@
   border: 1px solid #d5b67dbb;
   border-radius: 4px;
   box-shadow: 2px 2px 0 #9b8259, 4px 4px 0 #51442e, 7px 13px 28px #000c;
-  transform: rotateY(-13deg) rotateX(8deg) rotateZ(-4deg);
+  transform: rotateY(-6deg) rotateX(4deg) rotateZ(-2deg);
   transform-origin: center;
 }
 
@@ -110,7 +118,7 @@
   }
 
   #uc-visual-library .uc-ed-art:hover .uc-ed-sheet {
-    transform: translateZ(28px) rotateY(-3deg) rotateX(2deg);
+    transform: translateY(-3px);
     box-shadow: 2px 2px 0 #b89c6c, 4px 4px 0 #635137, 8px 22px 35px #000b;
   }
 }
