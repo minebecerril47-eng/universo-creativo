@@ -5,7 +5,7 @@ function stamp(t){return new Date(t*1000).toISOString().slice(11,19)}
 function render(){
  const u=new URL(location.href);u.searchParams.set('m',n+1);u.searchParams.set('lang',l?'en':'es');history.replaceState(null,'',u);document.documentElement.lang=l?'en-US':'es-MX';
  let [title,...rows]=data[n],time=0,vtt='WEBVTT\n\n';
- document.querySelector('h1').textContent=title[l];
+ document.title='Estrellita · '+title[l];document.querySelector('h1').textContent=title[l];
  const nav=document.querySelector('nav'),body=document.querySelector('section');nav.replaceChildren();body.replaceChildren();
  function add(tag,text,parent=body){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
  function btn(label,fn,on){const b=add('button',label,nav);b.onclick=fn;if(on!=null)b.setAttribute('aria-pressed',on)}

@@ -53,7 +53,7 @@ if(language!=='es'&&language!=='en'){
 }
 const t=(es,en)=>language==='en'?en:es;
 function refresh(){
-  $('tutor-language-label').textContent=t('Idioma del tutor','Tutor language');
+  document.title=t('Tutor académico · Universo Creativo','Academic tutor · Creative Universe');$('tutor-language-label').textContent=t('Idioma del tutor','Tutor language');
   $('tutor-es').setAttribute('aria-pressed',String(language==='es'));
   $('tutor-en').setAttribute('aria-pressed',String(language==='en'));
   $('read-overview').textContent=t('Escuchar explicación','Listen to explanation');
