@@ -1,0 +1,95 @@
+name: Prueba aislada de expediente entre equipos
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/prueba-ucs.yml'
+permissions:
+  contents: read
+jobs:
+  origen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          node - <<'NODE'
+          const fs=require('node:fs'),e=fs.readFileSync('formacion/expediente.html','utf8');
+          const paths=JSON.parse(e.match(/const validLessons=new Set\((\[.*?\])\)/)[1]);
+          const record={format:'UC1',reviewed:[paths[0]],assessments:{[paths[0]+'|es']:{latest:2,best:2,total:2,attempts:1,date:'2026-01-01'}}};
+          eval(e.slice(e.indexOf('const enc=new TextEncoder'),e.indexOf('async function sync(create)'))+";pack(record,'UC synthetic fixture 1234').then(async b=>fs.writeFileSync('check.ucs',new Uint8Array(await b.arrayBuffer())))")
+          NODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: solo-prueba
+          path: check.ucs
+          retention-days: 1
+  destino:
+    needs: origen
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: solo-prueba
+      - run: |
+          python3 -m venv /tmp/uctest
+          source /tmp/uctest/bin/activate
+          pip install playwright
+          playwright install chromium
+          python -m http.server 8188 --bind 127.0.0.1 >/tmp/uc-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json,base64,pathlib
+          with sync_playwright() as w:
+              browser=w.chromium.launch()
+              page=browser.new_page()
+              page.goto('http://127.0.0.1:8188/formacion/expediente.html?lang=es')
+              result=page.evaluate("""async data=>{
+                const raw=Uint8Array.from(atob(data),x=>x.charCodeAt(0)),root=await navigator.storage.getDirectory(),h=await root.getFileHandle('check.ucs',{create:true}),out=await h.createWritable();
+                await out.write(raw);await out.close();
+                const [a,b]=Array.from(window.ucLessonList);
+                window.ucStore.setItem('uc_reviewed_modules_v1',JSON.stringify([b]));
+                window.ucStore.setItem('uc_self_assessment_v1',JSON.stringify({[a+'|es']:{latest:1,best:1,total:2,attempts:2,date:'2026-01-02'}}));
+                const enc=new TextEncoder(),base=await crypto.subtle.importKey('raw',enc.encode('UC synthetic fixture 1234'),'PBKDF2',false,['deriveKey']);
+                const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt:raw.slice(4,20)},base,{name:'AES-GCM',length:256},false,['decrypt','encrypt']);
+                await window.ucAutoLink(h,key);
+                const bytes=new Uint8Array(await (await h.getFile()).arrayBuffer()),merged=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(20,32)},key,bytes.slice(32))));
+                return [merged.reviewed.length,JSON.parse(window.ucStore.getItem('uc_reviewed_modules_v1')).length,merged.assessments[a+'|es'].best,merged.assessments[a+'|es'].latest,merged.assessments[a+'|es'].attempts];
+              }""",base64.b64encode(pathlib.Path('check.ucs').read_bytes()).decode())
+              print('sync',result)
+              assert result==[2,2,2,1,2]
+              registry={}
+              page.route('**/folios.json',lambda r:r.fulfill(json=registry))
+              page.fill('#name','PRUEBA SIN VALIDEZ')
+              with page.expect_download() as req: page.click('#requestUC')
+              page.locator('#direccion summary').click()
+              page.locator('#direccion input[type=file]').set_input_files(req.value.path())
+              page.wait_for_selector('#direccion p:text("PRUEBA SIN VALIDEZ")')
+              canvas=page.locator('#direccion canvas')
+              canvas.scroll_into_view_if_needed()
+              pos=canvas.bounding_box()
+              x,y=pos['x']+50,pos['y']+40
+              page.mouse.move(x,y)
+              page.mouse.down()
+              page.mouse.move(x+70,y+60,steps=5)
+              page.mouse.move(x+70,y,steps=5)
+              page.mouse.move(x,y+60,steps=5)
+              page.mouse.up()
+              page.locator('#direccion input[type=checkbox]').check()
+              page.get_by_text('3. Preparar diploma firmado',exact=True).click()
+              page.locator('#direccion textarea').wait_for()
+              registry.update(json.loads(page.locator('#direccion textarea').input_value()))
+              assert len(registry)==1 and 'PRUEBA' not in str(registry)
+              with page.expect_download() as signed: page.get_by_text('Guardar archivo firmado .ucd',exact=True).click()
+              page.evaluate("""()=>{window.print=()=>{const d=document.querySelector('#diploma');window.proof=[d.querySelector('#recipient').textContent,d.querySelector('img').naturalWidth,d.querySelector('#specimen').textContent]}}""")
+              page.locator('#issueFile').set_input_files(signed.value.path())
+              page.wait_for_function('window.proof !== undefined')
+              check=page.evaluate('window.proof')
+              assert check[:2]==['PRUEBA SIN VALIDEZ',960] and check[2].startswith('UC · ')
+              print('diploma: isolated print verified')
+              browser.close()
+          PY
