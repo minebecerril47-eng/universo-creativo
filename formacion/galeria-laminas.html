@@ -391,6 +391,30 @@ body:has(#stage[open]){overflow:hidden}
 #seedGrid .seedIndex{position:absolute;bottom:3%;right:7%;color:white;font-size:clamp(11px,1vw,16px);font-style:normal}
 #seedGrid button.hintTile{position:relative}
 #liveBoard #seedGrid{width:min(90%,46vh,470px)}
+</style><style>
+#modelFrame.boardMode #liveBoard{position:relative;isolation:isolate;overflow:hidden;gap:11px;padding:16px 10px;background:#090e21}
+#liveBoard .valley{position:absolute;inset:0;width:100%;height:100%;max-height:none;z-index:-2;pointer-events:none}
+#liveBoard:before{content:"";position:absolute;inset:0;background:linear-gradient(#050a1dda,transparent 22%,transparent 68%,#05091bed 91%);z-index:-1;pointer-events:none}
+#liveBoard .seedTop{text-shadow:0 2px 3px #000}
+#liveBoard .seedTop strong{font-size:18px;letter-spacing:.13em}
+#liveBoard #seedGrid{width:min(86%,45vh,464px);gap:clamp(4px,.55vw,9px);padding:clamp(7px,1vw,13px);background:linear-gradient(146deg,#131d36,#080b1c);border:1px solid #ffdb97;border-radius:5%;box-shadow:0 4px #694627,0 7px #1a1930,0 9px #dda65d,0 25px 28px #07061399;transform:perspective(1100px) rotateX(8deg);margin:5px 0 15px}
+#exhibit #seedGrid button{box-shadow:inset 0 2px #ffffff25,0 3px #0b0f24,0 5px 4px #03091988}
+#exhibit #seedGrid button.adjacent{outline:1px solid #ffe2a0;outline-offset:-3px}
+#liveBoard #seedGrid button svg{width:90%;height:90%;max-height:none;position:absolute;inset:5%;pointer-events:none}
+#liveBoard #seedGrid .containsGem svg{filter:drop-shadow(0 2px 5px #ffa34088)}
+#liveBoard #seedGrid .peak svg{transform:translateY(-8%) scale(1.15)}
+#seedStatus{background:#090e21db;padding:6px 12px;border-radius:8px;max-width:94%}
+#liveBoard .celebrate{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+#liveBoard .celebrate i{position:absolute;left:50%;top:48%;background:#ffd486;opacity:0;width:7px;height:12px;border-radius:80% 0}
+#seedGrid.complete~#seedStatus{color:#10172d;background:#ffe1a0;font-weight:700}
+#liveBoard #seedLevels button:not([aria-pressed=true]){background:#0e1530ee}
+@media(prefers-reduced-motion:no-preference){
+@keyframes goldRain{0%{opacity:0;transform:translate(0,0)}12%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(440deg);opacity:0}}
+#liveBoard .celebrate i{animation:goldRain 1.45s ease-out both}
+@keyframes jewelDrift{to{transform:translateY(-5%)}}
+#liveBoard #seedGrid .containsGem svg{animation:jewelDrift 1.5s ease-in-out infinite alternate}
+}
+@media(max-width:620px){#liveBoard #seedGrid{width:min(89%,45vh)}#seedLevels{gap:3px}#exhibit #seedLevels button{padding:6px;font-size:12px}#liveBoard .seedTop{justify-content:center}}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
@@ -1377,11 +1401,41 @@ function trailState(route,t=trails[0]){
  const moves=route.length-1,done=count===3&&at===4;
  return {at,count,moves,done,legal(i){return !done&&!t.walls.includes(i)&&i>=0&&i<25&&Math.abs(Math.floor(at/5)-Math.floor(i/5))+Math.abs(at%5-i%5)===1}}
 }
+function valley(k){
+ const [sky,glow,far,near,petal]=[['#201935','#f0765d','#7b3e58','#281e3c','#ffb395'],['#062435','#57c7ab','#1b6568','#103944','#94ebbb'],['#171339','#8972c4','#403868','#221e48','#ccbfff']][k];
+ const times=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+ const group=(x,y,size,art)=>'<g transform="translate('+x+' '+y+') scale('+size+')">'+art+'</g>';
+ const tree=(x,y,r)=>group(x,y,r,'<path d="M0 0V-124" stroke="#080f22" stroke-width="5"/>'+times(5,i=>'<path transform="translate(0 '+(-18-i*23)+') scale('+(1-i*.135)+')" d="M-45 4Q-20 0 0 -50Q18 -4 45 4L16 0 26 6 0 4 -23 8 -17 1Z" fill="#09192a" stroke="'+petal+'" stroke-opacity=".35"/>'));
+ const roof='<path d="M-70 0Q-27 -5 0 -30Q23 -6 70 0L86 -7 74 6H-74L-86 -7Z" fill="#0a1327" stroke="#e7bc84" stroke-width="1.4"/><rect x="-37" y="6" width="74" height="31" fill="#15182b"/>'+times(4,i=>'<rect x="'+(-29+16*i)+'" y="10" width="8" height="18" fill="#ffd68c"/>');
+ const pagoda=group(702,442,.81,times(4,i=>group(0,-i*34,1-i*.13,roof))+'<path d="M0 -116V-166" stroke="#ffdc99" stroke-width="3"/>');
+ const gate=group(94,394,.79,'<path d="M-46 66L-41 -83M46 66L41 -83M-66 -54H66M0 -54V-78" fill="none" stroke="#af4235" stroke-width="12"/><path d="M-82 -89Q0 -73 82 -89L75 -74Q0 -62 -75 -74Z" fill="#121629" stroke="#ffe0a0" stroke-width="2"/>');
+ let art='<svg class="valley" viewBox="0 0 800 760" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="horizonInk" x2="0" y2="1"><stop stop-color="'+sky+'"/><stop offset=".46" stop-color="'+glow+'"/><stop offset=".8" stop-color="'+sky+'"/><stop offset="1" stop-color="#060d1e"/></linearGradient></defs><rect width="800" height="760" fill="url(#horizonInk)"/>';
+ art+=times(106,i=>'<circle cx="'+((i*173+31)%800)+'" cy="'+(20+i*i*13%304)+'" r="'+(.55+i%4*.28)+'" fill="#ffedcb"/>');
+ const x=k===0?88:708;
+ art+=group(x,206,1,'<circle r="76" fill="none" stroke="#ffda93" opacity=".5"/><circle r="64" fill="'+(k===2?'#fff5d9':'#ffda8e')+'"/>'+(k===2?'<circle cx="-23" cy="-16" r="56" fill="#584889"/>':''));
+ art+=times(9,i=>'<path d="M0 '+(187+i*8)+'h'+(107+i*11)+'M800 '+(222+i*7)+'h-'+(147+i*9)+'" stroke="#fff0ca" stroke-opacity=".36"/>');
+ art+='<path d="M0 290L58 251 177 328 330 230 513 381 601 239 703 316 800 266V570H0Z" fill="'+far+'"/><path d="M0 351L47 328 204 438 535 374 657 312 800 413V540H0Z" fill="'+near+'"/>';
+ if(k===0)art+=gate;
+ if(k===2)art+=pagoda;
+ if(k===1)art+='<path d="M0 304H130L114 412 140 512H0ZM800 330H680L654 456 800 510Z" fill="#0b3540"/>'+times(14,i=>'<path d="M'+(55+i*4)+' 304l-10 92 5 78" stroke="'+petal+'" stroke-width="3" opacity="'+(.28+i%4*.16)+'"/>');
+ art+='<path d="M0 445Q110 403 218 452L600 486 800 435V478H0Z" fill="#0b192c"/>';
+ art+=times(36,i=>'<path d="M0 '+(478+i*6)+'q110 '+(i%2?18:-17)+' 228 0M800 '+(481+i*6)+'q-121 -12 -242 4" stroke="'+petal+'" opacity=".35" fill="none"/>');
+ art+=tree(14,455,1.45)+tree(777,463,1.05)+tree(740,490,.76)+tree(67,613,.82)+tree(787,680,1.6)+tree(14,704,1.9);
+ art+='<path d="M0 552Q95 627 210 624L583 680 800 531V760H0Z" fill="#080e20" opacity=".9"/>';
+ art+=times(40,i=>'<ellipse cx="'+(i%2?i*17%128:800-i*11%132)+'" cy="'+(118+i*83%533)+'" rx="'+(1+i%5)+'" ry="'+(1+i%3)+'" fill="'+petal+'" opacity=".8"/>');
+ return art+'</svg>';
+}
+const facets={
+ gem:'<svg viewBox="0 0 80 90" aria-hidden="true"><ellipse cx="40" cy="78" rx="20" ry="5" fill="#090d20" opacity=".6"/><path d="M40 5L64 32 40 73 16 32Z" fill="#ffb12e" stroke="#fff5b7" stroke-width="2"/><path d="M40 5L31 32H16Z" fill="#fffbd3"/><path d="M40 5L51 32H31Z" fill="#ffe493"/><path d="M64 32H51L40 73Z" fill="#cc5927"/><path d="M31 32L40 73 16 32Z" fill="#ffdb5e"/><path d="M40 5L51 32 40 73 31 32ZM16 32H64" stroke="#fff0aa" fill="none"/><path d="M22 15L24 24 34 26 24 28 22 37 20 28 11 26 20 24Z" fill="white"/></svg>',
+ peak:'<svg viewBox="0 0 90 90" aria-hidden="true"><path d="M4 70L34 11 51 41 64 24 87 68 50 80Z" fill="#95859c" stroke="#d2bfac"/><path d="M4 70L34 11 24 53 46 46 50 80Z" fill="#604d77"/><path d="M34 11L58 64 46 46 24 53Z" fill="#e1ad8a"/><path d="M64 24L87 68 50 80Z" fill="#483a65"/><path d="M20 39L34 11 49 38 36 31 31 39 29 32ZM53 40L64 24 75 45 62 37Z" fill="#fff5e7"/></svg>',
+ goal:'<svg viewBox="0 0 90 90" aria-hidden="true"><path d="M27 73V46A18 18 0 1 1 63 46V73ZM34 73V46A11 11 0 1 1 56 46V73" fill="#ffd889" fill-rule="evenodd" stroke="#fff2bb" stroke-width="2"/><path d="M45 5L49 16 59 19 49 22 45 32 41 22 31 19 41 16Z" fill="#fff9dc"/></svg>'
+};
 function seedGame(task,change){
  const levelNo=task.trail||0,t=trails[levelNo],best=t.path.length-1;
  const host=$('liveBoard');
  host.setAttribute('role','group');host.setAttribute('aria-label',tr('EscorzaLuz · El sendero de las semillas','EscorzaLuz · The seed trail'));
- host.innerHTML='<div class="seedTop"><strong>ESCORZALUZ</strong><span id="seedScore"></span></div><div id="seedLevels"></div><div id="seedGrid" tabindex="0" role="group"></div><div id="seedStatus" role="status"></div><div id="seedTools"></div>';
+ host.innerHTML=valley(levelNo)+'<div class="seedTop"><strong>ESCORZALUZ</strong><span id="seedScore"></span></div><div id="seedLevels"></div><div id="seedGrid" tabindex="0" role="group"></div><div id="seedStatus" role="status"></div><div id="seedTools"></div>';
+ const burst=element('div',undefined,host);burst.className='celebrate';burst.setAttribute('aria-hidden','true');
  const grid=$('seedGrid'),tools=$('seedTools'),msg=$('seedStatus');
  host.dataset.trail=levelNo;
  const levels=$('seedLevels');
@@ -1400,14 +1454,20 @@ function seedGame(task,change){
  function paint(){
  const route=task.route,{at,count,moves,done,legal}=trailState(route,t);
  $('seedScore').textContent=tr('Semillas ','Seeds ')+count+'/3　·　'+tr('Pasos ','Moves ')+moves;
+ if(done&&!grid.classList.contains('complete')){
+ for(let j=0;j<42;j++){
+ const flake=element('i',undefined,burst),angle=j*2.4,r=110+(j*31)%245;
+ flake.style.setProperty('--dx',Math.cos(angle)*r+'px');flake.style.setProperty('--dy',Math.sin(angle)*r+'px');flake.style.background=['#ffda90','#fe8b86','#a6ffea','#ddd1ff'][j%4];flake.style.animationDelay=(j%6)*.04+'s'
+ }
+ }else if(!done)burst.replaceChildren();
  grid.classList.toggle('complete',done);
  cells.forEach((b,i)=>{
  const blocked=t.walls.includes(i),seed=t.seeds.includes(i)&&!route.includes(i),player=i===at;
  const hint=task.reveal&&t.path.includes(i);
- b.className=[blocked?'peak':'',route.includes(i)?'visited':'',legal(i)?'adjacent':'',player?'player':'',hint?'hintTile':''].join(' ');
+ b.className=[seed?'containsGem':'',blocked?'peak':'',route.includes(i)?'visited':'',legal(i)?'adjacent':'',player?'player':'',hint?'hintTile':''].join(' ');
  b.setAttribute('aria-disabled',String(!legal(i)));
  b.setAttribute('aria-label',position(i)+(blocked?tr(' · Montaña',' · Mountain'):'')+(seed?tr(' · Semilla',' · Seed'):'')+(player?tr(' · Tu ficha',' · Your piece'):'')+(i===4?tr(' · Meta B',' · Goal B'):''));
- b.innerHTML=blocked?'<i class="ridge"></i>':(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece">✦</i>':seed?'<i class="seedJewel"></i>':route.includes(i)?'<i class="trailDot"></i>':'')+(hint?'<i class="seedIndex">'+t.path.indexOf(i)+'</i>':'');
+ b.innerHTML=blocked?facets.peak:(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece">✦</i>':seed?facets.gem:i===4?facets.goal:route.includes(i)?'<i class="trailDot"></i>':'')+(hint?'<i class="seedIndex">'+t.path.indexOf(i)+'</i>':'');
  });
  undo.disabled=moves===0;reset.disabled=moves===0&&!task.reveal;reveal.hidden=task.pick!==studios.estrellita[0];
  reveal.textContent=task.reveal?tr('Ocultar ruta','Hide path'):tr('Ver ruta','Show path');
