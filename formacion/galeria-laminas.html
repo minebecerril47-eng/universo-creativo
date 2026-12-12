@@ -937,7 +937,7 @@ function tourReader(t){
  const play=$('readStep'),stop=$('stopStep'),status=$('audioNote'),voices=$('stepVoice');
  let state='idle',token=0,parts=[],part=0,offset=0,active=null,locale='',timer;
  const preferred={};
- const requireFemaleUS=()=>['ivonne','sara'].includes(t)&&locale==='en-US';
+ const requireFemaleUS=()=>!['alejandro','polo'].includes(t)&&locale==='en-US';
  function readVoicePreference(){
  try{preferred[locale]=localStorage.getItem('uc_voice_'+locale.slice(0,2)+'_'+t)||''}catch{}
  }
@@ -987,17 +987,19 @@ function tourReader(t){
  const auto=element('option',tr('Voz automática · México','Automatic voice · US'),voices);auto.value='';
  if(!available){voices.disabled=true;return}
  const male=['alejandro','polo'].includes(t);
+ const profiles={ivonne:['Dalia','Jenny'],sara:['Paulina','Aria'],genoveva:['Beatriz','Emma'],aime:['Carlota','Ava'],estrellita:['Sabina','Michelle'],alejandro:['Jorge','Andrew'],polo:['Alonso','Guy']};
+ const target=profiles[t]?.[locale==='es-MX'?0:1];
  const rank=v=>{
- const m=/\b(Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan|Mark|Eric|Christopher|male)\b/i.test(v.name);
- const f=locale==='en-US'?femaleUSVoice(v):/\b(Dalia|Sabina|Paulina|Mónica|Paloma|female)\b/i.test(v.name);
- return (male?Number(m)-Number(f):Number(f)-Number(m))*20+(t==='sara'&&locale==='en-US'&&/\b(aria|sara|emma)\b/i.test(v.name)?4:0)+(/natural|neural|premium|enhanced/i.test(v.name)?5:0)
+ const m=/\b(Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan|Mark|Eric|Christopher|male)(?:Multilingual|Neural)*\b/i.test(v.name);
+ const f=locale==='en-US'?femaleUSVoice(v):/\b(Dalia|Sabina|Paulina|Mónica|Paloma|Beatriz|Carlota|female)(?:Multilingual|Neural)*\b/i.test(v.name);
+ return (male?Number(m)-Number(f):Number(f)-Number(m))*30+Number(!!target&&v.name.toLowerCase().includes(target.toLowerCase()))*4+(/natural|neural|premium|enhanced/i.test(v.name)?8:0)
  };
  readVoicePreference();
  const choices=synth.getVoices().filter(v=>requireFemaleUS()?femaleUSVoice(v):v.lang.replace('_','-').toLowerCase()===locale.toLowerCase()).sort((a,b)=>rank(b)-rank(a));
  for(const v of choices){const opt=element('option',v.name,voices);opt.value=v.voiceURI||v.name}
  voices.disabled=!choices.length;
  if(choices.some(v=>(v.voiceURI||v.name)===preferred[locale]))voices.value=preferred[locale];
- else if(requireFemaleUS())auto.textContent=choices.length?'Automatic · '+choices[0].name:'No female US voice detected';
+ auto.textContent=choices.length?tr('Automática · ','Automatic · ')+choices[0].name:tr('Sin voz de México disponible',requireFemaleUS()?'No female US voice detected':'No US voice available');
  voices.best=choices[0];
  }
  function halt(next='idle'){
@@ -1015,7 +1017,8 @@ function tourReader(t){
  u.lang=locale;u.rate=.96;
  const voice=synth.getVoices().find(v=>(v.voiceURI||v.name)===voices.value&&v.lang.replace('_','-').toLowerCase()===locale.toLowerCase())||voices.best;
  if(requireFemaleUS()&&(!voice||!femaleUSVoice(voice))){halt();openGuide(part);status.textContent='No female US voice detected. Follow the text here or try Jenny or Aria in Microsoft Edge.';return}
- if(voice)u.voice=voice;
+ if(!voice){halt();openGuide(part);status.textContent=tr('No se encontró voz de México. Puedes seguir la lectura visual.','No US voice found. Follow the visual reading instead.');return}
+ u.voice=voice;
  u.onboundary=e=>{if(seq===token&&e.name==='word'&&Number.isInteger(e.charIndex))offset=base+e.charIndex};
  u.onstart=()=>{if(seq===token)clearTimeout(timer)};
  u.onend=()=>{if(seq!==token)return;clearTimeout(timer);active=null;part++;offset=0;speak()};
