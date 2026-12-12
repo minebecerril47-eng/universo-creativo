@@ -1,3 +1,8 @@
+(()=>{
+const base=new URL('./renders-uc/',document.currentScript.src);
+window.ucPlateUrl=(t,n)=>new URL(t+'-'+String(n).padStart(2,'0')+'.webp',base).href;
+window.ucRendered=(t,n)=>'<svg class="uc-optic uc-render" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><image width="600" height="440" preserveAspectRatio="xMidYMid slice" href="'+ucPlateUrl(t,n)+'"/></svg>';
+})();
 // Minerva B. Escorza · Universo Creativo | Original procedural study illustrations
 (()=>{
 const names=['ivonne','sara','genoveva','aime','alejandro','estrellita','polo'];
@@ -176,13 +181,16 @@ const t=teacher.toLowerCase(),english=lang==='en',fig=left.querySelector('figure
 const holder=document.createElement('div'),switcher=document.createElement('button'),panel=document.createElement('div'),zoom=document.createElement('input');
 holder.className='optics-panel';panel.className='optics-stage';switcher.type='button';panel.hidden=true;
 zoom.type='range';zoom.min=-65;zoom.max=110;zoom.value=0;zoom.setAttribute('aria-label',english?'Rotate the model':'Girar el modelo');
-const graphic=document.createElement('div');panel.append(graphic,zoom);holder.append(switcher,panel);fig.before(holder);
+const graphic=document.createElement('div'),poster=document.createElement('button'),still=document.createElement('div');
+poster.type='button';poster.textContent=english?'3D illustration':'Ilustración 3D';poster.setAttribute('aria-pressed','false');still.hidden=true;still.className='uc-still';
+panel.append(graphic,zoom);holder.append(poster,switcher,still,panel);fig.before(holder);
+poster.onclick=()=>{const next=still.hidden;toggle(false);still.hidden=!next;fig.hidden=next;poster.setAttribute('aria-pressed',String(next));poster.textContent=next?(english?'View study sheet':'Ver ficha de estudio'):(english?'3D illustration':'Ilustración 3D');if(next)still.innerHTML=ucRendered(t,n)};
 const paint=()=>graphic.innerHTML=ucOptics(t,n,'lesson'+t+n,0,Number(zoom.value));
 zoom.oninput=paint;let down=null;
 graphic.onpointerdown=e=>{down=[e.clientX,+zoom.value];graphic.setPointerCapture(e.pointerId)};
 graphic.onpointermove=e=>{if(!down)return;zoom.value=down[1]+(e.clientX-down[0])*165/graphic.clientWidth;paint()};
 graphic.onlostpointercapture=()=>down=null;
-const toggle=on=>{panel.hidden=!on;fig.hidden=on;switcher.setAttribute('aria-pressed',String(on));switcher.textContent=on?(english?'View study sheet':'Ver ficha de estudio'):(english?'Explore interactive model':'Explorar modelo interactivo');if(on)paint()};
+const toggle=on=>{still.hidden=true;poster.textContent=english?'3D illustration':'Ilustración 3D';poster.setAttribute('aria-pressed','false');panel.hidden=!on;fig.hidden=on;switcher.setAttribute('aria-pressed',String(on));switcher.textContent=on?(english?'View study sheet':'Ver ficha de estudio'):(english?'Explore interactive model':'Explorar modelo interactivo');if(on)paint()};
 switcher.onclick=()=>toggle(panel.hidden);toggle(false);
 const original=im.src;
 fetch(original).then(r=>{if(!r.ok)throw Error();return r.text()}).then(xml=>{
@@ -201,7 +209,7 @@ window.ucLibraryOptics=()=>{
  const init=card=>{
  const img=card.querySelector('img'),m=img?.src.match(/formacion\/(\w+)\/disenos\/modulo-(\d+)\.svg/);if(!m||card.dataset.optic)return;
  card.dataset.optic='1';const t=m[1],n=Number(m[2]),src=img.src,art=document.createElement('div'),btn=document.createElement('button');
- art.className='optic-cover';art.innerHTML=ucOptics(t,n,'lib'+t+n);btn.type='button';btn.className='optic-toggle';
+ art.className='optic-cover';art.innerHTML=ucRendered(t,n);btn.type='button';btn.className='optic-toggle';
  let xml,view=false;const flip=()=>{art.hidden=view;img.hidden=!view;btn.textContent=view?(en()?'View technical cover':'Ver portada técnica'):(en()?'View study sheet':'Ver ficha de estudio');btn.setAttribute('aria-pressed',String(view));
  if(xml){const v=ucStudyVector(xml,t,n,en()?'en':'es');if(v)img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(v)}};
  img.before(art);img.after(btn);btn.onclick=()=>{view=!view;flip()};flip();
