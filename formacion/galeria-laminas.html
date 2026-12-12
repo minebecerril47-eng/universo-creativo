@@ -345,10 +345,22 @@ body:has(#stage[open]){overflow:hidden}
 @media(max-width:1150px){#stageBar strong{display:none}}
 @media(max-width:850px){#stageBar #stageLang{order:0}#stageBar label,#stageBar input,#stageBar #stagePct{order:2}#stageBar #stageZoom{flex:1}#stageBar #stageExit{order:1}#stageBar #stageBack,#stageBar #stageNext{order:3}#stage #modelTools{gap:6px}#stage #modelTurn{min-width:95px}}
 @media(max-width:570px){#stageBar #stageLang{margin-right:auto}#stageBar label{width:100%;display:none}#stageBar #stageZoom{flex-basis:58%}#stageBar #stageBack,#stageBar #stageNext{flex:1 0 42%}#stage #modelTurn{flex-basis:50%}}
+</style><style>
+#exCopy.practicing #exSteps,#exCopy.practicing #exText,#exCopy.practicing #exActions,#exhibit #livePractice[hidden],#exhibit .nextTask[hidden],#liveBoard,#modelFrame.boardMode #modelTools,#modelFrame.boardMode #exArt{display:none}
+#modelFrame.boardMode #liveBoard{display:grid;place-items:center;background:radial-gradient(circle,#292756,#060c19 73%)}
+#liveBoard svg{width:min(96%,460px);max-height:58vh}
+#exhibit #practiceNow,#exhibit .nextTask{background:#ffda92;color:#11152a;font-weight:700;padding:12px 16px}
+#exhibit .taskTop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;color:#ffda92;font-size:13px;letter-spacing:.1em;gap:8px}
+#livePractice p{font-size:clamp(17px,1.4vw,22px);line-height:1.45}
+#livePractice .liveOptions{display:grid;gap:8px}
+#exhibit .liveOptions button{text-align:left;line-height:1.4;padding:12px 16px}
+#exhibit .liveOptions button:disabled[aria-pressed=true]{background:#bcebdc;color:#0b2429}
+#livePractice [role=status]:not(:empty){margin:14px 0;color:#ffda92}
+#stage #exCopy.practicing h2{font-size:clamp(22px,2.3vw,35px)}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
-</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><section id="exhibit" hidden aria-labelledby="exTitle"><div id="exBody"><div id="modelFrame"><div id="exArt"></div><div id="modelTools"><label for="modelTurn" id="modelLabel"></label><input type="range" id="modelTurn" min="-18" max="60" value="0" step="1"><button id="stageSpin"></button><button id="modelReset"></button></div></div><div id="exCopy"><small id="exTag"></small><h2 id="exTitle"></h2><div id="exSteps"></div><p id="exText" aria-live="polite"></p><div id="exActions"><button id="stageStart"></button><button id="exOpen"></button><button id="exSheet"></button></div></div></div><div id="exNav"><span id="exPrompt"></span><div id="exTabs"></div></div></section><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="stage" aria-labelledby="exTitle"><div id="stageBar"><strong id="stageBrand"></strong><div id="stageLang"><button id="stageES" lang="es-MX">Español</button><button id="stageEN" lang="en-US">English (US)</button></div><label id="stageZoomLabel" for="stageZoom"></label><input id="stageZoom" type="range" min="100" max="165" step="5" value="100"><span id="stagePct">100%</span><button id="stageBack"></button><button id="stageNext"></button><button id="stageExit"></button></div></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div id="reading"><button id="readStep"></button><button id="stopStep"></button><select id="stepVoice"></select><button id="guideToggle" aria-expanded="false" aria-controls="guidePanel"></button><small id="audioNote" role="status"></small></div><div id="guidePanel" hidden><small id="guideCount"></small><div id="guideLine" aria-live="polite" aria-atomic="true"></div><div id="guideButtons"><button id="guideBack"></button><button id="guidePlay"></button><button id="guideForward"></button></div></div><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
+</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><section id="exhibit" hidden aria-labelledby="exTitle"><div id="exBody"><div id="modelFrame"><div id="liveBoard" role="img"></div><div id="exArt"></div><div id="modelTools"><label for="modelTurn" id="modelLabel"></label><input type="range" id="modelTurn" min="-18" max="60" value="0" step="1"><button id="stageSpin"></button><button id="modelReset"></button></div></div><div id="exCopy"><small id="exTag"></small><h2 id="exTitle"></h2><div id="exSteps"></div><p id="exText" aria-live="polite"></p><div id="livePractice" hidden></div><div id="exActions"><button id="stageStart"></button><button id="practiceNow"></button><button id="exOpen"></button><button id="exSheet"></button></div></div></div><div id="exNav"><span id="exPrompt"></span><div id="exTabs"></div></div></section><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="stage" aria-labelledby="exTitle"><div id="stageBar"><strong id="stageBrand"></strong><div id="stageLang"><button id="stageES" lang="es-MX">Español</button><button id="stageEN" lang="en-US">English (US)</button></div><label id="stageZoomLabel" for="stageZoom"></label><input id="stageZoom" type="range" min="100" max="165" step="5" value="100"><span id="stagePct">100%</span><button id="stageBack"></button><button id="stageNext"></button><button id="stageExit"></button></div></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div id="reading"><button id="readStep"></button><button id="stopStep"></button><select id="stepVoice"></select><button id="guideToggle" aria-expanded="false" aria-controls="guidePanel"></button><small id="audioNote" role="status"></small></div><div id="guidePanel" hidden><small id="guideCount"></small><div id="guideLine" aria-live="polite" aria-atomic="true"></div><div id="guideButtons"><button id="guideBack"></button><button id="guidePlay"></button><button id="guideForward"></button></div></div><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><div class="viewer-tools"><button id="prevSheet"></button><button id="nextSheet"></button><button id="close" type="button"></button><button id="zoom" type="button" aria-pressed="false"></button><button id="orbit-toggle" type="button" aria-pressed="false"></button><button id="print-one" type="button"></button></div><div id="orbit-controls" hidden>
@@ -1221,7 +1233,7 @@ function stopSpin(){
  spinFrame=0;spinLabel();
 }
 function beginSpin(){
- if(spinFrame||!stage.open||document.hidden||stageBusy)return;
+ if($('modelFrame').classList.contains('boardMode')||spinFrame||!stage.open||document.hidden||stageBusy)return;
  const knob=$('modelTurn'),start=performance.now(),angle=Math.asin((Number(knob.value)-21)/39);
  function tick(now){
  if(!stage.open||document.hidden||$('tour').open||$('viewer').open){stopSpin();return}
@@ -1303,6 +1315,68 @@ function stageLabels(){
  $('stageBrand').textContent=tr('UNIVERSO CREATIVO','CREATIVE UNIVERSE');
 }
 let chosenExhibit='';
+let liveTask=null;
+function taskData(t,n,i,l){
+ const path=pathways[t+n];
+ if(path)return {ask:(l?'Which step is number ':'¿Cuál es el paso ')+pad(i+1)+(l?'? ':'? ')+path[i][2+l],choices:path.map(p=>p[l]),key:i,reason:path[i][l]+' · '+path[i][2+l]};
+ if(n===1){
+ const [key,name,q,a,b,why]=studios[t];
+ return {ask:q[l],choices:[a[l],b[l]],key,reason:why[l]};
+ }
+ const row=quick[allowed.indexOf(t)*10+n-2];
+ return {ask:row[l],choices:[row[2+l],row[4+l]],key:0,reason:row[6+l]};
+}
+function mountTask(n){
+ const box=$('livePractice'),launch=$('practiceNow'),parent=$('exCopy'),id=teacher+n;
+ if(liveTask?.id!==id)liveTask=null;
+ launch.textContent=tr('Practicar aquí','Practice here');
+ function renderTask(focus){
+ const task=liveTask;
+ parent.classList.toggle('practicing',!!task);box.hidden=!task;box.replaceChildren();
+ $('modelFrame').classList.toggle('boardMode',!!task&&id==='estrellita1');
+ $('liveBoard').replaceChildren();
+ if(!task)return;
+ const q=taskData(teacher,n,task.deck[task.step],Number(lang==='en'));
+ const won=task.pick===q.key;
+ if(id==='estrellita1'){
+ $('liveBoard').innerHTML=paperArt(teacher,n,won?1:0,3);
+ $('liveBoard').setAttribute('aria-label',tr('Tablero de cinco filas y cinco columnas. A en fila 5 columna 1. Semillas en 5,3 y 3,3 y 3,5. B en 1,5.','Five rows and five columns. A at row 5 column 1. Seeds at 5,3 and 3,3 and 3,5. B at 1,5.'));
+ }
+ const top=element('div',undefined,box);top.className='taskTop';
+ element('strong',tr('EJERCICIO ','EXERCISE ')+(task.step+1)+' / '+task.deck.length,top);
+ const close=element('button',tr('Volver a la lámina','Back to slide'),top);
+ close.onclick=()=>{liveTask=null;renderTask(false);launch.focus()};
+ const question=element('p',q.ask,box);question.tabIndex=-1;
+ const choices=element('div',undefined,box);choices.className='liveOptions';
+ const note=element('div',undefined,box);note.setAttribute('role','status');
+ const next=element('button',task.step+1===task.deck.length?tr('Terminar','Finish'):tr('Siguiente ejercicio →','Next exercise →'),box);
+ next.className='nextTask';next.hidden=!won;
+ next.onclick=()=>{if(task.step+1===task.deck.length){close.click();return}
+ task.step++;task.pick=null;task.order=shuffle([0,1,2,3]);renderTask(true)};
+ function feedback(){
+ const ok=task.pick===q.key;
+ note.textContent=task.pick===null?'':ok?tr('¡Correcto! ','Correct! ')+q.reason:tr('Inténtalo de nuevo. ','Try again. ')+(task.deck.length===1?q.reason:tr('Revisa el ejemplo del paso ','Review the example for step ')+pad(q.key+1)+'.');
+ next.hidden=!ok;
+ for(const [j,b] of Array.from(choices.children).entries()){
+ b.setAttribute('aria-pressed',String(task.order[j]===task.pick));b.disabled=ok;
+ }
+ if(ok&&id==='estrellita1')$('liveBoard').innerHTML=paperArt(teacher,n,1,3);
+ }
+ task.order.forEach((ans,j)=>{
+ const opt=element('button','ABCD'[j]+'　'+q.choices[ans],choices);
+ opt.onclick=()=>{task.pick=ans;feedback();if(ans===q.key)next.focus({preventScroll:true})}
+ });
+ feedback();if(focus)question.focus({preventScroll:true});
+ }
+ launch.onclick=()=>{
+ stopSpin();
+ const four=!!pathways[id];
+ liveTask={id,deck:four?shuffle([0,1,2,3]):[0],step:0,pick:null,order:shuffle(four?[0,1,2,3]:[0,1])};
+ renderTask(true)
+ };
+ renderTask(false)
+}
+
 function exhibit(){stageLabels();
  const items=cards();if(!items.length)return;
  const root=$('exhibit'),tabs=$('exTabs'),steps=$('exSteps'),start=(level-1)*7+1;
@@ -1335,7 +1409,7 @@ function exhibit(){stageLabels();
  phase=j;if(['chip','stack','disk','server','archive','chart','grid','calendar','branch','flow','tree','board'].includes(compositions[teacher][n-1].split(' ')[0]))drawModel();
  }
  rows.forEach((r,j)=>{const btn=element('button',r[0],steps);btn.onclick=()=>show(j)});
- show(0);
+ show(0);mountTask(n);
  $('exOpen').textContent=tr('Explorar en 3D →','Explore in 3D →');
  $('exOpen').onclick=()=>openTour(card,n);
  $('exSheet').textContent=tr('Ver lámina completa','View full illustration');
