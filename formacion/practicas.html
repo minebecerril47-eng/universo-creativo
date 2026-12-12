@@ -81,7 +81,7 @@ window.ucStore=(()=>{
 #uc-student{background:#09162b!important;border:1px solid #b89654;border-radius:15px;display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:14px 18px;margin:12px auto 20px;color:white!important;font:1rem/1.45 system-ui;scroll-margin-top:90px;overflow-wrap:anywhere}
 #uc-student strong,#uc-student a{color:#ffda91!important}#uc-student a{text-decoration:underline;text-underline-offset:4px}#uc-student p{margin:0;color:#fff!important;width:100%}#uc-student form,#uc-student .pick{display:flex;gap:10px;align-items:end;flex-wrap:wrap;max-width:100%;flex:1 1 330px}
 #uc-student label{flex:1 1 155px;min-width:0}#uc-student input,#uc-student select{box-sizing:border-box;display:block;color:white;background:#101f36;width:100%;max-width:100%;border:1px solid #8e9cb1;border-radius:8px;padding:10px;font:inherit;margin:4px 0 0}#uc-student button{background:#efce87;color:#081528;padding:11px;border:none;border-radius:8px;cursor:pointer;font:bold 1rem system-ui}#uc-student [hidden]{display:none!important}#uc-student #uc-warning{font-size:.88rem}#uc-student #uc-message:empty{display:none}@media print{#uc-student{display:none!important}}
-</style></head><body translate="no" class="notranslate">
+</style><link rel="stylesheet" href="optica.css?v=01"><script src="optica.js?v=01"></script></head><body translate="no" class="notranslate">
 <div class="module-language" role="group" aria-labelledby="module-language-label">
   <span id="module-language-label">Idioma del módulo</span>
   <button type="button" id="module-es" lang="es-MX" aria-pressed="true">Español</button>
@@ -245,6 +245,7 @@ function editorialPlate(image,parent,lines){
  const rule=el('div',undefined,art);rule.className='uc-rule';
  const spread=el('div',undefined,art);spread.className='uc-spread';
  const left=el('div',undefined,spread);const plate=currentModulePlate();if(plate){diagram([null,tr('Lámina bilingüe actualizada','Updated bilingual illustration'),plate],left);if(image){const fallback=new URL(image[2],new URL('../'+current,location.href)).href;const fig=left.querySelector('figure'),pic=fig?.querySelector('img'),anchor=fig?.querySelector('a');if(pic&&anchor&&fallback!==plate)pic.onerror=()=>{pic.onerror=()=>{pic.remove();anchor.textContent=tr('Abrir archivo de la lámina','Open illustration file')};pic.src=fallback;anchor.href=fallback}}}else if(image)diagram(image,left);else el('p',tr('Lámina original no disponible.','Original illustration unavailable.'),left);
+ if(window.ucStudyPanel)ucStudyPanel(left,teacher,Number(n),language);
  const right=el('section',undefined,spread);right.className='uc-case';
  const sections=[];let active=null;let fenced=false;for(const l of lines){if(/^\s*\x60\x60\x60/.test(l)){fenced=!fenced;continue}if(!fenced&&/^#{1,6}\s/.test(l)){active={h:plain(l),body:[],code:[]};sections.push(active);continue}if(active){if(fenced)active.code.push(l);else if(l.trim()&&!/^\s*(?:[|>]|!\[|---)/.test(l))active.body.push(plain(l));}}
  const examplePattern=language==='en'?/original (?:practice )?case|demonstration|worked example|case study/i:/caso original|demostraci[oó]n|ejemplo guiado|caso de estudio/i;
