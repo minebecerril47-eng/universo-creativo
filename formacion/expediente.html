@@ -69,10 +69,27 @@ $('fileUC').onchange=async e=>{
  render();txt('copyStatus',tr('Avance combinado. Recarga las clases que tengas abiertas.','Progress merged. Reload any open lessons.'));
  }catch{txt('copyStatus',tr('No se pudo importar. Revisa el archivo y el almacenamiento del navegador.','Import failed. Check the file and browser storage.'))}
 };
-const subjects=[['Soporte técnico','Technical Support'],['Escritura profesional','Professional Writing'],['Investigación y documentación','Research and Documentation'],['Emprendimiento','Entrepreneurship'],['Software y automatización','Software and Automation'],['Desarrollo de videojuegos','Game Development'],['Evaluación de proyectos','Project Assessment']];
-function showAward(){
- const ix=teachers.indexOf($('track').value);if(ix<0)return;
+const subjects=[['Soporte técnico','Technical Support'],['Escritura profesional','Professional Writing'],['Investigación y documentación','Research and Documentation'],['Emprendimiento','Entrepreneurship'],['Software y automatización','Software and Automation'],['Desarrollo de videojuegos','Game Development'],['Evaluación de proyectos','Project Assessment'],['UX/UI · Experiencia de usuario e interfaces digitales','UX/UI · User Experience and Digital Interfaces'],['Python · Programación y automatización','Python · Programming and Automation'],['Inteligencia artificial aplicada · Resumen, clasificación y verificación','Applied Artificial Intelligence · Summarization, Classification and Verification']];
+const tracks=[...teachers,'uxui','python','ia'],mentors=[...teachers,'ivonne','alejandro','genoveva'];
+const initialTrack=new URLSearchParams(location.search).get('track');
+let awardReviewed,awardAssessed;function showAward(){
+ const code=$('track').value,ix=tracks.indexOf(code);if(ix<0)return;
+const u=new URL(location.href);u.searchParams.set('track',code);history.replaceState(null,'',u);
  txt('subject',subjects[ix][language==='en'?1:0]);
+ if(ix>=7){
+ const ai=code==='ia';
+ txt('mentor',mentors[ix].toUpperCase()+ (ai?tr(' · Módulos 13 y 14 · Intermedio',' · Modules 13 and 14 · Intermediate'):tr(' · 3 niveles',' · 3 levels')));
+ let message;
+ if(ai){
+ const mods=['genoveva/13','genoveva/14'];
+ message=tr('Módulos revisados','Modules reviewed')+' '+mods.filter(k=>awardReviewed.has(k)).length+'/2 · '+tr('Con autoevaluación guardada','With saved self-assessment')+' '+mods.filter(k=>awardAssessed.has(k)).length+'/2.';
+ }else{
+ let ticks=0;for(const level of ['beginner','intermediate','advanced']){const a=read('uc_check_'+code+'_'+level,[]);if(Array.isArray(a))ticks+=a.slice(0,3).filter(v=>v===true).length}
+ message=tr('Criterios marcados por ti en los tres niveles','Self-check items marked across all three levels')+' '+ticks+'/9.';
+ }
+ txt('progressTrack',message+tr(' La muestra no acredita aprobación. La emisión requiere verificar tu identidad, las evaluaciones y el proyecto final.',' This sample does not certify completion. Issuance requires verification of identity, assessments and the final project.'));
+ return;
+}
  txt('mentor',teachers[ix].toUpperCase()+tr('  ·  21 módulos  ·  3 niveles','  ·  21 modules  ·  3 levels'));
  const counts=[$('track').selectedOptions[0].dataset.rev,$('track').selectedOptions[0].dataset.done];
  txt('progressTrack',tr('Módulos revisados','Modules reviewed')+' '+counts[0]+'/21 · '+tr('Con autoevaluación guardada','With saved self-assessment')+' '+counts[1]+'/21. '+tr('La emisión requiere verificar la identidad y aprobar las evaluaciones y el proyecto final. El registro local no emite diplomas.','Issuance requires identity verification and passing the assessments and final project. Local records cannot issue diplomas.'));
@@ -96,8 +113,8 @@ $('breakdown').replaceChildren(...teachers.map(t=>{
  }return d
 }));
 txt('report-notice',tr('Los datos son locales, modificables y no verificados por la academia. Los resultados de opción múltiple no sustituyen la revisión de proyectos, preguntas abiertas o identidad.','Data is local, editable and not verified by the academy. Multiple-choice results do not replace project, open-answer or identity review.'));txt('storage-notice',unavailable?tr('No se pudo leer todo el almacenamiento local. Los resultados pueden estar incompletos.','Some local storage could not be read. Results may be incomplete.'):'');txt('trackLabel',tr('Elige la especialidad de tu diploma','Choose your diploma subject'));txt('goName',tr('Editar nombre','Edit name'));txt('previewPrint',tr('Imprimir muestra o guardar PDF','Print sample or save PDF'));
-const selectedTrack=$('track').value||moduleId(originPath)?.split('/')[0]||'ivonne';
-$('track').replaceChildren(...teachers.map((t,i)=>{const option=new Option(t.toUpperCase()+' · '+subjects[i][language==='en'?1:0],t);option.dataset.rev=[...reviewed].filter(k=>k.startsWith(t+'/')).length;option.dataset.done=[...assessed].filter(k=>k.startsWith(t+'/')).length;return option}));$('track').value=selectedTrack;showAward();txt('specimen',tr('MUESTRA · SIN VALIDEZ','SAMPLE · NOT VALID'));txt('diploma-title',tr('Diploma','Diploma'));txt('diploma-to',tr('Preparado para','Prepared for'));txt('diploma-copy',tr('Programa de formación independiente · Proyecto final y evaluación individual','Independent learning program · Final project and individual assessment'));txt('signature',tr('Directora y Fundadora','Director and Founder'));txt('diploma-notice',tr('No acredita estudios, aprobación ni certificación. No es un diploma emitido y no tiene folio de validación.','Does not certify studies, completion or qualifications. Not an issued diploma and has no validation number.'));updateName();}
+awardReviewed=reviewed;awardAssessed=assessed;const selectedTrack=$('track').value||(tracks.includes(initialTrack)?initialTrack:null)||moduleId(originPath)?.split('/')[0]||'ivonne';
+$('track').replaceChildren(...tracks.map((t,i)=>{const option=new Option(mentors[i].toUpperCase()+' · '+subjects[i][language==='en'?1:0],t);option.dataset.rev=[...reviewed].filter(k=>k.startsWith(t+'/')).length;option.dataset.done=[...assessed].filter(k=>k.startsWith(t+'/')).length;return option}));$('track').value=selectedTrack;showAward();txt('specimen',tr('MUESTRA · SIN VALIDEZ','SAMPLE · NOT VALID'));txt('diploma-title',tr('Diploma','Diploma'));txt('diploma-to',tr('Preparado para','Prepared for'));txt('diploma-copy',tr('Programa de formación independiente · Proyecto final y evaluación individual','Independent learning program · Final project and individual assessment'));txt('signature',tr('Directora y Fundadora','Director and Founder'));txt('diploma-notice',tr('No acredita estudios, aprobación ni certificación. No es un diploma emitido y no tiene folio de validación.','Does not certify studies, completion or qualifications. Not an issued diploma and has no validation number.'));updateName();}
 function updateName(){const name=$('name').value.trim();txt('report-name',tr('Nombre declarado: ','Self-reported name: ')+(name||tr('No indicado','Not provided')));txt('recipient',name||tr('NOMBRE DEL ESTUDIANTE','LEARNER NAME'))}
 $('clear-record').onclick=()=>{if(!window.confirm(tr('¿Borrar de forma permanente el avance y las autoevaluaciones de este navegador?','Permanently clear progress and self-assessments from this browser?')))return;try{for(const key of ['uc_reviewed_modules_v1','uc_self_assessment_v1'])localStorage.removeItem(key);$('name').value='';unavailable=false;render();txt('clear-status',tr('Se borraron el avance y las autoevaluaciones locales.','Local progress and self-assessments were cleared.'));}catch(e){unavailable=false;render();txt('clear-status',tr('No se pudo completar el borrado. Revisa los datos del sitio en la configuración del navegador.','Clearing could not be completed. Check site data in your browser settings.'));}};$('name').addEventListener('input',updateName);$('lang').onchange=()=>{language=$('lang').value;try{localStorage.setItem('uc_language',language)}catch{}const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);render()};function printMode(mode){document.body.dataset.print=mode;window.print()}$('print-report').onclick=()=>printMode('report');$('print-diploma').onclick=()=>printMode('diploma');window.addEventListener('afterprint',()=>delete document.body.dataset.print);render();
 </script></body></html>
