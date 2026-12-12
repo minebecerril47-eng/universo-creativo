@@ -51,6 +51,14 @@ window.ucStore=(()=>{
  draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  if(!manager)return;
  addEventListener('uc-record-reset',draw);
+ addEventListener('storage',e=>{if(!ok||!e.key||selected().id!==user.id)return;const prefix=user.id?'uc.student:'+user.id+':':'';
+ if(!e.key.startsWith(prefix))return;
+ const item=e.key.slice(prefix.length);
+ if(item==='uc_recent_module'||item==='uc_self_assessment_v1'||item==='uc_reviewed_modules_v1'||item.startsWith('uc_check_')){
+ const currentPick=el('uc-pick').value;
+ if(item!=='uc_recent_module')render();draw();if([...el('uc-pick').options].some(o=>o.value===currentPick))el('uc-pick').value=currentPick;
+ }
+ });
  const fail=()=>el('uc-message').textContent=t('No se pudo guardar el cambio. Revisa el almacenamiento del navegador.','Could not save changes. Check browser storage.');
  function activate(id){try{if(id&&!list().some(x=>x.id===id))throw Error();localStorage.setItem(activeKey,id);location.replace(location.pathname+location.search+'#uc-student');location.reload()}catch{fail()}}
  el('uc-switch').onclick=()=>{if(el('uc-pick').value!==user.id)activate(el('uc-pick').value)};
