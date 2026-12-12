@@ -1,4 +1,4 @@
-<!doctype html><html lang="es-MX" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ESCORZALUZ · Universo Creativo</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#38206f,#106998,#167c79);color:white;font:16px system-ui;min-height:100vh}main{max-width:1000px;margin:auto;padding:20px}h1{font-size:clamp(30px,6vw,58px);color:#fff3b6;margin:10px 0}button,a,select{font:inherit;color:white}button,select{background:#383889;border:1px solid #9beeff;border-radius:12px;padding:12px;cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ffdf72}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}.panel{background:#172958;border:1px solid #6ee2eb;border-radius:16px;padding:16px;margin:12px 0}canvas{width:100%;height:auto;display:block;border:2px solid #a0efff;border-radius:18px;background:#427abd}.pad{display:grid;grid-template-columns:repeat(3,65px);gap:6px;justify-content:center;margin:12px}.pad button{font-size:22px;touch-action:manipulation}footer{font-size:13px;line-height:1.6}a{color:#c4faff}body{background:radial-gradient(ellipse at top,#142038,#050811 70%);color:#fafafa;font:16px/1.55 system-ui;margin:0}main{padding:clamp(10px,3vw,30px);max-width:1060px;margin:auto}small,footer{color:#dac59f}small{letter-spacing:.16em;font-size:11px}h1{font:500 clamp(26px,6vw,64px) Georgia;letter-spacing:.12em;margin:18px 0 0;color:#ffdf9e}#intro{margin:2px 0 20px}button,select,.panel,canvas,section{background:#0a1222;border:1px solid #856c41;border-radius:5px}button,select{color:white;font:inherit;padding:9px 13px;cursor:pointer}button:hover,button:active{background:#38425a;border-color:#ffe2a8}#score,a,h2,#status{color:#ffda91}#score{font-variant-numeric:tabular-nums}#status{text-align:center}footer{margin-top:25px}section{padding:20px}a:hover{color:white}</style></head><body><main><div class="row"><small>MINERVA B. ESCORZA · UNIVERSO CREATIVO / GAME LAB</small><label><span id="languageLabel">Idioma</span> <select id="lang" translate="no"><option value="es" lang="es">Español</option><option value="en" lang="en-US">English (US)</option></select></label></div><h1 id="title">ESCORZALUZ</h1><p id="intro">Explora las islas de luz con tu leoncito, reúne cristales y activa el portal.</p><div class="row panel"><label><span id="levelLabel">Nivel</span> <select id="level"><option value="0">Principiante</option><option value="1">Intermedio</option><option value="2">Avanzado</option></select></label><strong id="score">0 / 30</strong><button id="restart">Reiniciar</button></div><canvas id="game" width="960" height="600" aria-label="Tablero isométrico de ESCORZALUZ"></canvas><div class="pad"><span></span><button data-d="0,-1" aria-label="Arriba / Up">↑</button><span></span><button data-d="-1,0" aria-label="Izquierda / Left">←</button><button data-d="0,1" aria-label="Abajo / Down">↓</button><button data-d="1,0" aria-label="Derecha / Right">→</button></div><p class="panel" id="status" role="status" aria-live="polite"></p><section class="panel"><h2 id="learn">Aprende a crear tu propio juego</h2><p id="instructions">Usa las flechas o los botones. Cada cristal vale 10 puntos. Las rocas bloquean el paso. Entra al portal cuando hayas reunido todos los cristales.</p><a href="tutorial.html" id="tutorial">Tutorial bilingüe y código explicado</a> · <a href="../index.html" id="back">Volver a Universo Creativo</a></section><footer id="rights">© 2026 Minerva B. Escorza · Universo Creativo. Todos los derechos reservados. ESCORZALUZ: ejemplo educativo original. Uso para aprendizaje; no se autoriza redistribuir ni comercializar esta edición sin permiso de los titulares de los derechos. Crea tus propios personajes, mundos y reglas.</footer></main><script>
+<!doctype html><html lang="es-MX" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ESCORZALUZ · Universo Creativo</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#38206f,#106998,#167c79);color:white;font:16px system-ui;min-height:100vh}main{max-width:1000px;margin:auto;padding:20px}h1{font-size:clamp(30px,6vw,58px);color:#fff3b6;margin:10px 0}button,a,select{font:inherit;color:white}button,select{background:#383889;border:1px solid #9beeff;border-radius:12px;padding:12px;cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ffdf72}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}.panel{background:#172958;border:1px solid #6ee2eb;border-radius:16px;padding:16px;margin:12px 0}canvas{width:100%;height:auto;display:block;border:2px solid #a0efff;border-radius:18px;background:#427abd}.pad{display:grid;grid-template-columns:repeat(3,65px);gap:6px;justify-content:center;margin:12px}.pad button{font-size:22px;touch-action:manipulation}footer{font-size:13px;line-height:1.6}a{color:#c4faff}body{background:radial-gradient(ellipse at top,#142038,#050811 70%);color:#fafafa;font:16px/1.55 system-ui;margin:0}main{padding:clamp(10px,3vw,30px);max-width:1060px;margin:auto}small,footer{color:#dac59f}small{letter-spacing:.16em;font-size:11px}h1{font:500 clamp(26px,6vw,64px) Georgia;letter-spacing:.12em;margin:18px 0 0;color:#ffdf9e}#intro{margin:2px 0 20px}button,select,.panel,canvas,section{background:#0a1222;border:1px solid #856c41;border-radius:5px}button,select{color:white;font:inherit;padding:9px 13px;cursor:pointer}button:hover,button:active{background:#38425a;border-color:#ffe2a8}#score,a,h2,#status{color:#ffda91}#score{font-variant-numeric:tabular-nums}#status{text-align:center}footer{margin-top:25px}section{padding:20px}a:hover{color:white}</style></head><body><main><div class="row"><small>MINERVA B. ESCORZA · UNIVERSO CREATIVO / GAME LAB</small><label><span id="languageLabel">Idioma</span> <select id="lang" translate="no"><option value="es" lang="es">Español</option><option value="en" lang="en-US">English (US)</option></select></label></div><h1 id="title">ESCORZALUZ</h1><p id="intro">Guía al vikingo y a su leoncito por las islas de luz, reúne cristales y activa el portal.</p><div class="row panel"><label><span id="levelLabel">Nivel</span> <select id="level"><option value="0">Principiante</option><option value="1">Intermedio</option><option value="2">Avanzado</option></select></label><strong id="score">0 / 30</strong><button id="restart">Reiniciar</button></div><canvas id="game" width="960" height="600" aria-label="Tablero isométrico de ESCORZALUZ"></canvas><div class="pad"><span></span><button data-d="0,-1" aria-label="Arriba / Up">↑</button><span></span><button data-d="-1,0" aria-label="Izquierda / Left">←</button><button data-d="0,1" aria-label="Abajo / Down">↓</button><button data-d="1,0" aria-label="Derecha / Right">→</button></div><p class="panel" id="status" role="status" aria-live="polite"></p><section class="panel"><h2 id="learn">Aprende a crear tu propio juego</h2><p id="instructions">Usa las flechas o los botones. Cada cristal vale 10 puntos. Las rocas bloquean el paso. Entra al portal cuando hayas reunido todos los cristales.</p><a href="tutorial.html" id="tutorial">Tutorial bilingüe y código explicado</a> · <a href="../index.html" id="back">Volver a Universo Creativo</a></section><footer id="rights">© 2026 Minerva B. Escorza · Universo Creativo. Todos los derechos reservados. ESCORZALUZ: ejemplo educativo original. Uso para aprendizaje; no se autoriza redistribuir ni comercializar esta edición sin permiso de los titulares de los derechos. Crea tus propios personajes, mundos y reglas.</footer></main><script>
 'use strict';
 const $=id=>document.getElementById(id),c=$('game'),g=c.getContext('2d');
 const levels=[{n:5, gems:[[1,1],[3,0],[2,4]],walls:[[2,1],[2,2],[3,3]]},{n:7,gems:[[0,3],[2,0],[3,4],[5,1],[5,6]],walls:[[1,1],[1,2],[1,3],[3,1],[3,2],[4,4],[4,5],[2,5]]},{n:9,gems:[[0,4],[2,0],[2,7],[4,2],[5,5],[7,1],[7,8]],walls:[[1,1],[1,2],[1,3],[1,4],[3,3],[3,4],[3,5],[4,6],[5,6],[6,6],[6,2],[6,3],[7,4]]}];
@@ -37,11 +37,55 @@ function landscape(){
  for(let i=0;i<15000;i++) {g.fillStyle='#ffffff09';g.fillRect(rnd()*960,rnd()*600,1,1)}
  backdrop.width=c.width;backdrop.height=c.height;backdrop.getContext('2d').drawImage(c,0,0);scene=level
 }
+function drawViking(X,Y,t){
+ const scale=[1.12,.96,.84][level];
+ const stride=Math.hypot(display.x-p.x,display.y-p.y)>.018?Math.sin(t/48)*3:0;
+ g.save();g.translate(X,Y);g.scale(scale,scale);
+ const steel=gradient(-13,0,13,0,'#252635','#b1bac3','#f5e5ca','#596374','#242736');
+ const brass=gradient(-11,0,12,0,'#70350e','#ffdf8c','#b87731','#fff1ae','#754218');
+ const hide=gradient(-12,0,12,0,'#2a1715','#844728','#361d17');
+ ellipse(0,2,19,5,'#01030b99');
+ let wind=3*Math.sin(t/520);
+ poly([[-14,-50],[13,-50],[17+wind,-6],[0,-10],[-21+wind,-4]],gradient(-19,0,18,0,'#571324','#bb282d','#450b1b','#971627'),'#cf8240');
+ for(let i of [-1,1]){
+   g.save();g.translate(i*7,-Math.max(0,stride*i));
+   ellipse(0,-17,5.5,12,'#33313a');
+   g.fillStyle='#452722';g.fillRect(-5,-15,10,15);
+   ellipse(i,-1,6,3,'#201618');ellipse(0,-14,5.6,2,'#aa7840');ellipse(0,-7,5,1,'#91653b');g.restore()
+ }
+ g.translate(0,-Math.abs(stride)*.6);
+ poly([[-15,-47],[14,-47],[10,-30],[14,-18],[0,-16],[-14,-18],[-10,-30]],hide,'#b8884d');
+ for(let y=-45;y<-30;y+=4)for(let i=-2;i<=2;i++)ellipse(i*4,y,2.1,2,steel);
+ g.fillStyle='#30191a';g.fillRect(-12,-30,24,5);g.fillStyle=brass;g.fillRect(-4,-30,8,5);
+ for(let i of [-1,1]){
+   ellipse(i*15,-37,5,12,hide);ellipse(i*16,-29,4,6,steel);ellipse(i*16,-24,3.6,4,'#623622');
+   ellipse(i*12,-48,8,6,steel);
+   for(let k=0;k<7;k++)ellipse(i*(6+k*1.8),-49+Math.sin(k*4),2.4,4-k*.22,k%2?'#786555':'#b7a68a')
+ }
+ ellipse(0,-56,10,12,'#76361c');ellipse(0,-56,8.5,9,'#da925c');
+ for(let i of [-1,1]){
+   poly([[i,-57],[8*i,-59],[6*i,-55],[2*i,-55]],'#3c2119');
+   ellipse(4*i,-55.8,1,.6,'#fff1cd');
+   poly([[i*9,-56],[i*10,-46],[i*3,-36],[0,-39],[0,-50]],i<0?'#ae5422':'#743316');
+   poly([[0,-52],[i*5,-52],[i*9,-47],[i*2,-49]],'#e39846');
+   poly([[i*6,-47],[i*3,-39],[i*4,-46]],'#e09a51')
+ }
+ g.save();g.beginPath();g.rect(-12,-73,24,13);g.clip();ellipse(0,-61,11,10,steel);g.restore();g.fillStyle=brass;g.fillRect(-12,-62,24,3);
+ poly([[-1,-71],[1,-71],[1.6,-53],[0,-52],[-1.6,-53]],brass);
+ for(let i of [-1,1])poly([[9*i,-66],[15*i,-68],[19*i,-75],[19*i,-68],[16*i,-63],[11*i,-61]],gradient(0,-75,0,-61,'#ffefc3','#b38146','#4e3021'));
+ g.translate(-16,-31);
+ ellipse(0,0,14,14,gradient(-12,-10,12,10,'#fff2be','#925124','#ffcb65'));
+ ellipse(0,0,12,12,'#182338');ring(0,0,10,10,'#b98541');
+ for(let i=0;i<8;i++)ellipse(11*Math.cos(i*Math.PI/4),11*Math.sin(i*Math.PI/4),.8,.8,'#ffe2a0');
+ poly([[-7,-5],[-3,-5],[0,-8],[3,-5],[7,-5],[6,2],[0,8],[-6,2]],gradient(-6,0,6,0,'#a75a1c','#ffdf89','#ab6c23'));
+ for(let i of [-1,1])ellipse(i*2.7,-1.5,1.3,.8,'#251811');
+ poly([[-2,1],[2,1],[0,3]],'#251811');g.restore();
+}
 function drawCub(x,y,t){
  const walking=Math.hypot(p.x-display.x,p.y-display.y)>.018;
  const stride=walking?Math.sin(t/48)*2.7:0;
- const size=n===9 ? 1.24 : n===7 ? 1.52 : 1.85;
- g.save();g.translate(x+15+16*size,y+12*size);g.scale(size,size);
+ const size=[.92,.79,.69][level];
+ g.save();g.translate(x+33*size,y+4*size);g.scale(size,size);
  halo(0,-13,24,'#ffd67855');
  ellipse(1,0,15,4,'#05050ab0');
  const fur=gradient(-5,-23,8,-3,'#ffe2a0','#d69648','#925124');
@@ -115,13 +159,7 @@ function draw(t){
  }
  g.restore()
  }
- let [X,Y]=pos(display.x,display.y);g.save();g.translate(X,Y);
- ellipse(0,3,21,7,'#000b');let wind=4*Math.sin(t/550);
- poly([[-10,-38],[9,-38],[18+wind,0],[3,5],[-8,0],[-21+wind,3]],gradient(-18,0,17,0,'#570e25','#dc3b37','#621227','#aa2127','#290c1c'),'#e3ad65');
- poly([[-14,-35],[0,-43],[14,-35],[7,-22],[0,-14],[-8,-22]],gradient(-13,0,14,0,'#916334','#fff4cb','#74451c','#efbd68','#613613'));
- poly([[-10,-43],[-7,-55],[0,-60],[8,-55],[10,-43],[0,-34]],gradient(-9,0,10,0,'#465267','#f8e7be','#7e775e','#141826'),'#ffdd99');
- poly([[-8,-48],[0,-46],[8,-48],[0,-37]],'#070c17');ellipse(0,-45,5,1,'#fcdf91');g.restore();
- drawCub(X,Y,t);
+ let [X,Y]=pos(display.x,display.y);drawViking(X,Y,t);drawCub(X,Y,t);
  if(won){g.fillStyle='#18265bdc';g.fillRect(180,220,600,140);g.textAlign='center';g.fillStyle='#fff5ae';g.font='bold 40px system-ui';g.fillText(en?'VICTORY!':'¡VICTORIA!',480,300);g.font='20px system-ui';g.fillText(en?'Choose another level or restart':'Elige otro nivel o reinicia',480,332)}requestAnimationFrame(draw)}
 document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(document.activeElement.tagName))return;let d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(d){e.preventDefault();move(...d)}});document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>move(...b.dataset.d.split(',').map(Number))));$('restart').onclick=reset;$('level').onchange=reset;function applyLanguage(){
 en=$('lang').value==='en';
@@ -129,7 +167,7 @@ document.documentElement.lang=en?'en-US':'es-MX';
 $('languageLabel').textContent=en?'Language':'Idioma';
 c.setAttribute('aria-label',en?'ESCORZALUZ isometric board':'Tablero isométrico de ESCORZALUZ');
 document.querySelectorAll('[data-d]').forEach((b,i)=>b.setAttribute('aria-label',(en?['Up','Left','Down','Right']:['Arriba','Izquierda','Abajo','Derecha'])[i]));
-let strings={title:['ESCORZALUZ','ESCORZALUZ'],intro:['Explora las islas de luz con tu leoncito, reúne cristales y activa el portal.','Explore the islands of light with your lion cub, collect crystals and activate the portal.'],levelLabel:['Nivel','Level'],restart:['Reiniciar','Restart'],learn:['Aprende a crear tu propio juego','Learn to create your own game'],instructions:['Usa las flechas o los botones. Cada cristal vale 10 puntos. Las rocas bloquean el paso. Entra al portal cuando hayas reunido todos los cristales.','Use the arrow keys or buttons. Each crystal is worth 10 points. Rocks block movement. Enter the portal after collecting all crystals.'],tutorial:['Tutorial bilingüe y código explicado','Bilingual tutorial and explained code'],back:['Volver a Universo Creativo','Back to Universo Creativo'],rights:['© 2026 Minerva B. Escorza · Universo Creativo. Todos los derechos reservados. Ejemplo educativo original. No se autoriza redistribuir ni comercializar esta edición sin permiso de los titulares. Crea tus propios personajes, mundos y reglas.','© 2026 Minerva B. Escorza · Universo Creativo. All rights reserved. Original educational example. Redistribution or commercialization of this edition requires rights holders’ permission. Create your own characters, worlds and rules.']};for(let id in strings)$(id).textContent=strings[id][+en];[...$('level').options].forEach((o,i)=>o.textContent=(en?['Beginner','Intermediate','Advanced']:['Principiante','Intermedio','Avanzado'])[i]);refresh();say(...lastStatus)}
+let strings={title:['ESCORZALUZ','ESCORZALUZ'],intro:['Guía al vikingo y a su leoncito por las islas de luz, reúne cristales y activa el portal.','Guide the Viking and his lion cub across the islands of light, collect crystals and activate the portal.'],levelLabel:['Nivel','Level'],restart:['Reiniciar','Restart'],learn:['Aprende a crear tu propio juego','Learn to create your own game'],instructions:['Usa las flechas o los botones. Cada cristal vale 10 puntos. Las rocas bloquean el paso. Entra al portal cuando hayas reunido todos los cristales.','Use the arrow keys or buttons. Each crystal is worth 10 points. Rocks block movement. Enter the portal after collecting all crystals.'],tutorial:['Tutorial bilingüe y código explicado','Bilingual tutorial and explained code'],back:['Volver a Universo Creativo','Back to Universo Creativo'],rights:['© 2026 Minerva B. Escorza · Universo Creativo. Todos los derechos reservados. Ejemplo educativo original. No se autoriza redistribuir ni comercializar esta edición sin permiso de los titulares. Crea tus propios personajes, mundos y reglas.','© 2026 Minerva B. Escorza · Universo Creativo. All rights reserved. Original educational example. Redistribution or commercialization of this edition requires rights holders’ permission. Create your own characters, worlds and rules.']};for(let id in strings)$(id).textContent=strings[id][+en];[...$('level').options].forEach((o,i)=>o.textContent=(en?['Beginner','Intermediate','Advanced']:['Principiante','Intermedio','Avanzado'])[i]);refresh();say(...lastStatus)}
 $('lang').onchange=()=>{applyLanguage();try{sessionStorage.setItem('escorzaLocale',$('lang').value)}catch{}};
 try{if(sessionStorage.getItem('escorzaLocale')==='en')$('lang').value='en'}catch{}
 reset();applyLanguage();requestAnimationFrame(draw);
