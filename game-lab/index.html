@@ -40,8 +40,9 @@ function landscape(){
 function drawCub(x,y,t){
  const walking=Math.hypot(p.x-display.x,p.y-display.y)>.018;
  const stride=walking?Math.sin(t/48)*2.7:0;
- const size=n===9?.81:n===7?.95:1.12;
- g.save();g.translate(x+27*size,y+9);g.scale(size,size);
+ const size=n===9 ? 1.24 : n===7 ? 1.52 : 1.85;
+ g.save();g.translate(x+15+16*size,y+12*size);g.scale(size,size);
+ halo(0,-13,24,'#ffd67855');
  ellipse(1,0,15,4,'#05050ab0');
  const fur=gradient(-5,-23,8,-3,'#ffe2a0','#d69648','#925124');
  function curve(points,color,width){
