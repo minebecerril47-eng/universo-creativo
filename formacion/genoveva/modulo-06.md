@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos citas y referencias. Una cita permite identificar el origen de una afirmación. Registra autor u organización, título, fecha, URL y fecha de consulta cuando corresponda. Distingue paráfrasis de cita textual y respeta derechos de autor. Revisemos este ejemplo: Un texto académico explica un concepto con palabras propias, pero todavía necesita citar la fuente que fundamenta la explicación. Inventar un enlace no satisface el requisito. Ahora realiza el taller: Redacta tres párrafos con fuentes realmente consultadas. Añade referencias y comprueba que cada una respalde la afirmación asociada. Marca datos bibliográficos desconocidos. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Coloca una afirmación junto al párrafo de la fuente que la respalda. Si tu texto dice «siempre» y la fuente solo describe una ocasión, reduce el alcance de tu frase. Después verifica que otra persona pueda llegar al mismo fragmento desde tu referencia.
+
 # American English
 ## Foundations
 A citation identifies the origin of a claim. Record author or organization, title, date, URL, and access date where relevant. Distinguish paraphrase from quotation and respect copyright.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study citations and references. A citation identifies the origin of a claim. Record author or organization, title, date, URL, and access date where relevant. Distinguish paraphrase from quotation and respect copyright. Consider this example: An academic text explains a concept in original wording but still needs to cite its supporting source. Inventing a link does not meet the requirement. Now complete the workshop: Write three paragraphs using sources actually consulted. Add references and check that each supports its associated claim. Mark unknown bibliographic details. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+Place a claim beside the source paragraph supporting it. If you wrote “always” and the source describes one occasion, narrow your wording. Then check whether another person can reach the same passage from your reference.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

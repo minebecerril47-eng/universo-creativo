@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos revisión de documentación. Una guía reproducible identifica requisitos, entorno, pasos, resultados y manejo de errores. Revisa la precisión por separado de la apariencia. Analicemos el caso: Una guía indica abrir un archivo sin especificar nombre ni ubicación. El criterio de reproducibilidad queda pendiente hasta corregir y probar el paso. Pausa para hacer el taller: Redacta una guía ficticia de cinco pasos para crear un archivo de texto. Omite deliberadamente un requisito en una copia. Revisa ambas versiones con seis criterios y registra qué observaciones provienen de inspección y cuáles de ejecución. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+En la copia incompleta de la guía, omite la carpeta de destino. Intenta localizar el archivo al terminar el quinto paso. Ahora añade la ubicación exacta y repite el recorrido. Registra en qué momento la nueva instrucción evita una duda.
+
 # American English
 ## Foundations and objective
 A reproducible guide identifies prerequisites, environment, steps, outcomes, and error handling. Review accuracy separately from appearance.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover documentation review. A reproducible guide identifies prerequisites, environment, steps, outcomes, and error handling. Review accuracy separately from appearance. Consider the case: A guide says to open a file without specifying its name or location. Reproducibility remains pending until the step is corrected and tested. Pause to complete the workshop: Write a fictional five-step guide to creating a text file. Deliberately omit one prerequisite in a copy. Review both versions using six criteria and record which observations come from inspection and which from execution. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+In the incomplete guide, omit the destination folder. Try locating the file after step five. Now add the exact location and repeat the process. Record where the new instruction resolves uncertainty.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

@@ -119,7 +119,11 @@ Entrega un manual bilingüe de 2–4 páginas para una tarea digital de bajo rie
 Rúbrica: audiencia y alcance 15; claridad y secuencia 25; exactitud y validación 25; accesibilidad 15; versiones 10; presentación bilingüe 10. Total 100. POLO: identifica una fortaleza, dos mejoras concretas y solicita una nueva prueba de los pasos corregidos.
 
 ## 8. Guion original de Sara
-«Bienvenidos. Hoy vamos a convertir una explicación informal en una guía profesional. Imagina que alguien llega a tu equipo mañana y necesita completar una tarea sin preguntarte nada. ¿Qué información le falta? Primero definimos quién lee y qué debe conseguir. Después escribimos requisitos, acciones y resultados. Observa el ejemplo de Biblioteca Aurora: no basta con exportar un archivo; también debemos comprobar su contenido. Ahora mira el diagrama: si la prueba falla, regresamos a corregir. El diseño no es decoración: facilita encontrar la información correcta. En tu proyecto crearás un procedimiento bilingüe, un caso de error y un registro de cambios. POLO revisará tus decisiones. Recuerda: una instrucción es profesional cuando otra persona puede seguirla y comprobar su resultado».
+«Bienvenidos. Hoy vamos a convertir una explicación informal en una guía profesional. Imagina que alguien llega a tu equipo mañana y necesita completar una tarea sin preguntarte nada. ¿Qué información le falta? Primero definimos quién lee y qué debe conseguir. Después escribimos requisitos, acciones y resultados. Observa el ejemplo de Biblioteca Aurora: no basta con exportar un archivo; también debemos comprobar su contenido. Ahora mira el diagrama: si la prueba falla, regresamos a corregir. El diseño no es decoración: facilita encontrar la información correcta. En tu proyecto crearás un procedimiento bilingüe, un caso de error y un registro de cambios. Con los criterios de Polo, revisa tus decisiones. Recuerda: una instrucción es profesional cuando otra persona puede seguirla y comprobar su resultado».
+
+**Demostración para la actividad**
+
+Abro el archivo CSV en la carpeta de destino. ¿Veo los encabezados esperados y el mismo número de registros que en el inventario de prueba? Si solo veo el título, anoto el filtro utilizado y vuelvo a exportar la selección correcta.
 
 ---
 
@@ -236,7 +240,11 @@ Deliver a bilingual two-to-four-page manual for a low-risk digital task, with a 
 Rubric: audience and scope 15; clarity and sequence 25; accuracy and validation 25; accessibility 15; versioning 10; bilingual presentation 10. Total 100. POLO: identify one strength and two actionable improvements; request a retest of corrected steps.
 
 ## 8. Original teaching script — Sara
-“Welcome. Today we will turn an informal explanation into a professional guide. Imagine someone joins your team tomorrow and must complete a task without asking you anything. What information is missing? First, define who will read and what they need to achieve. Next, write prerequisites, actions, and expected outcomes. Look at our Aurora Library example: exporting a file is not enough; we also need to verify its contents. Our diagram shows that a failed test means we return to revision. Design is not decoration: it helps readers find the right information. Your project will include a bilingual procedure, an error case, and a change log. POLO will review your decisions. Remember: an instruction is professional when someone else can follow it and verify the result.”
+“Welcome. Today we will turn an informal explanation into a professional guide. Imagine someone joins your team tomorrow and must complete a task without asking you anything. What information is missing? First, define who will read and what they need to achieve. Next, write prerequisites, actions, and expected outcomes. Look at our Aurora Library example: exporting a file is not enough; we also need to verify its contents. Our diagram shows that a failed test means we return to revision. Design is not decoration: it helps readers find the right information. Your project will include a bilingual procedure, an error case, and a change log. Use Polo’s criteria to review your decisions. Remember: an instruction is professional when someone else can follow it and verify the result.”
+
+**Activity demonstration**
+
+I open the CSV in the destination folder. Do the headers match, and is the record count the same as in the test inventory? If I see only a heading, I record the filter and export the correct selection again.
 
 ## Recursos / Resources
 - Google Technical Writing: https://developers.google.com/tech-writing

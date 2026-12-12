@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos trazabilidad de requisitos. Una matriz vincula cada requisito con entregable, prueba, evidencia, versión y estado. Permite detectar requisitos sin implementación o pruebas sin propósito. Actualiza la matriz tras cambios y conserva el historial autorizado. Analicemos el caso: Un proyecto ficticio exige búsqueda, registro y exportación. Dos funciones se prueban, pero exportación solo figura en el diseño. La matriz conserva ese requisito como pendiente. Pausa para hacer el taller: Crea seis requisitos numerados, asigna pruebas y evidencias a cada uno, y marca uno no implementado y otro no probado. Calcula cobertura de pruebas ejecutadas si cuatro de seis se verificaron: 66.67%. Explica qué significa el porcentaje. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Busca la fila de exportación. Una imagen del diseño explica lo que se pretende construir. Para demostrar funcionamiento necesitamos el archivo obtenido en una prueba. Distingue una función todavía sin implementar de otra ya disponible que nadie ha probado.
+
 # American English
 ## Foundations and objective
 A matrix links each requirement to deliverable, test, evidence, version, and status. It reveals requirements without implementation or tests without purpose. Update it after changes and retain authorized history.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover requirements traceability. A matrix links each requirement to deliverable, test, evidence, version, and status. It reveals requirements without implementation or tests without purpose. Update it after changes and retain authorized history. Consider the case: A fictional project requires search, logging, and export. Two features are tested, but export appears only in the design. The matrix retains that requirement as pending. Pause to complete the workshop: Create six numbered requirements, assign tests and evidence to each, and mark one unimplemented and another untested. Calculate executed-test coverage if four of six were verified: 66.67%. Explain the meaning of the percentage. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+Find the export row. A design image illustrates the intended feature. To demonstrate it works, we need the file produced by a test. Distinguish a feature still awaiting implementation from an available feature nobody has tested.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

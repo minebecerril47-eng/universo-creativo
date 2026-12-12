@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos accesibilidad y experiencia de usuario. Revisa alternativas textuales, jerarquía de encabezados, etiquetas, navegación por teclado, foco visible y contraste. Las verificaciones parciales no constituyen certificación de accesibilidad. Consulta criterios oficiales antes de declarar conformidad. Analicemos el caso: Una pantalla ficticia muestra campos sin etiqueta y distingue errores únicamente por color. Un usuario puede no identificar el problema. Propón etiquetas y mensajes de texto que no dependan solo del color. Pausa para hacer el taller: Inspecciona una página local propia. Navega usando Tab y Shift+Tab, verifica foco y etiquetas, y revisa si los errores contienen texto. Documenta cada comprobación y las tecnologías que no probaste. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Recorre los campos sin usar el ratón. Di en voz alta qué control tiene el foco y para qué sirve. Vuelve en sentido contrario. Si encuentras un error marcado solo en rojo, escribe un mensaje que identifique el campo y explique cómo corregirlo.
+
 # American English
 ## Foundations and objective
 Review text alternatives, heading hierarchy, labels, keyboard navigation, visible focus, and contrast. Partial checks do not establish accessibility certification. Consult official criteria before claiming conformance.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover accessibility and user experience. Review text alternatives, heading hierarchy, labels, keyboard navigation, visible focus, and contrast. Partial checks do not establish accessibility certification. Consult official criteria before claiming conformance. Consider the case: A fictional screen shows unlabeled inputs and distinguishes errors only by color. A user may not identify the issue. Propose labels and text messages that do not rely on color alone. Pause to complete the workshop: Inspect your own local page. Navigate with Tab and Shift+Tab, verify focus and labels, and check whether errors contain text. Document each check and technologies not tested. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+Move through the fields without a mouse. Say which control has focus and what it does. Go back in reverse order. If an error appears only in red, write a message identifying the field and explaining how to correct it.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos tareas, dependencias y responsables. Una dependencia identifica qué tarea precede a otra. Las actividades paralelas requieren recursos disponibles; un cronograma no garantiza su disponibilidad. Analicemos el caso: A dura 2 días; B dura 3 y C dura 1 después de A; D dura 2 después de B y C. Con recursos suficientes, la duración mínima estimada es 7 días; sin solapamiento, 8. Pausa para realizar el taller: Dibuja la red A-B-D y A-C-D. Calcula el efecto de retrasar B un día: 8 días bajo los supuestos de paralelismo. Registra responsable, estado y bloqueo. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Sigue las dos ramas con el dedo. Después de los dos días de A, B necesita tres días y C necesita uno. D espera a las dos. Sumamos dos, tres y dos. Son siete días. Si B tarda un día más, terminamos en ocho.
+
 # American English
 ## Foundations
 A dependency identifies which task precedes another. Parallel activities require available resources; a schedule does not guarantee availability.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study tasks, dependencies, and owners. A dependency identifies which task precedes another. Parallel activities require available resources; a schedule does not guarantee availability. Consider the case: A takes 2 days; B takes 3 and C takes 1 after A; D takes 2 after B and C. With sufficient resources, estimated minimum duration is 7 days; without overlap, 8. Pause to complete the workshop: Draw paths A-B-D and A-C-D. Calculate the effect of delaying B one day: 8 days under parallel-work assumptions. Record owner, status, and blocker. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Trace both branches. After two days for A, B needs three days and C needs one. D waits for both. Add two, three, and two. That gives seven days. If B takes one day longer, we finish in eight.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

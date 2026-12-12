@@ -49,6 +49,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos listas de verificación. Una lista de verificación convierte requisitos concretos en comprobaciones observables. Cada elemento debe indicar qué revisar y cuándo se considera cumplido. Usa estados conforme, no conforme, pendiente y no aplicable; este último requiere justificación. Analicemos el caso: Una propuesta ficticia tiene título, alcance y precio, pero no plazo. Tres elementos conformes no eliminan la ausencia del cuarto. Si el plazo es obligatorio, solicita corrección antes de aprobar. Pausa para hacer el taller: Crea una lista de seis comprobaciones para una propuesta bilingüe: alcance, entregables, plazo, moneda, exclusiones y revisión. Simula un elemento pendiente y otro no aplicable con justificación. Especifica cuáles impiden aprobación. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+**Demostración para la actividad**
+
+Una propuesta incluye precio y alcance, pero omite el plazo. Señala dónde aparece cada dato en español y en inglés. Si el plazo figura en una sola versión, registra la diferencia y comprueba ambas versiones después de corregirla.
+
 
 ## Ampliación didáctica · Controles obligatorios y estados
 Cada comprobación debe identificar una condición observable. Separa requisitos críticos de mejoras deseables y conserva un estado pendiente cuando falte evidencia. No excluyas elementos del denominador sin explicar la regla.
@@ -104,6 +108,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn checklists. A checklist converts specific requirements into observable checks. Each item states what to inspect and when it is satisfied. Use pass, fail, pending, and not applicable; the last requires justification. Consider the case: A fictional proposal has a title, scope, and price, but no deadline. Three passing items do not eliminate the missing fourth item. If the deadline is mandatory, request revision before approval. Pause to complete the workshop: Create six checks for a bilingual proposal: scope, deliverables, deadline, currency, exclusions, and revision. Simulate one pending item and one justified not-applicable item. Identify which prevent approval. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+**Activity demonstration**
+
+A proposal includes price and scope but omits the deadline. Point to each detail in Spanish and English. If only one version gives the deadline, record the difference and check both versions again after correcting it.
 
 
 ## Extended lesson · Mandatory checks and statuses

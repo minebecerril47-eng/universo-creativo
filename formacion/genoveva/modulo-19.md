@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos privacidad y gobernanza de información. Define qué información se recopila, propósito, permisos, retención y eliminación autorizada. Minimiza datos y separa material público, interno y confidencial. Las obligaciones legales dependen del contexto y jurisdicción. Analicemos el caso: Un índice ficticio contiene nombres de participantes cuando solo necesita identificadores de práctica. Una versión minimizada utiliza códigos no vinculados a personas reales. Pausa para realizar el taller: Crea una matriz de cinco tipos de información con finalidad, acceso, responsable y criterio de retención. Usa exclusivamente datos sintéticos. Diseña una respuesta ante publicación accidental. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+En la primera fila escribe para qué necesitas el dato ficticio. Pregúntate quién debe verlo y cuándo deja de ser necesario. Si no puedes justificar su finalidad, reconsidera incluirlo. Repite la revisión para los otros cuatro tipos de información.
+
 # American English
 ## Foundations
 Define collected information, purpose, permissions, retention, and authorized deletion. Minimize data and separate public, internal, and confidential material. Legal obligations depend on context and jurisdiction.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study information privacy and governance. Define collected information, purpose, permissions, retention, and authorized deletion. Minimize data and separate public, internal, and confidential material. Legal obligations depend on context and jurisdiction. Consider the case: A fictional index contains participant names when it only needs practice identifiers. A minimized version uses codes unrelated to real people. Pause to complete the workshop: Create a matrix of five information types with purpose, access, owner, and retention criterion. Use synthetic data only. Design an accidental-disclosure response. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+In the first row, explain why you need the fictional data. Ask who should see it and when it stops being necessary. If you cannot justify its purpose, reconsider including it. Repeat the review for the other four information types.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

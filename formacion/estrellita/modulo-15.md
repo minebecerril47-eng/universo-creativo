@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos arquitectura de sistemas de juego. Separa entrada, movimiento, colección, progreso e interfaz. El HUD presenta el estado; no es su única fuente de verdad. Trabajemos con ESCORZALUZ. Dibuja seis componentes con contratos. Modela un registro de semillas por identificador. La secuencia A,A,B,C debe producir conteos 1,1,2,3. Registra si fue simulada o ejecutada. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Leo los identificadores en orden. A se registra una vez. La segunda A ya existe y el contador sigue en uno. B lo lleva a dos y C a tres. Señala qué componente guarda los identificadores y cuál se limita a mostrar el total.
+
 # American English
 ## Foundations
 Separate input, movement, collection, progress, and interface. The HUD presents state; it is not its sole source of truth.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore game system architecture. Separate input, movement, collection, progress, and interface. The HUD presents state; it is not its sole source of truth. Let's work with ESCORZALUZ. Draw six components with contracts. Model a seed-ID registry. Sequence A,A,B,C should yield counts 1,1,2,3. Record whether simulated or executed. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Read the identifiers in order. A is recorded once. The second A already exists, so the count stays at one. B brings it to two and C to three. Identify which component stores identifiers and which simply displays the total.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

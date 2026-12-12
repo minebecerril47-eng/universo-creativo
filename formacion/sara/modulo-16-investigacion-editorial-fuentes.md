@@ -112,7 +112,11 @@ Prepara un informe bilingüe de 400–600 palabras por idioma sobre una herramie
 Rúbrica: pregunta 10; fuentes 25; trazabilidad 20; interpretación 20; citas y ética 15; claridad bilingüe 10. Total 100. POLO revisa dos afirmaciones contra sus fuentes, señala una fortaleza y dos mejoras; pide corregir cualquier dato no respaldado antes de publicar.
 
 ## 9. Guion original de Sara
-«Bienvenidos. Hoy aprenderemos a distinguir una frase convincente de una afirmación comprobada. Empezamos con una pregunta precisa. Después buscamos el documento original y anotamos quién lo publicó, cuándo ocurrió el hecho y qué evidencia aporta. Observa nuestro caso ficticio: treinta solicitudes frente a veinte representan un aumento del cincuenta por ciento, pero no demuestran que existan más empleos. Esa diferencia es responsabilidad de quien redacta. Ahora completa tu matriz de evidencia. Si dos textos repiten la misma fuente, no los cuentes como confirmaciones independientes. Si no puedes verificar algo, dilo. Para tu proyecto, prepararás un informe bilingüe con referencias y limitaciones. POLO te ayudará a revisar la relación entre cada afirmación y su evidencia. Nuestro objetivo es escribir con claridad y merecer la confianza del lector».
+«Bienvenidos. Hoy aprenderemos a distinguir una frase convincente de una afirmación comprobada. Empezamos con una pregunta precisa. Después buscamos el documento original y anotamos quién lo publicó, cuándo ocurrió el hecho y qué evidencia aporta. Observa nuestro caso ficticio: treinta solicitudes frente a veinte representan un aumento del cincuenta por ciento, pero no demuestran que existan más empleos. Esa diferencia es responsabilidad de quien redacta. Ahora completa tu matriz de evidencia. Si dos textos repiten la misma fuente, no los cuentes como confirmaciones independientes. Si no puedes verificar algo, dilo. Para tu proyecto, prepararás un informe bilingüe con referencias y limitaciones. Usa los criterios de Polo para revisar la relación entre cada afirmación y su evidencia. Nuestro objetivo es escribir con claridad y merecer la confianza del lector».
+
+**Demostración para la actividad**
+
+Subrayo la frase «la asistencia aumentó». Busco los dos periodos y las cifras originales. Si solo encuentro el total de este año, puedo informar ese total. Para afirmar que hubo un aumento todavía necesito el dato anterior y una forma comparable de contar asistentes.
 
 ---
 
@@ -223,7 +227,11 @@ Prepare a bilingual report of 400–600 words per language about a writing tool 
 Rubric: research question 10; sources 25; traceability 20; interpretation 20; citations and ethics 15; bilingual clarity 10. Total 100. POLO checks two claims against their sources, identifies one strength and two improvements, and requests correction of unsupported claims before publication.
 
 ## 9. Original teaching script — Sara
-“Welcome. Today we will distinguish a persuasive sentence from a verified claim. Start with a precise question. Then locate the original document and record who published it, when the event occurred, and what evidence it provides. Look at our fictional case: thirty applications compared with twenty represent a fifty percent increase, but they do not establish that more jobs exist. That distinction is the writer's responsibility. Now complete your evidence matrix. If two texts repeat the same source, do not count them as independent confirmations. If you cannot verify something, say so. For your project, prepare a bilingual report with references and limitations. POLO will help you review the relationship between each claim and its evidence. Our goal is to write clearly and earn readers' trust.”
+“Welcome. Today we will distinguish a persuasive sentence from a verified claim. Start with a precise question. Then locate the original document and record who published it, when the event occurred, and what evidence it provides. Look at our fictional case: thirty applications compared with twenty represent a fifty percent increase, but they do not establish that more jobs exist. That distinction is the writer's responsibility. Now complete your evidence matrix. If two texts repeat the same source, do not count them as independent confirmations. If you cannot verify something, say so. For your project, prepare a bilingual report with references and limitations. Use Polo’s criteria to review the relationship between each claim and its evidence. Our goal is to write clearly and earn readers' trust.”
+
+**Activity demonstration**
+
+I underline “attendance increased.” I look for both periods and the original figures. If I find only this year’s total, I can report that total. To claim an increase, I still need the earlier figure and a comparable way of counting attendees.
 
 ## Recursos / Resources
 - Purdue OWL: https://owl.purdue.edu/

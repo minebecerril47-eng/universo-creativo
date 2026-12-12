@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos qa y regresión. Una corrección requiere repetir las pruebas afectadas. Registra versión, entorno, pasos, resultado esperado y observado; no confundas predicción con ejecución. Trabajemos con ESCORZALUZ. Prepara ocho casos: inicio, movimiento, pared, semilla repetida, semillas distintas, salida anticipada, victoria y reinicio. Ejecuta los disponibles en tu copia local y conserva los demás como pendientes. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Después de corregir una semilla que se contaba dos veces, vuelve a pasar por ella. A continuación recoge dos semillas distintas. Así compruebas si la corrección impide duplicados y si sigue permitiendo recoger objetos nuevos. Anota la versión probada.
+
 # American English
 ## Foundations
 A fix requires repeating affected tests. Record version, environment, steps, expected and observed results; distinguish prediction from execution.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore qa and regression. A fix requires repeating affected tests. Record version, environment, steps, expected and observed results; distinguish prediction from execution. Let's work with ESCORZALUZ. Prepare eight cases: start, movement, wall, repeated seed, distinct seeds, early exit, victory, and reset. Run available cases in your local copy and keep the rest pending. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+After fixing a seed that counted twice, cross it again. Next, collect two different seeds. This checks whether the fix prevents duplicates while still allowing new pickups. Record the version tested.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

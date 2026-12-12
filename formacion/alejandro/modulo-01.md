@@ -46,7 +46,11 @@ Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
 ## Guion docente original
-[Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de investigación y documentación técnica. Formula una pregunta reproducible. Registra versión, entorno, fuente primaria, fecha y resultado observado. Una respuesta generada por IA es una hipótesis hasta que se contrasta con documentación y pruebas. Analicemos un caso: Un programa falla al abrir un archivo. Antes de cambiar código, reproduce el error con un archivo ficticio, registra el mensaje y comprueba la ruta. Distingue archivo inexistente de permisos insuficientes. Ahora realiza este laboratorio: Escribe una ficha de incidencia con pregunta, entorno, pasos, resultado esperado, resultado observado y fuente. Si no ejecutaste una prueba, indica pendiente. El comando informa la versión instalada si Python está disponible; no garantiza una versión específica. Pausa para registrar los resultados. POLO revisará tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
+[Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de investigación y documentación técnica. Formula una pregunta reproducible. Registra versión, entorno, fuente primaria, fecha y resultado observado. Una respuesta generada por IA es una hipótesis hasta que se contrasta con documentación y pruebas. Analicemos un caso: Un programa falla al abrir un archivo. Antes de cambiar código, reproduce el error con un archivo ficticio, registra el mensaje y comprueba la ruta. Distingue archivo inexistente de permisos insuficientes. Ahora realiza este laboratorio: Escribe una ficha de incidencia con pregunta, entorno, pasos, resultado esperado, resultado observado y fuente. Si no ejecutaste una prueba, indica pendiente. El comando informa la versión instalada si Python está disponible; no garantiza una versión específica. Pausa para registrar los resultados. Con los criterios de Polo, revisa tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
+
+**Demostración para la actividad**
+
+Un archivo de práctica no abre. Anota el programa, su versión, la ruta ficticia y el mensaje exacto. Repite el intento sin cambiar nada. Si una herramienta propone una causa, escribe cómo podrías distinguirla de otra explicación antes de modificar el proyecto.
 
 
 ## Ampliación didáctica · Reproducibilidad
@@ -101,7 +105,11 @@ Submit a record with environment, version, input, expected outcome, observed out
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 
 ## Original teaching script
-[Show illustration. Open local practice environment.] “Welcome to our lesson on technical research and documentation. Form a reproducible question. Record version, environment, primary source, date, and observed result. An AI-generated answer is a hypothesis until checked against documentation and tests. Consider this case: A program fails to open a file. Before changing code, reproduce the error with a fictional file, record the message, and check the path. Distinguish a missing file from insufficient permissions. Now complete the lab: Write an issue record with question, environment, steps, expected result, observed result, and source. If you did not run a test, mark it pending. The command reports the installed version if Python is available; it does not guarantee a specific version. Pause to record your results. POLO will review your method, evidence, and safety. You do not need to purchase services for this exercise.”
+[Show illustration. Open local practice environment.] “Welcome to our lesson on technical research and documentation. Form a reproducible question. Record version, environment, primary source, date, and observed result. An AI-generated answer is a hypothesis until checked against documentation and tests. Consider this case: A program fails to open a file. Before changing code, reproduce the error with a fictional file, record the message, and check the path. Distinguish a missing file from insufficient permissions. Now complete the lab: Write an issue record with question, environment, steps, expected result, observed result, and source. If you did not run a test, mark it pending. The command reports the installed version if Python is available; it does not guarantee a specific version. Pause to record your results. Use Polo’s criteria to review your method, evidence, and safety. You do not need to purchase services for this exercise.”
+
+**Activity demonstration**
+
+A practice file won’t open. Record the application, version, fictional path, and exact message. Try again without changing anything. If a tool suggests a cause, explain how you could distinguish it from another explanation before modifying the project.
 
 
 ## Extended lesson · Reproducibility

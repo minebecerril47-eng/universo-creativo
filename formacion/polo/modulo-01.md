@@ -49,6 +49,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos objetivos y entregables verificables. Un objetivo describe el resultado de aprendizaje; un entregable es la evidencia que permite examinarlo. Define alcance, condiciones, formato y criterios de aceptación antes de comenzar. Evita evaluar preferencias personales no anunciadas. Analicemos el caso: Un alumno entrega una guía de cinco pasos para organizar archivos. El objetivo es reproducir el procedimiento, no decorar la guía. La evidencia debe incluir instrucciones, una prueba y el resultado observado. Pausa para hacer el taller: Transforma «aprender programación» en un objetivo verificable: construir una función que sume tres enteros y demostrar dos casos, incluido cero. Redacta tres criterios de aceptación y distingue evidencia de afirmación. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+**Demostración para la actividad**
+
+Piensa en una función que sume tres enteros. Para dos, tres y cuatro espero nueve. Anoto el resultado antes de ejecutar la función. Después comparo lo observado con mi predicción. ¿Qué caso añadirías para comprobar que también acepta números negativos?
+
 
 ## Ampliación didáctica · Objetivos medibles
 Usa un verbo observable, una condición y un criterio de éxito. Distingue el objetivo de la actividad: leer una guía no demuestra que se pueda aplicar.
@@ -104,6 +108,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn verifiable objectives and deliverables. An objective describes the learning outcome; a deliverable is evidence used to examine it. Define scope, conditions, format, and acceptance criteria before starting. Avoid assessing undisclosed personal preferences. Consider the case: A learner submits a five-step guide to organizing files. The objective is to reproduce the procedure, not decorate the guide. Evidence must include instructions, a test, and the observed outcome. Pause to complete the workshop: Turn “learn programming” into a verifiable objective: build a function that sums three integers and demonstrate two cases, including zero. Write three acceptance criteria and distinguish evidence from assertion. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+**Activity demonstration**
+
+Consider a function that adds three integers. For two, three, and four, I expect nine. I record the expectation before running it. Then I compare the result with my prediction. Which case would check that negative numbers work too?
 
 
 ## Extended lesson · Measurable objectives

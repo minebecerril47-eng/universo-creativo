@@ -47,7 +47,11 @@ Modifica una sola regla o condición del taller, predice su efecto y repite las 
 Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación y créditos 15. Total 100. Explica por qué un resultado previsto no es una prueba ejecutada. No se atribuye una revisión real a un profesor virtual.
 
 ## Guion original de Estrellita
-[Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos primer prototipo jugable. Un prototipo valida una mecánica central con alcance reducido. Prioriza un ciclo completo sobre decoración y contenido adicional. Nuestro ejemplo es ESCORZALUZ: ESCORZALUZ tiene inicio, recolección de tres semillas, salida y reinicio. Ahora realiza el taller: Elige Scratch o GDevelop. Implementa el ciclo mínimo, define cinco pruebas y guarda una copia local. Entrega controles, resultados y limitaciones; no presentes una maqueta como juego funcional. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
+[Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos primer prototipo jugable. Un prototipo valida una mecánica central con alcance reducido. Prioriza un ciclo completo sobre decoración y contenido adicional. El prototipo de EscorzaLuz tiene inicio, recolección de tres semillas, salida y reinicio. Ahora realiza el taller: Elige Scratch o GDevelop. Implementa el ciclo mínimo, define cinco pruebas y guarda una copia local. Entrega controles, resultados y limitaciones; no presentes una maqueta como juego funcional. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
+
+**Demostración para la actividad**
+
+Haz cinco comprobaciones. Empieza con cero semillas, recoge una, vuelve a pasar por ella, completa la ruta y reinicia. Guarda una evidencia de cada resultado. Si el reinicio conserva semillas de la partida anterior, ya tienes un fallo concreto que investigar.
 
 # American English
 ## Foundations
@@ -92,6 +96,11 @@ Change only one workshop rule or condition, predict its effect, and repeat relev
 Rules and design 25; implementation 35; test evidence 25; documentation and credits 15. Total 100. Explain why an expected result is not an executed test. No actual review by a virtual teacher is claimed.
 
 ## Original Estrellita teaching script
-[Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore first playable prototype. A prototype validates a core mechanic with limited scope. Prioritize a complete loop over decoration and extra content. Our example is ESCORZALUZ: ESCORZALUZ has start, three-seed collection, exit, and restart. Now complete the workshop: Choose Scratch or GDevelop. Implement the minimum loop, define five tests, and save a local copy. Submit controls, outcomes, and limitations; do not present a mockup as a working game. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+[Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore first playable prototype. A prototype validates a core mechanic with limited scope. Prioritize a complete loop over decoration and extra content. The EscorzaLuz prototype includes a starting point, three seeds to collect, an exit, and a restart option. Now complete the workshop: Choose Scratch or GDevelop. Implement the minimum loop, define five tests, and save a local copy. Submit controls, outcomes, and limitations; do not present a mockup as a working game. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+
+
+**Activity demonstration**
+
+Run five checks. Start with zero seeds, collect one, cross it again, complete the route, and restart. Keep evidence for each result. If the restart retains seeds from the previous game, you have a specific issue to investigate.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

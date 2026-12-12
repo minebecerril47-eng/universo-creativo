@@ -49,6 +49,10 @@ Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación
 ## Guion original de Estrellita
 [Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos variables y puntuación. Una variable representa estado mutable. Actualiza puntos únicamente cuando ocurre la recolección válida. Desactiva el objeto recolectado para evitar puntuación duplicada. Nuestro ejemplo es ESCORZALUZ: Tres semillas valen 10 puntos cada una; el máximo esperado es 30. Ahora realiza el taller: Construye una variable puntos en Scratch, inicialízala en cero y suma 10 al recolectar cada semilla una vez. Prueba contacto repetido, tres recolecciones y reinicio. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
 
+**Demostración para la actividad**
+
+Pasa dos veces por la primera semilla. El contador debería seguir en diez. Recoge las otras dos y comprueba que llegas a treinta. Si el marcador cambia al quedarte quieto, revisa si el evento vuelve a sumar mientras dura el contacto.
+
 # American English
 ## Foundations
 A variable represents mutable state. Update score only on valid collection. Disable a collected object to prevent duplicate scoring.
@@ -93,5 +97,10 @@ Rules and design 25; implementation 35; test evidence 25; documentation and cred
 
 ## Original Estrellita teaching script
 [Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore variables and scoring. A variable represents mutable state. Update score only on valid collection. Disable a collected object to prevent duplicate scoring. Our example is ESCORZALUZ: Three seeds are worth 10 points each; expected maximum is 30. Now complete the workshop: Build a score variable in Scratch, initialize it to zero, and add 10 for each seed collected once. Test repeated contact, three pickups, and reset. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+
+
+**Activity demonstration**
+
+Cross the first seed twice. The counter should stay at ten. Collect the other two and check that you reach thirty. If the score changes while you stand still, check whether the event keeps adding points during contact.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

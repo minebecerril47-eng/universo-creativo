@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos verificación de respuestas de ia. Descompón una respuesta en afirmaciones verificables. Comprueba cálculos, fechas, citas, versiones y atribuciones con fuentes apropiadas. Conserva incertidumbre cuando no puedas comprobar. Analicemos el caso: Una respuesta ficticia calcula 7 de 10 como 80% y atribuye un informe a una organización sin enlace. El cálculo correcto es 70%; la atribución sigue pendiente. Pausa para realizar el taller: Crea seis afirmaciones de práctica, incluyendo dos cálculos y dos referencias. Verifica lo posible con fuentes originales y registra estados comprobado, contradicho o pendiente. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Divide la respuesta en afirmaciones que puedan comprobarse por separado. Repite los cálculos sin copiar el resultado propuesto. Para cada referencia, localiza el documento y el fragmento pertinente. Si existe el documento pero no respalda la frase, registra esa diferencia.
+
 # American English
 ## Foundations
 Break an answer into verifiable claims. Check calculations, dates, citations, versions, and attribution against suitable sources. Retain uncertainty when verification is unavailable.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study ai output verification. Break an answer into verifiable claims. Check calculations, dates, citations, versions, and attribution against suitable sources. Retain uncertainty when verification is unavailable. Consider the case: A fictional answer calculates 7 of 10 as 80% and attributes a report to an organization without a link. Correct calculation is 70%; attribution remains pending. Pause to complete the workshop: Create six practice claims, including two calculations and two references. Verify what you can against original sources and record supported, contradicted, or pending status. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Split the answer into claims you can check separately. Redo the calculations without copying the proposed result. For each reference, locate the document and relevant passage. If the document exists but does not support the sentence, record that distinction.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

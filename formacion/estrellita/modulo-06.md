@@ -49,6 +49,10 @@ Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación
 ## Guion original de Estrellita
 [Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos godot y estructura de nodos. En Godot una escena agrupa nodos con responsabilidades. Separa representación visual, movimiento y colisiones. Documenta la versión utilizada, pues las APIs pueden cambiar. Nuestro ejemplo es ESCORZALUZ: Un árbol conceptual contiene nivel, jugador, semillas y salida, con responsabilidades distintas. Ahora realiza el taller: Dibuja el árbol de escena y crea una escena 2D local en Godot si está disponible. Guarda y vuelve a abrir; verifica nodos y recursos. Si no puedes ejecutar el editor, entrega el diseño como conceptual. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
 
+**Demostración para la actividad**
+
+Señala el nodo raíz en el dibujo. Debajo identifica qué nodo representa al personaje y cuál corresponde al entorno. Guarda la escena, vuelve a abrirla y compara nombres y relaciones con tu dibujo. Si solo hiciste el esquema, deja la comprobación en Godot pendiente.
+
 # American English
 ## Foundations
 In Godot a scene groups nodes with responsibilities. Separate visual representation, movement, and collisions. Document the version used, since APIs can change.
@@ -93,5 +97,10 @@ Rules and design 25; implementation 35; test evidence 25; documentation and cred
 
 ## Original Estrellita teaching script
 [Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore godot and node structure. In Godot a scene groups nodes with responsibilities. Separate visual representation, movement, and collisions. Document the version used, since APIs can change. Our example is ESCORZALUZ: A conceptual tree contains level, player, seeds, and exit, with distinct responsibilities. Now complete the workshop: Draw the scene tree and create a local 2D scene in Godot if available. Save and reopen it; verify nodes and resources. If you cannot run the editor, submit the design as conceptual. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+
+
+**Activity demonstration**
+
+Point to the root node in your drawing. Below it, identify the character and environment nodes. Save and reopen the scene, then compare names and relationships with your drawing. If you only drew the diagram, leave the Godot check pending.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

@@ -46,7 +46,11 @@ Elabora tres escenarios de 5, 10 y 20 pedidos con los mismos supuestos. Calcula 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos costos fijos, variables y tiempo. Los costos fijos permanecen relativamente constantes dentro de un periodo y capacidad definidos; los variables cambian con la actividad. Registra también tiempo, comisiones y gastos indirectos. Observa nuestro caso: Ejemplo ficticio en MXN: costos fijos mensuales 300, costo variable por pedido 40, diez pedidos. Costo total = 300 + 40 × 10 = 700; costo promedio = 70. No es un cobro al alumno. Ahora realiza el taller: Elabora tres escenarios de 5, 10 y 20 pedidos con los mismos supuestos. Calcula costos totales y promedio: 500/100, 700/70, 1100/55. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos costos fijos, variables y tiempo. Los costos fijos permanecen relativamente constantes dentro de un periodo y capacidad definidos; los variables cambian con la actividad. Registra también tiempo, comisiones y gastos indirectos. Observa nuestro caso: Ejemplo ficticio en MXN: costos fijos mensuales 300, costo variable por pedido 40, diez pedidos. Costo total = 300 + 40 × 10 = 700; costo promedio = 70. No es un cobro al alumno. Ahora realiza el taller: Elabora tres escenarios de 5, 10 y 20 pedidos con los mismos supuestos. Calcula costos totales y promedio: 500/100, 700/70, 1100/55. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+Para cinco pedidos sumo trescientos pesos fijos y doscientos variables. Divido los quinientos entre cinco y obtengo cien pesos por pedido. Con veinte pedidos, el costo total sube a mil cien y el promedio baja a cincuenta y cinco. ¿Qué costo estamos repartiendo?
 
 
 ## Ampliación didáctica · Hoja de costos
@@ -103,7 +107,11 @@ Build scenarios of 5, 10, and 20 orders using the same assumptions. Calculate to
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover fixed costs, variable costs, and time. Fixed costs remain relatively stable within a defined period and capacity; variable costs change with activity. Record time, fees, and overhead as well. Consider our case: Fictional MXN example: monthly fixed costs 300, variable cost per order 40, ten orders. Total cost = 300 + 40 × 10 = 700; average cost = 70. This is not a student charge. Now complete the workshop: Build scenarios of 5, 10, and 20 orders using the same assumptions. Calculate total and average costs: 500/100, 700/70, 1100/55. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover fixed costs, variable costs, and time. Fixed costs remain relatively stable within a defined period and capacity; variable costs change with activity. Record time, fees, and overhead as well. Consider our case: Fictional MXN example: monthly fixed costs 300, variable cost per order 40, ten orders. Total cost = 300 + 40 × 10 = 700; average cost = 70. This is not a student charge. Now complete the workshop: Build scenarios of 5, 10, and 20 orders using the same assumptions. Calculate total and average costs: 500/100, 700/70, 1100/55. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+For five orders, I add three hundred pesos in fixed costs and two hundred in variable costs. Five hundred divided by five gives a hundred pesos per order. At twenty orders, the total rises to eleven hundred and the average falls to fifty-five. Which cost are we spreading out?
 
 
 ## Extended lesson · Cost worksheet

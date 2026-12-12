@@ -355,7 +355,7 @@ También prepararemos una hoja de estilo. Allí anotaremos nombres, términos, f
 
 Al final utilizaremos una lista de control para comprobar contenido, lengua, datos, enlaces, accesibilidad y archivos. Los correctores automáticos pueden ayudar, pero no deciden por nosotros. Protejan los documentos confidenciales y no incluyan trabajos de clientes en su portafolio sin permiso.
 
-Su entrega será un texto revisado con cambios visibles, una hoja de estilo y un informe breve. POLO evaluará tanto la calidad del resultado como el cuidado del proceso. Recuerden: una buena edición mejora el mensaje sin borrar a la persona que lo escribió”.
+Su entrega será un texto revisado con cambios visibles, una hoja de estilo y un informe breve. Con los criterios de Polo, evalúa tanto la calidad del resultado como el cuidado del proceso. Recuerden: una buena edición mejora el mensaje sin borrar a la persona que lo escribió”.
 
 ---
 
@@ -663,7 +663,7 @@ We will also create a style sheet. It will record names, terms, dates, numbers, 
 
 At the end, we will use a checklist to verify content, language, facts, links, accessibility, and files. Automated proofreaders can help, but they do not make decisions for us. Protect confidential documents, and never include client work in your portfolio without permission.
 
-Your submission will be a reviewed text with visible changes, a style sheet, and a short report. POLO will assess both the quality of the result and the care taken throughout the process. Remember: good editing improves the message without erasing the person who wrote it”.
+Your submission will be a reviewed text with visible changes, a style sheet, and a short report. Use Polo’s criteria to assess both the quality of the result and the care taken throughout the process. Remember: good editing improves the message without erasing the person who wrote it”.
 
 ---
 

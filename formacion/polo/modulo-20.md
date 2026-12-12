@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos revisión de portafolio. Un portafolio muestra capacidades mediante proyectos identificables, contexto, contribución personal, evidencias y resultados. Distingue práctica académica de trabajo contratado. Respeta derechos, permisos y privacidad; no publiques materiales confidenciales. Analicemos el caso: Un estudiante incluye un presupuesto simulado como si fuera una venta real. Debe etiquetarlo como proyecto académico y explicar cálculos, supuestos y aprendizaje sin atribuir clientes inexistentes. Pausa para hacer el taller: Selecciona tres proyectos propios de práctica. Crea para cada uno una ficha bilingüe con objetivo, rol, herramientas, evidencia, resultado y pendientes. Revisa derechos de uso, datos privados y enlaces antes de cualquier publicación. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+En una ficha de portafolio, etiqueta el presupuesto simulado como ejercicio académico. Explica qué calculaste y qué aprendiste. Compara la versión en inglés con la de español para confirmar que ninguna presenta el ejercicio como una venta real.
+
 # American English
 ## Foundations and objective
 A portfolio demonstrates abilities through identifiable projects, context, personal contribution, evidence, and outcomes. Distinguish academic practice from contracted work. Respect rights, permissions, and privacy; do not publish confidential materials.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover portfolio review. A portfolio demonstrates abilities through identifiable projects, context, personal contribution, evidence, and outcomes. Distinguish academic practice from contracted work. Respect rights, permissions, and privacy; do not publish confidential materials. Consider the case: A learner includes a simulated budget as though it were a real sale. Label it an academic project and explain calculations, assumptions, and learning without attributing nonexistent clients. Pause to complete the workshop: Select three of your own practice projects. Create a bilingual record for each with objective, role, tools, evidence, outcome, and pending items. Review usage rights, private data, and links before publication. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+In a portfolio entry, label the simulated quote as an academic exercise. Explain what you calculated and learned. Compare English and Spanish versions to make sure neither describes the exercise as an actual sale.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

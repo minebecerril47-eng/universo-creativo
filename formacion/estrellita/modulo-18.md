@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos rendimiento y diagnóstico. Mide antes de optimizar. Para fotogramas uniformes, FPS equivale a 1000 dividido por milisegundos por fotograma. El promedio puede ocultar picos. Trabajemos con ESCORZALUZ. Calcula 10,20,40 ms: 100,50,25 FPS. Son cálculos, no mediciones. Si tienes motor, registra equipo, escena y mediciones antes y después de un solo cambio. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Un segundo contiene mil milisegundos. Si cada cuadro tarda veinte, caben cincuenta cuadros en ese segundo. Si tarda cuarenta, caben veinticinco. Separa este cálculo ideal de las mediciones del equipo y anota qué escena estaba activa al medir.
+
 # American English
 ## Foundations
 Measure before optimizing. For uniform frames, FPS equals 1000 divided by milliseconds per frame. Averages may hide spikes.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore performance and diagnosis. Measure before optimizing. For uniform frames, FPS equals 1000 divided by milliseconds per frame. Averages may hide spikes. Let's work with ESCORZALUZ. Calculate 10,20,40 ms: 100,50,25 FPS. These are calculations, not measurements. With an engine, record hardware, scene, and measurements before and after one change. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+A second contains one thousand milliseconds. If each frame takes twenty, fifty frames fit in a second. At forty, only twenty-five fit. Separate this ideal calculation from device measurements and record which scene was active during measurement.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

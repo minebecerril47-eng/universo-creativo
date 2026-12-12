@@ -49,6 +49,10 @@ Reglas y diseño 25; implementación 35; evidencia de pruebas 25; documentación
 ## Guion original de Estrellita
 [Mostrar lámina y entorno de práctica. Los pasos deben verificarse en la versión del editor utilizada.] «Bienvenidos al Game Lab. Hoy exploraremos gdevelop y escenas. Una escena reúne objetos y eventos; una transición cambia el estado de presentación. Mantén un inicio reproducible y define qué variables persisten entre escenas. Nuestro ejemplo es ESCORZALUZ: Un menú abre el jardín; al finalizar aparece una pantalla de victoria con opción de reinicio. Ahora realiza el taller: Crea escenas Menú, Jardín y Victoria en GDevelop usando recursos propios. Configura transiciones por evento y prueba iniciar, finalizar y regresar. Verifica los nombres de acciones en tu versión instalada. Pausa para probar. Registra qué funcionó, qué debes corregir y qué todavía no se ejecutó. Usa recursos propios o con licencia comprobada».
 
+**Demostración para la actividad**
+
+En el menú, identifica qué evento abre el jardín. En el jardín, intenta llegar a Victoria antes de completar la condición. Si la pantalla cambia de inmediato, revisa qué evento autoriza la transición. Después prueba el regreso al menú y una partida nueva.
+
 # American English
 ## Foundations
 A scene groups objects and events; a transition changes presentation state. Keep startup reproducible and define which variables persist across scenes.
@@ -93,5 +97,10 @@ Rules and design 25; implementation 35; test evidence 25; documentation and cred
 
 ## Original Estrellita teaching script
 [Show illustration and practice environment. Verify steps against the editor version used.] “Welcome to Game Lab. Today we will explore gdevelop and scenes. A scene groups objects and events; a transition changes presentation state. Keep startup reproducible and define which variables persist across scenes. Our example is ESCORZALUZ: A menu opens the garden; finishing displays a victory screen with a restart option. Now complete the workshop: Create Menu, Garden, and Victory scenes in GDevelop using original assets. Configure event transitions and test start, finish, and return. Verify action names in your installed version. Pause to test. Record what worked, what needs correction, and what remains untested. Use original or verified licensed assets.”
+
+
+**Activity demonstration**
+
+In the menu, identify the event that opens the garden. In the garden, try reaching Victory before meeting the condition. If the screen changes immediately, inspect the event that allows the transition. Then test returning to the menu and starting a new game.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

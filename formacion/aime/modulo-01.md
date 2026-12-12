@@ -46,7 +46,11 @@ Registra tres problemas, quién los experimenta, evidencia disponible y una preg
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos identificar problemas y oportunidades. Distinguir una necesidad observada de una idea de negocio. Una oportunidad requiere evidencia de un problema, un público y una alternativa viable; una suposición no equivale a demanda. Observa nuestro caso: Una ilustradora ficticia observa que tres comercios tardan en preparar catálogos. Todavía no sabe si pagarían por ayuda. Debe preguntar por su proceso, frecuencia y costos actuales sin sugerir respuestas. Ahora realiza el taller: Registra tres problemas, quién los experimenta, evidencia disponible y una pregunta para comprobar cada supuesto. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos identificar problemas y oportunidades. Distinguir una necesidad observada de una idea de negocio. Una oportunidad requiere evidencia de un problema, un público y una alternativa viable; una suposición no equivale a demanda. Observa nuestro caso: Una ilustradora ficticia observa que tres comercios tardan en preparar catálogos. Todavía no sabe si pagarían por ayuda. Debe preguntar por su proceso, frecuencia y costos actuales sin sugerir respuestas. Ahora realiza el taller: Registra tres problemas, quién los experimenta, evidencia disponible y una pregunta para comprobar cada supuesto. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+Sabemos que tres comercios tardan en preparar catálogos. Todavía no sabemos si pagarían por ayuda. Pregunta a cada uno cómo preparó el último catálogo, qué paso tomó más tiempo y qué hizo para resolverlo. Conserva esas tres respuestas por separado.
 
 
 ## Ampliación didáctica · Mapa de problemas
@@ -103,7 +107,11 @@ Record three problems, who experiences them, available evidence, and a question 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover identifying problems and opportunities. Distinguish an observed need from a business idea. An opportunity requires evidence of a problem, an audience, and a feasible alternative; an assumption is not demand. Consider our case: A fictional illustrator observes that three shops take a long time to prepare catalogs. She does not yet know whether they would pay for help. She should ask about their process, frequency, and current costs without leading them. Now complete the workshop: Record three problems, who experiences them, available evidence, and a question to test each assumption. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover identifying problems and opportunities. Distinguish an observed need from a business idea. An opportunity requires evidence of a problem, an audience, and a feasible alternative; an assumption is not demand. Consider our case: A fictional illustrator observes that three shops take a long time to prepare catalogs. She does not yet know whether they would pay for help. She should ask about their process, frequency, and current costs without leading them. Now complete the workshop: Record three problems, who experiences them, available evidence, and a question to test each assumption. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+We know three stores take time to prepare catalogs. We still don’t know whether they would pay for help. Ask each how they prepared the last catalog, which step took longest, and what they did about it. Keep the three responses separate.
 
 
 ## Extended lesson · Problem map

@@ -316,7 +316,7 @@ La atención también debe ser accesible. Escribe con claridad, estructura los p
 
 En tu actividad vas a resolver un caso ficticio. Escribirás un mensaje inicial, harás preguntas, confirmarás lo entendido, propondrás los siguientes pasos y cerrarás con un seguimiento. Después compararás cómo cambia tu respuesta entre correo y chat.
 
-POLO evaluará tu escucha, claridad, exactitud, privacidad y seguimiento. No se trata de responder más rápido que nadie ni de aceptar cualquier petición. Se trata de ofrecer una atención confiable y respetuosa.
+Con los criterios de Polo, evalúa tu escucha, claridad, exactitud, privacidad y seguimiento. No se trata de responder más rápido que nadie ni de aceptar cualquier petición. Se trata de ofrecer una atención confiable y respetuosa.
 
 Antes de terminar, pregúntate: ¿comprendí la necesidad?, ¿dije solo lo que sé?, ¿acordé un paso concreto?, ¿protegí la información?, ¿di seguimiento? Si puedes responder sí, estás construyendo una práctica profesional sólida.
 
@@ -633,7 +633,7 @@ Service must also be accessible. Write clearly, organize steps, and offer commun
 
 In your assignment, you will solve a fictional case. You will write an initial message, ask questions, confirm what you understood, suggest next steps, and close with follow-up. Then you will compare how your response changes between email and chat.
 
-POLO will assess your listening, clarity, accuracy, privacy, and follow-up. The goal is not to answer faster than everyone else or accept every request. The goal is to provide reliable and respectful service.
+Use Polo’s criteria to assess your listening, clarity, accuracy, privacy, and follow-up. The goal is not to answer faster than everyone else or accept every request. The goal is to provide reliable and respectful service.
 
 Before finishing, ask yourself: did I understand the need? Did I say only what I know? Did I agree on a concrete step? Did I protect the information? Did I follow up? If you can answer yes, you are building a solid professional practice.
 

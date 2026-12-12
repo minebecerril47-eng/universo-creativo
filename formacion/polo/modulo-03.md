@@ -59,6 +59,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos rúbricas y niveles de desempeño. Una rúbrica analítica separa criterios y define niveles observables. Los pesos deben sumar 100. Distingue calidad de evidencia y desempeño; evita penalizar dos veces la misma deficiencia sin justificación. Comunica la rúbrica antes de evaluar. Analicemos el caso: Rúbrica ficticia: funcionamiento 40, documentación 30, evidencia 20 y claridad 10. Si los niveles normalizados son 75%, 100%, 50% y 100%, la nota ponderada es 30+30+10+10=80 de 100. Pausa para hacer el taller: Diseña cuatro criterios con pesos 40, 30, 20 y 10 y cuatro niveles de logro con descriptores específicos. Aplica el ejemplo y explica por qué 80 puntos no garantizan aprobación si existe una comprobación crítica pendiente. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+**Demostración para la actividad**
+
+Sumemos los pesos. Cuarenta, treinta, veinte y diez dan cien. Ahora imagina una entrega con ochenta puntos y una prueba crítica pendiente. Separa la puntuación del estado de aprobación. ¿Qué evidencia necesitarías para cerrar esa prueba?
+
 
 ## Ampliación didáctica · Descriptores y puntuación
 Define niveles mediante diferencias observables, no adjetivos vagos. Calcula cada aporte como peso multiplicado por fracción de logro. Conserva criterios críticos independientes de la nota.
@@ -124,6 +128,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn rubrics and performance levels. An analytic rubric separates criteria and defines observable levels. Weights must total 100. Distinguish evidence quality from performance; avoid unjustified double penalties. Share the rubric before assessment. Consider the case: Fictional rubric: functionality 40, documentation 30, evidence 20, clarity 10. If normalized levels are 75%, 100%, 50%, and 100%, the weighted score is 30+30+10+10=80 out of 100. Pause to complete the workshop: Design four criteria weighted 40, 30, 20, and 10 and four achievement levels with specific descriptors. Apply the example and explain why 80 points do not guarantee approval if a critical check remains pending. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+**Activity demonstration**
+
+Add the weights. Forty, thirty, twenty, and ten total one hundred. Now imagine a submission with eighty points and a critical test still pending. Separate the score from approval status. What evidence would let you close the test?
 
 
 ## Extended lesson · Descriptors and scoring

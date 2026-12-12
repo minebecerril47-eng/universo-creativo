@@ -133,7 +133,11 @@ Rúbrica: definición del servicio 15; portafolio y evidencias 25; investigació
 POLO comprueba cálculos, verifica la trazabilidad de los anuncios, distingue muestras de experiencia real, identifica una fortaleza y dos mejoras, y solicita una revisión antes de aprobar la entrega.
 
 ## 9. Guion original de Sara
-«Bienvenidos. Hoy conectaremos la escritura profesional con oportunidades laborales reales. Comenzaremos identificando qué servicio podemos ofrecer con evidencias de nuestras capacidades. No necesitas inventar clientes para construir un portafolio: un proyecto académico bien explicado puede mostrar tu proceso. Observa nuestra tarjeta de Biblioteca Aurora. Declara que la muestra es ficticia y explica sus límites. Después aprenderemos a leer anuncios internacionales. Que un empleo diga remoto no significa que acepte personas de cualquier país. Comprueba ubicación, requisitos y condiciones antes de solicitarlo. Ahora revisa el presupuesto: nueve horas a veinte dólares suman ciento ochenta, pero las comisiones y otros gastos pueden reducir el importe disponible. Para tu proyecto prepararás muestras, una propuesta y una investigación documentada. POLO revisará las evidencias y los cálculos. Tu reputación profesional comienza con un trabajo honesto, claro y verificable».
+«Bienvenidos. Hoy conectaremos la escritura profesional con oportunidades laborales reales. Comenzaremos identificando qué servicio podemos ofrecer con evidencias de nuestras capacidades. No necesitas inventar clientes para construir un portafolio: un proyecto académico bien explicado puede mostrar tu proceso. Observa nuestra tarjeta de Biblioteca Aurora. Declara que la muestra es ficticia y explica sus límites. Después aprenderemos a leer anuncios internacionales. Que un empleo diga remoto no significa que acepte personas de cualquier país. Comprueba ubicación, requisitos y condiciones antes de solicitarlo. Ahora revisa el presupuesto: nueve horas a veinte dólares suman ciento ochenta, pero las comisiones y otros gastos pueden reducir el importe disponible. Para tu proyecto prepararás muestras, una propuesta y una investigación documentada. Con los criterios de Polo, revisa las evidencias y los cálculos. Tu reputación profesional comienza con un trabajo honesto, claro y verificable».
+
+**Demostración para la actividad**
+
+Lee tu propuesta como si fueras el cliente. Identifica el archivo que recibirás, el idioma, la fecha y las revisiones incluidas. Si la tarifa está expresada en otra moneda, comprueba que la moneda aparezca junto al importe y que los cálculos puedan repetirse.
 
 ---
 
@@ -265,7 +269,11 @@ Rubric: service definition 15; portfolio and evidence 25; opportunity research 2
 POLO checks calculations and listing traceability, distinguishes samples from actual experience, identifies one strength and two improvements, and requests revision before approving the submission.
 
 ## 9. Original teaching script — Sara
-“Welcome. Today we will connect professional writing with real career opportunities. Start by identifying services you can offer with evidence of your abilities. You do not need to invent clients to build a portfolio: a well-explained academic project can demonstrate your process. Look at our Aurora Library card. It labels the sample as fictional and explains its limitations. Next, we will learn to read international listings. A remote job does not necessarily accept applicants from every country. Check location, requirements, and terms before applying. Now review the quote: nine hours at twenty dollars equals one hundred eighty dollars, but fees and other expenses may reduce the amount available. Your project includes samples, a proposal, and documented research. POLO will review your evidence and calculations. Your professional reputation begins with honest, clear, verifiable work.”
+“Welcome. Today we will connect professional writing with real career opportunities. Start by identifying services you can offer with evidence of your abilities. You do not need to invent clients to build a portfolio: a well-explained academic project can demonstrate your process. Look at our Aurora Library card. It labels the sample as fictional and explains its limitations. Next, we will learn to read international listings. A remote job does not necessarily accept applicants from every country. Check location, requirements, and terms before applying. Now review the quote: nine hours at twenty dollars equals one hundred eighty dollars, but fees and other expenses may reduce the amount available. Your project includes samples, a proposal, and documented research. Use Polo’s criteria to review your evidence and calculations. Your professional reputation begins with honest, clear, verifiable work.”
+
+**Activity demonstration**
+
+Read your proposal as the client. Identify the file you’ll receive, the language, the deadline, and the included revisions. If the rate uses a different currency, check that the currency appears next to the amount and that you can reproduce the calculation.
 
 ## Recursos de consulta / Reference resources
 - Write the Docs: https://www.writethedocs.org/

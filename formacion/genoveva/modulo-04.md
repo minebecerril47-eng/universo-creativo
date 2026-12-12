@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos hechos, opiniones e hipótesis. Un hecho comprobado se sustenta en evidencia; una opinión expresa una valoración; una hipótesis propone una explicación que requiere prueba. La confianza en una afirmación depende del respaldo disponible. Revisemos este ejemplo: En un ejercicio ficticio, tres archivos tienen nombres duplicados. Decir que el sistema es incómodo expresa valoración; atribuir los duplicados a una capacitación insuficiente es una hipótesis. Ahora realiza el taller: Escribe seis afirmaciones sobre un caso de organización y clasifica cada una. Señala qué prueba convertiría una hipótesis en una conclusión respaldada. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+«Hay ocho carpetas» se puede contar. «Son demasiadas» expresa una valoración. «Con menos carpetas encontraríamos antes el informe» es una hipótesis. ¿Qué medirías para ponerla a prueba? Mantén el mismo informe y compara el tiempo de búsqueda con ambas estructuras.
+
 # American English
 ## Foundations
 A verified fact is supported by evidence; an opinion expresses judgment; a hypothesis proposes an explanation requiring testing. Confidence depends on available support.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study facts, opinions, and hypotheses. A verified fact is supported by evidence; an opinion expresses judgment; a hypothesis proposes an explanation requiring testing. Confidence depends on available support. Consider this example: In a fictional exercise, three files have duplicate names. Calling the system inconvenient is a judgment; attributing duplicates to inadequate training is a hypothesis. Now complete the workshop: Write six claims about an organization case and classify each. Identify evidence that could support a hypothesis. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+“There are eight folders” can be checked by counting. “That’s too many” expresses a judgment. “Fewer folders would help us find the report faster” is a hypothesis. How would you test it? Keep the report constant and compare search times across both structures.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos comunicación de hallazgos. Comunica pregunta, método, hallazgos, incertidumbre y recomendación por separado. Etiqueta unidades, denominadores y ejemplos ficticios. Una gráfica debe representar los datos sin distorsiones. Analicemos el caso: Datos ficticios: cuatro de cinco archivos recuperados = 80%; el quinto no se encontró. No describas ese resultado como recuperación completa. Pausa para realizar el taller: Prepara un resumen ejecutivo bilingüe, una tabla de evidencias y una gráfica con denominadores explícitos. Añade una recomendación condicional y dos limitaciones. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Si una gráfica muestra el cincuenta por ciento, pregunta cuántos casos representa. Dos de cuatro y cincuenta de cien dan el mismo porcentaje. Añade el total a la etiqueta y señala qué limitación debe conocer quien lea el resumen.
+
 # American English
 ## Foundations
 Communicate question, method, findings, uncertainty, and recommendation separately. Label units, denominators, and fictional examples. Charts should represent data without distortion.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study communicating findings. Communicate question, method, findings, uncertainty, and recommendation separately. Label units, denominators, and fictional examples. Charts should represent data without distortion. Consider the case: Fictional data: four of five files retrieved = 80%; the fifth was not found. Do not describe that result as complete retrieval. Pause to complete the workshop: Prepare a bilingual executive summary, evidence table, and chart with explicit denominators. Add a conditional recommendation and two limitations. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+If a chart shows fifty percent, ask how many cases it represents. Two out of four and fifty out of a hundred yield the same percentage. Add the total to the label and identify a limitation the reader should know.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

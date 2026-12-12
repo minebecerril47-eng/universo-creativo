@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos exportación y publicación responsable. Exportar genera un artefacto para un destino; publicar lo distribuye. Comprueba versiones, licencias, permisos y requisitos vigentes del destino antes de compartir. Trabajemos con ESCORZALUZ. Prepara una exportación local si tu motor lo permite. Verifica inicio, controles y reinicio en un entorno de destino autorizado. Redacta instrucciones, créditos y límites. No publiques ni contrates servicios sin autorización. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Prueba el paquete exportado fuera del editor. Comprueba que se abre, responde a los controles y permite reiniciar. Si solo lo probaste dentro del editor, anota qué falta verificar en el dispositivo de destino. Revisa también los créditos de los recursos.
+
 # American English
 ## Foundations
 Exporting creates an artifact for a target; publishing distributes it. Check versions, licenses, permissions, and current target requirements before sharing.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore export and responsible publishing. Exporting creates an artifact for a target; publishing distributes it. Check versions, licenses, permissions, and current target requirements before sharing. Let's work with ESCORZALUZ. Prepare a local export if your engine supports it. Verify startup, controls, and restart in an authorized target environment. Write instructions, credits, and limitations. Do not publish or purchase services without authorization. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Test the exported build outside the editor. Check that it opens, responds to controls, and restarts. If you tested only inside the editor, record what remains to verify on the target device. Review asset credits as well.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

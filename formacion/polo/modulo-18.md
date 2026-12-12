@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos evaluación de proyectos interdisciplinarios. Combina criterios comunes y específicos de cada disciplina. Define dependencias, responsables, integración y criterios críticos. No califiques aspectos técnicos sin competencia o evidencia suficiente; solicita revisión especializada cuando corresponda. Analicemos el caso: Un catálogo ficticio combina texto bilingüe, diseño visual, presupuesto y código. La calidad editorial no compensa automáticamente una función de pedido que falla. Evalúa cada componente y su integración. Pausa para hacer el taller: Diseña una rúbrica para un catálogo: comunicación 20, diseño 20, operación 20, ingeniería 25 y evidencia transversal 15. Define tres condiciones críticas y asigna responsables ficticios. Simula una evaluación con un requisito técnico pendiente. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+La rúbrica reserva veinticinco puntos para ingeniería y quince para evidencia transversal. Si queda pendiente una prueba técnica crítica, identifica al responsable de comprobarla. Explica qué evidencia falta antes de decidir sobre la entrega completa del catálogo.
+
 # American English
 ## Foundations and objective
 Combine shared and discipline-specific criteria. Define dependencies, owners, integration, and critical conditions. Do not grade technical aspects without adequate expertise or evidence; request specialist review when appropriate.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover cross-disciplinary project assessment. Combine shared and discipline-specific criteria. Define dependencies, owners, integration, and critical conditions. Do not grade technical aspects without adequate expertise or evidence; request specialist review when appropriate. Consider the case: A fictional catalog combines bilingual writing, visual design, budget, and code. Editorial quality does not automatically compensate for a failed order feature. Assess each component and their integration. Pause to complete the workshop: Design a catalog rubric: communication 20, design 20, operations 20, engineering 25, and cross-cutting evidence 15. Define three critical conditions and assign fictional owners. Simulate assessment with a technical requirement pending. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+The rubric assigns twenty-five points to engineering and fifteen to cross-disciplinary evidence. If a critical technical check remains open, identify who will verify it. Explain what evidence is missing before deciding on the entire catalog.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

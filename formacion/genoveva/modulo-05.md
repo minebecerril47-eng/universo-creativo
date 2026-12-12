@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos organización de archivos y notas. Diseña una estructura basada en tareas y recuperación. Usa nombres consistentes, versiones y permisos. No almacenes datos sensibles en carpetas compartidas sin autorización. Revisemos este ejemplo: Un proyecto ficticio usa carpetas fuentes, notas, análisis y entregables. El archivo informe-v02.md identifica una versión, pero no implica aprobación. Ahora realiza el taller: Crea una estructura local con ocho archivos ficticios. Define una convención de nombres, un índice y una prueba de recuperación. Documenta cuánto tardaste solo si lo mediste. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Elige uno de los ocho archivos sin mirar la carpeta. Busca primero su identificador en el índice y sigue la ruta indicada. Si encuentras dos copias, comprueba cuál está vigente. Corrige el índice y repite la búsqueda desde el principio.
+
 # American English
 ## Foundations
 Design a structure based on tasks and retrieval. Use consistent names, versions, and permissions. Do not store sensitive data in shared folders without authorization.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study file and note organization. Design a structure based on tasks and retrieval. Use consistent names, versions, and permissions. Do not store sensitive data in shared folders without authorization. Consider this example: A fictional project uses sources, notes, analysis, and deliverables folders. The file report-v02.md identifies a version but does not imply approval. Now complete the workshop: Create a local structure with eight fictional files. Define naming conventions, an index, and a retrieval test. Report elapsed time only if measured. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+Choose one of the eight files without looking in the folder. Find its identifier in the index and follow the listed path. If you find two copies, check which one is current. Correct the index and repeat the search from the beginning.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

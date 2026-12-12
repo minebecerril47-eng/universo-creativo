@@ -111,7 +111,11 @@ Rúbrica: audiencia y objetivo 20; pilares y calendario 20; muestras 20; revisi�
 POLO revisa objetivos e indicadores, identifica una fortaleza y dos riesgos, solicita una corrección y comprueba la versión entregada.
 
 ## 8. Guion original de Sara
-«Bienvenidos. Hoy aprenderemos a publicar con intención. Antes de llenar un calendario, pregúntate quién necesita tu contenido y qué debería poder hacer después de leerlo. En nuestro ejemplo Horizonte, los estudiantes necesitan una bienvenida, ejercicios claros y respuestas a sus dudas. Estas necesidades forman nuestros pilares. Ahora asignaremos cada pieza a una semana, un responsable y un criterio de aprobación. Observa el diagrama: escribir no equivale a publicar; primero revisamos. En la tabla de práctica, la tasa de finalización pasó de sesenta a setenta por ciento. Es una diferencia de diez puntos porcentuales, no una prueba de causalidad. Tu taller consiste en planificar ocho piezas y redactar dos. POLO revisará tus objetivos, indicadores y evidencias. Una estrategia editorial profesional sirve al lector y permite mejorar sin inventar resultados».
+«Bienvenidos. Hoy aprenderemos a publicar con intención. Antes de llenar un calendario, pregúntate quién necesita tu contenido y qué debería poder hacer después de leerlo. En nuestro ejemplo Horizonte, los estudiantes necesitan una bienvenida, ejercicios claros y respuestas a sus dudas. Estas necesidades forman nuestros pilares. Ahora asignaremos cada pieza a una semana, un responsable y un criterio de aprobación. Observa el diagrama: escribir no equivale a publicar; primero revisamos. En la tabla de práctica, la tasa de finalización pasó de sesenta a setenta por ciento. Es una diferencia de diez puntos porcentuales, no una prueba de causalidad. Tu taller consiste en planificar ocho piezas y redactar dos. Con los criterios de Polo, revisa tus objetivos, indicadores y evidencias. Una estrategia editorial profesional sirve al lector y permite mejorar sin inventar resultados».
+
+**Demostración para la actividad**
+
+Imagina que queremos que más lectores terminen una guía. ¿Qué medirías? Las visitas indican cuántas veces se abrió. Para observar el final necesitamos otra señal, como la entrega del ejercicio. Define qué contarás y durante cuánto tiempo antes de publicar.
 
 ---
 
@@ -221,7 +225,11 @@ Rubric: audience and goal 20; pillars and calendar 20; samples 20; review and ac
 POLO reviews goals and indicators, identifies one strength and two risks, requests a correction, and checks the submitted version.
 
 ## 8. Original teaching script — Sara
-“Welcome. Today we will learn to publish with intention. Before filling a calendar, ask who needs your content and what they should be able to do after reading it. In our Horizon example, students need a welcome, clear exercises, and answers to their questions. These needs form our pillars. Next, assign every piece a week, an owner, and an approval criterion. Look at the diagram: writing is not publishing; we review first. In our practice table, the completion rate rose from sixty to seventy percent. That is a difference of ten percentage points, not proof of causation. Your workshop is to plan eight pieces and write two. POLO will review your goals, indicators, and evidence. Professional editorial strategy serves readers and supports improvement without inventing results.”
+“Welcome. Today we will learn to publish with intention. Before filling a calendar, ask who needs your content and what they should be able to do after reading it. In our Horizon example, students need a welcome, clear exercises, and answers to their questions. These needs form our pillars. Next, assign every piece a week, an owner, and an approval criterion. Look at the diagram: writing is not publishing; we review first. In our practice table, the completion rate rose from sixty to seventy percent. That is a difference of ten percentage points, not proof of causation. Your workshop is to plan eight pieces and write two. Use Polo’s criteria to review your goals, indicators, and evidence. Professional editorial strategy serves readers and supports improvement without inventing results.”
+
+**Activity demonstration**
+
+Imagine we want more readers to finish a guide. What would you measure? Page views show how often it opened. To track completion, we need another signal, such as a submitted exercise. Define what to count and for how long before publishing.
 
 ## Recursos / Resources
 Consulta independiente / Independent reading:

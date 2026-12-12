@@ -286,7 +286,7 @@ No olvides los derechos y las licencias. Asegúrate de tener permiso para utiliz
 
 Tu práctica consiste en preparar una propuesta ficticia de un servicio creativo o administrativo. Usa importes simulados, identifica los supuestos y explica qué queda fuera. No la presentes como una oferta comercial real.
 
-POLO revisará la claridad de la necesidad, el alcance, los entregables, los costos, los plazos, la privacidad y la accesibilidad. Si falta información, te pedirá aclararla. La finalidad es que aprendas a comunicar condiciones justas y comprensibles.
+Con los criterios de Polo, revisa la claridad de la necesidad, el alcance, los entregables, los costos, los plazos, la privacidad y la accesibilidad. Si falta información, te pedirá aclararla. La finalidad es que aprendas a comunicar condiciones justas y comprensibles.
 
 Antes de entregar, lee tu propuesta como si fueras el cliente. ¿Entiendes qué recibirás? ¿Sabes qué no está incluido? ¿Puedes identificar el costo, el plazo y los pasos para aprobar? Si alguna respuesta es no, revisa el documento.
 
@@ -573,7 +573,7 @@ Do not forget rights and licenses. Make sure you have permission to use images, 
 
 Your assignment is to prepare a fictional proposal for a creative or administrative service. Use simulated amounts, identify assumptions, and explain what is excluded. Do not present it as a real commercial offer.
 
-POLO will review the clarity of the need, scope, deliverables, costs, timelines, privacy, and accessibility. If information is missing, you will be asked to clarify it. The goal is to learn how to communicate fair and understandable terms.
+Use Polo’s criteria to review the clarity of the need, scope, deliverables, costs, timelines, privacy, and accessibility. If information is missing, you will be asked to clarify it. The goal is to learn how to communicate fair and understandable terms.
 
 Before submitting, read your proposal as if you were the client. Do you understand what you will receive? Do you know what is excluded? Can you identify the cost, schedule, and approval steps? If any answer is no, revise the document.
 

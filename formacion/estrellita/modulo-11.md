@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos comportamiento de personajes. Un personaje puede patrullar con reglas y estados sin aprendizaje automático. Usa tolerancia de llegada en lugar de exigir igualdad exacta de coordenadas. Trabajemos con ESCORZALUZ. Define dos puntos de patrulla para un guardián amistoso. Simula cuatro transiciones y prueba que no oscile cerca de los extremos. Si no hay motor, documenta la simulación en papel. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Cuando el guardián llega al primer punto, cambia su destino al segundo. En la siguiente actualización comprueba cuál es su destino actual antes de volver a cambiarlo. Si gira repetidamente en el mismo sitio, registra en qué momento se repite la transición.
+
 # American English
 ## Foundations
 A character can patrol using rules and states without machine learning. Use arrival tolerance instead of exact coordinate equality.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore character behavior. A character can patrol using rules and states without machine learning. Use arrival tolerance instead of exact coordinate equality. Let's work with ESCORZALUZ. Define two patrol points for a friendly guardian. Simulate four transitions and test against oscillation near endpoints. Without an engine, document a paper simulation. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+When the guardian reaches the first point, change its destination to the second. On the next update, check its current destination before changing it again. If it keeps turning in place, record when the transition repeats.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

@@ -310,7 +310,7 @@ En una presentación presencial, revisa la pantalla, el sonido y el espacio. En 
 
 Tu actividad será preparar una exposición de cuatro a seis minutos. Elige un tema que conozcas, organiza tus ideas, prepara diapositivas accesibles si las necesitas y ensaya dos veces. Puedes grabarte solo si lo deseas y siempre respetando el consentimiento de las personas que aparezcan.
 
-POLO revisará la estructura, la claridad, la evidencia, el tiempo, los apoyos visuales, las respuestas y la accesibilidad. Recibirás observaciones concretas para mejorar. La evaluación no mide tu personalidad ni exige que tengas un acento determinado. Mide cómo comunicas el objetivo y cómo puedes seguir desarrollando esa habilidad.
+Con los criterios de Polo, revisa la estructura, la claridad, la evidencia, el tiempo, los apoyos visuales, las respuestas y la accesibilidad. Recibirás observaciones concretas para mejorar. La evaluación no mide tu personalidad ni exige que tengas un acento determinado. Mide cómo comunicas el objetivo y cómo puedes seguir desarrollando esa habilidad.
 
 Recuerda: una presentación profesional es una conversación organizada con un propósito. No tienes que impresionar; tienes que comunicar con respeto, claridad y honestidad. Soy SARA y te acompaño en este aprendizaje. ¡Nos vemos en la siguiente lección!
 
@@ -619,7 +619,7 @@ For an in-person presentation, check the screen, sound, and room. For an online 
 
 Your assignment is to prepare a four-to-six-minute presentation. Choose a topic you know, organize your ideas, prepare accessible slides if you need them, and rehearse twice. You may record yourself if you wish, while always respecting the consent of anyone who appears.
 
-POLO will review structure, clarity, evidence, timing, supporting materials, responses, and accessibility. You will receive specific feedback to improve. The assessment does not measure your personality or require a particular accent. It measures how you communicate the objective and how you can continue developing that skill.
+Use Polo’s criteria to review structure, clarity, evidence, timing, supporting materials, responses, and accessibility. You will receive specific feedback to improve. The assessment does not measure your personality or require a particular accent. It measures how you communicate the objective and how you can continue developing that skill.
 
 Remember: a professional presentation is an organized conversation with a purpose. You do not have to impress; you have to communicate with respect, clarity, and honesty. I'm SARA, and I'm here to support your learning. See you in the next lesson!
 

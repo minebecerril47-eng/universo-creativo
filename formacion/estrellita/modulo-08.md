@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos movimiento y tiempo de actualización. El desplazamiento ideal sin obstáculos es velocidad por tiempo. No apliques delta dos veces si el motor ya integra el tiempo. Trabajemos con ESCORZALUZ. A 120 unidades/s, medio segundo produce 60 unidades. Calcula también 0.25 y 1 segundo: 30 y 120. Implementa movimiento con el mecanismo documentado de tu motor y compara posiciones observadas. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Dividamos el segundo en cuatro intervalos iguales. A ciento veinte unidades por segundo, avanzamos treinta en cada intervalo. Cuatro veces treinta nos devuelve ciento veinte. Compara esa distancia con un único intervalo de un segundo manteniendo la misma dirección.
+
 # American English
 ## Foundations
 Ideal unobstructed displacement equals velocity times time. Do not apply delta twice if the engine already integrates time.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore movement and update timing. Ideal unobstructed displacement equals velocity times time. Do not apply delta twice if the engine already integrates time. Let's work with ESCORZALUZ. At 120 units/s, half a second yields 60 units. Also calculate 0.25 and 1 second: 30 and 120. Implement movement using your engine's documented mechanism and compare observed positions. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Divide one second into four equal intervals. At one hundred twenty units per second, we move thirty each interval. Four times thirty gives one hundred twenty again. Compare that distance with a single one-second interval in the same direction.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

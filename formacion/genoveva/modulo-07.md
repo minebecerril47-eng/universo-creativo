@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos dossier de investigación inicial. Un dossier reúne pregunta, método, fuentes, notas, hallazgos y limitaciones. Mantiene trazabilidad entre afirmaciones y evidencia. Una conclusión provisional debe poder revisarse cuando aparezcan datos nuevos. Revisemos este ejemplo: Un dossier ficticio compara dos métodos de nombrar archivos usando ocho documentos de práctica. Sus resultados no permiten afirmar que un método sea superior para todas las organizaciones. Ahora realiza el taller: Entrega una pregunta delimitada, tres fuentes consultadas, un registro de búsqueda, una matriz de afirmaciones y una conclusión de 150 palabras en cada idioma. Distingue pruebas reales de ejemplos ficticios. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Abro la conclusión del dossier y retrocedo. ¿Qué fila de la matriz sostiene esta frase? ¿Qué fuente figura allí? ¿Con qué búsqueda la encontré? Si se rompe la cadena, vuelvo al último dato comprobado antes de presentar la conclusión.
+
 # American English
 ## Foundations
 A dossier combines question, method, sources, notes, findings, and limitations. Maintain traceability between claims and evidence. A provisional conclusion should be revisable when new data appear.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study initial research dossier. A dossier combines question, method, sources, notes, findings, and limitations. Maintain traceability between claims and evidence. A provisional conclusion should be revisable when new data appear. Consider this example: A fictional dossier compares two file naming methods using eight practice documents. Its results cannot establish that one method is superior for every organization. Now complete the workshop: Submit a scoped question, three consulted sources, a search log, a claim matrix, and a 150-word conclusion in each language. Distinguish actual tests from fictional examples. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+I start at the conclusion and work backward. Which matrix row supports this sentence? What source is listed there? Which search led me to it? If the chain breaks, I return to the last verified detail before presenting the conclusion.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

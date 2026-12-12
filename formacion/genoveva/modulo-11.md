@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos planificación de proyectos. Un plan identifica alcance, entregables, hitos, responsables, recursos y riesgos. Las fechas estimadas no son entregas realizadas. Define aceptación antes del inicio. Analicemos el caso: Un dossier ficticio requiere dos días de búsqueda, uno de síntesis y uno de revisión. La estimación secuencial es cuatro días sin imprevistos. Pausa para realizar el taller: Planifica un dossier de cinco fuentes con cuatro hitos, dependencias, tres riesgos y criterios de aceptación. Separa estado previsto, entregado y revisado. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Ordena cuatro hitos. Delimita la pregunta, selecciona las cinco fuentes, compara la evidencia y revisa el dossier. Si una fuente deja de estar disponible, identifica qué afirmación queda sin respaldo. Incluye una alternativa y explica cómo comprobarías su calidad.
+
 # American English
 ## Foundations
 A plan identifies scope, deliverables, milestones, owners, resources, and risks. Estimated dates are not completed deliveries. Define acceptance before starting.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study project planning. A plan identifies scope, deliverables, milestones, owners, resources, and risks. Estimated dates are not completed deliveries. Define acceptance before starting. Consider the case: A fictional dossier needs two days of searching, one of synthesis, and one of review. Sequential estimate: four days without disruptions. Pause to complete the workshop: Plan a five-source dossier with four milestones, dependencies, three risks, and acceptance criteria. Separate planned, submitted, and reviewed states. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Arrange four milestones. Define the question, select five sources, compare the evidence, and review the dossier. If a source becomes unavailable, identify which claim loses support. Include an alternative and explain how you would check its quality.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

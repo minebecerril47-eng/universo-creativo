@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos control de versiones y cambios. Una versión identifica el estado de un entregable. El registro de cambios explica motivo, alcance, responsable, pruebas y decisión. Conserva versiones anteriores cuando sea autorizado y no confundas modificación con aprobación. Analicemos el caso: Una propuesta v1 indica cinco entregables; v2 añade otro sin modificar plazo. La revisión debe detectar el cambio de alcance y solicitar confirmación de capacidad, precio y aceptación. Pausa para hacer el taller: Crea dos versiones ficticias de una propuesta y registra tres cambios con antes, después, motivo e impacto. Define qué comprobaciones deben repetirse y conserva ambas versiones sin publicar datos privados. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Compara las dos propuestas. Si cambió el plazo, señala el texto anterior, el nuevo y la razón. Comprueba si el calendario también necesita actualizarse. Después entrega el registro a otra persona y pídele identificar qué versión está vigente.
+
 # American English
 ## Foundations and objective
 A version identifies a deliverable's state. A change log explains reason, scope, owner, tests, and decision. Retain prior versions when authorized and distinguish modification from approval.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover version and change control. A version identifies a deliverable's state. A change log explains reason, scope, owner, tests, and decision. Retain prior versions when authorized and distinguish modification from approval. Consider the case: A v1 proposal lists five deliverables; v2 adds another without changing the deadline. Review should detect the scope change and request confirmation of capacity, pricing, and acceptance. Pause to complete the workshop: Create two fictional proposal versions and log three changes with before, after, reason, and impact. Define checks to repeat and retain both versions without publishing private data. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+Compare the proposals. If the deadline changed, record the old wording, new wording, and reason. Check whether the schedule also needs updating. Give someone the change log and ask which version is current.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

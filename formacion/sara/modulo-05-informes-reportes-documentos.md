@@ -292,7 +292,7 @@ Tu actividad será preparar un informe breve sobre un proceso sencillo que pueda
 
 Antes de entregar, revisa el título, los nombres, las fechas, las cifras, las fuentes, la ortografía y la accesibilidad. Utiliza encabezados claros, tablas sencillas y descripciones textuales para los gráficos. Comprueba que el documento pueda recorrerse con teclado y que su orden tenga sentido.
 
-POLO evaluará tu trabajo con una rúbrica de cien puntos. Recibirás observaciones sobre la evidencia, la estructura, la claridad y las mejoras prioritarias. La evaluación es una oportunidad para revisar, no una etiqueta sobre tu capacidad.
+Usa la rúbrica de cien puntos de Polo. Anota tus observaciones sobre la evidencia, la estructura, la claridad y las mejoras prioritarias. La evaluación es una oportunidad para revisar, no una etiqueta sobre tu capacidad.
 
 Recuerda: escribir un buen informe es respetar a quien lo leerá. No necesitas palabras rebuscadas; necesitas precisión, orden y responsabilidad. Soy SARA y te acompaño a desarrollar una comunicación profesional, clara y honesta. Nos vemos en la siguiente lección.
 
@@ -583,7 +583,7 @@ Your assignment is to prepare a short report about a simple process you can obse
 
 Before submitting, review the title, names, dates, figures, sources, spelling, and accessibility. Use clear headings, simple tables, and text descriptions for charts. Check that the document can be navigated by keyboard and that its reading order makes sense.
 
-POLO will assess your work using a 100-point rubric. You will receive comments about evidence, structure, clarity, and priority improvements. Assessment is an opportunity to revise, not a label for your ability.
+Use Polo’s 100-point rubric. Record your observations about evidence, structure, clarity, and priority improvements. Assessment is an opportunity to revise, not a label for your ability.
 
 Remember: writing a good report means respecting the people who will read it. You do not need fancy words; you need accuracy, organization, and responsibility. I'm SARA, and I'm here to help you develop clear, honest, professional communication. See you in the next lesson.
 

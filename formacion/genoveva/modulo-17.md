@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos procedimientos y documentación. Un procedimiento reproducible define propósito, requisitos, pasos, excepciones, resultado y responsable. Incluye versión y fecha de revisión; no declares verificación sin realizarla. Analicemos el caso: Una guía ficticia pide actualizar un índice, pero omite el archivo que debe editarse. El procedimiento necesita una identificación inequívoca. Pausa para realizar el taller: Redacta un procedimiento bilingüe de seis pasos para incorporar una fuente a un dossier. Incluye una excepción por enlace roto, criterio de aceptación y prueba de reproducción. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Recorre tus seis pasos como si fuera la primera vez. Al llegar a una fuente con un enlace roto, señala qué paso requiere una decisión y cómo registrarás la excepción. Comprueba que las instrucciones en ambos idiomas lleven al mismo resultado.
+
 # American English
 ## Foundations
 A reproducible procedure defines purpose, prerequisites, steps, exceptions, outcome, and owner. Include version and review date; do not claim verification without performing it.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study procedures and documentation. A reproducible procedure defines purpose, prerequisites, steps, exceptions, outcome, and owner. Include version and review date; do not claim verification without performing it. Consider the case: A fictional guide requests updating an index but omits the file to edit. The procedure needs an unambiguous identifier. Pause to complete the workshop: Write a bilingual six-step procedure for adding a source to a dossier. Include a broken-link exception, acceptance criterion, and reproducibility test. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Walk through your six steps as a first-time reader. When you reach a source with a broken link, point out where a decision is needed and how you’ll record the exception. Check that both language versions lead to the same outcome.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos credibilidad y autoría. Examina autoría, fecha, propósito, metodología y evidencia. Una fuente primaria no es infalible; una fuente secundaria puede aportar contexto. Comprueba afirmaciones con evidencia independiente cuando sea posible. Revisemos este ejemplo: Un anuncio ficticio afirma que una herramienta ahorra 80% de tiempo sin explicar cómo se midió. La cifra es una afirmación comercial no verificada. Ahora realiza el taller: Selecciona tres fuentes reales sobre un tema propio y completa una ficha de autoría, fecha, propósito, método, evidencia y limitaciones. No inventes URLs ni autores. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Imagina que una página firma su artículo como «equipo editorial». Busca la institución responsable, la fecha y el método que respalda la afirmación. Si falta un dato, marca ese campo como desconocido. ¿Cuál de tus tres fuentes permite reconstruir mejor cómo llegó a su conclusión?
+
 # American English
 ## Foundations
 Examine authorship, date, purpose, methodology, and evidence. A primary source is not infallible; a secondary source may provide context. Check claims against independent evidence when possible.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study credibility and authorship. Examine authorship, date, purpose, methodology, and evidence. A primary source is not infallible; a secondary source may provide context. Check claims against independent evidence when possible. Consider this example: A fictional advertisement claims a tool saves 80% of time without explaining measurement. The figure is an unverified marketing claim. Now complete the workshop: Select three actual sources about your topic and record authorship, date, purpose, method, evidence, and limitations. Do not fabricate URLs or authors. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+Imagine a page credits its article to an editorial team. Look for the responsible organization, date, and method supporting its claim. Mark missing information as unknown. Which of your three sources makes its reasoning easiest to reconstruct?
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

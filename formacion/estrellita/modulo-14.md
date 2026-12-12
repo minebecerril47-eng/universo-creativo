@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos pruebas de jugabilidad. Define tareas, criterios de éxito y condiciones de observación. Una muestra pequeña no demuestra aceptación general. Minimiza datos personales. Trabajemos con ESCORZALUZ. Simulación: dos de tres jugadores terminan, 66.67%. Diseña tareas de inicio, recolección y salida. Realiza autoevaluación y, si hay voluntarios autorizados, registra obstáculos sin datos innecesarios. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+En el ejemplo simulado terminan dos de tres jugadores. Conserva ambas cifras junto al porcentaje. Ahora pregunta en qué paso se detuvo el tercero. Antes de cambiar todo el nivel, diseña una prueba breve para observar ese paso en particular.
+
 # American English
 ## Foundations
 Define tasks, success criteria, and observation conditions. A small sample does not establish general acceptance. Minimize personal data.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore playtesting. Define tasks, success criteria, and observation conditions. A small sample does not establish general acceptance. Minimize personal data. Let's work with ESCORZALUZ. Simulation: two of three players finish, 66.67%. Design start, collection, and exit tasks. Self-test and, if authorized volunteers are available, record obstacles without unnecessary data. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+In the simulation, two of three players finish. Keep both numbers alongside the percentage. Where did the third player stop? Before changing the entire level, design a short test to observe that specific step.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

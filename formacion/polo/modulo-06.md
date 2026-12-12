@@ -49,6 +49,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos retroalimentación constructiva. La retroalimentación describe una evidencia concreta, explica su efecto y propone una acción comprobable. Separa el trabajo de la persona. Prioriza mejoras de mayor impacto y reconoce fortalezas verificadas, sin elogios automáticos. Analicemos el caso: En una guía de práctica, el paso 3 omite el nombre del archivo. En vez de decir «no entiendes», indica dónde falta el dato, cómo dificulta reproducir el procedimiento y qué información agregar. Pausa para hacer el taller: Redacta una fortaleza basada en evidencia y dos mejoras específicas para una guía incompleta. Para cada mejora escribe ubicación, impacto, acción y prueba de aceptación. Traduce el mensaje al inglés americano manteniendo respeto y precisión. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+**Demostración para la actividad**
+
+El paso tres dice «abre el archivo». ¿Cuál? Propongo escribir el nombre y la carpeta de práctica. Pide a otra persona que repita el paso con esa indicación. Una mejora verificable permite observar si ahora encuentra el archivo correcto.
+
 
 ## Ampliación didáctica · Retroalimentación y nueva revisión
 Describe el hallazgo, su impacto, la acción y el criterio de cierre. Una observación respetuosa debe ser específica y verificable. No atribuyas intenciones personales ni declares resuelto un hallazgo sin repetir la comprobación afectada.
@@ -104,6 +108,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn constructive feedback. Feedback identifies concrete evidence, explains its effect, and suggests a verifiable action. Separate the work from the person. Prioritize high-impact improvements and recognize verified strengths without automatic praise. Consider the case: In a practice guide, step 3 omits the filename. Instead of saying “you don't understand,” identify the missing detail, explain how it impairs reproduction, and specify what to add. Pause to complete the workshop: Write one evidence-based strength and two specific improvements for an incomplete guide. For each, provide location, impact, action, and acceptance test. Translate the message into American English, preserving respect and precision. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+**Activity demonstration**
+
+Step three says “open the file.” Which one? I suggest adding its name and practice folder. Ask another person to repeat the step with that instruction. A testable improvement lets us observe whether they now find the right file.
 
 
 ## Extended lesson · Feedback and re-review

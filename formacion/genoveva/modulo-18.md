@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos investigación aplicada. La investigación aplicada vincula una pregunta con una decisión concreta. Selecciona un método proporcional, define variables y criterios antes de medir, y limita conclusiones al diseño utilizado. Analicemos el caso: Prueba ficticia: recuperar cinco archivos toma 60 segundos con método A y 45 con B. La diferencia es 15 segundos, 25% respecto a A. Una sola prueba no demuestra superioridad general. Pausa para realizar el taller: Diseña un ensayo local con documentos ficticios, condiciones comparables y repeticiones. Registra tiempo solo si lo mediste, orden de pruebas y posibles efectos de aprendizaje. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Si pruebas dos maneras de buscar archivos, conserva la misma cantidad de documentos y una dificultad comparable. Alterna el orden de las pruebas para observar si influye la práctica. Anota cada intento por separado, incluidos los que terminan sin encontrar el archivo.
+
 # American English
 ## Foundations
 Applied research links a question to a specific decision. Select a proportionate method, define variables and criteria before measurement, and limit conclusions to the design.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study applied research. Applied research links a question to a specific decision. Select a proportionate method, define variables and criteria before measurement, and limit conclusions to the design. Consider the case: Fictional test: retrieving five files takes 60 seconds with method A and 45 with B. Difference is 15 seconds, 25% relative to A. One trial does not establish general superiority. Pause to complete the workshop: Design a local trial with fictional documents, comparable conditions, and repetitions. Record time only if measured, trial order, and possible learning effects. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+If you test two ways of finding files, keep document counts and difficulty comparable. Alternate the test order to see whether practice matters. Record each attempt separately, including searches that end without finding the file.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

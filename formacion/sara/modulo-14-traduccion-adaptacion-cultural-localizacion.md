@@ -371,7 +371,7 @@ En una web o aplicación no basta con traducir el párrafo principal. Hay botone
 
 Las herramientas automáticas pueden ofrecer borradores, pero pueden equivocarse con términos, negaciones y matices. Nunca suban información confidencial sin permiso y nunca entreguen una traducción automática sin revisarla. La responsabilidad profesional sigue siendo nuestra.
 
-Su proyecto final incluirá la ficha del encargo, una traducción revisada, un glosario y un informe de control de calidad. POLO revisará la exactitud, la naturalidad, la adaptación cultural y el cuidado de los datos. Nuestro objetivo es que cada versión sea clara, fiel y útil para las personas que la van a leer”.
+Su proyecto final incluirá la ficha del encargo, una traducción revisada, un glosario y un informe de control de calidad. Con los criterios de Polo, revisa la exactitud, la naturalidad, la adaptación cultural y el cuidado de los datos. Nuestro objetivo es que cada versión sea clara, fiel y útil para las personas que la van a leer”.
 
 ---
 
@@ -691,7 +691,7 @@ On a website or in an app, translating the main paragraph is not enough. There a
 
 Automated tools can provide drafts, but they can make mistakes with terminology, negations, and nuance. Never upload confidential information without permission, and never deliver machine translation without reviewing it. Professional responsibility remains ours.
 
-Your final project will include the brief, a reviewed translation, a glossary, and a quality-control report. POLO will review accuracy, naturalness, cultural adaptation, and data care. Our goal is for every version to be clear, faithful, and useful to the people who will read it”.
+Your final project will include the brief, a reviewed translation, a glossary, and a quality-control report. Use Polo’s criteria to review accuracy, naturalness, cultural adaptation, and data care. Our goal is for every version to be clear, faithful, and useful to the people who will read it”.
 
 ---
 

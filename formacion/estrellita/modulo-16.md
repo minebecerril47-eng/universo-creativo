@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos guardado y progreso. Valida estructura, versión y dominio de valores antes de restaurar. Define respuesta ante archivo ausente o mal formado. Trabaja en carpetas de práctica. Trabajemos con ESCORZALUZ. Diseña cuatro casos para un guardado ficticio: válido con nivel=2 y semillas=3, ausente, formato incorrecto y semillas negativas. Conserva copias; prueba restauración y reinicio sin tocar otros proyectos. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Abre una copia del guardado ficticio con nivel dos y tres semillas. Después prueba una copia con semillas negativas. ¿Cómo se informa el error sin perder el último estado válido? Compara ese caso con iniciar el juego sin archivo previo.
+
 # American English
 ## Foundations
 Validate structure, version, and value domain before restoring. Define handling of missing or malformed files. Work in practice directories.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore saving and progress. Validate structure, version, and value domain before restoring. Define handling of missing or malformed files. Work in practice directories. Let's work with ESCORZALUZ. Design four fictional save cases: valid with level=2 and seeds=3, missing, malformed, and negative seeds. Keep backups; test restoration and reset without touching other projects. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Open a copy of the fictional save with level two and three seeds. Then try a copy with a negative seed count. How is the error reported without losing the last valid state? Compare that with starting the game without a previous file.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

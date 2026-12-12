@@ -418,7 +418,7 @@ También veremos cómo cambia un mensaje entre una página web, un correo y una 
 
 En el nivel avanzado hablaremos de campañas y medición. Los clics no son lo mismo que las ventas y el alcance no demuestra confianza. Elegiremos indicadores relacionados con nuestro objetivo y explicaremos sus límites. Si usamos inteligencia artificial para preparar un borrador, verificaremos cada dato y cuidaremos la privacidad.
 
-Su trabajo final será un pequeño paquete de comunicación bilingüe. POLO revisará claridad, coherencia, transparencia y evidencia. Recuerden: una marca confiable no necesita prometerlo todo; necesita explicar bien lo que realmente puede ofrecer”.
+Su trabajo final será un pequeño paquete de comunicación bilingüe. Con los criterios de Polo, revisa claridad, coherencia, transparencia y evidencia. Recuerden: una marca confiable no necesita prometerlo todo; necesita explicar bien lo que realmente puede ofrecer”.
 
 ---
 
@@ -768,7 +768,7 @@ We will also see how a message changes between a website, an email, and a social
 
 At the advanced level, we will discuss campaigns and measurement. Clicks are not the same as sales, and reach does not prove trust. We will choose metrics related to our goal and explain their limitations. If we use artificial intelligence to prepare a draft, we will verify every fact and protect privacy.
 
-Your final assignment will be a small bilingual communication package. POLO will review clarity, consistency, transparency, and evidence. Remember: a trustworthy brand does not need to promise everything; it needs to explain clearly what it can actually offer”.
+Your final assignment will be a small bilingual communication package. Use Polo’s criteria to review clarity, consistency, transparency, and evidence. Remember: a trustworthy brand does not need to promise everything; it needs to explain clearly what it can actually offer”.
 
 ---
 

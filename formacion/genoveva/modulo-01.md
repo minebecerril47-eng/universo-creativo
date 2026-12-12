@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos preguntas de investigación. Una pregunta investigable delimita población, contexto, periodo y resultado de interés. Distingue preguntas descriptivas de causales. Revisemos este ejemplo: ¿Qué dificultades encuentran cinco participantes voluntarios al organizar archivos de práctica? Esta pregunta describe una muestra pequeña, no toda una población. Ahora realiza el taller: Redacta tres preguntas sobre organización digital. Selecciona una, define alcance y criterios de exclusión. Explica qué evidencia necesitarías para responderla. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Tomemos una pregunta demasiado amplia. ¿Por qué se pierden los archivos? Ahora delimitemos el caso. ¿En qué paso tienen dificultades cinco voluntarios al organizar los archivos de práctica durante la sesión? Podemos observar ese paso. Para explicar la causa necesitaríamos más evidencia.
+
 # American English
 ## Foundations
 A researchable question defines population, context, period, and outcome of interest. Distinguish descriptive from causal questions.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study research questions. A researchable question defines population, context, period, and outcome of interest. Distinguish descriptive from causal questions. Consider this example: What difficulties do five volunteers encounter when organizing practice files? This describes a small sample, not an entire population. Now complete the workshop: Write three questions about digital organization. Select one, define scope and exclusions, and explain what evidence would answer it. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+Take a broad question. Why do files get lost? Now narrow it down. At which step do five volunteers struggle while organizing practice files during the session? We can observe that step. Explaining the cause would require more evidence.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

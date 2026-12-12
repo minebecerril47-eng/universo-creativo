@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos equilibrio y dificultad. Ajusta una variable a la vez cuando sea viable. Distingue preferencias, desempeño observado y efectos de práctica. Trabajemos con ESCORZALUZ. Compara dos variantes del mismo nivel con límites de 60 y 90 segundos. Define finalización, errores y tiempo; registra repeticiones. Incluye una opción sin límite como variante de accesibilidad, sin inventar resultados. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Supón que una ruta tarda setenta segundos. Con un límite de sesenta se agota el tiempo. Con noventa quedan veinte segundos. Este cálculo ayuda a formular una predicción. Para evaluar la dificultad real necesitamos observar partidas y registrar errores.
+
 # American English
 ## Foundations
 Adjust one variable at a time when feasible. Distinguish preferences, observed performance, and practice effects.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore balance and difficulty. Adjust one variable at a time when feasible. Distinguish preferences, observed performance, and practice effects. Let's work with ESCORZALUZ. Compare two versions of the same level with 60- and 90-second limits. Define completion, errors, and time; record repeats. Include an untimed accessibility variant without fabricating outcomes. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Suppose a route takes seventy seconds. A sixty-second limit runs out. A ninety-second limit leaves twenty seconds. This calculation helps form a prediction. To assess actual difficulty, we need to observe play and record errors.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

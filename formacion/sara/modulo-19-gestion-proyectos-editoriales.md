@@ -120,7 +120,11 @@ Rúbrica: alcance 20; planificación y dependencias 20; tablero y responsabilida
 POLO verifica coherencia entre calendario, tablero y versiones; comprueba cálculos; identifica una fortaleza y dos mejoras; solicita evidencia de aprobación antes de marcar el proyecto terminado.
 
 ## 9. Guion original de Sara
-«Bienvenidos. Hoy aprenderemos a organizar un proyecto editorial para que nadie dependa de mensajes dispersos. Comenzamos con el alcance: qué entregamos, en qué idiomas y bajo qué condiciones. Mira nuestro tablero de Editorial Jardín. Una tarea en revisión todavía no está aprobada. Ahora identifica las dependencias: si la traducción necesita un borrador estable, un retraso puede afectar el resto del calendario. No ocultes ese impacto; comunícalo. Después veremos las versiones. Cada cambio necesita un registro que permita entender qué se modificó y por qué. Un archivo guardado no equivale a una publicación. En el taller prepararás tu propio proyecto bilingüe, con un cambio de alcance y un correo de entrega. POLO revisará la coherencia de tus decisiones. La calidad profesional también significa que el equipo puede saber qué falta, quién responde y cuál es la versión correcta».
+«Bienvenidos. Hoy aprenderemos a organizar un proyecto editorial para que nadie dependa de mensajes dispersos. Comenzamos con el alcance: qué entregamos, en qué idiomas y bajo qué condiciones. Mira nuestro tablero de Editorial Jardín. Una tarea en revisión todavía no está aprobada. Ahora identifica las dependencias: si la traducción necesita un borrador estable, un retraso puede afectar el resto del calendario. No ocultes ese impacto; comunícalo. Después veremos las versiones. Cada cambio necesita un registro que permita entender qué se modificó y por qué. Un archivo guardado no equivale a una publicación. En el taller prepararás tu propio proyecto bilingüe, con un cambio de alcance y un correo de entrega. Con los criterios de Polo, revisa la coherencia de tus decisiones. La calidad profesional también significa que el equipo puede saber qué falta, quién responde y cuál es la versión correcta».
+
+**Demostración para la actividad**
+
+El encargo incluye ocho páginas por idioma. Si alguien pide dos páginas más en cada versión, ¿qué cambia? Son cuatro páginas adicionales entre ambas versiones. Registra la solicitud, estima su efecto en el plazo y espera la aprobación antes de incorporarlas.
 
 ---
 
@@ -239,7 +243,11 @@ Rubric: scope 20; planning and dependencies 20; board and responsibilities 15; v
 POLO checks consistency across schedule, board, and versions; verifies calculations; identifies one strength and two improvements; requests approval evidence before marking completion.
 
 ## 9. Original teaching script — Sara
-“Welcome. Today we will organize an editorial project so nobody depends on scattered messages. Start with scope: what we deliver, in which languages, and under what conditions. Look at our Garden Publishing board. A task in review is not yet approved. Next, identify dependencies: if translation needs a stable draft, a delay may affect the remaining schedule. Do not hide that impact; communicate it. Then we will examine versions. Every change needs a record explaining what changed and why. A saved file does not equal publication. In your workshop, prepare your own bilingual project, including a scope change and delivery email. POLO will review the consistency of your decisions. Professional quality also means the team knows what remains, who is responsible, and which version is correct.”
+“Welcome. Today we will organize an editorial project so nobody depends on scattered messages. Start with scope: what we deliver, in which languages, and under what conditions. Look at our Garden Publishing board. A task in review is not yet approved. Next, identify dependencies: if translation needs a stable draft, a delay may affect the remaining schedule. Do not hide that impact; communicate it. Then we will examine versions. Every change needs a record explaining what changed and why. A saved file does not equal publication. In your workshop, prepare your own bilingual project, including a scope change and delivery email. Use Polo’s criteria to review the consistency of your decisions. Professional quality also means the team knows what remains, who is responsible, and which version is correct.”
+
+**Activity demonstration**
+
+The brief covers eight pages per language. If someone requests two more pages in each version, what changes? That adds four pages across both versions. Log the request, estimate the schedule impact, and wait for approval before including them.
 
 ## Recursos / Resources
 - GitHub documentation: https://docs.github.com/

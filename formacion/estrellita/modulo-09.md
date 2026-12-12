@@ -46,6 +46,10 @@ Diseño y reglas 25; implementación 35; evidencia 25; documentación y crédito
 ## Guion original de Estrellita
 [Mostrar lámina conceptual y abrir el proyecto local; comprobar la versión del motor antes de grabar.] «Bienvenidos al Game Lab. Hoy exploraremos mecánicas y estados. Una máquina de estados define transiciones y condiciones. Pausar conserva progreso; reiniciar lo restablece. Trabajemos con ESCORZALUZ. Dibuja menú, partida, pausa y victoria. Prueba que la pausa impide recolectar semillas, que continuar conserva puntos y que reiniciar devuelve el contador a cero. Pausa para registrar tu predicción y ejecutar las pruebas posibles. Cambia una condición y compara. Explica qué funciona, qué necesita corrección y qué aún no se verificó».
 
+**Demostración para la actividad**
+
+Recoge una semilla y activa la pausa. Anota la posición y el marcador. Intenta moverte y recoger otra semilla. Al continuar, comprueba que se conservan los valores anteriores. Luego reinicia y explica por qué ahora sí debe cambiar el contador.
+
 # American English
 ## Foundations
 A state machine defines transitions and conditions. Pausing preserves progress; restarting resets it.
@@ -87,5 +91,10 @@ Design and rules 25; implementation 35; evidence 25; documentation and credits 1
 
 ## Original Estrellita teaching script
 [Show conceptual illustration and open the local project; verify engine version before recording.] “Welcome to Game Lab. Today we will explore mechanics and states. A state machine defines transitions and conditions. Pausing preserves progress; restarting resets it. Let's work with ESCORZALUZ. Draw menu, playing, paused, and victory states. Test that pausing prevents pickups, resuming preserves score, and restarting resets it to zero. Pause to record your prediction and run available tests. Change one condition and compare. Explain what works, what needs correction, and what remains unverified.”
+
+
+**Activity demonstration**
+
+Collect a seed and pause. Record the position and score. Try moving and collecting another seed. When you resume, check that the previous values remain. Then restart and explain why the counter should change this time.
 
 Material original; revisión técnica, ejecución en motores, integración web y producción audiovisual pendientes. / Original material; technical review, engine execution, web integration, and video production pending.

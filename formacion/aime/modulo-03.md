@@ -46,7 +46,11 @@ Compara hacerlo internamente, contratar un servicio o usar una plantilla. Redact
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos propuesta de valor y alternativas. La propuesta de valor explica qué resultado facilita un servicio, para quién y por qué resulta pertinente frente a alternativas. Evita promesas absolutas y ventajas sin demostrar. Observa nuestro caso: Una propuesta ficticia ofrece organizar veinte fichas de producto en una plantilla editable. No promete duplicar ventas; promete un entregable definido y verificable. Ahora realiza el taller: Compara hacerlo internamente, contratar un servicio o usar una plantilla. Redacta una propuesta con alcance, beneficio y limitaciones. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos propuesta de valor y alternativas. La propuesta de valor explica qué resultado facilita un servicio, para quién y por qué resulta pertinente frente a alternativas. Evita promesas absolutas y ventajas sin demostrar. Observa nuestro caso: Una propuesta ficticia ofrece organizar veinte fichas de producto en una plantilla editable. No promete duplicar ventas; promete un entregable definido y verificable. Ahora realiza el taller: Compara hacerlo internamente, contratar un servicio o usar una plantilla. Redacta una propuesta con alcance, beneficio y limitaciones. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+Un comercio puede actualizar su catálogo por cuenta propia, usar una plantilla o contratar apoyo. Elige una tarea concreta, como revisar las fichas de productos. Escribe qué entregarías y qué tendría que aportar el comercio. Compara las tres opciones para esa misma tarea.
 
 
 ## Ampliación didáctica · Matriz de valor
@@ -103,7 +107,11 @@ Compare doing the task internally, hiring a service, or using a template. Write 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover value proposition and alternatives. A value proposition explains what outcome a service enables, for whom, and why it is relevant compared with alternatives. Avoid absolute promises and unsupported advantages. Consider our case: A fictional offer organizes twenty product descriptions in an editable template. It does not promise to double sales; it promises a defined, verifiable deliverable. Now complete the workshop: Compare doing the task internally, hiring a service, or using a template. Write a proposition with scope, benefit, and limitations. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover value proposition and alternatives. A value proposition explains what outcome a service enables, for whom, and why it is relevant compared with alternatives. Avoid absolute promises and unsupported advantages. Consider our case: A fictional offer organizes twenty product descriptions in an editable template. It does not promise to double sales; it promises a defined, verifiable deliverable. Now complete the workshop: Compare doing the task internally, hiring a service, or using a template. Write a proposition with scope, benefit, and limitations. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+A store can update its catalog in-house, use a template, or hire help. Pick a specific task, such as reviewing product listings. State what you would deliver and what the store would supply. Compare all three options for that same task.
 
 
 ## Extended lesson · Value matrix

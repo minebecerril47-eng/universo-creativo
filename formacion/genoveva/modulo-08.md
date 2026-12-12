@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos síntesis y comparación de fuentes. Compara definiciones, métodos y contextos antes de integrar conclusiones. Dos publicaciones que repiten una fuente original no son evidencias independientes. Analicemos el caso: Dos informes ficticios miden recuperación de archivos con muestras de 10 y 100 documentos. Sus resultados no son directamente comparables. Pausa para realizar el taller: Construye una matriz de dos fuentes reales consultadas por ti: pregunta, método, hallazgo, discrepancia y límite. Redacta una síntesis que conserve diferencias. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Dos estudios pueden parecer contradictorios si uno pregunta por preferencias y otro mide el tiempo de una tarea. Localiza qué midió cada fuente y a quién observó. Antes de elegir una conclusión, escribe una diferencia que impida comparar directamente los resultados.
+
 # American English
 ## Foundations
 Compare definitions, methods, and contexts before integrating conclusions. Two publications repeating one original source are not independent evidence.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study source synthesis and comparison. Compare definitions, methods, and contexts before integrating conclusions. Two publications repeating one original source are not independent evidence. Consider the case: Two fictional reports measure file retrieval using samples of 10 and 100 documents. Their outcomes are not directly comparable. Pause to complete the workshop: Build a matrix of two actual sources you consulted: question, method, finding, disagreement, and limitation. Write a synthesis preserving differences. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Two studies can seem contradictory when one asks about preferences and the other measures task time. Identify what each source measured and whom it observed. Before choosing a conclusion, write down one difference that limits direct comparison.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

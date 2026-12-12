@@ -46,7 +46,11 @@ Crea dos fichas de segmento y compara necesidad, frecuencia, acceso y capacidad 
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos público objetivo y segmentación. Segmentar significa agrupar necesidades relevantes, no asignar estereotipos. Define contexto, tarea, restricciones, canales y criterios de compra. Distingue usuario de comprador. Observa nuestro caso: Un servicio ficticio de catálogos considera comercios con inventario cambiante y talleres con pocos productos. Sus necesidades de actualización pueden diferir; compruébalas mediante conversaciones. Ahora realiza el taller: Crea dos fichas de segmento y compara necesidad, frecuencia, acceso y capacidad de pago sin inventar entrevistas. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos público objetivo y segmentación. Segmentar significa agrupar necesidades relevantes, no asignar estereotipos. Define contexto, tarea, restricciones, canales y criterios de compra. Distingue usuario de comprador. Observa nuestro caso: Un servicio ficticio de catálogos considera comercios con inventario cambiante y talleres con pocos productos. Sus necesidades de actualización pueden diferir; compruébalas mediante conversaciones. Ahora realiza el taller: Crea dos fichas de segmento y compara necesidad, frecuencia, acceso y capacidad de pago sin inventar entrevistas. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+Imagina dos comercios. Uno cambia precios cada semana y el otro actualiza su lista una vez al año. ¿Cuál necesita revisiones frecuentes? Anota la frecuencia como supuesto del ejercicio. Para estimar cuánto pagarían todavía necesitamos información directa.
 
 
 ## Ampliación didáctica · Ficha de segmento
@@ -103,7 +107,11 @@ Create two segment profiles and compare need, frequency, access, and ability to 
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover target audience and segmentation. Segmentation groups relevant needs rather than assigning stereotypes. Define context, task, constraints, channels, and buying criteria. Distinguish user from buyer. Consider our case: A fictional catalog service considers shops with changing inventory and workshops with few products. Their update needs may differ; verify through conversations. Now complete the workshop: Create two segment profiles and compare need, frequency, access, and ability to pay without fabricating interviews. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover target audience and segmentation. Segmentation groups relevant needs rather than assigning stereotypes. Define context, task, constraints, channels, and buying criteria. Distinguish user from buyer. Consider our case: A fictional catalog service considers shops with changing inventory and workshops with few products. Their update needs may differ; verify through conversations. Now complete the workshop: Create two segment profiles and compare need, frequency, access, and ability to pay without fabricating interviews. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+Imagine two stores. One changes prices weekly and the other updates its list once a year. Which needs frequent revisions? Record frequency as an exercise assumption. We still need direct information to estimate willingness to pay.
 
 
 ## Extended lesson · Segment profile

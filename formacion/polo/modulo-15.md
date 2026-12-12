@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos métricas de calidad. Define numerador, denominador, periodo y fuente de cada métrica. Distingue defectos encontrados de defectos existentes y evita comparar muestras incompatibles. Los datos faltantes no equivalen a cero. Analicemos el caso: Datos ficticios: 18 de 20 comprobaciones conformes = 90%; dos pendientes no deben presentarse como dos defectos confirmados. Si se revisaron 10 de 20 entregas, cobertura de revisión = 50%. Pausa para hacer el taller: Diseña un tablero con cobertura de revisión, conformidad, pendientes y correcciones verificadas. Usa 20 comprobaciones ficticias: 15 conformes, 3 no conformes y 2 pendientes. Reporta 75% conforme, 15% no conforme y 10% pendiente sobre el total; explica otras bases posibles. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+En el taller usamos veinte comprobaciones. Quince cumplen, tres fallan y dos quedan pendientes. Sobre veinte, obtenemos setenta y cinco, quince y diez por ciento. Suman cien. Si cambiamos el denominador a dieciocho casos revisados, hay que cambiar también la etiqueta.
+
 # American English
 ## Foundations and objective
 Define numerator, denominator, period, and source for each metric. Distinguish detected defects from existing defects and avoid comparing incompatible samples. Missing data do not equal zero.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover quality metrics. Define numerator, denominator, period, and source for each metric. Distinguish detected defects from existing defects and avoid comparing incompatible samples. Missing data do not equal zero. Consider the case: Fictional data: 18 of 20 passing checks = 90%; two pending checks should not be reported as two confirmed defects. If 10 of 20 submissions were reviewed, review coverage = 50%. Pause to complete the workshop: Design a dashboard with review coverage, conformance, pending items, and verified fixes. Use 20 fictional checks: 15 passing, 3 failing, and 2 pending. Report 75% pass, 15% fail, and 10% pending against the total; explain alternative denominators. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+The workshop uses twenty checks. Fifteen pass, three fail, and two remain pending. Out of twenty, that gives seventy-five, fifteen, and ten percent. They total one hundred. If we switch to eighteen reviewed cases, the label must change too.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

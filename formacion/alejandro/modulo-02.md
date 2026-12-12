@@ -49,7 +49,11 @@ Entrega una ficha con entorno, versión, entrada, resultado esperado, resultado 
 Rúbrica POLO: comprensión 25; ejecución y razonamiento 35; evidencia reproducible 25; seguridad y claridad 15. Total 100. No se atribuyen resultados a pruebas no realizadas.
 
 ## Guion docente original
-[Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de terminal y sistema linux. La terminal ejecuta comandos; el directorio de trabajo determina cómo se resuelven rutas relativas. Practica en una carpeta propia. No uses privilegios administrativos ni comandos destructivos para estos ejercicios. Analicemos un caso: En una terminal POSIX, pwd muestra el directorio actual, mkdir crea una carpeta y ls enumera archivos. Los comandos de PowerShell pueden diferir; identifica tu entorno primero. Ahora realiza este laboratorio: En una carpeta de práctica nueva, ejecuta los comandos de ejemplo, registra la ruta y crea un archivo de notas con un editor. Explica la diferencia entre ruta absoluta y relativa. Usa un nombre de carpeta que no exista previamente. Si falla mkdir, detente y revisa el contexto antes de continuar. Pausa para registrar los resultados. POLO revisará tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
+[Mostrar lámina. Abrir entorno local de práctica.] «Bienvenidos a la clase de terminal y sistema linux. La terminal ejecuta comandos; el directorio de trabajo determina cómo se resuelven rutas relativas. Practica en una carpeta propia. No uses privilegios administrativos ni comandos destructivos para estos ejercicios. Analicemos un caso: En una terminal POSIX, pwd muestra el directorio actual, mkdir crea una carpeta y ls enumera archivos. Los comandos de PowerShell pueden diferir; identifica tu entorno primero. Ahora realiza este laboratorio: En una carpeta de práctica nueva, ejecuta los comandos de ejemplo, registra la ruta y crea un archivo de notas con un editor. Explica la diferencia entre ruta absoluta y relativa. Usa un nombre de carpeta que no exista previamente. Si falla mkdir, detente y revisa el contexto antes de continuar. Pausa para registrar los resultados. Con los criterios de Polo, revisa tu procedimiento, evidencia y seguridad. No necesitas contratar servicios para este ejercicio».
+
+**Demostración para la actividad**
+
+Compara la ruta que muestra la terminal antes y después de entrar en la carpeta nueva. La segunda debería terminar con el nombre de esa carpeta. Si creas una nota allí, ¿desde qué ubicación bastaría con escribir solo el nombre del archivo?
 
 
 ## Ampliación didáctica · Rutas y navegación
@@ -107,7 +111,11 @@ Submit a record with environment, version, input, expected outcome, observed out
 POLO rubric: understanding 25; execution and reasoning 35; reproducible evidence 25; safety and clarity 15. Total 100. Do not attribute results to tests that were not performed.
 
 ## Original teaching script
-[Show illustration. Open local practice environment.] “Welcome to our lesson on terminal and linux system. The terminal runs commands; the working directory determines how relative paths resolve. Practice in your own folder. Do not use administrative privileges or destructive commands for these exercises. Consider this case: In a POSIX shell, pwd displays the working directory, mkdir creates a directory, and ls lists files. PowerShell commands may differ; identify your environment first. Now complete the lab: In a new practice directory, run the example commands, record the path, and create a notes file using an editor. Explain the difference between absolute and relative paths. Use a directory name that does not already exist. If mkdir fails, stop and check context before continuing. Pause to record your results. POLO will review your method, evidence, and safety. You do not need to purchase services for this exercise.”
+[Show illustration. Open local practice environment.] “Welcome to our lesson on terminal and linux system. The terminal runs commands; the working directory determines how relative paths resolve. Practice in your own folder. Do not use administrative privileges or destructive commands for these exercises. Consider this case: In a POSIX shell, pwd displays the working directory, mkdir creates a directory, and ls lists files. PowerShell commands may differ; identify your environment first. Now complete the lab: In a new practice directory, run the example commands, record the path, and create a notes file using an editor. Explain the difference between absolute and relative paths. Use a directory name that does not already exist. If mkdir fails, stop and check context before continuing. Pause to record your results. Use Polo’s criteria to review your method, evidence, and safety. You do not need to purchase services for this exercise.”
+
+**Activity demonstration**
+
+Compare the paths shown before and after entering the new folder. The second should end with that folder’s name. If you create a note there, from which location would the filename alone be enough?
 
 
 ## Extended lesson · Paths and navigation

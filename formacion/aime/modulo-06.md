@@ -46,7 +46,11 @@ Calcula equilibrio si el precio baja a 90 y si el costo variable sube a 55 mante
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos precios y punto de equilibrio. El margen de contribución unitario es precio menos costo variable unitario. En un modelo sencillo con costos fijos positivos, el punto de equilibrio en unidades es costos fijos divididos entre contribución unitaria, redondeado hacia arriba. Si la contribución no es positiva, el modelo no alcanza equilibrio mediante volumen. Observa nuestro caso: Ejemplo ficticio: precio 100 MXN, costo variable 40, costos fijos 300. Contribución 60; equilibrio 5 pedidos. Con 6 pedidos, resultado simplificado 60 MXN antes de impuestos y otros costos omitidos. Ahora realiza el taller: Calcula equilibrio si el precio baja a 90 y si el costo variable sube a 55 manteniendo precio 100. Respuestas: 6 y 7 pedidos respectivamente. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos precios y punto de equilibrio. El margen de contribución unitario es precio menos costo variable unitario. En un modelo sencillo con costos fijos positivos, el punto de equilibrio en unidades es costos fijos divididos entre contribución unitaria, redondeado hacia arriba. Si la contribución no es positiva, el modelo no alcanza equilibrio mediante volumen. Observa nuestro caso: Ejemplo ficticio: precio 100 MXN, costo variable 40, costos fijos 300. Contribución 60; equilibrio 5 pedidos. Con 6 pedidos, resultado simplificado 60 MXN antes de impuestos y otros costos omitidos. Ahora realiza el taller: Calcula equilibrio si el precio baja a 90 y si el costo variable sube a 55 manteniendo precio 100. Respuestas: 6 y 7 pedidos respectivamente. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+Si el precio baja a noventa pesos y cada pedido cuesta cuarenta, quedan cincuenta para cubrir los trescientos fijos. Necesitamos seis pedidos. En el segundo caso quedan cuarenta y cinco por pedido. Seis aportan doscientos setenta, así que necesitamos un séptimo.
 
 
 ## Ampliación didáctica · Sensibilidad del precio
@@ -103,7 +107,11 @@ Calculate break-even if price falls to 90 and if variable cost rises to 55 while
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover pricing and break-even. Unit contribution is price minus unit variable cost. In a simple model with positive fixed costs, break-even units equal fixed costs divided by unit contribution, rounded up. If contribution is not positive, volume cannot produce break-even. Consider our case: Fictional example: price MXN 100, variable cost 40, fixed costs 300. Contribution 60; break-even 5 orders. At 6 orders, simplified result is MXN 60 before taxes and omitted costs. Now complete the workshop: Calculate break-even if price falls to 90 and if variable cost rises to 55 while price remains 100. Answers: 6 and 7 orders respectively. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover pricing and break-even. Unit contribution is price minus unit variable cost. In a simple model with positive fixed costs, break-even units equal fixed costs divided by unit contribution, rounded up. If contribution is not positive, volume cannot produce break-even. Consider our case: Fictional example: price MXN 100, variable cost 40, fixed costs 300. Contribution 60; break-even 5 orders. At 6 orders, simplified result is MXN 60 before taxes and omitted costs. Now complete the workshop: Calculate break-even if price falls to 90 and if variable cost rises to 55 while price remains 100. Answers: 6 and 7 orders respectively. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+At a price of ninety pesos and a cost of forty per order, fifty remains to cover three hundred in fixed costs. We need six orders. In the second case, each contributes forty-five. Six contribute two hundred seventy, so we need a seventh.
 
 
 ## Extended lesson · Price sensitivity

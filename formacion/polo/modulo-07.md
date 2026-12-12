@@ -49,6 +49,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, explicar el objetivo y presentar un caso ficticio.] «Bienvenidos. Hoy aprenderemos primera revisión integral. Una revisión integra objetivos, requisitos, evidencia y retroalimentación. Revisa condiciones críticas antes de asignar una aprobación. Documenta límites y elementos no aplicables. La decisión debe ser proporcional a la evidencia, no a una impresión general. Analicemos el caso: Un proyecto ficticio presenta documentación clara y cálculos correctos, pero no demuestra una prueba obligatoria. Puede recibir comentarios positivos y quedar pendiente de aprobación hasta presentar evidencia. Pausa para hacer el taller: Elige una entrega ficticia de los módulos anteriores. Define objetivo, seis comprobaciones, cuatro criterios ponderados, dos casos de prueba y una conclusión justificada. Redacta una solicitud de corrección y un plan de nueva revisión. Revisa tu resultado con la rúbrica. Distingue lo que observaste de lo que supusiste. Una buena evaluación permite mejorar, no inventa resultados».
 
+**Demostración para la actividad**
+
+Elige una comprobación de tu lista y señala qué criterio de la rúbrica ayuda a evaluar. Si falla, escribe qué parte de la entrega cambiarías y cómo repetirías la prueba. Conserva la versión previa para explicar la mejora con evidencia.
+
 
 ## Ampliación didáctica · Dictamen de revisión inicial
 Una revisión combina hallazgos y evidencias sin confundir el puntaje con aprobación. Documenta alcance, condiciones críticas, restricciones y siguiente revisión. Si falta una prueba obligatoria, no declares el proyecto aprobado.
@@ -104,6 +108,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, explain the objective, and present a fictional case.] “Welcome. Today we will learn first comprehensive review. A review integrates objectives, requirements, evidence, and feedback. Check critical conditions before approval. Document limitations and not-applicable items. Decisions should reflect evidence rather than overall impressions. Consider the case: A fictional project has clear documentation and correct calculations but does not demonstrate a mandatory test. It may receive positive feedback while remaining pending approval until evidence is supplied. Pause to complete the workshop: Choose a fictional submission from preceding modules. Define objective, six checks, four weighted criteria, two test cases, and a justified conclusion. Write a revision request and re-review plan. Review your work using the rubric. Distinguish what you observed from what you assumed. Good assessment supports improvement and does not fabricate results.”
+
+**Activity demonstration**
+
+Choose one checklist item and identify the rubric criterion it helps assess. If it fails, state what you would change and how you would repeat the test. Keep the previous version to demonstrate improvement with evidence.
 
 
 ## Extended lesson · Initial review decision

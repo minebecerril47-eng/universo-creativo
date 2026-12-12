@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos defensa y presentación profesional. Una defensa explica problema, decisiones, evidencia, resultados y límites. Evalúa claridad y razonamiento sin confundir fluidez verbal con mérito técnico. Permite formatos accesibles y preguntas relacionadas con criterios conocidos. Analicemos el caso: Una presentación ficticia afirma que una aplicación está publicada, pero solo muestra una captura local. Solicita evidencia de despliegue o una corrección de la afirmación; reconoce lo que sí se demostró. Pausa para hacer el taller: Prepara una defensa de cinco minutos: problema, alcance, evidencia, demostración y pendientes. Redacta cuatro preguntas de revisión y responde señalando una limitación real. No inventes publicación, clientes ni certificaciones. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Ensaya la defensa con un reloj. Dedica un minuto al problema, uno al alcance, dos a mostrar la evidencia y la demostración, y el último a los pendientes. Si una pregunta excede lo comprobado, explica cómo buscarías la respuesta.
+
 # American English
 ## Foundations and objective
 A defense explains problem, decisions, evidence, results, and limitations. Assess clarity and reasoning without confusing speaking fluency with technical merit. Allow accessible formats and questions tied to known criteria.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover professional project defense. A defense explains problem, decisions, evidence, results, and limitations. Assess clarity and reasoning without confusing speaking fluency with technical merit. Allow accessible formats and questions tied to known criteria. Consider the case: A fictional presentation claims an app is published but shows only a local screenshot. Request deployment evidence or correction of the claim; recognize what was actually demonstrated. Pause to complete the workshop: Prepare a five-minute defense: problem, scope, evidence, demonstration, and pending items. Write four review questions and answer them with one actual limitation. Do not invent publication, clients, or certifications. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+Rehearse with a timer. Spend one minute on the problem, one on scope, two on evidence and the demonstration, and the last on open issues. If a question goes beyond what you verified, explain how you would find the answer.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

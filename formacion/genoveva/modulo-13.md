@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos ia para resumir y clasificar. La IA puede omitir condiciones o inventar detalles. Usa texto autorizado, define formato y revisa cada resultado contra el original. No cargues información confidencial sin permiso. Analicemos el caso: Texto ficticio: cinco documentos revisados, tres con versión identificada y dos pendientes. Decir que todos fueron verificados altera el resultado. Pausa para realizar el taller: Resume el caso en dos frases y clasifica los cinco documentos. Si utilizas IA, registra errores y correcciones; si no, completa manualmente. No inventes una ejecución. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Lee el resumen «todos los documentos tienen versión». Compara esa frase con los cinco registros. Solo tres tienen versión identificada y dos siguen pendientes. Corrige el resumen y conserva el original junto a tu explicación para que otra persona pueda revisar el cambio.
+
 # American English
 ## Foundations
 AI may omit conditions or fabricate details. Use authorized text, define format, and compare each result with the original. Do not upload confidential information without permission.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study ai for summarization and classification. AI may omit conditions or fabricate details. Use authorized text, define format, and compare each result with the original. Do not upload confidential information without permission. Consider the case: Fictional text: five documents reviewed, three with identified versions and two pending. Saying all were verified changes the outcome. Pause to complete the workshop: Summarize the case in two sentences and classify all five documents. If using AI, log errors and corrections; otherwise complete manually. Do not fabricate execution. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Read the summary “All documents have a version.” Compare that sentence with the five records. Only three have an identified version and two remain pending. Correct the summary and keep the original beside your explanation so someone else can review the change.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

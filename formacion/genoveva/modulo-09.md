@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos tablas de evidencia. Relaciona cada afirmación con una fuente identificable, ubicación, fecha y grado de respaldo. Una URL válida no garantiza pertinencia. Analicemos el caso: Una captura de dos archivos no demuestra que los ocho documentos de un proyecto tengan nombres uniformes. Pausa para realizar el taller: Prepara cinco afirmaciones numeradas sobre un proyecto local. Asocia evidencia directa, indirecta o ausente; deja una afirmación pendiente y explica cómo verificarla. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Una captura muestra que existe un botón. ¿Demuestra que funciona? Para verificar la acción necesitamos observar el resultado después de pulsarlo. Registra por separado la presencia del botón y la ejecución de la tarea. Cada afirmación necesita su propia evidencia.
+
 # American English
 ## Foundations
 Link each claim to an identifiable source, location, date, and degree of support. A valid URL does not guarantee relevance.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study evidence tables. Link each claim to an identifiable source, location, date, and degree of support. A valid URL does not guarantee relevance. Consider the case: A screenshot of two files does not establish consistent naming for all eight project documents. Pause to complete the workshop: Prepare five numbered claims about a local project. Associate direct, indirect, or absent evidence; leave one claim pending and explain how to verify it. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+A screenshot shows that a button exists. Does it prove the button works? To verify the action, we need to observe the result after a click. Record the button’s presence and task completion separately. Each claim needs its own evidence.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

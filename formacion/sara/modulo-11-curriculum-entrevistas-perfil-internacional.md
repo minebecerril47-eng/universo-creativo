@@ -359,7 +359,7 @@ Para la entrevista utilizaremos el método STAR: situación, tarea, acción y re
 
 También hablaremos de seguridad. Una vacante remota no significa que cualquier empresa pueda contratar desde cualquier país. Debemos confirmar ubicación, contrato, horarios, compensación y obligaciones. Y nunca debemos pagar para conseguir un empleo ni entregar contraseñas o códigos de acceso.
 
-Al final, prepararán un CV, un perfil bilingüe, una carta y respuestas de entrevista. POLO revisará la claridad, la honestidad y la evidencia. Recuerden: su trabajo merece una presentación digna, pero la confianza se construye con información verdadera”.
+Al final, prepararán un CV, un perfil bilingüe, una carta y respuestas de entrevista. Con los criterios de Polo, revisa la claridad, la honestidad y la evidencia. Recuerden: su trabajo merece una presentación digna, pero la confianza se construye con información verdadera”.
 
 ---
 
@@ -638,7 +638,7 @@ For the interview, we will use STAR: Situation, Task, Action, and Result. It hel
 
 We will also talk about safety. A remote vacancy does not mean every company can hire from every country. Confirm location, contract, hours, compensation, and obligations. Never pay to get a job or hand over passwords or access codes.
 
-At the end, you will prepare a résumé, a bilingual profile, a cover letter, and interview answers. POLO will review clarity, honesty, and evidence. Your work deserves a dignified presentation, and trust is built with truthful information”.
+At the end, you will prepare a résumé, a bilingual profile, a cover letter, and interview answers. Use Polo’s criteria to review clarity, honesty, and evidence. Your work deserves a dignified presentation, and trust is built with truthful information”.
 
 ---
 

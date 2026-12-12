@@ -73,6 +73,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina y ficha de investigación.] «Bienvenidos. Hoy estudiaremos búsqueda y palabras clave. Divide una pregunta en conceptos, sinónimos y restricciones. Registra consultas, fechas y fuentes. Los resultados iniciales no constituyen una búsqueda exhaustiva. Revisemos este ejemplo: Para investigar organización de archivos, compara términos como file naming, version control y document management. Cada término cubre aspectos diferentes. Ahora realiza el taller: Diseña tres consultas en español y tres en inglés. Registra las fuentes realmente consultadas y explica qué resultados quedaron fuera y por qué. Compara tu conclusión con la evidencia y registra qué falta comprobar. La investigación rigurosa no inventa fuentes ni resultados».
 
+**Demostración para la actividad**
+
+Comparo «organizar archivos» con «convención de nombres para documentos compartidos». Registro ambas consultas por separado. Ahora traduce la intención de la segunda al inglés. Explica qué documento conservarías y qué palabra te ayudó a descartar un resultado irrelevante.
+
 # American English
 ## Foundations
 Divide a question into concepts, synonyms, and constraints. Record queries, dates, and sources. Initial results do not constitute an exhaustive search.
@@ -141,5 +145,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show the illustration and research worksheet.] “Welcome. Today we will study search and keywords. Divide a question into concepts, synonyms, and constraints. Record queries, dates, and sources. Initial results do not constitute an exhaustive search. Consider this example: To research file organization, compare terms such as file naming, version control, and document management. Each covers different aspects. Now complete the workshop: Design three Spanish and three English queries. Record sources actually consulted and explain excluded results and reasons. Compare your conclusion with the evidence and record what remains unverified. Rigorous research does not fabricate sources or outcomes.”
+
+
+**Activity demonstration**
+
+I compare “organize files” with “naming conventions for shared documents.” I record the queries separately. Now express the intent of the second query in Spanish. Explain which document you’d keep and which word helped you rule out an irrelevant result.
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.

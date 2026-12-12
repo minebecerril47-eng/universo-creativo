@@ -46,7 +46,11 @@ Prepara cinco preguntas neutrales y una matriz de tres alternativas con fuentes.
 Rúbrica: comprensión 25; aplicación 35; evidencia y límites 25; comunicación 15. Total 100. POLO revisa el entregable, señala una fortaleza y dos mejoras; no presume pruebas realizadas.
 
 ## Guion original de AIME
-«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos investigación de clientes y competencia. La investigación combina observación, entrevistas neutrales y análisis de alternativas. Documenta fechas, fuentes, permisos y límites de la muestra. No confundas una opinión con una compra. Observa nuestro caso: En una simulación, cuatro de cinco personas dicen que les interesa un servicio. Esto no demuestra una tasa real de conversión del 80%; son respuestas de un ejercicio, no compras. Ahora realiza el taller: Prepara cinco preguntas neutrales y una matriz de tres alternativas con fuentes. Identifica hipótesis que todavía necesitan comprobación. Explica qué sabes, qué supones y qué podrías comprobar. POLO revisará tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+«Bienvenidos a nuestra aula de emprendimiento. Hoy trabajaremos investigación de clientes y competencia. La investigación combina observación, entrevistas neutrales y análisis de alternativas. Documenta fechas, fuentes, permisos y límites de la muestra. No confundas una opinión con una compra. Observa nuestro caso: En una simulación, cuatro de cinco personas dicen que les interesa un servicio. Esto no demuestra una tasa real de conversión del 80%; son respuestas de un ejercicio, no compras. Ahora realiza el taller: Prepara cinco preguntas neutrales y una matriz de tres alternativas con fuentes. Identifica hipótesis que todavía necesitan comprobación. Explica qué sabes, qué supones y qué podrías comprobar. Con los criterios de Polo, revisa tu evidencia y tu razonamiento. No necesitas pagar ni contratar nada para esta práctica».
+
+**Demostración para la actividad**
+
+En lugar de preguntar si comprarían tu servicio, pide que describan la última vez que resolvieron el problema. ¿Qué alternativa usaron? ¿Qué les costó tiempo? Separa lo que dijo la persona de tu interpretación y deja pendiente cualquier respuesta que todavía no tengas.
 
 
 ## Ampliación didáctica · Entrevista y registro
@@ -103,7 +107,11 @@ Prepare five neutral questions and a three-alternative matrix with sources. Iden
 Rubric: understanding 25; application 35; evidence and limitations 25; communication 15. Total 100. POLO reviews the deliverable, identifies one strength and two improvements, and does not assume tests occurred.
 
 ## Original AIME teaching script
-“Welcome to our entrepreneurship classroom. Today we will cover customer and competitor research. Research combines observation, neutral interviews, and analysis of alternatives. Document dates, sources, consent, and sample limitations. Do not confuse an opinion with a purchase. Consider our case: In a simulation, four of five people express interest. This does not demonstrate a real 80% conversion rate; these are practice responses, not purchases. Now complete the workshop: Prepare five neutral questions and a three-alternative matrix with sources. Identify hypotheses still requiring validation. Explain what you know, what you assume, and what you could verify. POLO will review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+“Welcome to our entrepreneurship classroom. Today we will cover customer and competitor research. Research combines observation, neutral interviews, and analysis of alternatives. Document dates, sources, consent, and sample limitations. Do not confuse an opinion with a purchase. Consider our case: In a simulation, four of five people express interest. This does not demonstrate a real 80% conversion rate; these are practice responses, not purchases. Now complete the workshop: Prepare five neutral questions and a three-alternative matrix with sources. Identify hypotheses still requiring validation. Explain what you know, what you assume, and what you could verify. Use Polo’s criteria to review your evidence and reasoning. You do not need to pay or hire anyone for this exercise.”
+
+**Activity demonstration**
+
+Instead of asking whether someone would buy your service, ask them to describe the last time they solved the problem. Which alternative did they use? What took time? Separate their words from your interpretation and leave unanswered questions open.
 
 
 ## Extended lesson · Interview and record

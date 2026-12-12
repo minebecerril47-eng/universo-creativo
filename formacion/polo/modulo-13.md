@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos clasificación de incidencias. La severidad describe impacto; la prioridad refleja urgencia y contexto. Define categorías y reglas explícitas. Documenta reproducción y alcance antes de atribuir causas; evita presentar una sospecha como diagnóstico. Analicemos el caso: Un formulario ficticio impide guardar pedidos, mientras otro tiene un error ortográfico. El primero puede tener impacto mayor, aunque la prioridad depende de usuarios afectados, alternativas y plazos. Pausa para hacer el taller: Clasifica cinco incidencias simuladas: pérdida de datos de prueba, botón inactivo, etiqueta incorrecta, lentitud y error tipográfico. Define severidad, prioridad, evidencia y acción para cada una. Justifica cualquier diferencia entre ambos criterios. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Un botón impide guardar pedidos y una etiqueta tiene una errata. ¿Qué tarea bloquea cada problema? Anota cuántas personas podrían verse afectadas y si existe una alternativa. Explica qué dato adicional podría cambiar el orden en que atenderías los problemas.
+
 # American English
 ## Foundations and objective
 Severity describes impact; priority reflects urgency and context. Define explicit categories and rules. Document reproduction and scope before assigning causes; do not present suspicion as diagnosis.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover issue classification. Severity describes impact; priority reflects urgency and context. Define explicit categories and rules. Document reproduction and scope before assigning causes; do not present suspicion as diagnosis. Consider the case: A fictional form prevents saving orders, while another has a spelling error. The first may have greater impact, although priority depends on affected users, workarounds, and deadlines. Pause to complete the workshop: Classify five simulated issues: practice data loss, inactive button, incorrect label, slowness, and typo. Define severity, priority, evidence, and action for each. Justify differences between both criteria. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+A button prevents orders from being saved and a label contains a typo. Which task does each issue block? Record who could be affected and whether a workaround exists. Explain what additional information could change your priorities.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

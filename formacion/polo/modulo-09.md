@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos revisión de código. La revisión de código examina contratos, lógica, entradas, errores, pruebas y claridad. La inspección estática no equivale a ejecución; no ejecutes código desconocido ni uses credenciales reales. Analicemos el caso: Una función unit_cost(total, quantity) devuelve total / quantity. Con 100 y 5 se espera 20; con cero ocurriría un error de división. Una cantidad negativa también contradice el contrato de cantidad positiva. Pausa para hacer el taller: Revisa la función y propone validación previa con ValueError para cantidades no positivas. Diseña casos (100,5), (100,0) y (100,-2). Si ejecutas tu propia versión local, registra salidas y excepciones; no marques pruebas no realizadas como exitosas. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Con un total de cien y una cantidad de cinco, el costo unitario esperado es veinte. Para cero o menos dos, la versión corregida debe rechazar la cantidad antes de dividir. Registra por separado la salida válida y las dos excepciones esperadas.
+
 # American English
 ## Foundations and objective
 Code review examines contracts, logic, inputs, errors, tests, and clarity. Static inspection is not execution; do not run unknown code or use real credentials.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover code review. Code review examines contracts, logic, inputs, errors, tests, and clarity. Static inspection is not execution; do not run unknown code or use real credentials. Consider the case: A function unit_cost(total, quantity) returns total / quantity. With 100 and 5 expect 20; zero would cause a division error. A negative quantity also contradicts the positive-quantity contract. Pause to complete the workshop: Review the function and propose upfront validation using ValueError for nonpositive quantities. Design cases (100,5), (100,0), and (100,-2). If you run your own local version, record outputs and exceptions; never mark unperformed tests as passing. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+With a total of one hundred and a quantity of five, the expected unit cost is twenty. For zero or negative two, the corrected version should reject the quantity before division. Record the valid output and the two expected exceptions separately.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

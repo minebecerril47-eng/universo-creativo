@@ -52,6 +52,10 @@ Rúbrica de práctica: comprensión 25; aplicación de criterios 35; calidad de 
 ## Guion original de POLO
 [Mostrar lámina, presentar el caso ficticio y una tabla vacía de revisión.] «Bienvenidos. Hoy trabajaremos revisión de prototipos. Evalúa tareas, navegación, estados de error y criterios de aceptación. Distingue prototipo interactivo de maqueta estática. Un ensayo con pocos participantes no prueba aceptación comercial. Analicemos el caso: Una maqueta ficticia de catálogo muestra un botón de pedido que no tiene interacción. Se puede revisar su etiqueta, pero no afirmar que el pedido se completa. Pausa para hacer el taller: Diseña tres tareas: localizar un artículo, consultar precio y regresar al catálogo. Registra pasos, obstáculos, resultados y estado de cada interacción. Si solo tienes una imagen, marca interacción no probada. Ahora compara tus evidencias con los criterios. Explica una fortaleza comprobada, un hallazgo y una acción verificable. No confundas lo que observaste con lo que supusiste».
 
+**Demostración para la actividad**
+
+Localiza el artículo, consulta su precio y regresa al catálogo. ¿Conservaste la posición en la lista? Si fue necesario buscar el artículo otra vez, registra ese paso adicional. Propón una mejora y repite la tarea para comprobar si desaparece el obstáculo.
+
 # American English
 ## Foundations and objective
 Evaluate tasks, navigation, error states, and acceptance criteria. Distinguish interactive prototypes from static mockups. A small participant trial does not establish market acceptance.
@@ -99,5 +103,10 @@ Practice rubric: understanding 25; application of criteria 35; evidence quality 
 
 ## Original POLO teaching script
 [Show illustration, present the fictional case and a blank review table.] “Welcome. Today we will cover prototype review. Evaluate tasks, navigation, error states, and acceptance criteria. Distinguish interactive prototypes from static mockups. A small participant trial does not establish market acceptance. Consider the case: A fictional catalog mockup displays a noninteractive order button. Its label can be reviewed, but order completion cannot be claimed. Pause to complete the workshop: Design three tasks: locate an item, check its price, and return to the catalog. Record steps, obstacles, outcomes, and interaction status. If only an image is available, mark interaction untested. Now compare your evidence with the criteria. Explain one verified strength, one finding, and one verifiable action. Do not confuse what you observed with what you assumed.”
+
+
+**Activity demonstration**
+
+Find the item, check its price, and return to the catalog. Did you keep your place in the list? If you had to search again, record the extra step. Suggest an improvement and repeat the task to see whether the obstacle disappears.
 
 Material original; revisión académica, integración web y producción audiovisual pendientes. / Original material; academic review, web integration, and video production pending.

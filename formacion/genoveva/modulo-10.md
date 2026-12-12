@@ -53,6 +53,10 @@ Rúbrica POLO: método 25; calidad y trazabilidad de fuentes 35; análisis y lí
 ## Guion original de Genoveva
 [Mostrar lámina, presentar caso y abrir ficha de investigación.] «Bienvenidos. Hoy estudiaremos sesgos y limitaciones. El sesgo de selección puede distorsionar una muestra respecto al objetivo. También importan errores de medición y sesgo de confirmación. Documenta exclusiones e incertidumbre. Analicemos el caso: Una encuesta ficticia de satisfacción solo llega a quienes terminaron un curso; excluye a quienes abandonaron. Pausa para realizar el taller: Diseña cinco preguntas neutrales y criterios de inclusión para una encuesta simulada. Identifica tres riesgos de sesgo y sus medidas de mitigación. No recolectes datos personales. Explica qué evidencia sustenta tu conclusión y qué aspectos permanecen pendientes. Conserva el registro de cambios. No inventes fuentes ni pruebas».
 
+**Demostración para la actividad**
+
+Cambia «¿Qué te encantó del nuevo sistema?» por «¿Qué ocurrió cuando intentaste encontrar el documento?». La segunda pregunta admite dificultades y aciertos. Ahora revisa quién podría quedar fuera si solo invitamos a quienes terminaron la tarea.
+
 # American English
 ## Foundations
 Selection bias can distort a sample relative to its objective. Measurement errors and confirmation bias also matter. Document exclusions and uncertainty.
@@ -101,5 +105,10 @@ POLO rubric: method 25; source quality and traceability 35; analysis and limitat
 
 ## Original Genoveva teaching script
 [Show illustration, present case, and open research worksheet.] “Welcome. Today we will study bias and limitations. Selection bias can distort a sample relative to its objective. Measurement errors and confirmation bias also matter. Document exclusions and uncertainty. Consider the case: A fictional satisfaction survey reaches only course completers, excluding dropouts. Pause to complete the workshop: Design five neutral questions and inclusion criteria for a simulated survey. Identify three bias risks and mitigations. Do not collect personal data. Explain what evidence supports your conclusion and what remains pending. Retain the change record. Do not fabricate sources or tests.”
+
+
+**Activity demonstration**
+
+Replace “What did you love about the new system?” with “What happened when you tried to find the document?” The second question allows both difficulties and successes. Who might be left out if we invite only people who finished the task?
 
 Material original; revisión integral, integración web y producción audiovisual pendientes. / Original material; comprehensive review, web integration, and video production pending.
