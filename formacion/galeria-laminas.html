@@ -500,10 +500,10 @@ window.ucStore=(()=>{
 #uc-student{background:#09162b!important;border:1px solid #b89654;border-radius:15px;display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:14px 18px;margin:12px auto 20px;color:white!important;font:1rem/1.45 system-ui;scroll-margin-top:90px;overflow-wrap:anywhere}
 #uc-student strong,#uc-student a{color:#ffda91!important}#uc-student a{text-decoration:underline;text-underline-offset:4px}#uc-student p{margin:0;color:#fff!important;width:100%}#uc-student form,#uc-student .pick{display:flex;gap:10px;align-items:end;flex-wrap:wrap;max-width:100%;flex:1 1 330px}
 #uc-student label{flex:1 1 155px;min-width:0}#uc-student input,#uc-student select{box-sizing:border-box;display:block;color:white;background:#101f36;width:100%;max-width:100%;border:1px solid #8e9cb1;border-radius:8px;padding:10px;font:inherit;margin:4px 0 0}#uc-student button{background:#efce87;color:#081528;padding:11px;border:none;border-radius:8px;cursor:pointer;font:bold 1rem system-ui}#uc-student [hidden]{display:none!important}#uc-student #uc-warning{font-size:.88rem}#uc-student #uc-message:empty{display:none}@media print{#uc-student{display:none!important}}
-</style><link rel="stylesheet" href="optica.css?v=01"><script src="optica.js?v=render03"></script></head><body translate="no" class="escorza uc-gallery-depth notranslate"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
+</style><link rel="stylesheet" href="optica.css?v=01"><script src="optica.js?v=render03"></script><style>#modelFrame:has(#kinetic[aria-pressed=true]) :is(#stageSpin,#modelZoom,#zoomLabel){display:none!important}@media print{#studioTools{display:none!important}}</style></head><body translate="no" class="escorza uc-gallery-depth notranslate"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
-</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><div id="uc-student"><strong id="uc-who"></strong><a id="uc-manage" href="expediente.html#uc-student"></a></div><section id="exhibit" hidden aria-labelledby="exTitle"><div id="exBody"><div id="modelFrame"><div id="liveBoard" role="img"></div><div id="exArt"></div><div id="modelTools"><div id="studioTools"><button type="button" id="viewRender"></button><button id="viewSculpt"></button><button id="viewDiagram"></button><button id="separate"></button><small id="sculptText"></small></div><label for="modelTurn" id="modelLabel"></label><input type="range" id="modelTurn" min="-18" max="60" value="0" step="1"><button id="stageSpin"></button><button id="modelReset"></button></div></div><div id="exCopy"><small id="exTag"></small><h2 id="exTitle"></h2><div id="exSteps"></div><p id="exText" aria-live="polite"></p><div id="livePractice" hidden></div><div id="exActions"><button id="stageStart"></button><button id="practiceNow"></button><button id="exOpen"></button><button id="exSheet"></button></div></div></div><div id="exNav"><span id="exPrompt"></span><div id="exTabs"></div></div></section><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="sheet-switch"><button type="button" id="seeSheets" aria-controls="grid"></button><button type="button" id="seeCovers" aria-controls="grid"></button></div><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="prizes" aria-labelledby="prizeTitle"><button id="hidePrizes"></button><h2 id="prizeTitle"></h2><p id="prizeCount"></p><div id="prizeRows"></div><p id="prizeRule"></p></dialog><dialog id="stage" aria-labelledby="exTitle"><div id="stageBar"><strong id="stageBrand"></strong><div id="stageLang"><button id="stageES" lang="es-MX">Español</button><button id="stageEN" lang="en-US">English (US)</button></div><label id="stageZoomLabel" for="stageZoom"></label><input id="stageZoom" type="range" min="100" max="165" step="5" value="100"><span id="stagePct">100%</span><button id="stageBack"></button><button id="stageNext"></button><button id="stageExit"></button></div></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div id="reading"><button id="readStep"></button><button id="stopStep"></button><select id="stepVoice"></select><button id="guideToggle" aria-expanded="false" aria-controls="guidePanel"></button><small id="audioNote" role="status"></small></div><div id="uc-caption" aria-live="off"></div><div id="guidePanel" hidden><small id="guideCount"></small><div id="guideLine" aria-live="polite" aria-atomic="true"></div><div id="guideButtons"><button id="guideBack"></button><button id="guidePlay"></button><button id="guideForward"></button></div></div><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
+</div><label><span id="teacher-label"></span><select id="teacher"><option>IVONNE</option><option>SARA</option><option>GENOVEVA</option><option>AIME</option><option>ALEJANDRO</option><option>ESTRELLITA</option><option>POLO</option></select></label><label><span id="level-label"></span><select id="level"></select></label><button id="print"></button></div><div id="simNav"><label for="simList"></label><select id="simList"></select><button id="simOpen"></button></div><div id="progressRow"><strong id="progressText"></strong><progress id="missionBar" aria-labelledby="progressText"></progress><small id="progressWhere"></small><button id="missionResume"></button></div></header><main><div id="uc-student"><strong id="uc-who"></strong><a id="uc-manage" href="expediente.html#uc-student"></a></div><section id="exhibit" hidden aria-labelledby="exTitle"><div id="exBody"><div id="modelFrame"><div id="liveBoard" role="img"></div><div id="exArt"></div><div id="modelTools"><div id="studioTools"><button id="kinetic"></button><button id="motionToggle"></button><button type="button" id="viewRender"></button><button id="viewSculpt"></button><button id="viewDiagram"></button><button id="separate"></button><small id="sculptText"></small></div><label for="modelTurn" id="modelLabel"></label><input type="range" id="modelTurn" min="-18" max="60" value="0" step="1"><button id="stageSpin"></button><button id="modelReset"></button></div></div><div id="exCopy"><small id="exTag"></small><h2 id="exTitle"></h2><div id="exSteps"></div><p id="exText" aria-live="polite"></p><div id="livePractice" hidden></div><div id="exActions"><button id="stageStart"></button><button id="practiceNow"></button><button id="exOpen"></button><button id="exSheet"></button></div></div></div><div id="exNav"><span id="exPrompt"></span><div id="exTabs"></div></div></section><p id="status" class="status" role="status"></p><section id="atelier" hidden></section><section id="lab" hidden><div id="tower" aria-hidden="true"><i style="--c:#ffcc76;--y:-87px;z-index:4">01</i><i style="--c:#f671a8;--y:-29px;z-index:3">02</i><i style="--c:#9770ff;--y:29px;z-index:2">03</i><i style="--c:#1adfc7;--y:87px;z-index:1">04</i></div><div><small>IVONNE　/　01　·　3D</small><h2 id="labTitle"></h2><div id="layers"></div><p id="stepText" aria-live="polite"></p><button id="stepNext"></button></div></section><div id="sheet-switch"><button type="button" id="seeSheets" aria-controls="grid"></button><button type="button" id="seeCovers" aria-controls="grid"></button></div><div id="grid" class="grid"></div></main><footer id="rights"></footer><dialog id="fold" aria-labelledby="foldTitle"></dialog><dialog id="quiz" aria-labelledby="question"><button id="leaveQuiz" onclick="this.closest('dialog').close()"></button><h2 id="question"></h2><p id="hint"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="reveal"></button> <button id="advance"></button></dialog><dialog id="prizes" aria-labelledby="prizeTitle"><button id="hidePrizes"></button><h2 id="prizeTitle"></h2><p id="prizeCount"></p><div id="prizeRows"></div><p id="prizeRule"></p></dialog><dialog id="stage" aria-labelledby="exTitle"><div id="stageBar"><strong id="stageBrand"></strong><div id="stageLang"><button id="stageES" lang="es-MX">Español</button><button id="stageEN" lang="en-US">English (US)</button></div><label id="stageZoomLabel" for="stageZoom"></label><input id="stageZoom" type="range" min="100" max="165" step="5" value="100"><span id="stagePct">100%</span><button id="stageBack"></button><button id="stageNext"></button><button id="stageExit"></button></div></dialog><dialog id="tour" aria-labelledby="tourName"><div class="bar"><small id="tourTag"></small><button id="tourES" lang="es-MX">Español</button><button id="tourEN" lang="en-US">English (US)</button><button id="tourClose">×</button></div><div class="spread"><div class="deck" id="tourDeck" aria-hidden="true"></div><div class="copy3"><h2 id="tourName"></h2><div id="reading"><button id="readStep"></button><button id="stopStep"></button><select id="stepVoice"></select><button id="guideToggle" aria-expanded="false" aria-controls="guidePanel"></button><small id="audioNote" role="status"></small></div><div id="uc-caption" aria-live="off"></div><div id="guidePanel" hidden><small id="guideCount"></small><div id="guideLine" aria-live="polite" aria-atomic="true"></div><div id="guideButtons"><button id="guideBack"></button><button id="guidePlay"></button><button id="guideForward"></button></div></div><div aria-live="polite" aria-atomic="true"><h3 id="tourLabel"></h3><p id="tourBody"></p></div><div id="tourSim" hidden></div><button id="tourFull"></button></div></div><div class="foot"><button id="tourPrev"></button><div id="tourDots"></div><button id="tourNext"></button></div></dialog><dialog id="viewer" aria-labelledby="view-title"><h2 id="view-title"></h2><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
 </div><div class="viewer-tools"><button id="prevSheet"></button><button id="nextSheet"></button><button id="close" type="button"></button><button id="zoom" type="button" aria-pressed="false"></button><button id="orbit-toggle" type="button" aria-pressed="false"></button><button id="print-one" type="button"></button></div><div id="orbit-controls" hidden>
@@ -1537,6 +1537,7 @@ async function translateStage(next){
 $('stageES').onclick=()=>translateStage('es');
 $('stageEN').onclick=()=>translateStage('en');
 function applyZoom(){
+ const canvas=$('exArt').querySelector('canvas');if(canvas){canvas.style.transform='scale('+zoomLevel+')';$('stagePct').textContent=Math.round(zoomLevel*100)+'%';return}
  const graphic=$('exArt').querySelector('svg');
  if(!graphic)return;
  const w=600/zoomLevel,h=440/zoomLevel;
@@ -1866,6 +1867,74 @@ function mountTask(n){
  renderTask(false)
 }
 
+const quietUC=matchMedia('(prefers-reduced-motion: reduce)');
+let pausedUC=quietUC.matches,disposeUC=()=>{};
+function sculptureUC(host,teacher,n,control,tr){
+ const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
+ if(!ctx)return false;
+ canvas.width=1080;canvas.height=792;canvas.style.cssText='display:block;width:100%;height:auto;max-height:60vh;object-fit:contain';
+ canvas.setAttribute('aria-hidden','true');host.replaceChildren(canvas);
+ const id=['ivonne','sara','genoveva','aime','alejandro','estrellita','polo'].indexOf(teacher),
+ kind=(n-1+id*4)%21,button=document.getElementById('motionToggle'),
+ {cos:C,sin:S,PI,abs}=Math, tau=PI*2;
+ const tint=['#47bbff','#ff815e','#b78aff','#ffbf42','#21e9ce','#ff5eb5','#799bff'][id];
+ const sprites=[tint,'#ffbe61','#eafaff'].map(color=>{
+ let tile=document.createElement('canvas');tile.width=tile.height=96;
+ let g=tile.getContext('2d'),shine=g.createRadialGradient(35,24,1,48,48,47);
+ ['white',color,'#14203a','#050a19',color,'#fff'].forEach((c,i)=>shine.addColorStop([0,.29,.51,.69,.94,1][i],c));
+ g.fillStyle=shine;g.beginPath();g.arc(48,48,47,0,tau);g.fill();return tile});
+ ctx.scale(1.8,1.8);
+ const sky=ctx.createRadialGradient(300,203,15,300,220,342);
+ sky.addColorStop(0,tint+'55');sky.addColorStop(.62,'#09152b');sky.addColorStop(1,'#020510');
+ let time=0,last=0,frame=0,visible=true;
+ function paint(){
+ ctx.fillStyle='#030718';ctx.fillRect(0,0,600,440);ctx.fillStyle=sky;ctx.fillRect(0,0,600,440);
+ for(let i=1;i<145;i++){ctx.fillStyle=i%3?tint+'66':'#fff9';ctx.fillRect(i*173%599,i*i*37%439,i%2+1,1)}
+ const t=time+id*.37,rot=t*.31+control.value*.04,tilt=.34+.19*S(t*.47),pts=[];
+ function dot(x,y,z,r,m){
+ let a=x*C(rot)-z*S(rot),b=z*C(rot)+x*S(rot),h=y*C(tilt)-b*S(tilt),d=b*C(tilt)+y*S(tilt),p=4.9/(5.2-d);
+ pts.push([d,300+a*p*124,218+h*p*124,r*p,m])}
+ for(let j=0;j<3;j++)for(let i=0;i<260;i++){
+ const u=i*tau/260,v=t*.6+j*tau/3,w=u+v,f=i/130-1,k=1+j*.15,q=3+id%4;
+ let x,y,z,r=6+(id%3),m=j,R;
+ switch(kind){
+ case 0:R=.96+.37*C(3*u+v);x=R*C(2*u);z=R*S(2*u);y=.58*S(3*u+v);break;
+ case 1:x=.72*C(8*f+v);y=f*1.3;z=.72*S(8*f+v);r=9;break;
+ case 2:x=C(w)*1.36;y=S(w)*C(v)*1.36;z=S(w)*S(v)*1.36;r=5+5*Math.pow(C(u/2),18);break;
+ case 3:x=f*1.54;y=.55*S(7*f+v);z=.77*C(4*f+v);break;
+ case 4:R=1+.36*C(q*u);x=R*C(w);z=R*S(w);y=.5*S(q*u+t);break;
+ case 5:x=C(w)*1.26;y=S(w)*1.12;z=.56*S(5*w+v);break;
+ case 6:x=S(3*u+v);y=S(2*u);z=C(u+v);break;
+ case 7:R=1.35*Math.sqrt(i/260);x=R*C(u*3+v);z=R*S(u*3+v);y=.6*C(u+t);r=3+u;break;
+ case 8:x=C(w);y=S(w);z=f*1.1;x*=1-abs(f);y*=1-abs(f);z*=1.31;r=10;break;
+ case 9:x=1.3*C(u);y=.65*S(2*u+v);z=.55*S(3*u+t);break;
+ case 10:x=C(9*u+v)*S(u);y=C(u)*1.36;z=S(9*u+v)*S(u);break;
+ case 11:x=1.27*C(u)*C(v);y=.94*S(3*u+t);z=1.27*C(u)*S(v);break;
+ case 12:R=.7+.5*f*f;x=R*C(14*f+v);z=R*S(14*f+v);y=f;break;
+ case 13:x=C(w)*1.3;y=S(w)*.35+.65*S(v);z=S(w)*C(v);break;
+ case 14:R=.84+.5*S(7*u+v);x=R*C(u);y=R*S(u);z=.36*C(7*u+v);break;
+ case 15:x=Math.tanh(3*C(u));z=Math.tanh(3*S(u));y=.65*C(4*u+v);break;
+ case 16:x=.95*S(4*u+t);y=1.17*C(w);z=.85*S(w);break;
+ case 17:R=1.35*Math.sin(u/2);x=R*C(u*4+v);y=f;z=R*S(u*4+v);break;
+ case 18:x=1.23*C(u);y=.87*S(u)*C(2*u+v);z=.87*S(u)*S(2*u+v);break;
+ case 19:x=1.31*f;y=.86*C(13*f+v)*(1-f*f);z=.86*S(13*f+v)*(1-f*f);break;
+ case 20:R=.81+.4*C(5*u+v);x=R*C(3*u);y=R*S(3*u);z=.65*S(5*u+v)
+ }
+ dot(x,y,z,r*(.88+.22*C(u*3+v)),m)}
+ pts.sort((a,b)=>a[0]-b[0]);
+ for(const [d,x,y,r,m] of pts){ctx.globalAlpha=Math.min(1,.86+.18*d);ctx.drawImage(sprites[m],x-r,y-r,r*2,r*2)}
+ ctx.globalAlpha=1;
+ }
+ function tick(now){if(now-last>=33){time+=Math.min(70,now-last)/1000;last=now;paint()}frame=requestAnimationFrame(tick)}
+ function sync(){cancelAnimationFrame(frame);button.textContent=pausedUC?tr('Reproducir','Play'):tr('Pausar','Pause');if(visible&&!pausedUC&&!document.hidden){last=performance.now();frame=requestAnimationFrame(tick)}}
+ button.onclick=()=>{pausedUC=!pausedUC;sync()};
+ const obs=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()});obs.observe(canvas);
+ const pref=()=>{pausedUC=quietUC.matches;sync()};
+ quietUC.addEventListener('change',pref);document.addEventListener('visibilitychange',sync);
+ disposeUC=()=>{cancelAnimationFrame(frame);obs.disconnect();quietUC.removeEventListener('change',pref);document.removeEventListener('visibilitychange',sync);disposeUC=()=>{}};
+ canvas.repaint=paint;paint();sync();return true
+}
+
 function exhibit(){stageLabels();
  const items=cards();if(!items.length)return;
  const root=$('exhibit'),tabs=$('exTabs'),steps=$('exSteps'),start=(level-1)*7+1;
@@ -1877,7 +1946,7 @@ function exhibit(){stageLabels();
  $('exTitle').textContent=card.querySelector('h3').textContent;
  stageNumber=n;if(stage.open)stageAddress();const art=$('exArt'),control=$('modelTurn');
  let phase=0,drag=null;
- const info=studioChoices[teacher+n]??={view:false,spread:false,photo:true};const phot=$('viewRender');phot.textContent=tr('Ilustración 3D','3D illustration');
+ const info=studioChoices[teacher+n]??={view:false,spread:false,photo:false,moving:true};const phot=$('viewRender');phot.textContent=tr('Ilustración 3D','3D illustration');
  const labels3={
  ivonne:['Procesador · capas y contactos','Processor · layers and contacts'],
  sara:['Libro · del borrador a la edición','Book · from draft to revision'],
@@ -1889,22 +1958,28 @@ function exhibit(){stageLabels();
  const sculpt=$('viewSculpt'),diagram=$('viewDiagram'),split=$('separate'),legend=$('sculptText');
  sculpt.textContent=tr('Aula 3D','3D classroom');diagram.textContent=tr('Modelo giratorio','Rotating model');
  legend.textContent=tr(...labels3[teacher]);
+ const kinetic=$('kinetic');kinetic.textContent=tr('Arte en movimiento','Kinetic art');
+ kinetic.onclick=()=>{stopSpin();info.moving=true;info.photo=info.view=false;control.value=0;studioLabels();drawModel()};
  function studioLabels(){
- sculpt.setAttribute('aria-pressed',String(info.view));diagram.setAttribute('aria-pressed',String(!info.view&&!info.photo));phot.setAttribute('aria-pressed',String(!!info.photo));$('modelLabel').textContent=info.photo?tr('Girar modelo técnico','Rotate technical model'):tr('Girar modelo','Rotate model');
+ kinetic.setAttribute('aria-pressed',String(info.moving));$('motionToggle').hidden=!info.moving;
+ sculpt.setAttribute('aria-pressed',String(info.view));diagram.setAttribute('aria-pressed',String(!info.moving&&!info.view&&!info.photo));phot.setAttribute('aria-pressed',String(!!info.photo));$('modelLabel').textContent=info.photo?tr('Girar modelo técnico','Rotate technical model'):tr('Girar modelo','Rotate model');
  split.hidden=legend.hidden=!info.view;split.textContent=info.spread?tr('Unir','Assemble'):tr('Separar','Separate');
  }
- phot.onclick=()=>{stopSpin();info.photo=true;info.view=false;control.value=0;studioLabels();drawModel()};
- function switchView(next){stopSpin();info.photo=false;info.view=next;control.value=0;studioLabels();drawModel()}
+ phot.onclick=()=>{stopSpin();info.moving=false;info.photo=true;info.view=false;control.value=0;studioLabels();drawModel()};
+ function switchView(next){stopSpin();info.moving=false;info.photo=false;info.view=next;control.value=0;studioLabels();drawModel()}
  sculpt.onclick=()=>switchView(true);diagram.onclick=()=>switchView(false);split.onclick=()=>{info.spread=!info.spread;studioLabels();drawModel()};
  studioLabels();
  art.classList.remove('rotated');control.value=0;
  $('modelLabel').textContent=info.photo?tr('Girar modelo técnico','Rotate technical model'):tr('Girar modelo','Rotate model');
  $('modelReset').textContent=tr('Restablecer','Reset');
  function drawModel(){
+ disposeUC();
+ if(info.moving&&sculptureUC(art,teacher,n,control,tr)){control.removeAttribute('aria-valuetext');applyZoom();return}
+ 
  art.innerHTML=info.photo&&window.ucRendered?ucRendered(teacher,n):info.view?academyModel(teacher,Number(control.value)*1.6,info.spread):scene(teacher,n,'hero',phase,Number(control.value));applyZoom();
  control.setAttribute('aria-valuetext',(Math.round(Number(control.value)*(info.view?1.6:1))-23)+'°');
  }
- control.oninput=()=>{if(info.photo){info.photo=false;studioLabels()}art.classList.add('rotated');drawModel()};
+ control.oninput=()=>{if(info.moving){art.querySelector('canvas')?.repaint();return}if(info.photo){info.photo=false;studioLabels()}art.classList.add('rotated');drawModel()};
  $('modelReset').onclick=()=>{stopSpin();info.spread=false;studioLabels();magnify.value=100;zoomLevel=1;control.value=0;control.oninput()};
  art.onpointerdown=e=>{if(e.button!==0)return;drag={x:e.clientX,value:Number(control.value)};art.setPointerCapture(e.pointerId)};
  art.onpointermove=e=>{if(!drag)return;control.value=drag.value+(e.clientX-drag.x)*120/Math.max(1,art.clientWidth);control.oninput()};
@@ -1915,7 +1990,7 @@ function exhibit(){stageLabels();
  function show(j){
  $('exText').textContent=rows[j][1];
  [...steps.children].forEach((el,h)=>el.setAttribute('aria-pressed',String(h===j)));
- phase=j;if(!info.view&&['chip','stack','disk','server','archive','chart','grid','calendar','branch','flow','tree','board'].includes(compositions[teacher][n-1].split(' ')[0]))drawModel();
+ phase=j;if(!info.moving&&!info.view&&['chip','stack','disk','server','archive','chart','grid','calendar','branch','flow','tree','board'].includes(compositions[teacher][n-1].split(' ')[0]))drawModel();
  }
  rows.forEach((r,j)=>{const btn=element('button',r[0],steps);btn.onclick=()=>show(j)});
  show(0);mountTask(n);
