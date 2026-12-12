@@ -1,0 +1,44 @@
+name: Galería en pantalla móvil
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/galeria-optica.yml'
+      - 'formacion/optica.js'
+      - 'formacion/optica.css'
+permissions:
+  contents: read
+jobs:
+  galeria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Comprobar las fichas y los modelos en Chromium
+        run: |
+          python3 -m venv /tmp/uc-gallery
+          source /tmp/uc-gallery/bin/activate
+          pip install playwright
+          playwright install chromium
+          python -m http.server 8188 --bind 127.0.0.1 >/tmp/uc-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as w:
+              b=w.chromium.launch()
+              page=b.new_page(viewport={'width':390,'height':844},has_touch=True)
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8188/') else r.abort())
+              total=0
+              for t in 'ivonne sara aime genoveva polo alejandro estrellita'.split():
+                  for l in (1,2,3):
+                      for lang in ('es','en'):
+                          page.goto(f'http://127.0.0.1:8188/formacion/galeria-laminas.html?teacher={t}&level={l}&lang={lang}',wait_until='domcontentloaded')
+                          page.wait_for_function("document.querySelectorAll('#grid .moduleCover svg.uc-optic').length===7")
+                          page.click('#seeSheets')
+                          page.wait_for_function("""()=>{const a=[...document.querySelectorAll('#grid .withSheet img')];return a.length===7&&a.every(el=>el.complete&&el.naturalWidth>0&&el.src.startsWith('data:image/svg'))}""",timeout=9000)
+                          assert page.evaluate("""()=>[...document.querySelectorAll('#grid .withSheet img')].every(e=>{const r=e.getBoundingClientRect();return r.width>200&&r.right<=391&&r.left>=-1})"""),(t,l,lang)
+                          total+=7
+                  print(t,total,flush=True)
+              print('Mobile illustrations:',total)
+          PY
