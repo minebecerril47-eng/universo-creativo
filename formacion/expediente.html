@@ -88,7 +88,7 @@ window.ucStore=(()=>{
 <div role="status" id="cvStatus"></div><article id="cvPage"></article>
 <hr><h2 id="syncUC"></h2><p id="syncInfo"></p>
 <label><span id="pwLabel"></span><input type="password" autocomplete="new-password" id="syncPw" minlength="12" maxlength="160"></label>
-<button id="syncChoose"></button><button id="syncNew"></button><p role="status" id="syncMsg"></p>
+<label><input style="width:auto;display:inline" type="checkbox" id="autoUC"><span id="autoLabel"></span></label><button id="syncChoose"></button><button id="syncNew"></button><p role="status" id="syncMsg"></p>
 <hr><h2 id="issueUC"></h2><p id="issueInfo"></p>
 <button id="issueLoad"></button><input hidden style="display:none" type="file" id="issueFile" accept=".ucd"><p style="overflow-wrap:anywhere" id="issueMsg" role="status"></p>
 <a href="../index.html#condiciones-uc" id="termsUC"></a>
@@ -191,14 +191,14 @@ function updateName(){const name=$('name').value.trim();txt('report-name',tr('No
 $('clear-record').onclick=()=>{if(!window.confirm(tr('¿Borrar de forma permanente los módulos revisados, la última clase y las autoevaluaciones del perfil activo?','Permanently clear progress and self-assessments from this browser?')))return;try{for(const key of ['uc_reviewed_modules_v1','uc_self_assessment_v1','uc_recent_module',...teachers.map(t=>'uc_last_lesson_'+t)])window.ucStore.removeItem(key);$('name').value='';unavailable=false;render();window.dispatchEvent(new Event('uc-record-reset'));txt('clear-status',tr('Se borraron el avance y las autoevaluaciones locales.','Local progress and self-assessments were cleared.'));}catch(e){unavailable=false;render();txt('clear-status',tr('No se pudo completar el borrado. Revisa los datos del sitio en la configuración del navegador.','Clearing could not be completed. Check site data in your browser settings.'));}};$('name').addEventListener('input',updateName);$('lang').onchange=()=>{language=$('lang').value;try{window.ucStore.setItem('uc_language',language)}catch{}const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);render()};function printMode(mode){document.body.dataset.print=mode;window.print()}$('print-report').onclick=()=>printMode('report');$('print-diploma').onclick=()=>printMode('diploma');window.addEventListener('afterprint',()=>delete document.body.dataset.print);render();
 (()=>{
 const field=id=>$(id).value.trim(),say=(id,a,b)=>txt(id,tr(a,b));
-function labelsUC(){
+function labelsUC(){say('autoLabel',' Activar en este equipo privado y guardar una clave de cifrado en este navegador. Cada 30 segundos se combinará el avance mientras el expediente o el aula estén visibles. Usa el mismo archivo en ambos equipos, uno a la vez. Desvincular deja intactas las copias.',' Enable on this private device and store an encryption key in this browser. Progress merges every 30 seconds while the record or classroom is visible. Use the same file on both devices, one at a time. Unlinking leaves copies intact.');
 say("requestUC","Preparar solicitud local","Prepare local request");
 say('cvHead','Mi currículum','My resume');
 say('cvInfo','Elige tu especialidad. El borrador usa los módulos revisados de este perfil. Escribe tus aportaciones en el idioma del CV y comprueba los datos antes de imprimir. Los campos personales no se guardan en el expediente.','Choose your field. The draft uses modules reviewed in this profile. Enter your details in the resume language and check them before printing. Personal fields are not saved in your record.');
 say('cvNameLabel','Nombre profesional','Professional name');say('cvContactLabel','Correo o enlace profesional','Professional email or link');say('cvAreaLabel','Especialidad','Field');say('cvProjectLabel','Proyecto · problema, solución y resultado','Project · problem, solution and result');say('cvWorkLabel','Experiencia real o voluntariado','Work experience or volunteering');say('cvSkillsLabel','Herramientas e idiomas que dominas','Tools and languages you know');say('cvMake','Generar CV','Generate resume');say('cvPrint','Imprimir o guardar PDF','Print or save PDF');say('cvClear','Limpiar CV','Clear resume');
 $('termsUC').href='../index.html?lang='+language+'#condiciones-uc';const prev=$('cvArea').value||$('track').value;$('cvArea').replaceChildren(...subjects.map((s,i)=>new Option(s[language==='en'?1:0],tracks[i])));$('cvArea').value=prev;
 say('syncUC','Sincronizar con un archivo privado','Sync with a private file');
-say('syncInfo','En Chrome o Edge de escritorio, crea un archivo .ucs en una carpeta privada sincronizada, por ejemplo OneDrive. Espera a que termine la subida. En el otro equipo abre el mismo archivo con la misma clave. Pulsa Sincronizar en cada equipo después de estudiar, uno a la vez. Combina módulos revisados y autoevaluaciones. No incluye nombres, CV ni diplomas. Guarda tu clave, no se puede recuperar. Si tu navegador no admite esta función usa la copia JSON del expediente, que no está cifrada.','In desktop Chrome or Edge, create a .ucs file in a private synced folder such as OneDrive. Wait for upload. On the other computer open the same file with the same passphrase. Click Sync on each device after studying, one at a time. This merges reviewed modules and self-assessments only. Names, resumes and diplomas are excluded. Keep your passphrase safe. It cannot be recovered. If unsupported, use the unencrypted JSON backup in your record.');
+say('syncInfo','En Chrome o Edge de escritorio, crea un archivo .ucs en una carpeta privada sincronizada, por ejemplo OneDrive. Espera a que termine la subida. En el otro equipo abre el mismo archivo con la misma clave. Para automatizarlo, marca la casilla en cada equipo antes de crear o sincronizar. Sin marcarla, la sincronización es manual. Combina módulos revisados y autoevaluaciones. No incluye nombres, CV ni diplomas. Guarda tu clave, no se puede recuperar. Si tu navegador no admite esta función usa la copia JSON del expediente, que no está cifrada.','In desktop Chrome or Edge, create a .ucs file in a private synced folder such as OneDrive. Wait for upload. On the other computer open the same file with the same passphrase. For automatic sync, check the box on each device before creating or syncing. Otherwise sync is manual. This merges reviewed modules and self-assessments only. Names, resumes and diplomas are excluded. Keep your passphrase safe. It cannot be recovered. If unsupported, use the unencrypted JSON backup in your record.');
 say('pwLabel','Clave privada · mínimo 12 caracteres','Private passphrase · 12 characters minimum');say('syncNew','Crear archivo cifrado','Create encrypted file');say('syncChoose','Sincronizar archivo','Sync file');
 say('issueUC','Diploma autorizado','Authorized diploma');say('issueInfo','Elige la especialidad en el selector de diploma de arriba. Para emitir un diploma la dirección debe validar identidad, evaluación y proyecto final. Abre tu archivo .ucd para comprobar su folio y guardarlo en PDF. La autoevaluación por sí sola no emite diplomas.','Issuance requires the director to verify identity, assessment and final project. Open your .ucd file to check its ID and save a PDF. Self-assessment alone cannot issue a diploma.');say('issueLoad','Validar e imprimir diploma','Validate and print diploma');say('termsUC','Privacidad y condiciones','Privacy and terms');
 $('cvPage').replaceChildren();$('cvStatus').textContent='';
@@ -220,7 +220,7 @@ $('cvMake').onclick=resume;$('cvPrint').onclick=()=>{if(resume())printMode('resu
 $('cvClear').onclick=()=>{for(let id of ['cvName','cvContact','cvSkills','cvWork','cvProject'])$(id).value='';$('cvPage').replaceChildren();txt('cvStatus','')};
 const enc=new TextEncoder(),rand=n=>crypto.getRandomValues(new Uint8Array(n));
 async function derive(pass,salt){let key=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
-async function pack(record,pass){const salt=rand(16),iv=rand(12),key=await derive(pass,salt);return new Blob(['UCS1',salt,iv,await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(record)))])}
+async function pack(record,pass,salt=rand(16)){const iv=rand(12),key=await derive(pass,salt);return new Blob(['UCS1',salt,iv,await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(record)))])}
 async function unpack(file,pass){if(file.size>550000||file.size<49)throw Error();const b=new Uint8Array(await file.arrayBuffer());if(new TextDecoder().decode(b.slice(0,4))!=='UCS1')throw Error();return cleanRecord(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(20,32)},await derive(pass,b.slice(4,20)),b.slice(32)))))}
 async function sync(create){
 let pw=$('syncPw').value;if(pw.trim().length<12)return say('syncMsg','Usa al menos 12 caracteres.','Use at least 12 characters.');
@@ -230,11 +230,11 @@ const h=create?await showSaveFilePicker({suggestedName:'Universo-'+crypto.random
 const f=await h.getFile();if(create&&f.size)return say('syncMsg','Elige un archivo nuevo.','Choose a new file.');
 const incoming=create?null:await unpack(f,pw);
 if(!confirm(tr('¿Guardar con este perfil? ','Save with this profile? ')+$('uc-who').textContent))return;
-let before=localRecord(),merged=create?before:combineRecords(before,incoming),blob=await pack(merged,pw),now=await h.getFile();
+let before=localRecord(),merged=create?before:combineRecords(before,incoming),salt=create?rand(16):new Uint8Array(await f.slice(4,20).arrayBuffer()),blob=await pack(merged,pw,salt),now=await h.getFile();
 if(f.lastModified!==now.lastModified||now.size!==f.size||JSON.stringify(localRecord())!==JSON.stringify(before))throw Error();
 const writer=await h.createWritable();await writer.write(blob);await writer.close();
 if(!create){const m=combineRecords(localRecord(),merged);window.ucStore.setItem(rk,JSON.stringify(m.reviewed));window.ucStore.setItem(ak,JSON.stringify(m.assessments));render()}
-say('syncMsg','Archivo guardado. Espera a que tu carpeta se sincronice y recarga las aulas abiertas.','File saved. Wait for your folder to sync and reload open classes.');
+if($('autoUC').checked){try{await window.ucAutoLink(h,await derive(pw,salt));$('autoUC').checked=false}catch{return say('syncMsg','Archivo guardado. No se pudo activar la sincronización automática.','File saved. Automatic sync could not be enabled.')}}say('syncMsg','Archivo guardado. Espera a que tu carpeta se sincronice y recarga las aulas abiertas.','File saved. Wait for your folder to sync and reload open classes.');
 }catch(e){say('syncMsg','Operación incompleta. Comprueba archivo, permisos y clave.','Operation incomplete. Check file, permissions and passphrase.')}finally{$('syncPw').value=''}}
 $('syncChoose').onclick=()=>sync(false);$('syncNew').onclick=()=>sync(true);
 const digest=async buffer=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer)),n=>n.toString(16).padStart(2,'0')).join('');
@@ -261,5 +261,31 @@ txt('issueMsg',tr('Autorización vigente · ','Active authorization · ')+date+'
 }finally{$('diploma').replaceWith(original);delete document.body.dataset.print}
 }catch{say('issueMsg','No se pudo verificar el archivo o consultar el registro.','Could not verify the file or reach the registry.')}
 };
+(()=>{
+const box=document.createElement('details'),head=document.createElement('summary'),hint=document.createElement('p'),pick=document.createElement('input'),info=document.createElement('p'),verify=document.createElement('input'),label=document.createElement('label'),words=document.createElement('span'),prepare=document.createElement('button'),result=document.createElement('textarea'),go=document.createElement('a');
+pick.type='file';pick.accept='.ucd';verify.type='checkbox';verify.style.width='auto';verify.style.display='inline';label.append(verify,words);
+result.readOnly=true;result.rows=5;go.href='https://github.com/minebecerril47-eng/universo-creativo/edit/main/formacion/folios.json';go.target='_blank';go.rel='noopener noreferrer';box.append(head,hint,pick,info,label,prepare,result,go);$('issueMsg').after(box);
+let selected;
+function reset(){verify.checked=false;result.value='';result.hidden=go.hidden=true;prepare.disabled=true}
+function titles(){
+head.textContent=tr('Dirección · Revisar y autorizar','Director · Review and authorize');
+hint.textContent=tr('Solo la dirección con permisos de escritura en GitHub puede emitir. Selecciona el archivo local del alumno, coteja identidad, evaluación y proyecto. El texto propuesto contiene únicamente huellas y fechas. Copia el registro completo en folios.json, revisa que no falte ningún folio y confirma el cambio en GitHub. Usa una solicitud a la vez. Tras publicarse, valida aquí el archivo original. Nunca subas el archivo del alumno.','Only the director with GitHub write access can issue a diploma. Select the local file and check identity, assessment and project. The proposed registry contains only hashes and dates. Copy the full registry into folios.json, check that no existing IDs are missing and commit in GitHub. Process one request at a time. After publication, validate the original file here. Never upload a learner file.');
+pick.setAttribute('aria-label',tr('Solicitud para revisar','Request to review'));words.textContent=tr(' Verifiqué identidad, evaluación aprobada y proyecto final.',' I verified identity, passing assessment and final project.');prepare.textContent=tr('Preparar registro para autorización','Prepare registry for approval');go.textContent=tr('Autorizar en GitHub ↗','Authorize on GitHub ↗');result.setAttribute('aria-label',tr('Registro propuesto','Proposed registry'));
+reset();selected=null;pick.value='';info.textContent='';
+}
+titles();$('lang').addEventListener('change',titles);
+pick.onchange=async()=>{reset();selected=null;info.textContent='';const f=pick.files[0];if(!f)return;
+try{if(f.size>2048)throw Error();const bytes=await f.arrayBuffer(),d=JSON.parse(new TextDecoder().decode(bytes)),i=tracks.indexOf(d.track);
+if(d.format!=='UC-D1'||typeof d.name!=='string'||!d.name.trim()||d.name.length>120||i<0||!/^[0-9a-f-]{36}$/.test(d.id))throw Error();
+const hash=await digest(bytes);if(f!==pick.files[0])return;selected=hash;info.textContent=[d.name,subjects[i][language==='en'?1:0],d.id].join(' · ');info.style.overflowWrap='anywhere'
+}catch{info.textContent=tr('Solicitud inválida.','Invalid request.')}};
+verify.onchange=()=>{prepare.disabled=!selected||!verify.checked;result.hidden=go.hidden=true};
+prepare.onclick=async()=>{let hash=selected;if(!hash||!verify.checked)return;
+try{const r=await fetch('folios.json',{cache:'no-store'});if(!r.ok)throw Error();const a=await r.json();if(!a||typeof a!=='object'||Array.isArray(a)||Object.entries(a).some(([k,v])=>!(/^[a-f0-9]{64}$/.test(k)&&/^\d{4}-\d\d-\d\d$/.test(v))))throw Error();
+if(hash!==selected||!verify.checked)return;
+if(!a[hash])a[hash]=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Mexico_City'}).format(new Date());
+result.value=JSON.stringify(a,null,2);result.hidden=go.hidden=false;result.focus();result.select()
+}catch{info.textContent=tr('No se pudo consultar el registro.','Registry unavailable.')}};})();
 })();
-</script></body></html>
+window.ucLessonList=validLessons;
+</script><script src="sync-uc.js"></script></body></html>
