@@ -357,6 +357,29 @@ body:has(#stage[open]){overflow:hidden}
 #exhibit .liveOptions button:disabled[aria-pressed=true]{background:#bcebdc;color:#0b2429}
 #livePractice [role=status]:not(:empty){margin:14px 0;color:#ffda92}
 #stage #exCopy.practicing h2{font-size:clamp(22px,2.3vw,35px)}
+</style><style>
+#modelFrame.boardMode #liveBoard{padding:18px 12px;gap:14px;background:radial-gradient(ellipse at 48% 35%,#37315b,#0b142b 62%,#080e20);width:100%}
+.seedTop{display:flex;align-items:center;justify-content:space-between;width:min(100%,520px);gap:8px;flex-wrap:wrap;color:#ffe1a8}
+.seedTop strong{letter-spacing:.18em;font:600 16px Georgia,serif}
+#seedGrid{width:min(92%,49vh,490px);aspect-ratio:1;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:clamp(5px,.7vw,11px);margin:8px 0;touch-action:manipulation}
+#seedGrid:focus-visible{outline:2px solid #f8d492;outline-offset:10px;border-radius:8px}
+#exhibit #seedGrid button{display:grid;place-items:center;padding:0;position:relative;min-width:0;background:linear-gradient(135deg,#354474,#202c50);border:1px solid #7180a36e;box-shadow:0 4px #111934,0 6px 5px #040919;border-radius:12%;cursor:default;color:white}
+#exhibit #seedGrid button.adjacent{border-color:#ffdc99;cursor:pointer}
+#exhibit #seedGrid button.adjacent:hover{background:#465581;transform:translateY(-2px)}
+#exhibit #seedGrid button.visited{background:linear-gradient(145deg,#225661,#152d45)}
+#exhibit #seedGrid button.hintTile{border:2px solid #ffdc91;background:linear-gradient(150deg,#6f513d,#263154)}
+#exhibit #seedGrid button.player{background:linear-gradient(145deg,#8d77eb,#5434ac);border-color:#e3dcff}
+#seedGrid small{position:absolute;top:3%;left:7%;font-size:clamp(12px,1.4vw,20px);color:white}
+#seedGrid i{font-style:normal;pointer-events:none}
+.lightPiece{display:grid;place-items:center;width:58%;aspect-ratio:1;color:#fff;font-size:clamp(17px,2.2vw,32px);border:1px solid ivory;border-radius:50%;background:radial-gradient(circle at 35% 20%,#fff5d7,#ff8d5e 40%,#d83871 75%);box-shadow:0 0 17px #ffb09894,0 5px #672853}
+.seedJewel{width:40%;height:58%;background:conic-gradient(from 0turn,#fff8bc,#f9ac32,#cb5a2a,#ffe078,#fff8bc);clip-path:polygon(50% 0,100% 44%,50% 100%,0 44%)}
+.trailDot{width:15%;aspect-ratio:1;border-radius:50%;background:#abe8de}
+#seedStatus{font-size:15px;line-height:1.4;text-align:center;color:#ffe1a8}
+#seedTools{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+#exhibit #seedTools button{padding:8px 12px;font-size:14px}
+#seedTools button:disabled{opacity:.55}
+#seedTools button[hidden],#stage:has(.boardMode) :is(#stagePct,#stageZoom,#stageZoomLabel){display:none}
+@media(prefers-reduced-motion:no-preference){.lightPiece{animation:seedLand .25s ease-out}@keyframes seedLand{from{transform:translateY(-9px) scale(.85)}to{transform:none}}}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
@@ -1327,6 +1350,50 @@ function taskData(t,n,i,l){
  const row=quick[allowed.indexOf(t)*10+n-2];
  return {ask:row[l],choices:[row[2+l],row[4+l]],key:0,reason:row[6+l]};
 }
+function trailState(route){
+ const at=route[route.length-1],count=[22,12,14].filter(i=>route.includes(i)).length;
+ const moves=route.length-1,done=count===3&&at===4;
+ return {at,count,moves,done,legal(i){return !done&&i>=0&&i<25&&Math.abs(Math.floor(at/5)-Math.floor(i/5))+Math.abs(at%5-i%5)===1}}
+}
+function seedGame(task){
+ const host=$('liveBoard');
+ host.setAttribute('role','group');host.setAttribute('aria-label',tr('EscorzaLuz · El sendero de las semillas','EscorzaLuz · The seed trail'));
+ host.innerHTML='<div class="seedTop"><strong>ESCORZALUZ</strong><span id="seedScore"></span></div><div id="seedGrid" tabindex="0" role="group"></div><div id="seedStatus" role="status"></div><div id="seedTools"></div>';
+ const grid=$('seedGrid'),tools=$('seedTools'),msg=$('seedStatus');
+ grid.setAttribute('aria-label',tr('Tablero de cinco por cinco. Usa las flechas. Inicio en fila 5 columna 1. Semillas en 5,3 y 3,3 y 3,5. Meta en 1,5.','Five by five board. Use arrow keys. Start at row 5 column 1. Seeds at 5,3 and 3,3 and 3,5. Finish at 1,5.'));
+ task.route??=[20];
+ const undo=element('button',tr('↶ Deshacer','↶ Undo'),tools),reset=element('button',tr('Reiniciar','Restart'),tools),reveal=element('button',tr('Ver ruta','Show path'),tools);
+ const cells=Array.from({length:25},(_,i)=>{
+ const b=element('button',undefined,grid);b.tabIndex=-1;b.onclick=()=>{grid.focus({preventScroll:true});move(i)};return b
+ });
+ function position(i){return tr('Fila ','Row ')+(Math.floor(i/5)+1)+tr(', columna ',', column ')+(i%5+1)}
+ function paint(){
+ const route=task.route,{at,count,moves,done,legal}=trailState(route);
+ $('seedScore').textContent=tr('Semillas ','Seeds ')+count+'/3　·　'+tr('Pasos ','Moves ')+moves;
+ grid.classList.toggle('complete',done);
+ cells.forEach((b,i)=>{
+ const seed=[22,12,14].includes(i)&&!route.includes(i),player=i===at;
+ const hint=task.reveal&&[20,21,22,17,12,13,14,9,4].includes(i);
+ b.className=[route.includes(i)?'visited':'',legal(i)?'adjacent':'',player?'player':'',hint?'hintTile':''].join(' ');
+ b.setAttribute('aria-disabled',String(!legal(i)));
+ b.setAttribute('aria-label',position(i)+(seed?tr(' · Semilla',' · Seed'):'')+(player?tr(' · Tu ficha',' · Your piece'):'')+(i===4?tr(' · Meta B',' · Goal B'):''));
+ b.innerHTML=(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece">✦</i>':seed?'<i class="seedJewel"></i>':route.includes(i)?'<i class="trailDot"></i>':'');
+ });
+ undo.disabled=moves===0;reset.disabled=moves===0&&!task.reveal;reveal.hidden=task.pick!==studios.estrellita[0];
+ reveal.textContent=task.reveal?tr('Ocultar ruta','Hide path'):tr('Ver ruta','Show path');
+ msg.textContent=done?(moves===8?tr('¡Ruta perfecta! Tres semillas en ocho pasos.','Perfect route! Three seeds in eight moves.'):tr('¡Llegaste! Intenta completar la ruta en ocho pasos.','You made it! Try completing the route in eight moves.')):at===4?tr('Faltan semillas. Puedes salir de B y volver.','Seeds are missing. You can leave B and return.'):moves?position(at)+' · '+count+tr(' de 3 semillas',' of 3 seeds'):tr('Toca una casilla vecina o usa las flechas para llegar a B.','Tap a neighboring tile or use the arrow keys to reach B.');
+ }
+ function move(i){const state=trailState(task.route);if(!state.legal(i)){if(!state.done)msg.textContent=tr('Elige una casilla contigua en horizontal o vertical.','Choose an adjacent tile horizontally or vertically.');return}
+ task.route.push(i);paint()}
+ grid.onkeydown=e=>{
+ const delta={ArrowUp:-5,ArrowDown:5,ArrowLeft:-1,ArrowRight:1}[e.key];
+ if(!delta)return;e.preventDefault();e.stopPropagation();move(task.route[task.route.length-1]+delta)
+ };
+ undo.onclick=()=>{if(task.route.length>1)task.route.pop();paint();grid.focus({preventScroll:true})};
+ reset.onclick=()=>{task.route=[20];task.reveal=false;paint();grid.focus({preventScroll:true})};
+ reveal.onclick=()=>{task.reveal=!task.reveal;paint()};
+ paint();return ()=>{task.reveal=true;paint()};
+}
 function mountTask(n){
  const box=$('livePractice'),launch=$('practiceNow'),parent=$('exCopy'),id=teacher+n;
  if(liveTask?.id!==id)liveTask=null;
@@ -1339,10 +1406,7 @@ function mountTask(n){
  if(!task)return;
  const q=taskData(teacher,n,task.deck[task.step],Number(lang==='en'));
  const won=task.pick===q.key;
- if(id==='estrellita1'){
- $('liveBoard').innerHTML=paperArt(teacher,n,won?1:0,3);
- $('liveBoard').setAttribute('aria-label',tr('Tablero de cinco filas y cinco columnas. A en fila 5 columna 1. Semillas en 5,3 y 3,3 y 3,5. B en 1,5.','Five rows and five columns. A at row 5 column 1. Seeds at 5,3 and 3,3 and 3,5. B at 1,5.'));
- }
+ const showRoute=id==='estrellita1'?seedGame(task):null;
  const top=element('div',undefined,box);top.className='taskTop';
  element('strong',tr('EJERCICIO ','EXERCISE ')+(task.step+1)+' / '+task.deck.length,top);
  const close=element('button',tr('Volver a la lámina','Back to slide'),top);
@@ -1361,13 +1425,13 @@ function mountTask(n){
  for(const [j,b] of Array.from(choices.children).entries()){
  b.setAttribute('aria-pressed',String(task.order[j]===task.pick));b.disabled=ok;
  }
- if(ok&&id==='estrellita1')$('liveBoard').innerHTML=paperArt(teacher,n,1,3);
+ if(ok&&showRoute&&!task.reveal)showRoute();
  }
  task.order.forEach((ans,j)=>{
  const opt=element('button','ABCD'[j]+'　'+q.choices[ans],choices);
  opt.onclick=()=>{task.pick=ans;feedback();if(ans===q.key)next.focus({preventScroll:true})}
  });
- feedback();if(focus)question.focus({preventScroll:true});
+ feedback();if(focus)(showRoute?$('seedGrid'):question).focus({preventScroll:true});
  }
  launch.onclick=()=>{
  stopSpin();
