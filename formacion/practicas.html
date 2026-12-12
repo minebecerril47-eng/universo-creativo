@@ -277,4 +277,4 @@ $('open').onclick=async()=>{await load();rememberLesson()};function changeModule
 $('module-es').onclick=()=>changeModuleLanguage('es');
 $('module-en').onclick=()=>changeModuleLanguage('en');
 $('ivonne-audio').addEventListener('play',()=>{$('reading-phrase').hidden=true;spokenUtterance=null;speechOffset=0;speechRun++;speechParts=[];speechPosition=0;speechActive=false;speechPaused=false;speechInFlight=false;speechNext=null;if('speechSynthesis' in window)speechSynthesis.cancel();speechControls();});$('voice-choice').onchange=()=>{stopReading();try{window.ucStore.setItem(voiceKey(),$('voice-choice').value)}catch(e){}};$('voice-preview').onclick=()=>sayLesson([tr('Hola, soy '+$('teacher').value+'. Me da mucho gusto acompañarte. Hoy vamos a aprender, paso a paso, con un ejemplo práctico. ¿Empezamos?','Hello, I am '+$('teacher').value+'. I am delighted to be your instructor. Today we will learn step by step, with a practical example. Shall we begin?')]);if('speechSynthesis' in window)speechSynthesis.addEventListener('voiceschanged',refreshVoiceChoice);labels();load();
-</script></body></html>
+</script><script src="sync-uc.js"></script></body></html>
