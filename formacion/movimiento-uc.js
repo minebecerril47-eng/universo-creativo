@@ -141,21 +141,49 @@ const ucTakes={
  estrellita:'908752970501690436729',
  polo:'613632910627633427169'
 };
+function studioShine(ctx,take,n){
+ const layer=document.createElement('canvas');layer.width=300;layer.height=220;
+ const g=layer.getContext('2d',{willReadFrequently:true}),cache=[];
+ const bloom=document.createElement('canvas');bloom.width=75;bloom.height=55;
+ const b=bloom.getContext('2d');
+ return function(k,phase){
+ if(!cache[k]){
+ g.drawImage(ctx.canvas,0,0,300,220);
+ const mask=g.getImageData(0,0,300,220),p=mask.data;
+ for(let y=0,i=0;y<220;y++)for(let x=0;x<300;x++,i+=4){
+ const l=(p[i]*.3+p[i+1]*.58+p[i+2]*.12)/255;
+ const d=((x-150)/129)**2+((y-108)/99)**2;
+ const power=Math.max(0,Math.min(1,(l-.19)*1.65))*Math.max(0,Math.min(1,(1-d)*4));
+ p[i+3]=Math.round(255*power);
+ p[i]=Math.min(255,p[i]*1.45+22);p[i+1]=Math.min(255,p[i+1]*1.36+20);p[i+2]=Math.min(255,p[i+2]*1.31+12)
+ }
+ cache[k]=mask
+ }
+ g.putImageData(cache[k],0,0);
+ const center=140+158*Math.sin(phase+n*.81+Number(take)*.46);
+ const sweep=g.createLinearGradient(center-77,70,center+61,116);
+ for(const [pos,a] of [[0,.08],[.29,.23],[.46,.78],[.5,1],[.54,.78],[.71,.23],[1,.08]])sweep.addColorStop(pos,'rgba(255,255,255,'+a+')');
+ g.globalCompositeOperation='destination-in';g.fillStyle=sweep;g.fillRect(0,0,300,220);
+ b.clearRect(0,0,75,55);b.drawImage(layer,0,0,75,55);
+ ctx.save();ctx.globalCompositeOperation='screen';ctx.globalAlpha=.76;ctx.drawImage(layer,0,0,600,440);
+ ctx.globalAlpha=.39;ctx.drawImage(bloom,0,0,600,440);ctx.restore()
+ }
+}
 function studioFilm(host,teacher,n,control,tr){
  const take=ucTakes[teacher][n-1],canvas=document.createElement('canvas'),ctx=canvas.getContext('2d'),button=document.getElementById('motionToggle');
  if(!ctx)return false;
  canvas.width=600;canvas.height=440;canvas.style.cssText='display:block;width:100%;height:auto;max-height:60vh;object-fit:contain;background:#07101d';
  canvas.setAttribute('aria-hidden','true');host.replaceChildren(canvas);
- const still=new Image(),sheet=new Image();
+ const still=new Image(),sheet=new Image(),shine=studioShine(ctx,take,n);let phase=0;
  let loaded=false,ended=false,visible=false,frame=0,last=0,previous=-1,position=(n*7+teacher.length)%24,dir=n%2?1:-1;
  function paint(){
  if(!loaded||ended)return;
  const k=Math.round(position);
  if(k===previous)return;
- ctx.drawImage(sheet,k%6*600,Math.floor(k/6)*440,600,440,0,0,600,440);previous=k
+ ctx.drawImage(sheet,k%6*600,Math.floor(k/6)*440,600,440,0,0,600,440);shine(k,phase);previous=k
  }
  function tick(now){
- position+=dir*Math.min(95,now-last)*.012;last=now;
+ phase+=Math.min(95,now-last)*.00142;position+=dir*Math.min(95,now-last)*.012;last=now;
  if(position>=23||position<=0){position=Math.min(23,Math.max(0,position));dir=-dir}
  paint();frame=requestAnimationFrame(tick)
  }
