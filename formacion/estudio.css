@@ -1,0 +1,63 @@
+@media screen {
+body.escorza{background:radial-gradient(ellipse at 15% 0,#142038,transparent 58vh),#050912;color:#fff;--paper:#0b1426;--foil:#efd19b}
+.escorza :is(button,select){max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.escorza :is(button,a,select):focus-visible{outline:3px solid #fff;outline-offset:4px}
+.escorza main>header{gap:14px;align-items:center}
+.escorza main>header>*,.escorza main>header label{min-width:0;max-width:100%}
+.escorza main>header>div{flex:1 1 350px}
+.escorza #moduleTitle{font-size:14px;font-weight:650;letter-spacing:.17em;margin-bottom:6px}
+.escorza #modulePick{width:min(100%,480px)}
+.escorza :is(#nav,#saraBar){display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:7px;margin:12px 0}
+.escorza #nav button{background:#10192b;border:1px solid #dfbb7b52;border-radius:50%;width:41px;height:41px;padding:0;font:600 14px system-ui}
+.escorza #nav button[aria-current=true],.escorza #nav button:hover{background:#f2d39a;color:#081223;box-shadow:0 0 20px #d3995230}
+.escorza #saraBar{background:#0c1526;border:1px solid #cfaf763d}
+.escorza #saraBar :is(button,select){font-size:16px}
+.escorza #saraBar span{font-size:15px;color:#ffdfa2}
+.escorza .slide{aspect-ratio:auto;justify-content:flex-start;min-height:0;margin:18px 0 26px;border-radius:20px;border:1px solid #c89f5e80;background:linear-gradient(130deg,#081123 35%,#121d35);padding:clamp(24px,3.4vw,52px);box-shadow:0 25px 64px #0006}
+.escorza .slide:before{inset:0 0 auto auto;width:100%;height:clamp(160px,18vw,245px);background:url('grulla.svg') right top/auto 100% no-repeat;opacity:1;mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+.escorza .slide:after{display:none}
+.escorza .slide .brand{font-size:clamp(10px,1vw,14px);color:var(--foil);letter-spacing:.13em;max-width:62%}
+.escorza .slide h1,.escorza #heading,.escorza #exTitle,.escorza #tourName,.escorza .hero h1{font:400 clamp(32px,3.8vw,58px)/1.09 Georgia,serif;letter-spacing:-.025em;text-wrap:balance;overflow-wrap:anywhere}
+.escorza .slide h1{max-width:61%;margin:18px 0 30px;min-height:clamp(85px,8.5vw,120px)}
+.escorza .slide-main{align-items:start;gap:clamp(16px,2vw,34px)}
+.escorza .instructor img{border-radius:100px 100px 10px 10px;border:1px solid var(--foil);box-shadow:0 0 0 5px #081326,0 0 0 6px #b8935e88,0 15px 32px #0009}
+.escorza .instructor figcaption{margin-top:14px;letter-spacing:.19em}
+.escorza .diagram{gap:14px;perspective:1300px}
+.escorza .diagram .node{padding:20px 12px;background:radial-gradient(ellipse at 50% 0,#2b3b5a,transparent 68%),linear-gradient(132deg,#14243e,#081123);border:1px solid #d9b47575;border-top-color:#f5d597;border-radius:14px;box-shadow:0 4px #51412e,0 9px #050914,0 20px 24px #0005,inset 0 1px 5px #fff1;transform-style:preserve-3d}
+.escorza .node-art{filter:drop-shadow(3px 13px 7px #0008)}
+.escorza .node strong{font-weight:600;text-wrap:balance;line-height:1.28}
+.escorza .note{margin-top:30px;border-left:2px solid #efb672;background:transparent;color:#f6e5c4;line-height:1.55}
+.escorza #script,.escorza #saraWork{background:#0c1629;color:white;border:1px solid #d6b3774d;line-height:1.75}
+.escorza.uc-gallery-depth>header{background:linear-gradient(90deg,#081123 30%,transparent 75%),url('grulla.svg') right top/auto 178px no-repeat,#081123;padding:26px clamp(16px,3vw,42px);border-radius:0 0 18px 18px}
+.escorza #heading{max-width:65%;min-height:82px;margin:12px 0 24px}
+.escorza #home{font-size:13px;letter-spacing:.13em;color:#f1cc89;display:inline-block;max-width:65%}
+.escorza.uc-gallery-depth>header .controls{position:relative;background:#081123e8;border-radius:12px}
+.escorza #exhibit{border-color:#cba87588;box-shadow:0 20px 60px #0007}
+.escorza #tour .deck{background:linear-gradient(#09112422,#091124 70%),url('grulla.svg') right top/auto 48% no-repeat,#0c162c}
+.escorza #tourName{font-size:clamp(28px,3vw,40px)}
+.escorza .card{border-radius:16px;background:linear-gradient(135deg,#16233e,#0a1324);border-color:#cda96865;box-shadow:0 13px 28px #0006}
+.escorza .hero{background:linear-gradient(100deg,#091124 40%,#091124aa),url('grulla.svg') right top/auto 220px no-repeat,#091124}
+@media(min-width:651px) and (max-width:940px){.escorza .slide:before{height:145px}.escorza .slide h1{max-width:57%}.escorza .slide-main{grid-template-columns:108px minmax(0,1fr)}}
+@media(max-width:750px){
+.escorza main>header{display:grid;grid-template-columns:minmax(0,1fr)}
+.escorza .slide,.escorza.uc-gallery-depth>header{padding:20px 16px}
+.escorza .slide:before{height:120px;background-position:top right -50px}
+.escorza .slide .brand{font-size:10px;max-width:51%;min-height:88px}
+.escorza .slide h1,.escorza #heading{font-size:32px;max-width:none;min-height:0;margin:12px 0 25px}
+.escorza.uc-gallery-depth>header{background:url('grulla.svg') right -56px top/auto 120px no-repeat,#081123}
+.escorza #home{max-width:50%;font-size:11px;min-height:88px}
+.escorza .instructor img{border-radius:50%}
+.escorza .diagram.check,.escorza .diagram.case{grid-template-columns:minmax(0,1fr)}
+.escorza .diagram .node{padding:16px;min-width:0}
+.escorza #saraBar :is(button,select){padding:9px;font-size:14px}
+.escorza #nav button{width:37px;height:37px}
+.escorza #exTitle{font-size:30px}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.escorza .node,.escorza .node-art,.escorza .card{transition:transform .32s ease,box-shadow .32s ease}
+.escorza .diagram .node:hover{transform:translateY(-5px) rotateX(2deg);border-color:#ffd993}
+.escorza .node:hover .node-art{transform:translateZ(34px) translateY(-4px) scale(1.045)}
+.escorza .card:hover{transform:translateY(-4px);box-shadow:0 22px 36px #0008}
+}
+}
+@media screen and (max-width:750px){.escorza main,.escorza header,.escorza .slide-main>div,.escorza .controls>*{min-width:0;max-width:100%}.escorza .slide-main{grid-template-columns:minmax(0,1fr)}.escorza .instructor{display:flex;align-items:center;gap:18px}.escorza .instructor img{width:68px;aspect-ratio:1}.escorza .instructor figcaption{margin:0}.escorza .slide h1,.escorza .node strong,.escorza .note,.escorza #script{overflow-wrap:anywhere}.escorza .slide .brand:before{display:none}}
