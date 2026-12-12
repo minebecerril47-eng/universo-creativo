@@ -272,21 +272,36 @@ txt('issueMsg',tr('Autorización vigente · ','Active authorization · ')+date+'
 const box=document.createElement('details'),head=document.createElement('summary'),hint=document.createElement('p'),pick=document.createElement('input'),info=document.createElement('p'),verify=document.createElement('input'),label=document.createElement('label'),words=document.createElement('span'),prepare=document.createElement('button'),result=document.createElement('textarea'),go=document.createElement('a');
 pick.type='file';pick.accept='.ucd';verify.type='checkbox';verify.style.width='auto';verify.style.display='inline';label.append(verify,words);
 result.readOnly=true;result.rows=5;go.href='https://github.com/minebecerril47-eng/universo-creativo/edit/main/formacion/folios.json';go.target='_blank';go.rel='noopener noreferrer';box.append(head,hint,pick,info,label,prepare,result,go);$('issueMsg').after(box);
+const trial=document.createElement('button'),trialNote=document.createElement('p');trial.type='button';trial.id='prueba-firma';trial.disabled=true;trialNote.style.color='#f3d89f';
 let selected=null,rev=0,ink=false,pen=null,last=null;
 const add=tag=>document.createElement(tag),pad=add('canvas'),wipe=add('button'),save=add('button'),note=add('p'),guide=add('p'),notice=add('p');
 box.id='direccion';box.style.scrollMarginTop='32px';box.style.padding='18px 0';head.style.cursor='pointer';
 pad.width=960;pad.height=270;pad.style.cssText='display:block;width:100%;max-width:560px;height:auto;background:#fffdf6;border:2px solid #b28e4d;border-radius:10px;touch-action:none;cursor:crosshair';
 const ctx=pad.getContext('2d');ctx.strokeStyle='#10254b';ctx.lineWidth=5;ctx.lineCap='round';ctx.lineJoin='round';
 wipe.type=save.type='button';notice.setAttribute('role','status');guide.style.color='#f2d189';
-box.replaceChildren(head,hint,pick,info,guide,pad,wipe,label,prepare,notice,save,note,result,go);
-function invalidate(){rev++;save.hidden=note.hidden=result.hidden=go.hidden=true;result.value='';notice.textContent='';prepare.disabled=!selected||!ink||!verify.checked}
+box.replaceChildren(head,hint,pick,info,guide,pad,wipe,trial,trialNote,label,prepare,notice,save,note,result,go);
+function invalidate(){trial.disabled=!ink||pen!==null;rev++;save.hidden=note.hidden=result.hidden=go.hidden=true;result.value='';notice.textContent='';prepare.disabled=!selected||!ink||!verify.checked}
 function clearInk(){pen=null;last=null;ctx.clearRect(0,0,pad.width,pad.height);ink=false;verify.checked=false;invalidate()}
 wipe.onclick=clearInk;
 function point(e){const r=pad.getBoundingClientRect();return [(e.clientX-r.left)*pad.width/r.width,(e.clientY-r.top)*pad.height/r.height]}
 pad.onpointerdown=e=>{if(pen!==null||e.button!==0)return;e.preventDefault();pad.setPointerCapture(e.pointerId);pen=e.pointerId;last=point(e);verify.checked=false;invalidate()};
 pad.onpointermove=e=>{if(e.pointerId!==pen)return;const pt=point(e);if(Math.hypot(pt[0]-last[0],pt[1]-last[1])<1)return;ctx.beginPath();ctx.moveTo(...last);ctx.lineTo(...pt);ctx.stroke();last=pt;ink=true};
 pad.onlostpointercapture=pad.onpointercancel=pad.onpointerup=e=>{if(e.pointerId===pen){pen=null;invalidate()}};
+trial.onclick=async()=>{
+if(!ink||pen!==null)return;const version=rev,photo=new Image();photo.src=pad.toDataURL('image/png');
+await photo.decode();if(version!==rev)return;
+const original=$('diploma').cloneNode(true);
+try{
+photo.alt=tr('Trazo de prueba','Test mark');photo.style.cssText='display:block;height:12mm;width:auto;margin:0 auto 1mm';
+const sig=$('diploma').querySelector('.signature');sig.style.marginTop='2mm';sig.style.paddingTop='0';sig.style.borderTop='none';sig.prepend(photo);
+say('specimen','PRUEBA · SIN VALIDEZ','TEST · NOT VALID');say('recipient','ESTUDIANTE DE PRUEBA','SAMPLE LEARNER');
+say('diploma-notice','Prueba de impresión sin folio ni validez.','Print test without an ID or validity.');
+printMode('diploma')
+}finally{$('diploma').replaceWith(original);delete document.body.dataset.print}
+};
 function titles(){
+trial.textContent=tr('Probar mi firma en el diploma','Test my signature on the diploma');
+trialNote.textContent=tr('Para probar, firma en el cuadro y pulsa «Probar mi firma en el diploma». No necesitas una solicitud. El ejemplo usa un nombre ficticio y no publica tu firma. Al terminar pulsa «Borrar firma».','To test, sign in the box and select “Test my signature on the diploma”. No request is needed. The example uses a fictional name and does not publish your signature. Select “Clear signature” when finished.');
 head.textContent=tr('Dirección · Firmar y autorizar','Director · Sign and authorize');
 hint.textContent=tr('1. Abre la solicitud .ucd del alumno. Comprueba su nombre y especialidad. Solo la dirección con permiso de escritura en GitHub puede autorizar un folio.','1. Open the learner’s .ucd request. Check the name and subject. Only the director with GitHub write access can authorize an ID.');
 pick.setAttribute('aria-label',tr('Solicitud para revisar','Request to review'));
@@ -299,7 +314,7 @@ note.textContent=tr('4. Guarda el archivo firmado. Copia únicamente el registro
 go.textContent=tr('Autorizar en GitHub ↗','Authorize on GitHub ↗');result.setAttribute('aria-label',tr('Registro propuesto','Proposed registry'));
 }
 titles();clearInk();$('lang').addEventListener('change',titles);
-function showPanel(){if(location.hash==='#direccion'){box.open=true;box.scrollIntoView()}}
+function showPanel(){if(location.hash==='#direccion'||location.hash==='#prueba-firma'){box.open=true;if(location.hash==='#prueba-firma')guide.scrollIntoView();else box.scrollIntoView()}}
 addEventListener('hashchange',showPanel);showPanel();
 pick.onchange=async()=>{selected=null;clearInk();info.textContent='';const f=pick.files[0];if(!f)return;
 try{if(f.size>2048)throw Error();const d=JSON.parse(await f.text()),i=tracks.indexOf(d.track);
