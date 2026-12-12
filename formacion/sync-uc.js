@@ -29,8 +29,8 @@ const rk='uc_reviewed_modules_v1',ak='uc_self_assessment_v1';
 function localRecord(){return cleanRecord({format:'UC1',reviewed:JSON.parse(window.ucStore.getItem(rk)||'[]'),assessments:JSON.parse(window.ucStore.getItem(ak)||'{}')})}
 
 const root=document.createElement('div'),note=document.createElement('p'),off=document.createElement('button'),open=document.createElement('button');
-root.style.cssText='padding:10px 0;display:none';note.setAttribute('role','status');off.type=open.type='button';root.append(note,open,off);(document.getElementById('syncMsg')||document.getElementById('uc-student')).after(root);
-const set=(es,en)=>{root.style.display='block';note.textContent=tr(es,en);off.textContent=tr('Desvincular equipo','Unlink device');open.textContent=tr('Permitir acceso','Allow access')};
+root.style.cssText='padding:10px 0;display:none';note.setAttribute('role','status');off.type=open.type='button';const now=document.createElement('button');now.type='button';now.onclick=()=>tick();root.append(note,open,now,off);(document.getElementById('syncMsg')||document.getElementById('uc-student')).after(root);
+const set=(es,en)=>{root.style.display='block';note.textContent=tr(es,en);now.textContent=tr('Comprobar ahora','Check now');off.textContent=tr('Desvincular equipo','Unlink device');open.textContent=tr('Permitir acceso','Allow access')};
 function dbRun(mode,fn){return new Promise((ok,bad)=>{let req=indexedDB.open('uc-private-file',1);req.onupgradeneeded=()=>req.result.createObjectStore('profiles');req.onerror=()=>bad(req.error);req.onsuccess=()=>{const db=req.result,t=db.transaction('profiles',mode),a=fn(t.objectStore('profiles'));t.oncomplete=()=>{db.close();ok(a.result)};t.onabort=()=>{db.close();bad(t.error)}}})}
 const connected=()=>profile()===id&&localStorage.getItem(keyName)==='1';
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
@@ -43,8 +43,8 @@ const f=await handle.getFile(),b=await bytes(f),remote=await unseal(b,key),befor
 for(const k of Object.keys(remote.assessments))if(before.assessments[k]&&before.assessments[k].total!==remote.assessments[k].total)throw Error();
 if(!equal(sorted(remote),sorted(merged))){
 const blob=await seal(merged,key,b.slice(4,20)),latest=await handle.getFile();
-if(!connected()||latest.lastModified!==f.lastModified||latest.size!==f.size||!equal(before,localRecord()))throw Error();
-const writer=await handle.createWritable();try{await writer.write(blob);if(!connected())throw Error();await writer.close()}catch(e){await writer.abort().catch(()=>{});throw e}
+if(!equal(Array.from(await bytes(latest)),Array.from(b))||!connected()||latest.lastModified!==f.lastModified||latest.size!==f.size||!equal(before,localRecord()))throw Error();
+const writer=await handle.createWritable();try{await writer.write(blob);if(!connected()||!equal(before,localRecord()))throw Error();await writer.close()}catch(e){await writer.abort().catch(()=>{});throw e}
 }
 if(!connected()||!equal(before,localRecord()))throw Error();
 if(!equal(sorted(before),sorted(merged))){
@@ -61,7 +61,7 @@ if(!lock||!connected())return;
 current=await dbRun('readonly',s=>s.get(id));if(!current)throw Error();
 open.hidden=(await current.handle.queryPermission({mode:'readwrite'}))==='granted';
 if(!open.hidden)return set('Sincronización pausada. Autoriza el archivo privado.','Sync paused. Allow access to the private file.');
-await mergeFile(current);if(connected()){const time=new Date().toLocaleTimeString();set('Última revisión del archivo local · '+time,'Last local file check · '+time)}
+await mergeFile(current);if(connected()){const time=new Date().toLocaleTimeString(),record=localRecord(),n=record.reviewed.length,m=Object.keys(record.assessments).length;set('Archivo local actualizado · '+time+' · '+n+' módulos revisados · '+m+' autoevaluaciones. Antes de cambiar de equipo, espera a que tu nube termine de sincronizar.','Local file updated · '+time+' · '+n+' reviewed modules · '+m+' self-assessments. Wait for cloud sync before switching devices.')}
 })}catch{open.hidden=true;set('No se sincronizó. Revisa permisos, clave y versión del archivo.','Sync failed. Check permissions, key and file version.')}finally{busy=false}}
 open.onclick=async()=>{try{await current.handle.requestPermission({mode:'readwrite'});await tick()}catch{set('Acceso pendiente.','Access pending.')}};
 async function unlink(){localStorage.removeItem(keyName);root.style.display='none';await dbRun('readwrite',s=>s.delete(id));current=null}
