@@ -79,9 +79,15 @@ jobs:
               page.mouse.move(x+70,y,steps=5)
               page.mouse.move(x,y+60,steps=5)
               page.mouse.up()
+              assert not page.locator('#direccion textarea').is_visible()
+              page.evaluate("""()=>{window.print=()=>{const d=document.querySelector('#diploma');window.preview=[d.querySelector('#recipient').textContent,d.querySelector('img').naturalWidth,d.querySelector('#specimen').textContent]}}""")
+              page.locator('#prueba-firma').click()
+              page.wait_for_function('window.preview !== undefined')
+              assert page.evaluate('window.preview')==['ESTUDIANTE DE PRUEBA',960,'PRUEBA · SIN VALIDEZ']
+              print('local preview verified')
               page.locator('#direccion input[type=checkbox]').check()
               page.get_by_text('3. Preparar diploma firmado',exact=True).click()
-              page.locator('#direccion textarea').wait_for()
+              page.wait_for_function("document.querySelector('#direccion textarea').value.length > 0",timeout=8000)
               registry.update(json.loads(page.locator('#direccion textarea').input_value()))
               assert len(registry)==1 and 'PRUEBA' not in str(registry)
               with page.expect_download() as signed: page.get_by_text('Guardar archivo firmado .ucd',exact=True).click()
@@ -91,5 +97,12 @@ jobs:
               check=page.evaluate('window.proof')
               assert check[:2]==['PRUEBA SIN VALIDEZ',960] and check[2].startswith('UC · ')
               print('diploma: isolated print verified')
+              page.evaluate('window.proof=null')
+              changed=json.loads(pathlib.Path(signed.value.path()).read_text())
+              changed['name']='INVALID TEST'
+              page.locator('#issueFile').set_input_files({'name':'tampered.ucd','mimeType':'application/octet-stream','buffer':json.dumps(changed).encode()})
+              page.wait_for_function("document.querySelector('#issueMsg').textContent.includes('sin autorización')")
+              assert page.evaluate('window.proof') is None
+              print('unauthorized change rejected')
               browser.close()
           PY
