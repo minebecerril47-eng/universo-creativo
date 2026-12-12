@@ -31,7 +31,7 @@ dialog img{max-height:75vh}
 }
 @media screen{.card img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}.viewer-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.viewer-tools button{float:none}.viewer-scroll{max-height:72vh;overflow:auto;overscroll-behavior:contain;border:1px solid #9d8050;border-radius:8px;background:#070d18}.viewer-scroll:focus-visible{outline:3px solid #f1d49a;outline-offset:2px}#viewer #view-image{display:block;width:100%;height:auto;max-height:none;object-fit:contain;margin:auto}#viewer.fit #view-image{max-height:62vh;object-fit:contain}#viewer h2{margin:0 0 14px}.visual-description{color:#e1e7f0;font-size:.9rem}.visual-description summary{cursor:pointer;color:#f1d49a}.visual-description p{overflow-wrap:anywhere}.card figure button.image-trigger{display:block;background:none;border:0;padding:0;width:100%;cursor:zoom-in;border-radius:8px}.card figure img{cursor:inherit}.card img[hidden]{display:none}.card .links{margin-top:auto}}
 @media print{@page{size:A4 portrait;margin:12mm}body{margin:0;font-size:10pt}main{padding:0;max-width:none}.status{display:none!important}.card{border:0!important;border-radius:0;box-shadow:none!important;break-inside:avoid;break-after:page;margin:0!important;padding:0;background:white!important;color:#111!important}.card:last-child{break-after:auto}.card figure{padding:0;background:white!important}.card img{width:auto!important;max-width:100%!important;height:auto!important;max-height:205mm!important;aspect-ratio:auto!important;object-fit:contain;margin:0 auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}.card .body{padding:3mm 0}.card .body h3{margin:1mm 0;font-size:12pt}.card .meta{color:#111!important}.card .visual-description{display:none!important}.card figure button.image-trigger{display:block;border:0;padding:0;background:none;width:100%}.card .print-owner{display:block!important;text-align:center;font-size:8pt;color:#111;margin-top:2mm}.print-single .card:not(.print-target){display:none!important}.print-single .card.print-target{break-after:auto}}
-.print-owner{display:none}.lesson-objective{margin:0 0 18px;padding:14px 0;border-top:1px solid #d4b77655;color:#e1e7f0;font-size:.95rem}.lesson-objective strong{color:#f1d49a}.lesson-objective p{margin:6px 0 0}@media print{.lesson-objective{color:#111}.lesson-objective strong{color:#111}}</style><link rel="stylesheet" href="biblioteca-editorial.css?v=galeria-3d"><style>
+.print-owner{display:none}.lesson-objective{margin:0 0 18px;padding:14px 0;border-top:1px solid #d4b77655;color:#e1e7f0;font-size:.95rem}.lesson-objective strong{color:#f1d49a}.lesson-objective p{margin:6px 0 0}@media print{.lesson-objective{color:#111}.lesson-objective strong{color:#111}}#lionLab{background:linear-gradient(120deg,#282046,#10152b);border:1px solid #af9057;border-radius:14px;padding:12px 16px;font-size:15px;line-height:1.45;color:white}#lionLab summary{cursor:pointer;color:#ffdb94;font-weight:bold;font-size:18px}#lionLab output{display:block;color:#ffdf98;margin:6px 0;overflow-wrap:anywhere}#exhibit #lionLab button{padding:7px 12px;margin:3px 5px 2px 0;min-width:42px;font-size:16px}#lionLab button:disabled{opacity:.6}#lionLab div:last-child button:first-child{background:#ffdf98;color:#10152b}</style><link rel="stylesheet" href="biblioteca-editorial.css?v=galeria-3d"><style>
 #viewer {
   border-color: #c9a76f;
   background: #0a111d;
@@ -1556,10 +1556,39 @@ function seedGame(task,change,restart){
  const cells=Array.from({length:25},(_,i)=>{
  const b=element('button',undefined,grid);b.tabIndex=-1;b.onclick=()=>{grid.focus({preventScroll:true});move(i)};return b
  });
+ const lab=element('details',undefined,$('livePractice'));lab.id='lionLab';lab.open=true;
+ const title=element('summary',tr('Programa al león','Program the lion'),lab);
+ element('div',tr('Arma una secuencia y pulsa Ejecutar. Cada flecha mueve al león una casilla desde su posición actual.','Build a sequence and press Run. Each arrow moves the lion one square from its current position.'),lab);
+ const line=element('output',undefined,lab),bar=element('div',undefined,lab),actions=element('div',undefined,lab);
+ const queue=(task.commands??=[]),keys=[],arrows=['←','↑','↓','→'],delta=[-1,-5,5,1];
+ let timer=null;
+ function command(parent,label,fn){const b=element('button',label,parent);b.onclick=fn;return b}
+ arrows.forEach((a,i)=>{const b=command(bar,a,()=>{queue.push(i);sync()});keys.push(b);b.setAttribute('aria-label',tr('Añadir ','Add ')+tr(['izquierda','arriba','abajo','derecha'][i],['left','up','down','right'][i]))});
+ const erase=command(bar,tr('Borrar','Delete'),()=>{queue.pop();sync()});
+ const clearAll=command(actions,tr("Vaciar","Clear"),()=>{queue.length=0;sync()});
+ const run=command(actions,'',()=>{if(timer){stop();return}timer=setInterval(tick,560);sync();tick()});
+ const single=command(actions,tr("Un paso","Step"),tick);actions.append(clearAll);
+ function sync(){
+ const finished=trailState(task.route,t).done;
+ line.textContent=queue.length?queue.map(i=>arrows[i]).join(' '):tr('Sin instrucciones','No commands');
+ keys.forEach(b=>b.disabled=finished||!!timer||queue.length>=32);
+ clearAll.disabled=erase.disabled=!!timer||!queue.length;
+ run.disabled=finished||!queue.length;single.disabled=run.disabled||!!timer;
+ run.textContent=timer?tr('Pausa','Pause'):tr('▶ Ejecutar','▶ Run');
+ grid.inert=!!timer;tools.inert=!!timer
+ }
+ function stop(){clearInterval(timer);timer=null;sync()}
+ function tick(){
+ if(!grid.isConnected||!grid.getClientRects().length||document.hidden||document.querySelector('#prizes[open]')){stop();return}
+ const state=trailState(task.route,t),target=state.at+delta[queue[0]];
+ if(!state.legal(target)){stop();msg.textContent=tr('Ruta bloqueada. La primera flecha no es válida. Cambia de posición o borra la secuencia.','Path blocked. The first arrow is invalid. Move or delete the sequence.');sync();return}
+ queue.shift();move(target);if(!queue.length||trailState(task.route,t).done)stop()
+ }
+ prizeButton.addEventListener('click',stop,true);
  function position(i){return tr('Fila ','Row ')+(Math.floor(i/5)+1)+tr(', columna ',', column ')+(i%5+1)}
  function paint(){
  const route=task.route,{at,count,moves,done,legal}=trailState(route,t);
- advance.hidden=!done;recordPanel(levelNo,task,done,moves);
+ sync();advance.hidden=!done;recordPanel(levelNo,task,done,moves);
  if(done||prizeButton.dataset.count===undefined){
  const count=trails.filter((_,i)=>Number.isFinite(Math.min(trailBest(i,false),trailBest(i,true)))).length;
  prizeButton.dataset.count=count;prizeButton.textContent=tr('Medallas','Medals')+' · '+count+'/3'
@@ -1578,7 +1607,7 @@ function seedGame(task,change,restart){
  b.className=[seed?'containsGem':'',blocked?'peak':'',route.includes(i)?'visited':'',legal(i)?'adjacent':'',player?'player':'',hint?'hintTile':''].join(' ');
  b.setAttribute('aria-disabled',String(!legal(i)));
  b.setAttribute('aria-label',position(i)+(blocked?tr(' · Montaña',' · Mountain'):'')+(seed?tr(' · Semilla',' · Seed'):'')+(player?tr(' · Tu ficha',' · Your piece'):'')+(i===4?tr(' · Meta B',' · Goal B'):''));
- b.innerHTML=blocked?facets.peak:(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece">✦</i>':seed?facets.gem:i===4?facets.goal:route.includes(i)?'<i class="trailDot"></i>':'')+(hint?'<i class="seedIndex">'+t.path.indexOf(i)+'</i>':'');
+ b.innerHTML=blocked?facets.peak:(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece" aria-hidden="true"><svg viewBox="0 0 64 64" style="width:100%;height:100%;position:static"><path fill="#572033" d="M32 0L48 7 60 6 58 20 64 34 53 49 32 64 11 49 0 34 6 20 4 6 16 7Z"/><path fill="#dc7326" d="M32 4L56 14 59 34 32 60 5 34 8 14Z"/><path fill="#ffda75" d="M32 10L46 16 54 12 49 31 46 43 32 54 18 43 15 31 10 12 18 16Z"/><path fill="#fff1bf" d="M32 10L39 39 32 53 22 40Z"/><path fill="#321832" d="M15 23L28 28 24 32 19 30ZM49 23L36 28 40 32 45 30ZM25 36H39L32 43Z"/></svg></i>':seed?facets.gem:i===4?facets.goal:route.includes(i)?'<i class="trailDot"></i>':'')+(hint?'<i class="seedIndex">'+t.path.indexOf(i)+'</i>':'');
  });
  undo.disabled=moves===0;reset.disabled=moves===0&&!task.guided&&!task.reveal;reveal.hidden=!task.guided;
  reveal.textContent=task.reveal?tr('Ocultar ruta','Hide path'):tr('Ver ruta','Show path');
@@ -1609,10 +1638,10 @@ function mountTask(n){
  const won=task.pick===q.key;
  if(id==='estrellita1'){const record=element('section',undefined,box);record.id='trailRecord';record.setAttribute('aria-live','polite')}
  const showRoute=id==='estrellita1'?seedGame(task,index=>{
- task.saved??={};task.saved[task.trail||0]={route:task.route,pick:task.pick,order:task.order,reveal:task.reveal,guided:task.guided,finish:task.finish};
- task.trail=index;Object.assign(task,task.saved[index]||{route:[20],pick:null,order:shuffle(index?[0,1,2]:[0,1]),reveal:false,guided:false,finish:null});
+ task.saved??={};task.saved[task.trail||0]={commands:task.commands,route:task.route,pick:task.pick,order:task.order,reveal:task.reveal,guided:task.guided,finish:task.finish};
+ task.trail=index;Object.assign(task,task.saved[index]||{commands:[],route:[20],pick:null,order:shuffle(index?[0,1,2]:[0,1]),reveal:false,guided:false,finish:null});
  renderTask(true);stageAddress()
- },()=>{Object.assign(task,{route:[20],pick:null,reveal:false,guided:false,finish:null});renderTask(true)}):null;
+ },()=>{Object.assign(task,{commands:[],route:[20],pick:null,reveal:false,guided:false,finish:null});renderTask(true)}):null;
  const top=element('div',undefined,box);top.className='taskTop';box.prepend(top);
  element('strong',tr('EJERCICIO ','EXERCISE ')+(task.step+1)+' / '+task.deck.length,top);
  const close=element('button',tr('Volver a la lámina','Back to slide'),top);
