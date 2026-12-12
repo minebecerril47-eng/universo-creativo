@@ -415,6 +415,12 @@ body:has(#stage[open]){overflow:hidden}
 #liveBoard #seedGrid .containsGem svg{animation:jewelDrift 1.5s ease-in-out infinite alternate}
 }
 @media(max-width:620px){#liveBoard #seedGrid{width:min(89%,45vh)}#seedLevels{gap:3px}#exhibit #seedLevels button{padding:6px;font-size:12px}#liveBoard .seedTop{justify-content:center}}
+</style><style>
+#trailRecord{margin:14px 0 0;padding:12px 16px;background:linear-gradient(120deg,#212845,#101831);border:1px solid #c2a36b66;border-radius:12px}
+#trailRecord div{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:15px}
+#trailRecord div:first-child{color:#ffda94;margin-bottom:6px}
+#trailRecord small{color:#d6d9e7}
+#exhibit #nextTrail{background:#ffda91;color:#12162c;font-weight:700}
 </style></head><body class="uc-gallery-depth"><header><a id="home" href="../index.html#uc-visual-library">MINERVA B. ESCORZA · UNIVERSO CREATIVO</a><h1 id="heading"></h1><p id="intro"></p><div class="controls"><div class="gallery-language" role="group" data-language-group>
   <button type="button" data-gallery-lang="es" lang="es-MX" aria-pressed="false">Español</button>
   <button type="button" data-gallery-lang="en" lang="en-US" aria-pressed="false">English (US)</button>
@@ -1430,7 +1436,47 @@ const facets={
  peak:'<svg viewBox="0 0 90 90" aria-hidden="true"><path d="M4 70L34 11 51 41 64 24 87 68 50 80Z" fill="#95859c" stroke="#d2bfac"/><path d="M4 70L34 11 24 53 46 46 50 80Z" fill="#604d77"/><path d="M34 11L58 64 46 46 24 53Z" fill="#e1ad8a"/><path d="M64 24L87 68 50 80Z" fill="#483a65"/><path d="M20 39L34 11 49 38 36 31 31 39 29 32ZM53 40L64 24 75 45 62 37Z" fill="#fff5e7"/></svg>',
  goal:'<svg viewBox="0 0 90 90" aria-hidden="true"><path d="M27 73V46A18 18 0 1 1 63 46V73ZM34 73V46A11 11 0 1 1 56 46V73" fill="#ffd889" fill-rule="evenodd" stroke="#fff2bb" stroke-width="2"/><path d="M45 5L49 16 59 19 49 22 45 32 41 22 31 19 41 16Z" fill="#fff9dc"/></svg>'
 };
-function seedGame(task,change){
+const trailMemory=new Map();
+let trailTemporary=false;
+function trailBest(index,assisted,score){
+ const key='escorzaluz.trail.v1.'+index+(assisted?'.guided':'.solo');
+ let best=trailMemory.get(key)??Infinity;
+ try{
+ const old=Number(localStorage.getItem(key));
+ if(Number.isSafeInteger(old)&&old>=trails[index].path.length-1&&old%2===0)best=Math.min(old,best)
+ }catch{trailTemporary=true}
+ if(score!==undefined&&score<best){
+ best=score;
+ try{localStorage.setItem(key,String(best))}catch{trailTemporary=true}
+ }
+ trailMemory.set(key,best);return best;
+}
+function recordPanel(index,task,done,moves){
+ const panel=$('trailRecord');
+ if(!panel)return;
+ if(done&&!task.finish){
+ const guided=!!task.guided;
+ task.finish={guided,improved:moves<trailBest(index,guided)};
+ trailBest(index,guided,moves)
+ }
+ if(!done)task.finish=null;
+ const assisted=task.finish?.guided??!!task.guided;
+ const scoreText=v=>Number.isFinite(v)?v+tr(' pasos',' moves'):'—';
+ const values=[trailBest(index,false),trailBest(index,true)];
+ const head=done?(task.finish.improved?tr('¡Nuevo récord!','New best!'):tr('Ruta completada','Trail complete')):tr('Tu mejor ruta','Your best route');
+ const state=assisted?tr('Con ayuda','Guided'):tr('Sin ayuda','Solo');
+ const summary=[head,state,...values,trailTemporary].join('|');
+ if(panel.dataset.score===summary)return;
+ panel.dataset.score=summary;panel.replaceChildren();
+ const line=element('div',undefined,panel);
+ element('strong',head,line);element('span',state,line);
+ const numbers=element('div',undefined,panel);
+ element('span',tr('Sin ayuda · ','Solo · ')+scoreText(values[0]),numbers);
+ element('span',tr('Con ayuda · ','Guided · ')+scoreText(values[1]),numbers);
+ element('small',trailTemporary?tr('Solo durante esta sesión','This session only'):tr('En este navegador','In this browser'),panel);
+ if(!done&&!assisted)element('small',tr(' · Responder antes de llegar a B cuenta como ayuda.',' · Answering before you finish counts as help.'),panel);
+}
+function seedGame(task,change,restart){
  const levelNo=task.trail||0,t=trails[levelNo],best=t.path.length-1;
  const host=$('liveBoard');
  host.setAttribute('role','group');host.setAttribute('aria-label',tr('EscorzaLuz · El sendero de las semillas','EscorzaLuz · The seed trail'));
@@ -1447,12 +1493,15 @@ function seedGame(task,change){
  grid.setAttribute('aria-label',tr('Tablero de 5 por 5. Usa las flechas. Inicio en 5,1. Meta en 1,5. Semillas. ','Five by five board. Use arrow keys. Start at 5,1. Goal at 1,5. Seeds. ')+t.seeds.map(position).join('. ')+(t.walls.length?tr('. Montañas. ','. Mountains. ')+t.walls.map(position).join('. '):''));
  task.route??=[20];
  const undo=element('button',tr('↶ Deshacer','↶ Undo'),tools),reset=element('button',tr('Reiniciar','Restart'),tools),reveal=element('button',tr('Ver ruta','Show path'),tools);
+ const advance=element('button',levelNo===2?tr('Volver a Alba','Back to Dawn'):tr('Siguiente nivel →','Next level →'),tools);
+ advance.id='nextTrail';advance.onclick=()=>change((levelNo+1)%3);
  const cells=Array.from({length:25},(_,i)=>{
  const b=element('button',undefined,grid);b.tabIndex=-1;b.onclick=()=>{grid.focus({preventScroll:true});move(i)};return b
  });
  function position(i){return tr('Fila ','Row ')+(Math.floor(i/5)+1)+tr(', columna ',', column ')+(i%5+1)}
  function paint(){
  const route=task.route,{at,count,moves,done,legal}=trailState(route,t);
+ advance.hidden=!done;recordPanel(levelNo,task,done,moves);
  $('seedScore').textContent=tr('Semillas ','Seeds ')+count+'/3　·　'+tr('Pasos ','Moves ')+moves;
  if(done&&!grid.classList.contains('complete')){
  for(let j=0;j<42;j++){
@@ -1469,7 +1518,7 @@ function seedGame(task,change){
  b.setAttribute('aria-label',position(i)+(blocked?tr(' · Montaña',' · Mountain'):'')+(seed?tr(' · Semilla',' · Seed'):'')+(player?tr(' · Tu ficha',' · Your piece'):'')+(i===4?tr(' · Meta B',' · Goal B'):''));
  b.innerHTML=blocked?facets.peak:(i===20||i===4?'<small>'+(i===20?'A':'B')+'</small>':'')+(player?'<i class="lightPiece">✦</i>':seed?facets.gem:i===4?facets.goal:route.includes(i)?'<i class="trailDot"></i>':'')+(hint?'<i class="seedIndex">'+t.path.indexOf(i)+'</i>':'');
  });
- undo.disabled=moves===0;reset.disabled=moves===0&&!task.reveal;reveal.hidden=task.pick!==studios.estrellita[0];
+ undo.disabled=moves===0;reset.disabled=moves===0&&!task.guided&&!task.reveal;reveal.hidden=!task.guided;
  reveal.textContent=task.reveal?tr('Ocultar ruta','Hide path'):tr('Ver ruta','Show path');
  msg.textContent=done?(moves===best?tr('¡Ruta perfecta! Pasos mínimos · ','Perfect route! Minimum moves · ')+best:tr('¡Llegaste! Intenta hacerlo en ','You made it! Try finishing in ')+best+tr(' pasos.',' moves.')):at===4?tr('Faltan semillas. Puedes salir de B y volver.','Seeds are missing. You can leave B and return.'):moves?position(at)+' · '+count+tr(' de 3 semillas',' of 3 seeds'):tr('Toca una casilla vecina o usa las flechas para llegar a B.','Tap a neighboring tile or use the arrow keys to reach B.');
  }
@@ -1480,9 +1529,9 @@ function seedGame(task,change){
  if(!delta)return;e.preventDefault();e.stopPropagation();move(task.route[task.route.length-1]+delta)
  };
  undo.onclick=()=>{if(task.route.length>1)task.route.pop();paint();grid.focus({preventScroll:true})};
- reset.onclick=()=>{task.route=[20];task.reveal=false;paint();grid.focus({preventScroll:true})};
- reveal.onclick=()=>{task.reveal=!task.reveal;paint()};
- paint();return ()=>{task.reveal=true;paint()};
+ reset.onclick=restart;
+ reveal.onclick=()=>{task.reveal=!task.reveal;if(task.reveal)task.guided=true;paint()};
+ paint();return revealPath=>{task.guided=true;task.reveal=revealPath;paint()};
 }
 function mountTask(n){
  const box=$('livePractice'),launch=$('practiceNow'),parent=$('exCopy'),id=teacher+n;
@@ -1496,12 +1545,13 @@ function mountTask(n){
  if(!task)return;
  const q=id==='estrellita1'&&task.trail?trailQuestion(task.trail):taskData(teacher,n,task.deck[task.step],Number(lang==='en'));
  const won=task.pick===q.key;
+ if(id==='estrellita1'){const record=element('section',undefined,box);record.id='trailRecord';record.setAttribute('aria-live','polite')}
  const showRoute=id==='estrellita1'?seedGame(task,index=>{
- task.saved??={};task.saved[task.trail||0]={route:task.route,pick:task.pick,order:task.order,reveal:task.reveal};
- task.trail=index;Object.assign(task,task.saved[index]||{route:[20],pick:null,order:shuffle(index?[0,1,2]:[0,1]),reveal:false});
+ task.saved??={};task.saved[task.trail||0]={route:task.route,pick:task.pick,order:task.order,reveal:task.reveal,guided:task.guided,finish:task.finish};
+ task.trail=index;Object.assign(task,task.saved[index]||{route:[20],pick:null,order:shuffle(index?[0,1,2]:[0,1]),reveal:false,guided:false,finish:null});
  renderTask(true);stageAddress()
- }):null;
- const top=element('div',undefined,box);top.className='taskTop';
+ },()=>{Object.assign(task,{route:[20],pick:null,reveal:false,guided:false,finish:null});renderTask(true)}):null;
+ const top=element('div',undefined,box);top.className='taskTop';box.prepend(top);
  element('strong',tr('EJERCICIO ','EXERCISE ')+(task.step+1)+' / '+task.deck.length,top);
  const close=element('button',tr('Volver a la lámina','Back to slide'),top);
  close.onclick=()=>{liveTask=null;renderTask(false);stageAddress();launch.focus()};
@@ -1519,11 +1569,11 @@ function mountTask(n){
  for(const [j,b] of Array.from(choices.children).entries()){
  b.setAttribute('aria-pressed',String(task.order[j]===task.pick));b.disabled=ok;
  }
- if(ok&&showRoute&&!task.reveal)showRoute();
+ if(showRoute&&task.pick!==null&&!task.guided)showRoute(ok);
  }
  task.order.forEach((ans,j)=>{
  const opt=element('button','ABCD'[j]+'　'+q.choices[ans],choices);
- opt.onclick=()=>{task.pick=ans;feedback();if(ans===q.key)next.focus({preventScroll:true})}
+ opt.onclick=()=>{task.pick=ans;if(showRoute)showRoute(ans===q.key);feedback();if(ans===q.key)next.focus({preventScroll:true})}
  });
  feedback();if(focus)(showRoute?$('seedGrid'):question).focus({preventScroll:true});
  }
