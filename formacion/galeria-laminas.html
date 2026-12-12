@@ -1278,6 +1278,7 @@ function applyZoom(){
 function stageAddress(){
  const url=new URL(location.href);
  if(stage.open)url.searchParams.set('show',stageNumber);else url.searchParams.delete('show');
+ if(stage.open&&liveTask&&liveTask.id===teacher+stageNumber)url.searchParams.set('practice','1');else url.searchParams.delete('practice');
  history.replaceState(null,'',url)
 }
 function present(){
@@ -1345,7 +1346,7 @@ function mountTask(n){
  const top=element('div',undefined,box);top.className='taskTop';
  element('strong',tr('EJERCICIO ','EXERCISE ')+(task.step+1)+' / '+task.deck.length,top);
  const close=element('button',tr('Volver a la lámina','Back to slide'),top);
- close.onclick=()=>{liveTask=null;renderTask(false);launch.focus()};
+ close.onclick=()=>{liveTask=null;renderTask(false);stageAddress();launch.focus()};
  const question=element('p',q.ask,box);question.tabIndex=-1;
  const choices=element('div',undefined,box);choices.className='liveOptions';
  const note=element('div',undefined,box);note.setAttribute('role','status');
@@ -1372,7 +1373,7 @@ function mountTask(n){
  stopSpin();
  const four=!!pathways[id];
  liveTask={id,deck:four?shuffle([0,1,2,3]):[0],step:0,pick:null,order:shuffle(four?[0,1,2,3]:[0,1])};
- renderTask(true)
+ renderTask(true);stageAddress()
  };
  renderTask(false)
 }
@@ -1495,7 +1496,7 @@ document.querySelectorAll('[data-gallery-lang]').forEach(button=>{
 });
 $('close').onclick=()=>$('viewer').close();$('zoom').onclick=()=>{const fit=$('viewer').classList.toggle('fit');$('zoom').setAttribute('aria-pressed',String(fit));$('zoom').textContent=fit?tr('Ver tamaño ampliado','View enlarged size'):tr('Ajustar a pantalla','Fit to screen')};function clearPrint(){document.body.classList.remove('print-single');document.querySelectorAll('.print-target').forEach(c=>c.classList.remove('print-target'))}window.addEventListener('afterprint',clearPrint);$('print-one').onclick=async()=>{if(!selectedCard)return;const card=selectedCard;$('viewer').close();clearPrint();document.body.classList.add('print-single');card.classList.add('print-target');await Promise.allSettled([card.querySelector('img').decode()]);window.print();clearPrint()};$('print').onclick=async()=>{clearPrint();await Promise.allSettled([...$('grid').querySelectorAll('img')].map(i=>i.decode()));window.print()};render().then(()=>{
  const requested=Number(p.get('show')),idx=requested-(level-1)*7-1;
- if(Number.isInteger(idx)&&idx>=0&&idx<7&&$('exTabs').children[idx]){$('exTabs').children[idx].click();present()}
+ if(Number.isInteger(idx)&&idx>=0&&idx<7&&$('exTabs').children[idx]){$('exTabs').children[idx].click();present();if(p.get('practice')==='1')$('practiceNow').click()}
  const n=Number(p.get('tour'));
  if(!Number.isInteger(n)||n<1||n>21||document.querySelector('dialog[open]:not(#stage)'))return;
  const card=cards().find(c=>c.dataset.module==='modulo-'+pad(n));
