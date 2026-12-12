@@ -68,6 +68,33 @@ jobs:
               page.set_viewport_size({'width':390,'height':844})
               page.screenshot(path='mobile.png', full_page=True)
               assert not errors, errors
+              mobile = browser.new_page(viewport={'width':390,'height':844}, reduced_motion='reduce')
+              mobile.goto('http://127.0.0.1:8765/', wait_until='domcontentloaded')
+              for locale in ['en','es']:
+                  mobile.locator('#language').select_option(locale)
+                  for width in [320,390,600,768,1024]:
+                      mobile.set_viewport_size({'width':width,'height':844})
+                      problems = mobile.evaluate("""() => {
+                        const errors = [], rect = el => el.getBoundingClientRect();
+                        const team = document.querySelectorAll('#profesores .teacher');
+                        const library = document.querySelectorAll('#uc-visual-library .uc-ed-art');
+                        if(team.length!==7 || library.length!==7) errors.push('missing cards');
+                        team.forEach((card,i)=>{
+                          const pic = rect(card.querySelector('.uc-photo-slot'));
+                          if(pic.width<190 || pic.bottom>rect(card.querySelector('.teacher-body')).top+1) errors.push(['portrait',i,pic.width]);
+                          card.querySelectorAll('.teacher-body a,.teacher-body button').forEach(el=>{
+                            const r=rect(el);
+                            if(r.width && (r.left< -1 || r.right>innerWidth+1 || r.height<44 || el.scrollWidth>el.clientWidth+2)) errors.push(['control',i,r.width,r.height,el.textContent]);
+                          });
+                        });
+                        library.forEach((card,i)=>{
+                          if(rect(card.querySelector('.uc-ed-portrait')).right>rect(card.querySelector('.uc-ed-sheet')).left) errors.push(['overlap',i]);
+                        });
+                        return errors;
+                      }""")
+                      assert not problems,(locale,width,problems)
+              mobile.close()
+              print('PASS: teacher portraits and links at five widths in both languages')
               tutor = browser.new_page(viewport={'width': 1280, 'height': 800})
               tutor_errors = []
               tutor.on('pageerror', lambda e: tutor_errors.append(str(e)))
