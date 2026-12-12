@@ -46,7 +46,7 @@ window.ucStore=(()=>{
  let user,ok=true;try{user=selected()}catch{ok=false;user={id:'',alias:''}}
  const key=k=>{if(!ok)throw Error();if(shared.test(k))return k;if(selected().id!==user.id)throw Error('Profile changed');return user.id?'uc.student:'+user.id+':'+k:k};
  const api={getItem:k=>localStorage.getItem(key(k)),setItem:(k,v)=>localStorage.setItem(key(k),v),removeItem:k=>localStorage.removeItem(key(k))};
- function check(){try{if(ok&&selected().id!==user.id)location.reload()}catch{}}
+ function check(){try{if(ok&&selected().id!==user.id)location.replace('expediente.html?lang='+(document.documentElement.lang.startsWith('en')?'en':'es')+'#uc-student')}catch{}}
  addEventListener('storage',e=>{if(e.key===activeKey||e.key===null)check()});addEventListener('pageshow',check);
  addEventListener('DOMContentLoaded',()=>{
  const el=id=>document.getElementById(id),bar=el('uc-student');if(!bar)return;
