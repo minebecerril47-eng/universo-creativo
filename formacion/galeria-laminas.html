@@ -987,7 +987,11 @@ function tourReader(t){
  const auto=element('option',tr('Voz automática · México','Automatic voice · US'),voices);auto.value='';
  if(!available){voices.disabled=true;return}
  const male=['alejandro','polo'].includes(t);
- const rank=v=>(t==='sara'&&locale==='en-US'&&/\b(aria|sara|emma)\b/i.test(v.name)?4:0)+(/natural|neural|premium|enhanced/i.test(v.name)?5:0)+((male?/Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan/i:/Dalia|Sabina|Paulina|Mónica|Zira|Jenny|Aria|Ava|Samantha/i).test(v.name)?3:0);
+ const rank=v=>{
+ const m=/\b(Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan|Mark|Eric|Christopher|male)\b/i.test(v.name);
+ const f=locale==='en-US'?femaleUSVoice(v):/\b(Dalia|Sabina|Paulina|Mónica|Paloma|female)\b/i.test(v.name);
+ return (male?Number(m)-Number(f):Number(f)-Number(m))*20+(t==='sara'&&locale==='en-US'&&/\b(aria|sara|emma)\b/i.test(v.name)?4:0)+(/natural|neural|premium|enhanced/i.test(v.name)?5:0)
+ };
  readVoicePreference();
  const choices=synth.getVoices().filter(v=>requireFemaleUS()?femaleUSVoice(v):v.lang.replace('_','-').toLowerCase()===locale.toLowerCase()).sort((a,b)=>rank(b)-rank(a));
  for(const v of choices){const opt=element('option',v.name,voices);opt.value=v.voiceURI||v.name}
