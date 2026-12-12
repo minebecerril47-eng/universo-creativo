@@ -928,11 +928,20 @@ function tourSteps(t,n,l){
  const [key,name,question,a,b,reason]=studios[t],line=n===1?null:quick[k*10+n-2];
  return [[['Pregunta','Question'][l],line?line[l]:question[l]],[['Respuesta','Answer'][l],line?line[2+l]:[a,b][key][l]],[['Por qué','Why'][l],line?line[6+l]:reason[l]]];
 }
+function ivAmerican(v){
+ const name=v.name||"";
+ return /^en[-_]US$/i.test(v.lang)&&!(/\b(male|david|mark|guy|andrew|brian|eric|christopher|roger|steffan|brandon|ryan|james|alex)\b/i.test(name))&&(/\b(female|zira|jenny|aria|ava|emma|michelle|ana|sara|samantha|allison|susan|victoria|joanna|salli|kimberly|kendra|ivy|danielle|nancy|monica|karen|luna|joelle|sandy|shelley|nicky|zoe|ava multilingual)(?:multilingual|neural)?\b/i.test(name)||/^Google US English$/i.test(name))
+}
 function tourReader(t){
  const synth=window.speechSynthesis,available=!!(synth&&window.SpeechSynthesisUtterance);
  const play=$('readStep'),stop=$('stopStep'),status=$('audioNote'),voices=$('stepVoice');
  let state='idle',token=0,parts=[],part=0,offset=0,active=null,locale='',timer;
  const preferred={};
+ const ivEnglish=()=>t==='ivonne'&&locale==='en-US';
+ function readIvPreference(){
+ if(t!=='ivonne')return;
+ try{preferred[locale]=localStorage.getItem('uc_voice_'+locale.slice(0,2)+'_ivonne')||''}catch{}
+ }
  const panel=$('guidePanel'),toggle=$('guideToggle'),back=$('guideBack'),forward=$('guideForward'),auto=$('guidePlay');
  let lines=[],position=0,clock=null,finished=false;
  function contentLines(){
@@ -980,10 +989,12 @@ function tourReader(t){
  if(!available){voices.disabled=true;return}
  const male=['alejandro','polo'].includes(t);
  const rank=v=>(/natural|neural|premium|enhanced/i.test(v.name)?5:0)+((male?/Jorge|Alonso|Raul|Raúl|Pablo|David|Guy|Andrew|Brian|Ryan/i:/Dalia|Sabina|Paulina|Mónica|Zira|Jenny|Aria|Ava|Samantha/i).test(v.name)?3:0);
- const choices=synth.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===locale.toLowerCase()).sort((a,b)=>rank(b)-rank(a));
- for(const v of choices){const opt=element('option',v.name,voices);opt.value=v.voiceURI}
+ readIvPreference();
+ const choices=synth.getVoices().filter(v=>ivEnglish()?ivAmerican(v):v.lang.replace('_','-').toLowerCase()===locale.toLowerCase()).sort((a,b)=>rank(b)-rank(a));
+ for(const v of choices){const opt=element('option',v.name,voices);opt.value=v.voiceURI||v.name}
  voices.disabled=!choices.length;
- if(choices.some(v=>v.voiceURI===preferred[locale]))voices.value=preferred[locale];
+ if(choices.some(v=>(v.voiceURI||v.name)===preferred[locale]))voices.value=preferred[locale];
+ else if(ivEnglish())auto.textContent=choices.length?'Automatic · '+choices[0].name:'No female US voice detected';
  voices.best=choices[0];
  }
  function halt(next='idle'){
@@ -999,7 +1010,8 @@ function tourReader(t){
  const seq=++token,base=offset;
  const u=new SpeechSynthesisUtterance(parts[part].slice(base));active=u;
  u.lang=locale;u.rate=.96;
- const voice=synth.getVoices().find(v=>v.voiceURI===voices.value&&v.lang.replace('_','-').toLowerCase()===locale.toLowerCase())||voices.best;
+ const voice=synth.getVoices().find(v=>(v.voiceURI||v.name)===voices.value&&v.lang.replace('_','-').toLowerCase()===locale.toLowerCase())||voices.best;
+ if(ivEnglish()&&(!voice||!ivAmerican(voice))){halt();openGuide(part);status.textContent='No female US voice detected. Follow the text here or try Jenny or Aria in Microsoft Edge.';return}
  if(voice)u.voice=voice;
  u.onboundary=e=>{if(seq===token&&e.name==='word'&&Number.isInteger(e.charIndex))offset=base+e.charIndex};
  u.onstart=()=>{if(seq===token)clearTimeout(timer)};
@@ -1010,6 +1022,7 @@ function tourReader(t){
  }
  function start(){
  if(!available)return;
+ if(t==='ivonne')list();
  closeGuide();if(state!=='paused'){
  const labels=contentLines();
  parts=labels.filter(Boolean).flatMap(x=>x.replace(/×/g,tr(' por ',' times ')).replace(/÷/g,tr(' entre ',' divided by ')).replace(/−/g,tr(' menos ',' minus ')).replace(/→/g,tr(' a ',' to ')).replace(/=/g,tr(' igual a ',' equals ')).split(/(?<=[.!?])\s+/));
@@ -1019,7 +1032,9 @@ function tourReader(t){
  }
  play.onclick=()=>{if(state==='playing')halt('paused');else start()};
  stop.onclick=()=>halt();
- voices.onchange=()=>{preferred[locale]=voices.value;const was=state==='playing';halt();if(was)start()};
+ voices.onchange=()=>{preferred[locale]=voices.value;
+ if(t==='ivonne')try{localStorage.setItem('uc_voice_'+locale.slice(0,2)+'_ivonne',voices.value)}catch{}
+ const was=state==='playing';halt();if(was)start()};
  if(available)synth.addEventListener?.('voiceschanged',list);
  list();labels();
  return {
