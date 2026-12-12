@@ -72,6 +72,14 @@ jobs:
               mobile.goto('http://127.0.0.1:8765/', wait_until='domcontentloaded')
               for locale in ['en','es']:
                   mobile.locator('#language').select_option(locale)
+                  for teacher in ['ivonne','sara','aime','alejandro','polo','genoveva','estrellita']:
+                      for target in ['#gallery-'+teacher, 'a.uc-photo-slot[aria-labelledby^="gallery-'+teacher+' "]']:
+                          href = mobile.locator(target).get_attribute('href', timeout=4000)
+                          from urllib.parse import urlsplit, parse_qs
+                          url = urlsplit(href)
+                          assert url.path.endswith('formacion/galeria-laminas.html')
+                          params = parse_qs(url.query)
+                          assert params['teacher']==[teacher] and params['lang']==[locale], href
                   for width in [320,390,600,768,1024]:
                       mobile.set_viewport_size({'width':width,'height':844})
                       problems = mobile.evaluate("""() => {
