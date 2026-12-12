@@ -22,6 +22,7 @@ function halo(x,y,r,col){
 function ring(x,y,w,h,color,width=1){
  g.beginPath();g.ellipse(x,y,w,h,0,0,Math.PI*2);g.strokeStyle=color;g.lineWidth=width;g.stroke();g.lineWidth=1
 }
+c.width=1920;c.height=1200;g.scale(2,2);
 const backdrop=document.createElement('canvas');let scene=-1;
 function landscape(){
  let seed=level+58;const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
@@ -54,6 +55,7 @@ function drawViking(X,Y,t){
    ellipse(i,-1,6,3,'#201618');ellipse(0,-14,5.6,2,'#aa7840');ellipse(0,-7,5,1,'#91653b');g.restore()
  }
  g.translate(0,-Math.abs(stride)*.6);
+ g.save();g.scale(1.23,1);
  poly([[-15,-47],[14,-47],[10,-30],[14,-18],[0,-16],[-14,-18],[-10,-30]],hide,'#b8884d');
  for(let y=-45;y<-30;y+=4)for(let i=-2;i<=2;i++)ellipse(i*4,y,2.1,2,steel);
  g.fillStyle='#30191a';g.fillRect(-12,-30,24,5);g.fillStyle=brass;g.fillRect(-4,-30,8,5);
@@ -62,18 +64,53 @@ function drawViking(X,Y,t){
    ellipse(i*12,-48,8,6,steel);
    for(let k=0;k<7;k++)ellipse(i*(6+k*1.8),-49+Math.sin(k*4),2.4,4-k*.22,k%2?'#786555':'#b7a68a')
  }
- ellipse(0,-56,10,12,'#76361c');ellipse(0,-56,8.5,9,'#da925c');
- for(let i of [-1,1]){
-   poly([[i,-57],[8*i,-59],[6*i,-55],[2*i,-55]],'#3c2119');
-   ellipse(4*i,-55.8,1,.6,'#fff1cd');
-   poly([[i*9,-56],[i*10,-46],[i*3,-36],[0,-39],[0,-50]],i<0?'#ae5422':'#743316');
-   poly([[0,-52],[i*5,-52],[i*9,-47],[i*2,-49]],'#e39846');
-   poly([[i*6,-47],[i*3,-39],[i*4,-46]],'#e09a51')
+ poly([[-12,-46],[-8,-48],[10,-31],[6,-30]],hide,'#bd8746');
+ ellipse(0,-28,3.3,3.3,brass);ellipse(0,-28,1.8,1.8,'#572819');
+ g.restore();
+ for(const i of [-1,1]){
+   g.save();g.scale(i,1);
+   poly([[10,-53],[18,-52],[25,-47],[23,-38],[20,-42],[16,-38],[9,-46]],'#43332c');
+   for(let k=0;k<8;k++){
+     let a=10+k*1.8,b=-52+k*.66;
+     poly([[a-3,b],[a+1,b-1],[a+3,b+8-k%3],[a,b+5],[a-1,b+8]],gradient(a,b,a,b+8,'#efe1c9','#917767','#403336'))
+   }
+   poly([[8,-64],[14,-60],[16,-44],[19,-37],[12,-40],[8,-51]],gradient(9,-54,17,-54,'#721e0b','#e74712','#85200d'));
+   for(let k=0;k<6;k++){
+     let a=12.5+k*.43,b=-54+k*2.9;
+     poly([[a-2.6,b],[a+2.6,b-1],[a+2,b+2],[a,b+4],[a-2.5,b+2]],gradient(a-2,b,a+2,b+2,'#ff8034','#c83308','#681501'));
+   }
+   g.fillStyle='#ffc45c';g.fillRect(12.6,-36,5,2);
+   poly([[13,-34],[17,-34],[18,-28],[14,-30]],'#cc3509');
+   g.restore()
  }
- g.save();g.beginPath();g.rect(-12,-73,24,13);g.clip();ellipse(0,-61,11,10,steel);g.restore();g.fillStyle=brass;g.fillRect(-12,-62,24,3);
- poly([[-1,-71],[1,-71],[1.6,-53],[0,-52],[-1.6,-53]],brass);
- for(let i of [-1,1])poly([[9*i,-66],[15*i,-68],[19*i,-75],[19*i,-68],[16*i,-63],[11*i,-61]],gradient(0,-75,0,-61,'#ffefc3','#b38146','#4e3021'));
- g.translate(-16,-31);
+ g.save();g.translate(0,-53);g.scale(1.18,1.16);g.translate(0,53);
+ ellipse(0,-54,10.8,13,'#6a3018');
+ ellipse(0,-55,9.7,10,gradient(-9,-59,8,-49,'#b66135','#ffd497','#bd673e'));
+ const blink=t%4600>4450?Math.abs(t%4600-4525)/75:1;
+ for(const i of [-1,1]){
+   g.save();g.scale(i,1);
+   poly([[1.3,-58.5],[6,-60],[9,-58.7],[6,-58.3],[2,-56.8]],'#4c2116');
+   g.translate(4.8,-55);g.scale(1,Math.max(.11,blink));
+   ellipse(0,0,3.45,2.4,'#552617');ellipse(0,.22,3.08,1.91,'#fff9e8');
+   ellipse(-.25,.1,1.87,1.95,'#093847');ellipse(-.25,.42,1.49,1.48,'#45bfda');
+   ellipse(-.25,0,1,1.36,'#061520');ellipse(-.25-i*.64,-.72,.58,.58,'white');
+   g.restore();
+   poly([[i*9,-54],[i*10,-46],[i*3,-36],[0,-38],[0,-49]],i<0?'#c3360b':'#8b210a');
+   poly([[i*8,-49],[i*5,-40],[i*6,-47]],'#d47234');
+   poly([[i*4,-46],[i*2,-38],[i*2,-45]],'#eb8c42')
+ }
+ ellipse(0,-48,4,1.6,'#482015');ellipse(0,-47.6,2.4,.52,'#ffa778');
+ for(const i of [-1,1])poly([[0,-51],[i*4,-52],[i*9,-48],[i*5,-48],[0,-49]],'#ff782a');
+ ellipse(0,-51.7,2,1.4,'#ef9864');
+ g.save();g.beginPath();g.rect(-12,-74,24,13);g.clip();ellipse(0,-62,11,10,steel);g.restore();
+ g.fillStyle=brass;g.fillRect(-12,-63,24,2.6);
+ poly([[-1,-72],[1,-72],[1.15,-58],[0,-56],[-1.15,-58]],brass);
+ for(let i of [-1,1]){
+   poly([[9*i,-67],[15*i,-69],[19*i,-76],[19*i,-69],[16*i,-64],[11*i,-62]],gradient(0,-76,0,-62,'#ffefc3','#b38146','#4e3021'));
+   for(let j of [4,9])ellipse(i*j,-61.7,.73,.73,'#67411b')
+ }
+ g.restore();
+ g.translate(-19,-30);
  ellipse(0,0,14,14,gradient(-12,-10,12,10,'#fff2be','#925124','#ffcb65'));
  ellipse(0,0,12,12,'#182338');ring(0,0,10,10,'#b98541');
  for(let i=0;i<8;i++)ellipse(11*Math.cos(i*Math.PI/4),11*Math.sin(i*Math.PI/4),.8,.8,'#ffe2a0');
