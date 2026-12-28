@@ -7,26 +7,30 @@ function ivAmerican(v){
 const synth=window.speechSynthesis,box=$('saraBar'),work=$('saraWork'),drafts={},answers={};
 let token=0,active=false,paused=false,advancing=false,utterance;
 function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text||'';parent.append(el);return el}
-const start=add(box,'button'),pause=add(box,'button'),stop=add(box,'button'),picker=add(box,'select'),note=add(box,'span');
+const start=add(box,'button'),sample=add(box,'button'),pause=add(box,'button'),stop=add(box,'button'),picker=add(box,'select'),note=add(box,'span');
 note.setAttribute('role','status');
 const key=()=> 'uc_voice_'+lang+'_sara';
 const locale=()=>lang==='es'?'es-MX':'en-US';
 function available(){
  const all=synth?.getVoices()||[];
- const score=v=>(/natural|neural|premium|enhanced/i.test(v.name)?6:0)+(/aria|sara|emma|dalia|sabina|paulina/i.test(v.name)?4:0);
- return all.filter(v=>lang==='en'?ivAmerican(v):/^es[-_]MX$/i.test(v.lang)&&!/alonso|jorge|raul|raúl|pablo|\bmale\b/i.test(v.name)).sort((a,b)=>score(b)-score(a))
+ const normal=v=>String(v.lang||'').replace('_','-').toLowerCase();
+ const name=v=>String(v.name||'')+' '+String(v.voiceURI||'');
+ const distinctSpanish=v=>normal(v)==='es-mx'&&!/dalia|alonso|jorge|raul|raúl|pablo|gerardo|liberto|luciano|pelayo|yago|cecilio|\bmale\b/i.test(name(v))&&/beatriz|candela|carlota|larissa|marina|nuria|renata|sabina|paulina|\bfemale\b|mujer/i.test(name(v));
+ const distinctEnglish=v=>normal(v)==='en-us'&&ivAmerican(v)&&!/jenny/i.test(name(v));
+ const score=v=>(/natural|neural|premium|enhanced/i.test(name(v))?1000:0)+(lang==='es'?(/renata|marina|beatriz/i.test(name(v))?100:/paulina|sabina/i.test(name(v))?40:0):(/\baria\b/i.test(name(v))?150:/ava|emma|michelle|sara/i.test(name(v))?80:0));
+ return all.filter(v=>lang==='es'?distinctSpanish(v):distinctEnglish(v)).sort((a,b)=>score(b)-score(a))
 }
 function buttons(){
- start.textContent=t('▶ Escuchar módulo','▶ Listen to module');pause.textContent=paused?t('Continuar','Resume'):t('Pausar','Pause');stop.textContent=t('Detener','Stop');pause.disabled=stop.disabled=!active;
+ start.textContent=t('▶ Escuchar a SARA','▶ Listen to SARA');sample.textContent=t('Probar voz','Test voice');pause.textContent=paused?t('Continuar','Resume'):t('Pausar','Pause');stop.textContent=t('Detener','Stop');pause.disabled=stop.disabled=!active;
 }
 function list(){
  let voices=available(),saved='';try{saved=localStorage.getItem(key())}catch{}
  picker.replaceChildren();picker.setAttribute('aria-label',t('Voz de Sara','Sara’s voice'));
  for(const v of voices)picker.add(new Option(v.name,v.voiceURI||v.name));
  if(voices.some(v=>(v.voiceURI||v.name)===saved))picker.value=saved;
- picker.disabled=start.disabled=!voices.length;
- if(!voices.length){picker.add(new Option(t('Sin voz mexicana compatible','No compatible US voice'),''));note.textContent=t('Lee la explicación bajo la lámina o prueba con Dalia en Edge.','Read the explanation below or try Aria in Edge.')}
- else if(!active)note.textContent=''
+ picker.disabled=start.disabled=sample.disabled=!voices.length;
+ if(!voices.length){picker.add(new Option(t('Sin voz mexicana compatible','No compatible US voice'),''));note.textContent=t('No hay una voz femenina mexicana distinta de Dalia disponible aquí. Dalia queda reservada para Ivonne. Puedes leer la explicación o probar otro dispositivo con voces compatibles.','No separate US English voice is available. Try Microsoft Edge with Aria or another compatible voice; the transcript remains available.')}
+ else if(!active)note.textContent=t('Voz de SARA: ','SARA voice: ')+(voices.find(v=>(v.voiceURI||v.name)===picker.value)?.name||voices[0].name)
 }
 function cancel(){
  token++;if(active){synth.cancel();if(synth.paused)synth.resume()}paused=active=false;buttons();note.textContent=''
@@ -38,7 +42,7 @@ function speak(){
  active=true;buttons();let pos=0;
  function next(){
  if(id!==token)return;
- const u=utterance=new SpeechSynthesisUtterance(lines[pos++]);u.lang=locale();u.voice=voice;u.rate=.98;
+ const u=utterance=new SpeechSynthesisUtterance(lines[pos++]);u.lang=locale();u.voice=voice;u.rate=lang==='es'?.92:.96;
  note.textContent=t('Escena ','Scene ')+(i+1)+' / '+data.scenes.length;
  u.onend=()=>{if(id!==token)return;if(pos<lines.length){next();return}
  if(i+1===data.scenes.length){cancel();note.textContent=t('Módulo terminado','Module complete');return}
@@ -48,9 +52,10 @@ function speak(){
  next()
 }
 start.onclick=()=>{cancel();speak()};
+sample.onclick=()=>{cancel();const voice=available().find(v=>(v.voiceURI||v.name)===picker.value);if(!voice){list();return}const id=++token;const u=utterance=new SpeechSynthesisUtterance(t('Hola, soy Sara. Vamos a practicar la escritura profesional con claridad, confianza y respeto.','Hello, I’m Sara. Let’s practice professional writing with clarity, confidence, and respect.'));u.lang=locale();u.voice=voice;u.rate=lang==='es'?.92:.96;active=true;buttons();note.textContent=t('Probando voz de SARA: ','Testing SARA voice: ')+voice.name;u.onend=()=>{if(id!==token)return;cancel();list()};u.onerror=()=>{if(id!==token)return;cancel();note.textContent=t('No se pudo reproducir la prueba.','Voice test could not play.')};synth.speak(u)};
 pause.onclick=()=>{if(paused)synth.resume();else synth.pause();paused=!paused;buttons()};
-stop.onclick=cancel;
-picker.onchange=()=>{try{localStorage.setItem(key(),picker.value)}catch{}if(active){cancel();speak()}};
+stop.onclick=()=>{cancel();list()};
+picker.onchange=()=>{try{localStorage.setItem(key(),picker.value)}catch{}if(active){cancel();speak()}else list()};
 synth?.addEventListener?.('voiceschanged',list);
 window.addEventListener('pagehide',cancel);
 function activity(){
