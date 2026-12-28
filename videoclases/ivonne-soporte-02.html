@@ -37,4 +37,4 @@ function speakDalia(run){if(run!==daliaRun||lang!=="es"||phase!=="lesson"||!dali
 function playDalia(){checkDalia();if(!daliaVoice||lang!=="es"||phase!=="lesson")return;audio.pause();if(daliaPlaying&&daliaPaused){daliaPaused=false;daliaSynth.resume();updateDaliaControls();return}stopDalia();daliaPlaying=true;daliaPaused=false;$("audioError").textContent="";updateDaliaControls();syncPracticeButton();speakDalia(daliaRun)}
 $("daliaPlay").onclick=playDalia;$("daliaPause").onclick=()=>{if(daliaPlaying&&!daliaPaused){daliaPaused=true;daliaSynth.pause();updateDaliaControls()}};$("daliaStop").onclick=stopDalia;daliaSynth?.addEventListener?.("voiceschanged",checkDalia);
 window.addEventListener("pagehide",()=>{audio.pause();stopDalia()});setup();
-</script></body></html>
+</script><script src="ivonne-ejemplos.js?v=1"></script></body></html>
