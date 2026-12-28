@@ -15,9 +15,9 @@ function available(){
  const all=synth?.getVoices()||[];
  const normal=v=>String(v.lang||'').replace('_','-').toLowerCase();
  const name=v=>String(v.name||'')+' '+String(v.voiceURI||'');
- const distinctSpanish=v=>normal(v)==='es-mx'&&!/dalia|alonso|jorge|raul|raúl|pablo|gerardo|liberto|luciano|pelayo|yago|cecilio|\bmale\b/i.test(name(v))&&/beatriz|candela|carlota|larissa|marina|nuria|renata|sabina|paulina|\bfemale\b|mujer/i.test(name(v));
- const distinctEnglish=v=>normal(v)==='en-us'&&ivAmerican(v)&&!/jenny/i.test(name(v));
- const score=v=>(/natural|neural|premium|enhanced/i.test(name(v))?1000:0)+(lang==='es'?(/renata|marina|beatriz/i.test(name(v))?100:/paulina|sabina/i.test(name(v))?40:0):(/\baria\b/i.test(name(v))?150:/ava|emma|michelle|sara/i.test(name(v))?80:0));
+ const distinctSpanish=v=>normal(v)==='es-mx'&&!/dalia|alonso|jorge|raul|raúl|pablo|renata|candela|carlota|larissa|nuria|gerardo|liberto|luciano|pelayo|yago|cecilio|\bmale\b/i.test(name(v))&&/beatriz|marina|sabina|paulina|\bfemale\b|mujer/i.test(name(v));
+ const distinctEnglish=v=>normal(v)==='en-us'&&ivAmerican(v)&&!/jenny|emma|michelle|\\bana\\b|allison|susan|victoria/i.test(name(v));
+ const score=v=>(/natural|neural|premium|enhanced/i.test(name(v))?1000:0)+(lang==='es'?(/marina|beatriz/i.test(name(v))?100:/paulina|sabina/i.test(name(v))?40:0):(/\baria\b/i.test(name(v))?150:/ava|sara/i.test(name(v))?80:0));
  return all.filter(v=>lang==='es'?distinctSpanish(v):distinctEnglish(v)).sort((a,b)=>score(b)-score(a))
 }
 function buttons(){
