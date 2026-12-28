@@ -162,6 +162,25 @@ body[data-uc-teacher="genoveva"] #read,body[data-uc-teacher="genoveva"] #voice-p
 body[data-uc-teacher="genoveva"] #ivonne-recording a{color:#ffdf9f}
 }
 </style>
+<style id="uc-vivid-ivonne-sara">
+@media screen {
+body[data-uc-teacher="ivonne"]{--uc-a:#62e9ff;--uc-b:#c5a2ff;--uc-c:#ffce73;--uc-dark:#102c58;--uc-alt:#49266d}
+body[data-uc-teacher="sara"]{--uc-a:#ff9cba;--uc-b:#78f5d1;--uc-c:#ffdc80;--uc-dark:#51264f;--uc-alt:#12564e}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]){background:radial-gradient(ellipse at 10% 5%,var(--uc-dark),transparent 55%),radial-gradient(ellipse at 90% 20%,var(--uc-alt),transparent 55%),#091323;background-attachment:fixed}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) :is(#uc-teaching,#ivonne-recording,#spoken-class,#uc-worked-stage){background:linear-gradient(135deg,var(--uc-dark),var(--uc-alt));border:1px solid var(--uc-a);border-top:4px solid var(--uc-a);border-radius:18px;box-shadow:0 7px 0 #080e20,0 16px 30px #0005}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) :is(#uc-teaching,#ivonne-recording,#spoken-class,#uc-worked-stage) h2{color:#fff}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) #uc-teaching .uc-card{background:linear-gradient(135deg,var(--uc-dark),#19253e);border-left:5px solid var(--uc-a);box-shadow:0 5px 0 #0b1425}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) #uc-teaching .uc-card:nth-of-type(even){background:linear-gradient(135deg,var(--uc-alt),#19253e);border-left-color:var(--uc-b)}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) #uc-teaching .uc-tabs button{border:1px solid var(--uc-a);border-top:4px solid var(--uc-a);background:var(--uc-dark);color:white;box-shadow:0 4px 0 #091323}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) :is(.uc-tabs,.uc-case-controls) button[aria-pressed="true"]{background:linear-gradient(135deg,var(--uc-a),var(--uc-b))!important;color:#142036!important;font-weight:750}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) :is(#read,#voice-preview){background:var(--uc-c);color:#172033;border-color:var(--uc-c);font-weight:750}
+body:is([data-uc-teacher="ivonne"],[data-uc-teacher="sara"]) .spoken-stage img{border:2px solid var(--uc-a);box-shadow:0 6px 0 var(--uc-dark),0 12px 24px #0005}
+body[data-uc-teacher="sara"] :is(.sary-stage,#sara-real-examples){background:linear-gradient(135deg,#51264f,#12564e);border-color:#ff9cba}
+body[data-uc-teacher="sara"] .sara-paper-head{background:#ffc1d4;color:#711336}
+body[data-uc-teacher="sara"] .sara-paper.good .sara-paper-head{background:#78f5d1;color:#064737}
+body[data-uc-teacher="sara"] .sara-lesson-note{background:#24324a;border-left-color:#ffdc80}
+}
+</style>
 </head><body translate="no" class="notranslate">
 <div class="module-language" role="group" aria-labelledby="module-language-label">
   <span id="module-language-label">Idioma del módulo</span>
