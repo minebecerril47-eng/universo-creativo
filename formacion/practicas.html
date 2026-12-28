@@ -210,6 +210,22 @@ body[data-uc-teacher] :is(.spoken-stage,.sary-stage-figure) img{border:2px solid
 body[data-uc-teacher] :is(#uc-teaching,#ivonne-recording,#spoken-class,#uc-worked-stage) a:focus-visible,body[data-uc-teacher] button:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}
 }
 </style>
+<style id="uc-depth-academy">
+@media screen {
+body[data-uc-teacher] #uc-teaching {perspective:1400px}
+body[data-uc-teacher] #uc-teaching .uc-card {position:relative;box-shadow:0 2px 0 #ffffff30 inset,0 7px 0 #080f20,0 9px 0 #d4af3740,0 20px 30px #0007;transition:transform .2s ease,box-shadow .2s ease;overflow-wrap:anywhere}
+body[data-uc-teacher] #uc-teaching .uc-card::before {content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,#ffffff12,transparent 38%,transparent 80%,#f5d48a12)}
+body[data-uc-teacher] :is(#uc-worked-stage,#spoken-class,#ivonne-recording){position:relative;box-shadow:0 2px 0 #ffffff25 inset,0 7px 0 #070c17,0 9px 0 #d4af3744,0 22px 38px #0007}
+body[data-uc-teacher] :is(#visuals,#spoken-class,#uc-worked-stage) img{border-radius:12px;box-shadow:0 5px 0 #0b1427,0 7px 0 #d4af3777,0 16px 28px #0006}
+body[data-uc-teacher] #uc-teaching button{transition:transform .15s ease,box-shadow .15s ease}
+body[data-uc-teacher] #uc-teaching button:active{transform:translateY(3px)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+body[data-uc-teacher] #uc-teaching .uc-card:hover{transform:translateY(-4px);box-shadow:0 2px 0 #ffffff30 inset,0 9px 0 #080f20,0 11px 0 #d4af3766,0 24px 38px #0008}
+body[data-uc-teacher] #uc-teaching button:hover{transform:translateY(-2px)}
+}
+@media(prefers-reduced-motion:reduce){body[data-uc-teacher] #uc-teaching :is(.uc-card,button){transition:none;transform:none}}
+}
+</style>
 </head><body translate="no" class="notranslate">
 <div class="module-language" role="group" aria-labelledby="module-language-label">
   <span id="module-language-label">Idioma del módulo</span>
