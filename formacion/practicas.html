@@ -232,7 +232,35 @@ body[data-uc-teacher] .uc-assessment-result,body[data-uc-teacher] .uc-assessment
 body[data-uc-teacher] button.uc-assessment-save{background:linear-gradient(135deg,#fff0bd,#e8b85e)!important;color:#142033!important;opacity:1!important;font-weight:750;border:2px solid #fff0bd!important;box-shadow:0 4px 0 #89652b}
 body[data-uc-teacher] button.uc-assessment-save:disabled{background:#263c56!important;color:#fff0bd!important;opacity:1!important;border:2px solid #a58b56!important;box-shadow:none;cursor:not-allowed}
 }
-</style></head><body translate="no" class="notranslate">
+</style>
+<style>
+/* UC · Paletas de aula luminosas · 2027. Conserva texto de alto contraste. */
+@media screen {
+body[data-uc-teacher="ivonne"]{--jewel:#52e8ff;--jewel2:#c0a2ff;--jewelbg:#153b81;--jewelbg2:#53278c}
+body[data-uc-teacher="sara"]{--jewel:#ffa0cb;--jewel2:#66f4d0;--jewelbg:#63215f;--jewelbg2:#075e57}
+body[data-uc-teacher="genoveva"]{--jewel:#64f7df;--jewel2:#d5b0ff;--jewelbg:#075c70;--jewelbg2:#542c84}
+body[data-uc-teacher="aime"]{--jewel:#ffb46f;--jewel2:#ff9ad2;--jewelbg:#814025;--jewelbg2:#7d235e}
+body[data-uc-teacher="alejandro"]{--jewel:#76d0ff;--jewel2:#b2f98a;--jewelbg:#15468a;--jewelbg2:#116251}
+body[data-uc-teacher="estrellita"]{--jewel:#e3a8ff;--jewel2:#ffb38b;--jewelbg:#5b2395;--jewelbg2:#873853}
+body[data-uc-teacher="polo"]{--jewel:#a7f7bb;--jewel2:#9abfff;--jewelbg:#12624c;--jewelbg2:#253e8f}
+body[data-uc-teacher] :is(#uc-teaching,#spoken-class,#uc-worked-stage,#sara-real-examples,#ivonne-recording){border-inline-color:var(--jewel);border-bottom-color:var(--jewel2)}
+body[data-uc-teacher] :is(.uc-case-controls,.uc-tabs) button:not([aria-pressed="true"]){background:linear-gradient(145deg,#203850,#111e35);border-color:var(--jewel);color:#fff}
+body[data-uc-teacher] :is(.uc-case-controls,.uc-tabs) button[aria-pressed="true"]{background:linear-gradient(125deg,#fff0bd,var(--jewel))!important;color:#142033!important;border-color:#fff0bd;box-shadow:0 3px 0 #805d2c,0 0 16px #ffdc8050}
+body[data-uc-teacher] .uc-case-card{background:linear-gradient(135deg,#233954,#0c182d);border:1px solid var(--jewel);border-top:4px solid var(--jewel);box-shadow:0 5px 0 #071020,0 12px 20px #0004}
+body[data-uc-teacher] .uc-case-card:nth-child(2){border-color:#f9d98b}
+body[data-uc-teacher] .uc-case-card:nth-child(3){border-color:var(--jewel2)}
+body[data-uc-teacher] .uc-case-card h3{color:#fff0bd}
+body[data-uc-teacher] .uc-case-plate{border-color:var(--jewel);box-shadow:0 6px 0 #071020,0 9px 0 var(--gold),0 22px 30px #0007}
+body[data-uc-teacher] .uc-case-focus{background:linear-gradient(125deg,#ffffff,#e8f2ff);border:2px solid var(--jewel);color:#142033}
+body[data-uc-teacher] .uc-case-focus h3{color:#152e4a}
+body[data-uc-teacher="sara"] .sary-steps span[data-active="true"]{background:linear-gradient(125deg,#fff0bd,#ffa0cb);border-color:#fff0bd;color:#191b35}
+body[data-uc-teacher="sara"] :is(.sary-stage,#sara-real-examples){background:linear-gradient(135deg,#63215f,#075e57)}
+body[data-uc-teacher] #assessment-summary{color:#fff0bd;font-weight:750}
+body[data-uc-teacher] #assessment-note{color:#e7edf9}
+body[data-uc-teacher] .uc-assessment-result,body[data-uc-teacher] .uc-assessment-progress{background:#102744!important;border-color:var(--jewel)!important;color:#fff!important}
+}
+</style>
+</head><body translate="no" class="notranslate">
 <div class="module-language" role="group" aria-labelledby="module-language-label">
   <span id="module-language-label">Idioma del módulo</span>
   <button type="button" id="module-es" lang="es-MX" aria-pressed="true">Español</button>
