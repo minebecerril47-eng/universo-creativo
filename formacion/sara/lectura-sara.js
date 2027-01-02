@@ -21,7 +21,7 @@ function available(){
  return all.filter(v=>lang==='es'?distinctSpanish(v):distinctEnglish(v)).sort((a,b)=>score(b)-score(a))
 }
 function buttons(){
- approved.href=$('back').href+'#sara-real-examples';approved.textContent=t('▶ Escuchar ejemplo con voz aprobada','▶ Listen to example with approved voice');start.textContent=t('Leer láminas · voz temporal','Read slides · temporary voice');sample.textContent=t('Probar voz temporal','Test temporary voice');pause.textContent=paused?t('Continuar','Resume'):t('Pausar','Pause');stop.textContent=t('Detener','Stop');pause.disabled=stop.disabled=!active;
+ approved.href=$('back').href+'#sara-real-examples';approved.textContent=(data.path.includes('modulo-01-')?t('▶ Escuchar ejemplo con la nueva voz aprobada','▶ Listen to example with the newly approved voice'):t('▶ Escuchar ejemplo grabado','▶ Listen to recorded example'));start.textContent=t('Leer láminas · voz temporal','Read slides · temporary voice');sample.textContent=t('Probar voz temporal','Test temporary voice');pause.textContent=paused?t('Continuar','Resume'):t('Pausar','Pause');stop.textContent=t('Detener','Stop');pause.disabled=stop.disabled=!active;
 }
 function list(){
  let voices=available(),saved='';try{saved=localStorage.getItem(key())}catch{}
