@@ -489,13 +489,17 @@ function loadGenovevaAsset(lang){
  genRecordLoads[lang]=new Promise((resolve,reject)=>{const js=document.createElement('script');js.src='genoveva/voz-modulo-01-madura-'+lang+'.js?v=20261228-1';js.onload=()=>{const item=window.ucGenovevaRecordings?.[lang];if(item)resolve(item);else reject(Error('Missing audio'))};js.onerror=()=>reject(Error('Audio asset failed'));document.head.append(js)}).catch(e=>{delete genRecordLoads[lang];throw e});
  return genRecordLoads[lang];
 }
+let genBoostContext,genBoostSource,genBoostGain,genBoostLimiter;
+function genovevaBoost(a,level=1.8){
+ try{if(!genBoostContext){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;genBoostContext=new AC();genBoostSource=genBoostContext.createMediaElementSource(a);genBoostGain=genBoostContext.createGain();genBoostLimiter=genBoostContext.createDynamicsCompressor();genBoostLimiter.threshold.value=-3;genBoostLimiter.knee.value=0;genBoostLimiter.ratio.value=20;genBoostLimiter.attack.value=.003;genBoostLimiter.release.value=.15;genBoostSource.connect(genBoostGain).connect(genBoostLimiter).connect(genBoostContext.destination);a.addEventListener('play',()=>{genBoostGain.gain.value=$('teacher').value==='genoveva'?Number($('gen-boost-level')?.value||1.8):1;genBoostContext.resume().catch(()=>{})})}genBoostGain.gain.value=level;genBoostContext.resume().catch(()=>{})}catch(e){}
+}
 function genovevaMP3(lang){return 'genoveva/audio/Genoveva_Voz_65_Nueva_Toma_'+(lang==='en'?'EN':'ES')+'.mp3?v=20261228-6'}
  function playGenovevaRecording(scroll=true){
  const a=$('ivonne-audio');if($('teacher').value!=='genoveva'||$('ivonne-recording').hidden)return;
  if(scroll)$('ivonne-recording').scrollIntoView({behavior:'smooth',block:'center'});
  if(!a.getAttribute('src'))a.src=genovevaMP3(language);
  stopReading();genRecordingSync=null;
- a.muted=false;try{a.volume=1}catch(e){};$('ivonne-audio-status').textContent=tr('Iniciando audio…','Starting audio…');a.play().then(()=>{$('ivonne-audio-status').textContent=tr('Reproduciendo · Si no oyes sonido, revisa el volumen o abre el MP3 directamente.','Playing · If you cannot hear sound, check your volume or open the MP3 directly.')}).catch(()=>{$('ivonne-audio-status').textContent=tr('Pulsa ▶ en el reproductor o abre el archivo MP3 directamente.','Press ▶ in the media player or open the MP3 directly.')});
+ a.muted=false;try{a.volume=1}catch(e){};genovevaBoost(a,Number($('gen-boost-level')?.value||1.8));$('ivonne-audio-status').textContent=tr('Iniciando audio…','Starting audio…');a.play().then(()=>{$('ivonne-audio-status').textContent=tr('Reproduciendo · Si no oyes sonido, revisa el volumen o abre el MP3 directamente.','Playing · If you cannot hear sound, check your volume or open the MP3 directly.')}).catch(()=>{$('ivonne-audio-status').textContent=tr('Pulsa ▶ en el reproductor o abre el archivo MP3 directamente.','Press ▶ in the media player or open the MP3 directly.')});
 }
 function genovevaPlayerState(active,paused=false){
  if($('teacher').value!=='genoveva')return;
@@ -511,6 +515,7 @@ function renderGenovevaRecording(p,a){
  let tools=$('gen-direct-audio-tools');if(!tools){tools=document.createElement('div');tools.id='gen-direct-audio-tools';tools.style.cssText='display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 16px';a.before(tools)}
  tools.hidden=false;tools.style.display='flex';tools.replaceChildren();
  const play=document.createElement('button');play.type='button';play.textContent=tr('▶ Escuchar muestra aprobada','▶ Listen to approved sample');play.style.cssText='background:linear-gradient(135deg,#85f4df,#41c6cf);color:#122c3c;font-weight:800;min-height:44px;border-color:#b8fff1';play.onclick=()=>playGenovevaRecording(false);tools.append(play);
+ const boostLabel=document.createElement('label');boostLabel.textContent=tr('Amplificación de voz ','Voice boost ');const boost=document.createElement('select');boost.id='gen-boost-level';for(const [v,t] of [[1,'100%'],[1.4,'140%'],[1.8,'180%'],[2,'200%']]){const o=document.createElement('option');o.value=v;o.textContent=t;boost.append(o)}boost.value='1.8';boost.onchange=()=>genovevaBoost(a,Number(boost.value));boostLabel.append(boost);tools.append(boostLabel);
  const open=document.createElement('a');open.className='control';open.href=genovevaMP3(lang);open.target='_blank';open.rel='noopener';open.textContent=tr('Abrir MP3 directamente','Open MP3 directly');tools.append(open);
  const download=document.createElement('a');download.className='control';download.href=genovevaMP3(lang);download.download='Genoveva_Voz_65_Nueva_Toma_'+lang.toUpperCase()+'.mp3';download.textContent=tr('Descargar audio','Download audio');tools.append(download);
  const simple=document.createElement('a');simple.href='genoveva/escuchar.html?lang='+lang+'&v=20261228-5'+(lang==='es'?'#prueba-65':'');simple.textContent=tr('Escuchar voz madura aprobada · 65 años','Try the new mature English voice · age 65');tools.append(simple);
